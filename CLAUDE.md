@@ -108,5 +108,3 @@ deploy falhar, o comentário não aparece, e esse é o sintoma a procurar.
   trocar a produção, testar num preview: o build passaria a rodar com Node 24 e o
   projeto é Next 12 com `.nvmrc` em Node 16; conferir também se os redirects de
   `redirects.json` continuam funcionando.
-- Remover a entrada `vercel` de `devDependencies`, órfã desde que os workflows
-  passaram a usar `npx vercel@latest`.
