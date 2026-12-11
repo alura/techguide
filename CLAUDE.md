@@ -105,14 +105,11 @@ sintoma a procurar.
   commita na `main` (o que dispara um deploy).
 - `releaser-bot.yml`: reage a comentários `/release/` em PRs.
 
-## Pendências
+## Integração Git da Vercel: descartada
 
-- **Migrar o deploy para a integração Git da Vercel** (registrado em 05/11/2026).
-  Hoje o build roda no GitHub Actions e o resultado é enviado por token, um arranjo
-  de 2022 que exige segredos no repositório e leva cerca de 12 minutos por
-  publicação. Com o repositório conectado ao projeto na Vercel (build
-  `yarn build:static`, saída `out`), o workflow de deploy, o job `build-preview` e
-  os segredos deixam de existir, e cada PR ganha preview automático. Antes de
-  trocar a produção, testar num preview: o build passaria a rodar com Node 24 e o
-  projeto é Next 12 com `.nvmrc` em Node 16; conferir também se os redirects de
-  `redirects.json` continuam funcionando.
+Em 11/12/2026 o time decidiu manter o deploy pelo GitHub Actions. A migração para a
+integração Git da Vercel tiraria os segredos do repositório e encurtaria os cerca de
+12 minutos por publicação, mas esbarrou na org `alura`: o app da Vercel instalado lá
+é compartilhado com outro repositório e, como cada org do GitHub só pode estar ligada
+a um time da Vercel, ligá-la ao time do techguide arriscaria o deploy desse outro
+projeto. O arranjo atual funciona; não retomar sem resolver isso antes.
