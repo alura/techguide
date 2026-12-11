@@ -21,13 +21,19 @@ carreira no formato do profissional em T. Todo o conteúdo vive em YAML:
 
 ## Regras do repositório
 
-1. **Conteúdo e código entram por PR.** O CI roda só em `pull_request`, e todo push
-   na `main` publica em produção sem checagem nenhuma. O PR é o único lugar onde o
-   site é montado e um preview é gerado antes de ir ao ar. Arquivos que o site não
-   lê (`CLAUDE.md`, `README.md`, `docs/`) podem ir direto na `main`; o deploy roda
-   do mesmo jeito, mas não há o que testar.
-2. **Merge é squash.** O histórico não mostra commits de merge; isso não significa
-   que alguém commitou direto.
+1. **O time publica direto na `main`** (decidido em 11/12/2026). O repositório é do
+   time de conteúdo, e mudança pedida no site entra no ritmo da implementação, sem
+   esperar aprovação de ninguém. Todo push na `main` dispara o deploy de produção.
+   - O deploy roda `yarn build:static` antes de enviar. Se o build quebra, nada é
+     publicado e o site fica na versão anterior; conferir o resultado em Actions.
+   - O que não quebra o build vai ao ar do jeito que está: card inexistente vira
+     buraco na carreira e tipo fora do enum vira etiqueta genérica (ver armadilhas).
+     Por isso, validar antes de pushar (seção abaixo).
+   - PR continua sendo útil quando vale ver um preview antes, como numa mudança
+     visual grande. O próprio time faz o merge, sem esperar revisão.
+   - Exceção: o que depende da organização `alura` no GitHub (configurações da org,
+     apps instalados nela, como o da Vercel) precisa de um dono da org.
+2. **Merge de PR é squash.** O histórico não mostra commits de merge.
 3. **Mensagens de commit** no formato `tipo: descrição` (`feat`, `fix`, `docs`,
    `chore`, `refactor`), em português.
 4. O clone usa `core.autocrlf=true`, então a árvore de trabalho tem CRLF. Preservar
@@ -64,9 +70,9 @@ Regras que o código aplica mas nenhum validador confere. Cada uma já quebrou a
    percorre os grupos existentes; não voltar a usar índice fixo (`expertises[2]`).
 
 Convenções medidas no repositório: `title:` sempre com aspas, `name:` e itens de
-lista sem aspas. Seguir isso mantém o diff dos PRs limpo.
+lista sem aspas. Seguir isso mantém o diff limpo.
 
-## Validar antes do PR
+## Validar antes de publicar
 
 Requisitos: Node da versão do `.nvmrc` e Yarn 1.x.
 
@@ -78,9 +84,11 @@ yarn build:static  # next build + next export; é o que o deploy roda
 ```
 
 O `build:static` é a checagem que importa: ele gera todas as páginas e falha se um
-guide estiver incompleto. O CI do PR roda `build`, `lint`, `test` e `build-preview`.
-O `build-preview` publica um preview real na Vercel e comenta o link no PR; se o
-deploy falhar, o comentário não aparece, e esse é o sintoma a procurar.
+guide estiver incompleto. Num push direto na `main`, é o deploy que roda essa
+checagem, já em produção. Quando a mudança vai por PR, o CI roda `build`, `lint`,
+`test` e `build-preview`. O `build-preview` publica um preview real na Vercel e
+comenta o link no PR; se o deploy falhar, o comentário não aparece, e esse é o
+sintoma a procurar.
 
 ## Como o deploy funciona hoje
 
