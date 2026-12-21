@@ -16,8 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout
-      uses: actions/checkout@v3
-    - uses: actions/setup-node@v3
+      uses: actions/checkout@v5
+    - uses: actions/setup-node@v5
       with:
         node-version: 'v20.14.0'
     - name: "Start: Deploy Static"
@@ -27,8 +27,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout
-      uses: actions/checkout@v3
-    - uses: actions/setup-node@v3
+      uses: actions/checkout@v5
+    - uses: actions/setup-node@v5
       with:
         node-version: 'v20.14.0'
     - name: "Start: Deploy Static"
@@ -38,14 +38,14 @@ jobs:
         echo $VERCEL_TOKEN
         echo "===="
         yarn install && yarn build:static
-        DEPLOY_OUTPUT=$(npx vercel@latest ./out --yes --token=$VERCEL_TOKEN)
+        DEPLOY_OUTPUT=$(bash .github/scripts/deploy-vercel.sh)
         echo "$DEPLOY_OUTPUT"
         echo "deployed with success!"
         echo "deploy_output=$DEPLOY_OUTPUT" >> $GITHUB_OUTPUT
       id: deploy_step
 
     - name: Create GitHub PR Comment
-      uses: marocchino/sticky-pull-request-comment@v2
+      uses: marocchino/sticky-pull-request-comment@v3
       with:
         header: Deployment Output
         message: |
@@ -60,8 +60,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout
-      uses: actions/checkout@v3
-    - uses: actions/setup-node@v3
+      uses: actions/checkout@v5
+    - uses: actions/setup-node@v5
       with:
         node-version: 'v20.14.0'
     - name: "Start: Lint"
@@ -71,8 +71,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout
-      uses: actions/checkout@v3
-    - uses: actions/setup-node@v3
+      uses: actions/checkout@v5
+    - uses: actions/setup-node@v5
       with:
         node-version: 'v20.14.0'
     - name: "Start: Unit Testing"

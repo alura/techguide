@@ -94,8 +94,10 @@ sintoma a procurar.
 
 - `continuous-integration.yml` (em `pull_request`): build, lint, test e preview.
 - `continuous-delivery.yml` (em push na `main`): roda `yarn build:static` no GitHub
-  Actions e envia a pasta `out` pronta para a Vercel com `npx vercel@latest ./out
-  --prod`. A Vercel não faz build; só hospeda os arquivos.
+  Actions e envia a pasta `out` pronta para a Vercel. A Vercel não faz build; só
+  hospeda os arquivos.
+- O envio, na produção e no preview, passa por `.github/scripts/deploy-vercel.sh`: até
+  3 tentativas de 5 minutos cada, sem refazer o build.
 - Segredos usados: `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`. Se o time
   ou o projeto da Vercel mudar, os três precisam ser revistos.
 - A Vercel exige que o projeto tenha Node.js Version 24.x nas configurações. Com

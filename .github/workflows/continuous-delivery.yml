@@ -14,8 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout
-      uses: actions/checkout@v3
-    - uses: actions/setup-node@v3
+      uses: actions/checkout@v5
+    - uses: actions/setup-node@v5
       with:
         node-version: 'v20.14.0'
     - name: "Start: Deploy Static"
@@ -25,5 +25,5 @@ jobs:
         echo $VERCEL_TOKEN
         echo "===="
         yarn install && yarn build:static
-        npx vercel@latest ./out --yes --token=$VERCEL_TOKEN --prod
+        bash .github/scripts/deploy-vercel.sh --prod
         echo "deployed with success!"
