@@ -12,85 +12,40 @@ key-objectives:
   - Conhecer Kubernetes
 aditional-objectives:
 contents:
-  - type: SITE
-    title: "IBM: Contêineres"
-    link: https://www.ibm.com/br-pt/cloud/learn/containers
-  - type: SITE
-    title: "HPE: O que são contêineres?"
-    link: https://www.hpe.com/br/pt/what-is/containers.html
-  - type: SITE
+  - type: ARTICLE
+    title: "IBM: O que são contêineres?"
+    link: https://www.ibm.com/br-pt/think/topics/containers
+  - type: ARTICLE
     title: "Google Cloud: O que são contêineres?"
     link: https://cloud.google.com/learn/what-are-containers?hl=pt-br
-  - type: SITE
-    title: "Azure: O que é um contêiner?"
-    link: https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-container/
   - type: ARTICLE
-    title: "Red Hat: O que é Kubernetes"
+    title: "Red Hat: O que é Kubernetes?"
     link: https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes  
   - type: ARTICLE
-    title: "Azure: O que é Kubernetes?"
-    link: https://azure.microsoft.com/pt-br/topic/what-is-kubernetes/
-  - type: ARTICLE
-    title: "Kubernetes - Guia de Referência Gratuito"
-    link: https://renatogroffe.medium.com/kubernetes-guia-de-refer%C3%AAncia-gratuito-a2c1be8e7593 
-  - type: YOUTUBE
-    title: "Código Fonte TV: Containers // Dicionário do Programador"
-    link: https://www.youtube.com/watch?v=-pUZBovqRcU
-  - type: YOUTUBE
-    title: "Código Fonte TV: Kubernetes // Dicionário do Programador"
-    link: https://www.youtube.com/watch?v=mVL0nOM3AGo
-  - type: YOUTUBE
-    title: "Insight Lab: Revisão Docker - Curso de Introdução ao Kubernetes"
-    link: https://www.youtube.com/watch?v=bcRArpK00OU
-  - type: YOUTUBE
-    title: "Pisani da ArcH: Kubernetes - entenda e comece a arquitetar agora mesmo"
-    link: https://www.youtube.com/watch?v=XjaqTqm7g58
+    title: "Microsoft Learn: Escolher um serviço de contêiner do Azure"
+    link: https://learn.microsoft.com/pt-br/azure/architecture/guide/choose-azure-container-service
 alura-contents:
-  - type: ARTICLE
-    title: "O que é Kubernetes"
-    link: https://www.alura.com.br/artigos/o-que-e-kubernetes  
-  - type: ARTICLE
-    title: "Criando volumes com Docker"
-    link: https://www.alura.com.br/artigos/criando-volumes-com-docker
-  - type: ARTICLE
-    title: "Docker Compose para compor uma aplicação"
-    link: https://www.alura.com.br/artigos/compondo-uma-aplicacao-com-o-docker-compose
   - type: YOUTUBE
     title: "Alura: O que são Containers?"
     link: https://www.youtube.com/watch?v=jv4_sLlGOS0
   - type: YOUTUBE
-    title: "Alura: Containers, Docker e Kubernetes (com Giovanni Bassi)"
-    link: https://www.youtube.com/watch?v=wxLvvMxzc1Q
-  - type: PODCAST
-    title: "Hipsters.tech: Containers e Docker - Hipsters 75"
-    link: https://www.alura.com.br/podcast/hipsterstech-containers-e-docker-hipsters-75-a511 
-  - type: PODCAST
-    title: "Hipsters.tech: Kubernetes - Hipsters 177"
-    link: https://www.alura.com.br/podcast/kubernetes-hipsters-177-a389
-  - type: PODCAST
-    title: "Hipsters.tech: Microsserviços e Kubernetes na Americanas.com - Hipsters On The Road 56"
-    link: https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857
+    title: "Alura: Docker para iniciantes"
+    link: https://www.youtube.com/watch?v=TeKygYBK36M
   - type: COURSE
-    title: "Formação Orquestração de containers com Kubernetes"
+    title: "Containers e Docker: empacotamento, isolamento e gestão"
+    link: https://www.alura.com.br/curso-online-containers-na-pratica-com-docker
+  - type: ARTICLE
+    title: "Criando volumes com Docker"
+    link: https://www.alura.com.br/artigos/criando-volumes-com-docker
+  - type: ARTICLE
+    title: "Kubernetes: o que é e como gerenciar containers"
+    link: https://www.alura.com.br/artigos/o-que-e-kubernetes
+  - type: YOUTUBE
+    title: "Alura: Kubernetes descomplicado: nodes e pods"
+    link: https://www.youtube.com/watch?v=j-wceypIdw8
+  - type: COURSE
+    title: "Orquestração de containers com Kubernetes"
     link: https://www.alura.com.br/formacao-kubernetes
-  - type: COURSE
-    title: "Curso Docker: criando e gerenciando containers"
-    link: https://www.alura.com.br/curso-online-docker-criando-gerenciando-containers
-  - type: COURSE
-    title: "Curso Kubernetes: Pods, Services e ConfigMaps"
-    link: https://www.alura.com.br/curso-online-kubernetes-pods-services-configmap
-  - type: COURSE
-    title: "Curso Kubernetes: Deployments, Volumes e Escalabilidade"
-    link: https://www.alura.com.br/curso-online-kubernetes-deployments-volumes-escalabilidade
-  - type: COURSE
-    title: "Curso Google Kubernetes Engine"
-    link: https://www.alura.com.br/curso-online-google-kubernetes-engine-primeiros-passos
-  - type: COURSE
-    title: "Curso Kubernetes na Digital Ocean: gerenciando aplicações conteinerizadas"
-    link: https://www.alura.com.br/curso-online-kubernetes-digital-ocean
-  - type: COURSE
-    title: "Curso Amazon EKS: gerenciando aplicações conteinerizadas com Kubernetes"
-    link: https://www.alura.com.br/curso-online-amazon-eks-kubernetes
-  - type: COURSE
-    title: "Curso Azure: gerencie Kubernetes com AKS e ACR"
-    link: https://www.alura.com.br/curso-online-azure-gerencie-kubernetes-com-aks-acr
+  - type: PODCAST
+    title: "Hipsters.tech: Microsserviços e Kubernetes na Americanas.com"
+    link: https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857
