@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:locale(pt-BR|en-US|es)/path/:slug/:card([^/.]+){/}?",
+      "destination": "/:locale/path/:slug/?card=:card",
+      "permanent": false
+    }
+  ]
+}
