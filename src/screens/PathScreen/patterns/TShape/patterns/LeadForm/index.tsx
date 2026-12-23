@@ -4,6 +4,7 @@ import { useModal } from "@src/components/Modal";
 import { useI18n } from "@src/infra/i18n";
 import { HubspotForm } from "@src/components/HubspotForm";
 import { PathScreenGetGuideBySlugQuery } from "@src/gql_types";
+import { colors } from "@src/theme/tokens";
 
 export function LeadForm({
   guide,
@@ -55,7 +56,7 @@ export function LeadForm({
           );
         }}
         styleSheet={{
-          color: "#FFFFFF",
+          color: colors.title,
           marginTop: "23px",
           width: "100%",
           maxWidth: "400px",
@@ -65,18 +66,18 @@ export function LeadForm({
           justifyContent: "center",
           flexDirection: "row",
           borderRadius: "8px",
-          border: "1px solid #0052FF",
+          border: `1px solid ${colors.action}`,
           textDecoration: "none",
           padding: "14px",
           fontSize: "14px",
-          backgroundColor: "#0052FF",
+          backgroundColor: colors.action,
           hover: {
             opacity: 1,
-            backgroundColor: "transparent",
+            backgroundColor: colors.actionHover,
           },
           focus: {
             opacity: 1,
-            backgroundColor: "transparent",
+            backgroundColor: colors.actionHover,
           },
         }}
       >

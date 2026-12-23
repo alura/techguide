@@ -1,6 +1,11 @@
 import { createGlobalStyle } from "styled-components";
+import { colors, cssVariables, fonts } from "./tokens";
 
 const GlobalStyle = createGlobalStyle`
+  :root {
+    color-scheme: dark;
+    ${cssVariables("dark")}
+  }
   // [NextJS Reset]
   html {
     display: flex;
@@ -9,6 +14,9 @@ const GlobalStyle = createGlobalStyle`
     scroll-behavior: smooth;
   }
   body {
+    color: ${colors.text};
+    background-color: ${colors.background};
+    font-family: ${fonts.text};
     display: flex;
     flex: 1;
     flex-direction: column;
@@ -16,6 +24,8 @@ const GlobalStyle = createGlobalStyle`
   #__next {
     width: 100%;
     overflow: hidden;
+    /* "clip" keeps the sticky menu working; older browsers use "hidden" */
+    overflow: clip;
     display: flex;
     flex: 1;
     flex-direction: column;
@@ -29,11 +39,6 @@ const GlobalStyle = createGlobalStyle`
   body.lock-scroll {
     overflow: hidden;
   }
-  // [Dark Mode Styles]
-  body.dark {
-    color: #FFFFFF; 
-    background-color: #111111;
-  }
   // ============
   // [Reset Styles]
   * {
@@ -45,6 +50,36 @@ const GlobalStyle = createGlobalStyle`
 
   a {
     color: inherit;
+  }
+  button, input {
+    font-family: inherit;
+  }
+  h1, h2, h3 {
+    font-family: ${fonts.title};
+    letter-spacing: -0.02em;
+  }
+  h1 {
+    font-weight: 200;
+  }
+  h2 {
+    font-weight: 300;
+  }
+  h3 {
+    font-weight: 400;
+  }
+  ::selection {
+    color: ${colors.onAction};
+    background-color: ${colors.actionHover};
+  }
+  li::marker {
+    color: ${colors.accent};
+  }
+  :focus-visible {
+    outline: 2px solid ${colors.focus};
+    outline-offset: 2px;
+  }
+  [id] {
+    scroll-margin-top: 80px;
   }
 `;
 

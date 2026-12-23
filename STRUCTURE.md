@@ -15,7 +15,7 @@
 - Clone o projeto `git clone https://github.com/alura/techguide.git`
 - Rode `yarn`
 - Rode `yarn dev`
-- Pronto 🎉
+- Pronto
 
 ## techguide.sh Site
 

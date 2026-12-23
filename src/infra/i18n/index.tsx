@@ -33,7 +33,7 @@ export function useI18nLocale() {
 }
 
 interface I18nProviderProps {
-  keys: Record<string, string>;
+  keys: Record<string, unknown>;
   locale: SiteLocale;
   children: React.ReactNode;
 }

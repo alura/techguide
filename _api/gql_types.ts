@@ -98,8 +98,11 @@ export type Guide = {
   faq?: Maybe<Array<Maybe<GuideFaq>>>;
   id?: Maybe<Scalars['String']>;
   name?: Maybe<Scalars['String']>;
+  pdfFormId?: Maybe<Scalars['String']>;
   slug?: Maybe<Scalars['String']>;
   tags?: Maybe<Array<Maybe<Scalars['String']>>>;
+  totalCards?: Maybe<Scalars['Int']>;
+  totalLevels?: Maybe<Scalars['Int']>;
   video?: Maybe<Scalars['String']>;
 };
 
@@ -364,8 +367,11 @@ export type GuideResolvers<ContextType = any, ParentType extends ResolversParent
   faq?: Resolver<Maybe<Array<Maybe<ResolversTypes['GuideFAQ']>>>, ParentType, ContextType>;
   id?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
   name?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  pdfFormId?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
   slug?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
   tags?: Resolver<Maybe<Array<Maybe<ResolversTypes['String']>>>, ParentType, ContextType>;
+  totalCards?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  totalLevels?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
   video?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
   __isTypeOf?: IsTypeOfResolverFn<ParentType, ContextType>;
 };

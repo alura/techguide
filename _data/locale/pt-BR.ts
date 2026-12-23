@@ -3,66 +3,51 @@ export default {
   "HEAD.TITLE": "Tech Guide: guias do Profissional em T",
   "HEAD.DESCRIPTION": "Encontre o guia perfeito para a sua carreira de tecnologia. Dicas, sugestões, prioridades e links para conteúdo. Tudo isso com a abordagem do profissional em T.",
   "HEAD.SHARE_IMAGE": "https://techguide.sh/assets/image/share-image.jpg",
-  "MENU.LOGO_ALT": "Logo Tech Guide Alura",
+  "MENU.GUIDES": "Guias",
+  "MENU.NAV_LABEL": "Principal",
+  "MENU.LANGUAGE_LABEL": "Idioma",
+  "MENU.LOGO_ALT": "Alura Tech Guide",
   "MENU.LOGO_ALURA_ALT": "Logo Alura",
-  "MENU.CTA_TEXT": "<Emoji name='fire'/> Monte seu &lt;T&gt;",
-  "SCREEN_HERO_CONTAINER.PRE_TITLE": "<Emoji name='star'/> Guie sua carreira!",
+  "MENU.CTA_TEXT": "Monte seu &lt;T&gt;",
+  "SCREEN_HERO_CONTAINER.PRE_TITLE": "Guie sua trajetória!",
   "SCREEN_HERO_CONTAINER.TITLE": "Descubra possíveis caminhos<br /> para se tornar profissional <strong>&lt;em T&gt;</strong>",
   "SCREEN_HERO_CONTAINER.SUB_TITLE": "A Alura criou o TechGuide.sh para ajudar na sua jornada de aprendizado. Um mapeamento das principais tecnologias demandadas pelo mercado, com nossas sugestões e opiniões.",
 
   "SCREEN_HERO_CONTAINER.FIRST_SECTION.TITLE": "Um guia em formato de &ltT&gt;",
   "SCREEN_HERO_CONTAINER.FIRST_SECTION.SUB_TITLE": "Profissionais em &lt;T&gt; têm profundidade (especialistas) em uma determinada área, além de possuírem conhecimento generalista em assuntos auxiliares.",
-  "SCREEN_HERO_CONTAINER.FIRST_SECTION.BTN": "Selecionar minha carreira!",
-  "SCREEN_HERO_CONTAINER.SECOND_SECTION.TITLE": "Descubra o que dominar em diferentes momentos da sua carreira",
-  "SCREEN_HERO_CONTAINER.SECOND_SECTION.SUB_TITLE": "Dependendo da sua carreira e da sua senioridade, cada tecnologia tem um peso diferente. Saiba a nossa opinião, baseada no mercado, de o que estudar e o quanto estudar.",
-  "SCREEN_HERO_CONTAINER.SECOND_SECTION.BTN": "Selecionar minha carreira!",
+  "SCREEN_HERO_CONTAINER.FIRST_SECTION.BTN": "Selecionar meu guia!",
+  "SCREEN_HERO_CONTAINER.SECOND_SECTION.TITLE": "Descubra o que dominar em diferentes momentos da sua trajetória",
+  "SCREEN_HERO_CONTAINER.SECOND_SECTION.SUB_TITLE": "Dependendo da sua área e da sua senioridade, cada tecnologia tem um peso diferente. Saiba a nossa opinião, baseada no mercado, de o que estudar e o quanto estudar.",
+  "SCREEN_HERO_CONTAINER.SECOND_SECTION.BTN": "Selecionar meu guia!",
 
   "FEATURE_FLAG.BUILD_YOUR_T": false,
   "PATH.T_BLOCK_SUGGESTED_CONTENT": "Conteúdo Recomendado",
   "PATH.T_BLOCK_SUGGESTED_CONTENT.SITE.LABEL": "Site",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.SITE.BG": "#6DD5EC",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.SITE.COLOR": "#002A42",
 
   "PATH.T_BLOCK_SUGGESTED_CONTENT.ARTICLE.LABEL": "Artigo",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.ARTICLE.BG": "#FDB9C6",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.ARTICLE.COLOR": "#670032",
 
   "PATH.T_BLOCK_SUGGESTED_CONTENT.COURSE.LABEL": "Curso",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.COURSE.BG": "#BEEC6D",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.COURSE.COLOR": "#043300",
 
   "PATH.T_BLOCK_SUGGESTED_CONTENT.YOUTUBE.LABEL": "YouTube",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.YOUTUBE.BG": "#FF0000",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.YOUTUBE.COLOR": "#FFFFFF",
 
   "PATH.T_BLOCK_SUGGESTED_CONTENT.PODCAST.LABEL": "Podcast",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.PODCAST.BG": "#AB7EE4",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.PODCAST.COLOR": "#300031",
 
   "PATH.T_BLOCK_SUGGESTED_CONTENT.CONTENT.LABEL": "Conteúdo",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.CONTENT.BG": "#d4d4d4",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.CONTENT.COLOR": "#494848",
 
   "PATH.T_BLOCK_SUGGESTED_CONTENT.ALURAPLUS.LABEL": "Alura+",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.ALURAPLUS.BG": "#d4d4d4",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.ALURAPLUS.COLOR": "#494848",
 
   "PATH.T_BLOCK_SUGGESTED_CONTENT.CHALLENGE.LABEL": "Desafio",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.CHALLENGE.BG": "#162639",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.CHALLENGE.COLOR": "#FFFFFF",
 
   "PATH.T_BLOCK_SUGGESTED_CONTENT.BOOK.LABEL": "Livro",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.BOOK.BG": "#CADCEA",
-  "PATH.T_BLOCK_SUGGESTED_CONTENT.BOOK.COLOR": "#333333",
 
   "TSHAPE.DEPTH.LEVEL_NAME": "Nível",
   "TSHAPE.DEPTH.LEVEL_SUFIX": "de profundidade",
 
-  "TSHAPE.BUTTON.BACK_TO_HOME": "<Icon name='arrowLeft' /> Voltar para seleção de carreiras",
+  "TSHAPE.BUTTON.BACK_TO_HOME": "<Icon name='arrowLeft' /> Voltar para seleção de guias",
   "TSHAPE.BUTTON.DOWNLOAD_T_FILE": "Baixar esse guia",
 
-  "FOOTER.DESCRIPTION": "Desenvolva sua Carreira em &lt;T&gt; · Versão: ",
-  "FOOTER.OPEN_SOURCE_CTA": "O Techguide.sh é um projeto open source, <Link href='https://github.com/alura/techguide' text='confira nosso README' />",
+  "FOOTER.DESCRIPTION": "Desenvolva sua trajetória em &lt;T&gt; · Versão: ",
+  "FOOTER.OPEN_SOURCE_CTA": "O Tech Guide é um projeto open source, <Link href='https://github.com/alura/techguide' text='confira nosso README' />",
   "FOOTER.BRING_BY": "Trazido por",
 
   "FAQ.GLOBAL.TITLE": "Dúvidas e respostas frequentes sobre o TechGuide.sh",
@@ -83,9 +68,9 @@ export default {
         "A nossa recomendação é que você se foque mais na parte profunda do T, mas sem deixar de lado as laterais também. A ordem de quando estudar o que é você quem vai decidir, mas queremos ser um guia para te ajudar a orientar essas escolhas."
     },
     {
-      "title": "04 - Posso sugerir novas carreiras?",
+      "title": "04 - Posso sugerir novos guias?",
       "answer":
-        "Sim! Use o mecanismo de contribuição do nossos repositório no <a href='https://github.com/alura/techguide'>GitHub</a>. Neste momento, estamos focados em corrigir erros e melhorar as carreiras existentes."
+        "Sim! Use o mecanismo de contribuição do nossos repositório no <a href='https://github.com/alura/techguide'>GitHub</a>. Neste momento, estamos focados em corrigir erros e melhorar os guias existentes."
     },
     {
       "title": "05 - Posso sugerir alterações ou correções?",
@@ -93,49 +78,28 @@ export default {
         "Sim! Contribuições são bem-vindas. Para isso, use o mecanismo de contribuição do nossos repositório no <a href='https://github.com/alura/techguide'>GitHub</a>."
     }
   ],
-  "GUIDES.SHOW_ALL": "Ver todos",
+  "GUIDES.SHOW_ALL": "Ver todos os {n} guias",
+  "GUIDES.SUMMARY": "{levels} níveis · {cards} assuntos",
   "GUIDES.SHOW_MORE": "Mostrar menos opções",
   "GUIDES.NOT.FOUND": "Nenhum guia encontrado",
   "GUIDE.FILTERS": [
-    {
-      "label": "Todos",
-      "value": "all"
-    },
-    {
-      "label": "IA",
-      "value": "ia"
-    },
-    {
-      "label": "Dados",
-      "value": "data"
-    },
-    {
-      "label": "Back-end",
-      "value": "back-end"
-    },
-    {
-      "label": "UX & Design",
-      "value": "design"
-    },
-    {
-      "label": "Front-end",
-      "value": "front-end"
-    },
-    {
-      "label": "Mobile",
-      "value": "mobile"
-    },
-    {
-      "label": "Inovação & Gestão",
-      "value": "management"
-    },
-    {
-      "label": "Outros",
-      "value": "others"
-    },
+    { "label": "Todos", "value": "all" },
+    { "label": "Mobile", "value": "mobile" },
+    { "label": "Back-end", "value": "back-end" },
+    { "label": "Front-end", "value": "front-end" },
+    { "label": "DevOps", "value": "devops" },
+    { "label": "UX & Design", "value": "design" },
+    { "label": "Dados", "value": "data" },
+    { "label": "Gestão & Negócios", "value": "management" },
+    { "label": "Inteligência Artificial", "value": "ia" },
+    { "label": "Cibersegurança", "value": "infosec" },
+    { "label": "Cloud", "value": "cloud" },
+    { "label": "Inglês", "value": "english" },
+    { "label": "Espanhol", "value": "spanish" },
+    { "label": "Outros", "value": "others" }
   ],
   "IMAGES.DISCOVER_IMAGE": "/assets/image/discover-illustration.svg",
-  "7DAYSOFCODE.PRE_TITLE": "<Emoji name='star'/> Desafie-se!",
+  "7DAYSOFCODE.PRE_TITLE": "Desafie-se!",
   "7DAYSOFCODE.TITLE": "Coloque em prática os seus conhecimentos em <strong>desafios diários</strong>",
   "7DAYSOFCODE.DESCRIPTION": "Desafios em 7 dias. Na tecnologia que você está aprendendo. Pratique, estude e mostre seu portfolio.",
   "7DAYSOFCODE.CTA": "Pratique agora!",

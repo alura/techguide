@@ -1,6 +1,6 @@
 import _ from "lodash";
 import { gql } from "apollo-server-micro";
-import { Resolvers } from "@api/gql_types";
+import { Resolvers, SiteLocale } from "@api/gql_types";
 import { guidesRepository } from "@api/modules/guides/repository";
 import { gqlInput } from "@api/infra/graphql/gqlInput";
 import { cardsRepository } from "../cards/repository";
@@ -38,6 +38,10 @@ const typeDefs = gql`
     collaborations: [GuideCollaboration]
     video: String
     faq: [GuideFAQ]
+    # Levels that have at least one card
+    totalLevels: Int
+    # Cards of the whole guide, ignoring the ones that do not exist
+    totalCards: Int
   }
   input GuideFilters {
     id: FieldFilter
@@ -81,6 +85,20 @@ const resolvers: Resolvers = {
         }),
       });
       return guide;
+    },
+  },
+  Guide: {
+    totalLevels(parent) {
+      return parent.expertises.filter(({ cards }) => cards.length).length;
+    },
+    async totalCards(parent, _, __, args) {
+      const slugs = await cardsRepository().getSlugs({
+        locale: args.variableValues.locale as SiteLocale,
+      });
+
+      return [...parent.expertises, ...parent.collaborations]
+        .flatMap(({ cards }) => cards)
+        .filter(({ item }) => slugs.has(item.slug)).length;
     },
   },
   GuideExpertise: {
