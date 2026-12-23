@@ -13,20 +13,17 @@ export const getStaticProps = async (ctx) => {
     };
   }
 
-  const cards = [
-    ...staticProps.props.guide.collaborations[0].cards,
-    ...staticProps.props.guide.collaborations[1].cards,
-    ...staticProps.props.guide.expertises[0].cards,
-    ...staticProps.props.guide.expertises[1].cards,
-    ...staticProps.props.guide.expertises[2].cards,
-  ];
+  const { guide } = staticProps.props;
+  const cards = [...guide.collaborations, ...guide.expertises].flatMap(
+    (group) => group?.cards || []
+  );
   const card = cards.find((card) => {
     if (card?.item?.slug === ctx.params.activeCardSlug) return true;
     return false;
   });
 
   const title = card?.item?.name || "Error";
-  const categoryTitle = staticProps.props.guide.name;
+  const categoryTitle = guide.name;
 
   return {
     ...staticProps,
