@@ -1,6 +1,4 @@
 import { getStaticProps as getStaticPropsBase } from "./index";
-import { initializeApollo } from "@src/infra/apolloClient";
-import { AllPathsForActiveCardDocument, SiteLocale } from "@src/gql_types";
 
 export { default } from "./index";
 
@@ -42,40 +40,12 @@ export const getStaticProps = async (ctx) => {
   };
 };
 
-export async function getStaticPaths(ctx) {
-  const locale = ((ctx as any).locale || SiteLocale.PtBr) as SiteLocale;
-
-  const apolloClient = initializeApollo();
-  const { data } = await apolloClient.query({
-    query: AllPathsForActiveCardDocument,
-    variables: {
-      locale,
-      input: {
-        limit: 100,
-      },
-    },
-  });
-
-  const paths = data.guides.reduce((acc, guide) => {
-    const cards = [...guide.collaborations, ...guide.expertises]
-      .flatMap((group) => group?.cards || [])
-      .map((card) => card?.item?.slug)
-      .filter(Boolean);
-
-    const allPaths = cards.map((cardSlug) => {
-      return {
-        params: {
-          slug: guide.slug,
-          activeCardSlug: cardSlug,
-        },
-      };
-    });
-
-    return [...acc, ...allPaths];
-  }, []);
-
+// Every card page repeats the whole guide, and generating all of them takes the
+// site to almost 1 GB, the upload limit on Vercel. So none is generated, and
+// public/vercel.json redirects these links to the guide with the card open.
+export async function getStaticPaths() {
   return {
-    paths: paths,
+    paths: [],
     fallback: "blocking",
   };
 }
