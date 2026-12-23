@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import { colors } from "@src/theme/tokens";
+import { colors, fonts } from "@src/theme/tokens";
 
 export const StyledBox = styled.li<any>`
   display: flex;
@@ -10,12 +10,13 @@ export const StyledBox = styled.li<any>`
   height: 100%;
   flex: 0 0 calc(100% - 16px);
   align-items: center;
-  font-weight: 600;
+  font-family: ${fonts.title};
+  font-weight: 400;
   border-radius: 14px;
   box-shadow: inset 0 0 0 1px ${colors.lineStrong};
   text-align: center;
   margin-bottom: 0.5em;
-  font-size: 0.875rem;
+  font-size: 1.125rem;
   background: linear-gradient(145.25deg, transparent 4.09%, transparent 81.45%);
   position: relative;
   &::after {

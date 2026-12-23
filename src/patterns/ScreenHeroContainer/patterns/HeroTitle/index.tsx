@@ -1,6 +1,6 @@
 import React from "react";
 import { Box, Text } from "@src/components";
-import { colors } from "@src/theme/tokens";
+import { colors, labelStyle } from "@src/theme/tokens";
 
 export default function HeroTitle() {
   return (
@@ -24,10 +24,9 @@ export default function HeroTitle() {
           flexDirection: "row",
           alignItems: "center",
           justifyContent: "center",
-          textTransform: "uppercase",
-          color: colors.textMuted,
-          fontWeight: "600",
-          fontSize: "0.875rem",
+          ...labelStyle,
+          color: colors.accent,
+          fontSize: "0.8125rem",
           lineHeight: "180%",
           backgroundColor: colors.panel,
           width: "275px",
@@ -79,7 +78,7 @@ export default function HeroTitle() {
             md: "1.25rem",
           },
           lineHeight: "1.5rem",
-          color: colors.textMuted,
+          color: colors.text,
         }}
       />
     </Box>

@@ -7,7 +7,7 @@ import { parseContent } from "@src/infra/i18n/parseContent";
 import { OptionalIcon } from "@src/theme/icons/OptionalIcon";
 import { LeadForm } from "./patterns/LeadForm";
 import { useCardFromUrl } from "./useCardFromUrl";
-import { colors } from "@src/theme/tokens";
+import { colors, fonts, labelStyle, withAlpha } from "@src/theme/tokens";
 
 interface TShapeProps {
   guide: PathScreenGetGuideBySlugQuery["guide"];
@@ -158,12 +158,13 @@ export default function TShape({ guide, externalGuideCreator }: TShapeProps) {
                     xs: "80px",
                     sm: "106px",
                   },
-                  fontSize: { xs: "8px", sm: "12px", md: "20px", lg: "25px" },
+                  fontFamily: fonts.title,
+                  fontSize: { xs: "11px", sm: "14px", md: "20px", lg: "25px" },
                   padding: { xs: "0.9375em 6px", md: "16px" },
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
-                  fontWeight: "600",
+                  fontWeight: { xs: "400", md: "300" },
                   background: colors.surface,
                   backdropFilter: "blur(2.8586rem)",
                   borderRadius: "4px",
@@ -190,14 +191,13 @@ export default function TShape({ guide, externalGuideCreator }: TShapeProps) {
                           md: "row",
                         },
                         textAlign: "center",
-                        background: colors.surface,
-                        border: `1px solid ${colors.accent}`,
+                        background: withAlpha("block", 0.2),
+                        border: `1px solid ${colors.actionHover}`,
                         borderRadius: "4px",
                         marginBottom: "8px",
-                        textTransform: "uppercase",
-                        fontStyle: "italic",
+                        ...labelStyle,
                         fontSize: {
-                          xs: "6px",
+                          xs: "9px",
                           sm: "12px",
                           md: "1vw",
                           lg: "12px",

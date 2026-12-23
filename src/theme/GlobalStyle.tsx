@@ -67,6 +67,13 @@ const GlobalStyle = createGlobalStyle`
   h3 {
     font-weight: 400;
   }
+  ::selection {
+    color: ${colors.onAction};
+    background-color: ${colors.actionHover};
+  }
+  li::marker {
+    color: ${colors.accent};
+  }
   :focus-visible {
     outline: 2px solid ${colors.focus};
     outline-offset: 2px;

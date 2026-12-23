@@ -4,7 +4,7 @@ import Arrows from "./Arrows";
 import { parseContent } from "@src/infra/i18n/parseContent";
 import { useI18n } from "@src/infra/i18n";
 import { slugify } from "@src/infra/slugify";
-import { colors } from "@src/theme/tokens";
+import { colors, fonts } from "@src/theme/tokens";
 
 interface FAQQuestionProps {
   questions?: {
@@ -125,9 +125,10 @@ function FAQQuestion({ title, answer }: any) {
           cursor: "pointer",
           background: "transparent",
           color: colors.title,
-          fontWeight: 600,
+          fontFamily: fonts.title,
+          fontWeight: 400,
           fontSize: {
-            xs: "16px",
+            xs: "18px",
             md: "24px",
           },
           lineHeight: "26px",
@@ -140,10 +141,7 @@ function FAQQuestion({ title, answer }: any) {
           paddingRight: "30px",
           transition: ".3s",
           hover: {
-            opacity: ".5",
-          },
-          focus: {
-            opacity: ".5",
+            color: colors.accent,
           },
         }}
         onClick={() => setIsOpen(!isOpen)}
@@ -202,7 +200,7 @@ function FAQQuestion({ title, answer }: any) {
               md: "18px",
             },
             lineHeight: "21px",
-            color: colors.textMuted,
+            color: colors.text,
           }}
         >
           {parseContent(answer)}

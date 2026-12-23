@@ -3,7 +3,16 @@ import { Box, Link, Text } from "@src/components";
 import { useModal } from "@src/components/Modal";
 import { useI18n } from "@src/infra/i18n";
 import { OptionalIcon } from "@src/theme/icons/OptionalIcon";
-import { colors } from "@src/theme/tokens";
+import { colors, fonts, labelStyle, withAlpha } from "@src/theme/tokens";
+
+function contentTypeStyle(type?: string) {
+  const name = `type-${type || "CONTENT"}` as Parameters<typeof withAlpha>[0];
+  return {
+    ...labelStyle,
+    color: withAlpha(name, 1),
+    backgroundColor: withAlpha(name, 0.2),
+  };
+}
 
 export default function ItemContent({
   categoryTitle,
@@ -49,9 +58,8 @@ export default function ItemContent({
         <Text
           styleSheet={{
             marginTop: "24px",
-            fontWeight: "400",
-            fontSize: "15px",
-            textTransform: "uppercase",
+            ...labelStyle,
+            fontSize: "14px",
             writingMode: "vertical-lr",
             whiteSpace: "nowrap",
             display: "inline-block",
@@ -150,14 +158,13 @@ export default function ItemContent({
             <Text
               styleSheet={{
                 marginBottom: "17px",
+                ...labelStyle,
                 fontSize: "14px",
-                fontWeight: "600",
                 color: colors.accent,
                 alignItems: "center",
                 display: "flex",
                 flexDirection: "row",
                 gap: "6px",
-                textTransform: "uppercase",
               }}
             >
               <OptionalIcon color={colors.textMuted} size="19px" />{" "}
@@ -169,8 +176,10 @@ export default function ItemContent({
           )}
           <Text
             styleSheet={{
-              fontWeight: "800",
+              fontFamily: fonts.title,
+              fontWeight: "300",
               fontSize: "40px",
+              lineHeight: "1.1",
             }}
           >
             {title}
@@ -209,12 +218,11 @@ export default function ItemContent({
         >
           <Text
             styleSheet={{
-              fontWeight: "600",
-              fontSize: "16px",
+              ...labelStyle,
+              fontSize: "15px",
               lineHeight: "150%",
               marginBottom: "27px",
               color: colors.accent,
-              textTransform: "uppercase",
             }}
           >
             {i18n.content("PATH.T_BLOCK_SUGGESTED_CONTENT")}{" "}
@@ -242,23 +250,12 @@ export default function ItemContent({
                     <span
                       style={{
                         display: "inline-block",
-                        backgroundColor: i18n.content(
-                          `PATH.T_BLOCK_SUGGESTED_CONTENT.${
-                            type || "CONTENT"
-                          }.BG`
-                        ),
-                        color: i18n.content(
-                          `PATH.T_BLOCK_SUGGESTED_CONTENT.${
-                            type || "CONTENT"
-                          }.COLOR`
-                        ),
+                        ...contentTypeStyle(type),
                         fontSize: "11px",
-                        fontWeight: "600",
                         paddingLeft: "6px",
                         paddingRight: "6px",
                         borderRadius: "2px",
                         marginRight: "8px",
-                        textTransform: "uppercase",
                       }}
                     >
                       {i18n.content(
@@ -337,7 +334,7 @@ export default function ItemContent({
                               top: "5px",
                             }}
                           >
-                            <rect width="18" height="18" fill={colors.action} />
+                            <rect width="18" height="18" fill={colors.fiap} />
                             <path
                               d="M11.3163 9.65698H7.45398V10.3953H11.3163V9.65698Z"
                               fill={colors.onAction}
@@ -352,23 +349,12 @@ export default function ItemContent({
                         <span
                           style={{
                             display: "inline-block",
-                            backgroundColor: i18n.content(
-                              `PATH.T_BLOCK_SUGGESTED_CONTENT.${
-                                type || "CONTENT"
-                              }.BG`
-                            ),
-                            color: i18n.content(
-                              `PATH.T_BLOCK_SUGGESTED_CONTENT.${
-                                type || "CONTENT"
-                              }.COLOR`
-                            ),
+                            ...contentTypeStyle(type),
                             fontSize: "11px",
-                            fontWeight: "600",
                             paddingLeft: "6px",
                             paddingRight: "6px",
                             borderRadius: "2px",
                             marginRight: "8px",
-                            textTransform: "uppercase",
                           }}
                         >
                           {i18n.content(

@@ -2,7 +2,7 @@ import React from "react";
 import { Box, Text } from "@src/components";
 import { useI18n } from "@src/infra/i18n";
 import styled from "styled-components";
-import { colors } from "@src/theme/tokens";
+import { areaColor, colors, labelStyle } from "@src/theme/tokens";
 
 const StyledText = styled(Text)<any>`
   position: relative;
@@ -13,7 +13,7 @@ const StyledText = styled(Text)<any>`
     content: "";
     width: 100%;
     height: 100%;
-    background: ${colors.actionHover};
+    background: transparent;
     border-radius: 14px;
     cursor: pointer;
     position: absolute;
@@ -75,20 +75,23 @@ export function GuidesFilter({ filter, setFilter }: GuidesFilterProps) {
           }}
           styleSheet={{
             cursor: "pointer",
+            ...labelStyle,
             fontSize: {
               xs: "13px",
-              md: "16px",
+              md: "15px",
             },
             borderRadius: "10px",
             padding: "14px",
-            border: `1px solid ${colors.lineStrong}`,
-            fontWeight: "600",
-            color: filter === value ? colors.onSelected : colors.title,
-            backgroundColor: filter === value ? colors.selected : "transparent",
+            border: `1px solid ${
+              filter === value ? areaColor([value]) : colors.lineStrong
+            }`,
+            color: filter === value ? colors.onSelected : areaColor([value]),
+            backgroundColor:
+              filter === value ? areaColor([value]) : "transparent",
             transition: "all 0.2s ease-in-out",
             hover: {
               color: colors.onSelected,
-              backgroundColor: colors.selected,
+              backgroundColor: areaColor([value]),
             },
           }}
           role="tab"

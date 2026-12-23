@@ -1,7 +1,7 @@
 import { Box, Image, Link, Text } from "@src/components";
 import { useI18n } from "@src/infra/i18n";
 import React from "react";
-import { colors } from "@src/theme/tokens";
+import { colors, labelStyle } from "@src/theme/tokens";
 
 export default function FirstContentSection() {
   const i18n = useI18n();
@@ -98,10 +98,9 @@ export default function FirstContentSection() {
                 xs: "center",
                 md: "flex-start",
               },
-              textTransform: "uppercase",
-              color: colors.textMuted,
-              fontWeight: "600",
-              fontSize: "0.875rem",
+              ...labelStyle,
+              color: colors.accent,
+              fontSize: "0.8125rem",
               lineHeight: "180%",
               backgroundColor: {
                 xs: colors.panel,
@@ -145,7 +144,7 @@ export default function FirstContentSection() {
               margin: "0",
               padding: "0",
               fontSize: "1rem",
-              color: colors.textMuted,
+              color: colors.text,
               lineHeight: "1.8",
               marginBottom: "2.5em",
               width: {

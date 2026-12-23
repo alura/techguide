@@ -6,7 +6,7 @@ import { useModal } from "@src/components/Modal";
 import ItemContent from "./ItemContent";
 import { OptionalIcon } from "@src/theme/icons/OptionalIcon";
 import { useI18n } from "@src/infra/i18n";
-import { colors } from "@src/theme/tokens";
+import { blockColor, colors, withAlpha } from "@src/theme/tokens";
 
 export function TItemCard({ cards: receivedCards, main, categoryName }: any) {
   const i18n = useI18n();
@@ -66,7 +66,7 @@ export function TItemCard({ cards: receivedCards, main, categoryName }: any) {
             categoryName={categoryName}
             onClick={() => setExtraVisible(!extraVisible)}
             main={main}
-            card={{ item: { name: "..." } }}
+            card={{ item: { name: "..." }, priority: 1 }}
           />
         )}
       </Box>
@@ -188,24 +188,11 @@ function Item({ onClick, categoryName, index, main, card, extra }: any) {
         alignItems: "center",
         justifyContent: "center",
         textAlign: "center",
-        ...(main && {
-          background: colors.block,
-        }),
+        background: blockColor(card?.priority ?? 1, Boolean(main)),
         border: 0,
-        ...(!main && {
-          borderLeft: `1px solid ${colors.line}`,
-          borderRight: `1px solid ${colors.line}`,
-          backgroundImage: `linear-gradient(90deg, ${colors.line}, ${colors.line}), linear-gradient(90deg, ${colors.line}, ${colors.line})`,
-          backgroundSize: "100% 1px",
-          backgroundPosition: "0 0, 0 100%",
-          backgroundRepeat: "no-repeat",
-        }),
         hover: {
-          ...(!main && {
-            border: "1px solid transparent",
-          }),
           color: colors.accent,
-          background: colors.blockHover,
+          background: withAlpha("block", 1),
           backdropFilter: "blur(0.9159rem)",
           cursor: "pointer",
           boxShadow: `inset 0 0 0 1px ${colors.accent}`,
@@ -214,8 +201,8 @@ function Item({ onClick, categoryName, index, main, card, extra }: any) {
     >
       <Text
         styleSheet={{
-          fontWeight: "600",
-          maxWidth: "80%",
+          fontWeight: "500",
+          maxWidth: { xs: "92%", md: "80%" },
           color: colors.title,
           margin: {
             xs: "4px",
@@ -223,7 +210,7 @@ function Item({ onClick, categoryName, index, main, card, extra }: any) {
             md: "8px",
           },
           fontSize: {
-            xs: "8px",
+            xs: "10px",
             sm: "12px",
             md: "1vw",
             lg: "12px",

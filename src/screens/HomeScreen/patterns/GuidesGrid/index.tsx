@@ -3,7 +3,7 @@ import { Box, Link, Text } from "@src/components";
 import { HomeGetAllGuidesQuery } from "@src/gql_types";
 import styled from "styled-components";
 import { useI18n } from "@src/infra/i18n";
-import { colors } from "@src/theme/tokens";
+import { areaColor, colors, fonts } from "@src/theme/tokens";
 
 const StyledBox = styled.li<any>`
   display: flex;
@@ -15,27 +15,30 @@ const StyledBox = styled.li<any>`
   flex: 0 0 calc(100% - 16px);
   align-items: center;
   height: 7.9706rem;
-  font-weight: 600;
+  font-family: ${fonts.title};
+  font-weight: 400;
+  line-height: 1.2;
   border-radius: 14px;
   box-shadow: inset 0 0 0 1px ${colors.lineStrong};
   text-align: center;
   margin-bottom: 0.5em;
-  font-size: 0.875rem;
+  font-size: 1.0625rem;
   background: linear-gradient(145.25deg, transparent 4.09%, transparent 81.45%);
   position: relative;
   &::after {
     content: "";
     width: 100%;
     height: 100%;
-    background: ${colors.actionHover};
+    background: ${({ $area }) => $area};
     border-radius: 14px;
     cursor: pointer;
     position: absolute;
     z-index: -1;
-    opacity: 0;
+    opacity: 0.28;
     transition: opacity 0.2s;
   }
   &:hover {
+    color: ${colors.onSelected};
     &::after {
       opacity: 1;
     }
@@ -80,7 +83,10 @@ export default function GuidesGrid({ guides, tagToFilter }: GuidesGridProps) {
       )}
       {(displayAll ? guidesToDisplay : guidesToDisplay.slice(0, limit)).map(
         (guide) => (
-          <Guide key={guide.slug}>
+          <Guide
+            key={guide.slug}
+            area={areaColor(guide.tags, colors.textMuted)}
+          >
             <Link
               href={`/path/${guide.slug}`}
               styleSheet={{
@@ -89,6 +95,7 @@ export default function GuidesGrid({ guides, tagToFilter }: GuidesGridProps) {
                 flex: "1",
                 width: "100%",
                 height: "100%",
+                padding: "0 8px",
                 justifyContent: "center",
                 hover: { opacity: "1 !important" },
               }}
@@ -182,6 +189,10 @@ function ListOfGuides({ children }: { children: React.ReactNode }) {
   );
 }
 
-function Guide({ children }: { children: React.ReactNode }) {
-  return <StyledBox>{children}</StyledBox>;
+interface GuideProps {
+  area?: string;
+  children: React.ReactNode;
+}
+function Guide({ area = colors.textMuted, children }: GuideProps) {
+  return <StyledBox $area={area}>{children}</StyledBox>;
 }

@@ -1,7 +1,7 @@
 import React from "react";
 import { Box, Image, Link, Text } from "@src/components";
 import { useI18n } from "@src/infra/i18n";
-import { colors } from "@src/theme/tokens";
+import { colors, labelStyle } from "@src/theme/tokens";
 
 export function ThirdContentSection() {
   const i18n = useI18n();
@@ -91,10 +91,9 @@ export function ThirdContentSection() {
                   xs: "center",
                   md: "flex-start",
                 },
-                textTransform: "uppercase",
-                color: colors.textMuted,
-                fontWeight: "600",
-                fontSize: "0.875rem",
+                ...labelStyle,
+                color: colors.accent,
+                fontSize: "0.8125rem",
                 lineHeight: "180%",
                 backgroundColor: colors.surface,
                 borderRadius: "1000px",
@@ -140,7 +139,7 @@ export function ThirdContentSection() {
                 marginTop: "24px",
                 fontSize: "16px",
                 lineHeight: "180%",
-                color: colors.textMuted,
+                color: colors.text,
                 textAlign: {
                   xs: "center",
                   md: "left",

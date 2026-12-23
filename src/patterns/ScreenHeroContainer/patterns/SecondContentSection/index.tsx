@@ -1,7 +1,7 @@
 import { Box, Text, Image, Link } from "@src/components";
 import { useI18n } from "@src/infra/i18n";
 import React from "react";
-import { colors } from "@src/theme/tokens";
+import { colors, labelStyle } from "@src/theme/tokens";
 
 export default function SecondContentSection() {
   const i18n = useI18n();
@@ -10,7 +10,7 @@ export default function SecondContentSection() {
       tag="section"
       className="discover"
       styleSheet={{
-        background: colors.background,
+        background: colors.action,
         color: colors.title,
         paddingTop: {
           md: "3.5em",
@@ -81,15 +81,11 @@ export default function SecondContentSection() {
                 xs: "center",
                 md: "flex-start",
               },
-              textTransform: "uppercase",
-              color: colors.textMuted,
-              fontWeight: "600",
-              fontSize: "0.875rem",
+              ...labelStyle,
+              color: colors.onAction,
+              fontSize: "0.8125rem",
               lineHeight: "180%",
-              backgroundColor: {
-                xs: colors.panel,
-                md: colors.panel,
-              },
+              backgroundColor: colors.actionHover,
               borderRadius: "1000px",
               paddingVertical: "9px",
               paddingHorizontal: "20px",
@@ -125,7 +121,7 @@ export default function SecondContentSection() {
               margin: "0",
               padding: "0",
               fontSize: "1rem",
-              color: colors.textMuted,
+              color: colors.onAction,
               marginBottom: "2.5em",
               lineHeight: "1.8",
               width: {
@@ -144,9 +140,10 @@ export default function SecondContentSection() {
                 md: "flex-start",
               },
               textDecoration: "none",
-              color: colors.title,
-              backgroundColor: colors.action,
-              border: `1px solid ${colors.action}`,
+              color: colors.onSelected,
+              backgroundColor: colors.selected,
+              border: `1px solid ${colors.selected}`,
+              fontWeight: "500",
               paddingVertical: "16px",
               paddingHorizontal: "32px",
               fontSize: "16px",
@@ -154,10 +151,12 @@ export default function SecondContentSection() {
               borderRadius: "8px",
               hover: {
                 opacity: 1,
+                color: colors.onAction,
                 backgroundColor: colors.actionHover,
               },
               focus: {
                 opacity: 1,
+                color: colors.onAction,
                 backgroundColor: colors.actionHover,
               },
             }}

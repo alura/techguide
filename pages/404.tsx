@@ -8,7 +8,7 @@ import enUsLocale from "../_data/locale/en-US";
 import esLocale from "../_data/locale/es";
 import Footer from "@src/patterns/Footer";
 import Menu from "@src/patterns/Menu";
-import { colors } from "@src/theme/tokens";
+import { colors, fonts } from "@src/theme/tokens";
 
 const copyByLocale = {
   [SiteLocale.PtBr]: {
@@ -83,7 +83,8 @@ function Screen({ locale }: { locale: SiteLocale }) {
             color: colors.title,
             marginTop: "0.4em",
             maxWidth: "800px",
-            fontWeight: "600",
+            fontFamily: fonts.title,
+            fontWeight: "200",
             textAlign: "center",
             letterSpacing: "-0.01em",
             fontSize: {

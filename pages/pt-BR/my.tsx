@@ -5,7 +5,7 @@ import { Box } from "@src/components";
 import { useI18n } from "@src/infra/i18n";
 import { withLocaleContent } from "@src/infra/i18n/withLocaleContent";
 import { pageHOC } from "@src/wrappers/pageHOC";
-import { colors } from "@src/theme/tokens";
+import { colors, fonts } from "@src/theme/tokens";
 
 function ToScreen({ locale }: { locale: SiteLocale }) {
   const router = useRouter();
@@ -47,7 +47,8 @@ function ToScreen({ locale }: { locale: SiteLocale }) {
         backgroundColor: colors.background,
         color: colors.title,
         fontSize: "30px",
-        fontWeight: "bold",
+        fontFamily: fonts.title,
+        fontWeight: "300",
       }}
     >
       {i18n.content("MY.GENERATE_GUIDE")}
