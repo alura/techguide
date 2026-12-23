@@ -279,9 +279,8 @@
 - `Site` Clean Architecture (Arquitetura Limpa) - O que é? (https://cursos.alura.com.br/extra/alura-mais/clean-architecture-arquitetura-limpa-o-que-e--c204)
 - `Podcast` Hipsters.tech: Clean Architeture - Hipsters Ponto Tech 254 (https://www.hipsters.tech/clean-architeture-hipsters-ponto-tech-254/)
 - `YouTube` Alura: Arquitetura de sistemas (https://www.youtube.com/watch?v=oedWxgAZc2A)
-- `Site` Primeiras aulas do curso Java e Clean Architecture: descomplicando arquitetura de software (https://www.alura.com.br/conteudo/java-clean-architecture)
 - `Curso` Curso Java e Clean Architecture: descomplicando arquitetura de software (https://www.alura.com.br/curso-online-java-clean-architecture)
-- `Curso` Curso PHP e Clean Architecture: descomplicando arquitetura de software (https://cursos.alura.com.br/course/php-introducao-clean-achitecture)
+- `Curso` Curso PHP e Clean Architecture: descomplicando arquitetura de software (https://www.alura.com.br/curso-online-php-introducao-clean-achitecture)
 
 ### Design Patterns:
 - Na engenharia de software, um "padrão de projeto" (Design Pattern em inglês) é uma solução geral e reutilizável para um problema que ocorre normalmente dentro de um determinado contexto de projeto de software.
@@ -308,20 +307,13 @@
 - Melhorar a escalabilidade de um sistema
 #### Conteúdos
 - `Artigo` Google Cloud: O que é a arquitetura de microsserviços? (https://cloud.google.com/learn/what-is-microservices-architecture?hl=pt-br)
-- `Artigo` Amazon: O que são microsserviços? (https://aws.amazon.com/pt/microservices/)
-- `YouTube` Otavio Lemos: Microsserviços | O mínimo que você precisa saber (https://www.youtube.com/watch?v=eN8dFfTrEtQ)
-- `YouTube` Douglas Mugnos: O que é arquitetura de microsserviços? Como ela funciona? (https://www.youtube.com/watch?v=_Oyy5PFOIcU)
+- `Artigo` Microsoft Learn: Criar comunicação entre serviços para microsserviços (https://learn.microsoft.com/pt-br/azure/architecture/microservices/design/interservice-communication)
 #### Conteúdos Alura:
 - `Podcast` Hipsters.tech: TechGuide - Microsserviços – Hipsters Ponto Tech #349 (https://www.hipsters.tech/techguide-microsservicos-hipsters-ponto-tech-349/)
-- `YouTube` Alura: O que são Microsserviços? (https://www.youtube.com/watch?v=jSnLOoGjQ80)
-- `Podcast` Hipsters.tech: Microserviços - Hipsters 17 (https://www.alura.com.br/podcast/microservicos-hipsters-17-a569)
-- `Podcast` Hipsters.tech: Microsserviços na Caelum - Hipsters On The Road 6 (https://www.alura.com.br/podcast/microsservicos-na-caelum-hipsters-on-the-road-6-a436)
-- `Podcast` Hipsters.tech: Microsserviços autônomos na Usabilla - Hipsters On The Road 10 (https://www.alura.com.br/podcast/microsservicos-autonomos-na-usabilla-hipsters-on-the-road-10-a424)
-- `Site` Alura+: O que são Microsserviços? (https://cursos.alura.com.br/extra/alura-mais/o-que-sao-microsservicos--c699)
-- `Site` Alura+: Tipos de Microservices (https://cursos.alura.com.br/extra/alura-mais/tipos-de-microservices-c698)
-- `Curso` Curso Microsserviços: padrões de projeto (https://cursos.alura.com.br/course/microsservicos-padroes-projeto)
-- `Curso` Curso Microsserviços: explorando os conceitos (https://cursos.alura.com.br/course/fundamentos-microsservicos-aprofundando-conceitos)
-- `Curso` Curso Microsserviços na prática: entendendo a tomada de decisões (https://cursos.alura.com.br/course/Microsservicos-pratica-tomada-decisoes)
+- `Curso` Microsserviços: explorando os conceitos (https://www.alura.com.br/curso-online-fundamentos-microsservicos-aprofundando-conceitos)
+- `Curso` Microsserviços: padrões de projeto (https://www.alura.com.br/curso-online-microsservicos-padroes-projeto)
+- `Curso` Microsserviços na prática: entendendo a tomada de decisões (https://www.alura.com.br/curso-online-Microsservicos-pratica-tomada-decisoes)
+- `Curso` Padrões arquiteturais de software: escala, resiliência e observabilidade (https://www.alura.com.br/curso-online-padroes-arquiteturais-software)
 
 ### Testes de software:
 - Testes de software referem-se ao processo de avaliar e validar um software para garantir que ele esteja funcionando corretamente e atenda aos requisitos estabelecidos. Esses testes envolvem a execução de diferentes cenários e casos de uso, identificando bugs, erros e garantindo a qualidade do software.
@@ -344,18 +336,14 @@
 - Realizar a entrega de atualizações de forma automatica e com segurança.
 - Realizar testes de conexão e testes de carga para evitar que a aplicação apresente problemas ao ser atualizada.
 #### Conteúdos
-- `Artigo` O que é CI/CD? (https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
-- `Artigo` Sobre integração contínua (https://docs.github.com/pt/actions/automating-builds-and-tests/about-continuous-integration)
-- `YouTube` Código Fonte TV: Pipeline (CD/CI) | Dicionário do Programador (https://www.youtube.com/watch?v=AZtTd3pFVTY)
+- `Artigo` Red Hat: O que é CI/CD? (https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
+- `Artigo` IBM: O que é pipeline CI/CD? (https://www.ibm.com/br-pt/think/topics/ci-cd-pipeline)
+- `Artigo` GitHub Docs: Integração contínua (https://docs.github.com/pt/actions/get-started/continuous-integration)
 #### Conteúdos Alura:
-- `Artigo` Entrega e integração contínua de aplicações Vue (https://www.alura.com.br/artigos/entrega-e-integracao-continua-de-aplicacoes-vue)
-- `Artigo` GitOps: o que é? (https://www.alura.com.br/artigos/o-que-e-git-ops)
 - `Artigo` Tipos de testes: quais os principais e por que utilizá-los? (https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los)
-- `Podcast` Integração Contínua, Deploy Contínuo e Github Actions (https://cursos.alura.com.br/extra/hipsterstech/integracao-continua-deploy-continuo-e-github-actions-hipsters-213-a335)
-- `Podcast` Testes Automatizados (https://cursos.alura.com.br/extra/hipsterstech/testes-automatizados-hipsters-51-a535)
-- `Curso` Curso Integração Contínua: mais qualidade e menos risco no desenvolvimento (https://cursos.alura.com.br/course/desenvolvimento-software-integracao-continua)
-- `Curso` Curso Entrega Contínua: confiabilidade e qualidade na implantação de software (https://cursos.alura.com.br/course/entrega-continua-confiabilidade-qualidade)
-- `Curso` Formação: Integração Contínua e Entrega Contínua (https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua)
+- `Curso` Integração Contínua: mais qualidade e menos risco no desenvolvimento (https://www.alura.com.br/curso-online-desenvolvimento-software-integracao-continua)
+- `Curso` Entrega Contínua: confiabilidade e qualidade na implantação de software (https://www.alura.com.br/curso-online-entrega-continua-confiabilidade-qualidade)
+- `Curso` Formação Integração Contínua e Entrega Contínua (https://www.alura.com.br/formacao-integracao-continua-entrega-continua)
 
 ### Engenharia de Confiabilidade de Sites (SRE):
 - A Engenharia de Confiabilidade de Sites (SRE) é a prática de usar ferramentas de software para automatizar tarefas de infraestrutura de TI, como gerenciamento de sistemas e monitoramento de aplicativos.
@@ -504,16 +492,17 @@
 #### Conteúdos
 - `Artigo` SQL — O que é e como funciona na prática? (https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a)
 - `Artigo` SQL: comandos básicos (https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909)
-- `YouTube` CreateSe: Comandos básicos do SQL (https://www.youtube.com/watch?v=_rZxrqn0X-4)
+- `YouTube` Minicurso de SQL (Saia do Zero em 1 Hora) (https://www.youtube.com/watch?v=dpanYy8IrcU)
+- `YouTube` Os 4 comandos SQL que todo iniciante precisa dominar! (https://www.youtube.com/watch?v=yaaAyvE1zZY)
 #### Conteúdos Alura:
-- `Artigo` O que é SQL? (https://www.alura.com.br/artigos/o-que-e-sql)
-- `Artigo` SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (https://www.alura.com.br/artigos/join-em-sql)
+- `Artigo` Saiba tudo sobre SQL - A linguagem padrão para trabalhar com banco de dados relacionais! (https://www.alura.com.br/artigos/o-que-e-sql)
 - `YouTube` Alura: O que é SQL e NoSQL? (https://www.youtube.com/watch?v=aure5d3B88g)
-- `Curso` Formação Conhecendo SQL (https://www.alura.com.br/formacao-conhecendo-sql)
-- `Curso` Curso SQL com MySQL: manipule e consulte dados (https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql)
-- `Curso` Formação SQL com MySQL Server da Oracle (https://cursos.alura.com.br/formacao-oracle-mysql)
 - `Artigo` SQL e NoSQL: trabalhando com bancos relacionais e não relacionais (https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais)
-- `Curso` Microsoft SQL Server 2022: conhecendo SQL (https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql)
-- `Curso` Curso de PostgreSQL (https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos)
-- `Curso` SQL com Oracle Database: manipule e consulte dados (https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados)
+- `YouTube` TUTORIAL SQL: aprenda a dar os PRIMEIROS PASSOS fazendo consultas em um BANCO DE DADOS (https://www.youtube.com/watch?v=dk10ItvnVQY&t=3s)
+- `Artigo` SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (https://www.alura.com.br/artigos/join-em-sql)
+- `Curso` Trilha Conhecendo SQL (https://www.alura.com.br/formacao-conhecendo-sql)
+- `Curso` SQL com Oracle Database: manipule e consulte dados (https://www.alura.com.br/curso-online-introducao-sql-oracle-manipule-consulte-dados)
+- `Curso` Trilha SQL com MySQL Server da Oracle (https://cursos.alura.com.br/formacao-oracle-mysql)
+- `Curso` Trilha Microsoft SQL Server 2022 (https://www.alura.com.br/formacao-microsoft-sql-server-2022)
+- `Curso` Trilha Consultas com MySQL (https://www.alura.com.br/formacao-consultas-mysql)
 - `Podcast` SQL e MySQL (https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270)

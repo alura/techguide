@@ -105,9 +105,8 @@
 - `Site` Clean Architecture (Arquitetura Limpa) - O que é? (https://cursos.alura.com.br/extra/alura-mais/clean-architecture-arquitetura-limpa-o-que-e--c204)
 - `Podcast` Hipsters.tech: Clean Architeture - Hipsters Ponto Tech 254 (https://www.hipsters.tech/clean-architeture-hipsters-ponto-tech-254/)
 - `YouTube` Alura: Arquitetura de sistemas (https://www.youtube.com/watch?v=oedWxgAZc2A)
-- `Site` Primeiras aulas do curso Java e Clean Architecture: descomplicando arquitetura de software (https://www.alura.com.br/conteudo/java-clean-architecture)
 - `Curso` Curso Java e Clean Architecture: descomplicando arquitetura de software (https://www.alura.com.br/curso-online-java-clean-architecture)
-- `Curso` Curso PHP e Clean Architecture: descomplicando arquitetura de software (https://cursos.alura.com.br/course/php-introducao-clean-achitecture)
+- `Curso` Curso PHP e Clean Architecture: descomplicando arquitetura de software (https://www.alura.com.br/curso-online-php-introducao-clean-achitecture)
 
 ### Design Patterns:
 - Na engenharia de software, um "padrão de projeto" (Design Pattern em inglês) é uma solução geral e reutilizável para um problema que ocorre normalmente dentro de um determinado contexto de projeto de software.
@@ -134,20 +133,13 @@
 - Melhorar a escalabilidade de um sistema
 #### Conteúdos
 - `Artigo` Google Cloud: O que é a arquitetura de microsserviços? (https://cloud.google.com/learn/what-is-microservices-architecture?hl=pt-br)
-- `Artigo` Amazon: O que são microsserviços? (https://aws.amazon.com/pt/microservices/)
-- `YouTube` Otavio Lemos: Microsserviços | O mínimo que você precisa saber (https://www.youtube.com/watch?v=eN8dFfTrEtQ)
-- `YouTube` Douglas Mugnos: O que é arquitetura de microsserviços? Como ela funciona? (https://www.youtube.com/watch?v=_Oyy5PFOIcU)
+- `Artigo` Microsoft Learn: Criar comunicação entre serviços para microsserviços (https://learn.microsoft.com/pt-br/azure/architecture/microservices/design/interservice-communication)
 #### Conteúdos Alura:
 - `Podcast` Hipsters.tech: TechGuide - Microsserviços – Hipsters Ponto Tech #349 (https://www.hipsters.tech/techguide-microsservicos-hipsters-ponto-tech-349/)
-- `YouTube` Alura: O que são Microsserviços? (https://www.youtube.com/watch?v=jSnLOoGjQ80)
-- `Podcast` Hipsters.tech: Microserviços - Hipsters 17 (https://www.alura.com.br/podcast/microservicos-hipsters-17-a569)
-- `Podcast` Hipsters.tech: Microsserviços na Caelum - Hipsters On The Road 6 (https://www.alura.com.br/podcast/microsservicos-na-caelum-hipsters-on-the-road-6-a436)
-- `Podcast` Hipsters.tech: Microsserviços autônomos na Usabilla - Hipsters On The Road 10 (https://www.alura.com.br/podcast/microsservicos-autonomos-na-usabilla-hipsters-on-the-road-10-a424)
-- `Site` Alura+: O que são Microsserviços? (https://cursos.alura.com.br/extra/alura-mais/o-que-sao-microsservicos--c699)
-- `Site` Alura+: Tipos de Microservices (https://cursos.alura.com.br/extra/alura-mais/tipos-de-microservices-c698)
-- `Curso` Curso Microsserviços: padrões de projeto (https://cursos.alura.com.br/course/microsservicos-padroes-projeto)
-- `Curso` Curso Microsserviços: explorando os conceitos (https://cursos.alura.com.br/course/fundamentos-microsservicos-aprofundando-conceitos)
-- `Curso` Curso Microsserviços na prática: entendendo a tomada de decisões (https://cursos.alura.com.br/course/Microsservicos-pratica-tomada-decisoes)
+- `Curso` Microsserviços: explorando os conceitos (https://www.alura.com.br/curso-online-fundamentos-microsservicos-aprofundando-conceitos)
+- `Curso` Microsserviços: padrões de projeto (https://www.alura.com.br/curso-online-microsservicos-padroes-projeto)
+- `Curso` Microsserviços na prática: entendendo a tomada de decisões (https://www.alura.com.br/curso-online-Microsservicos-pratica-tomada-decisoes)
+- `Curso` Padrões arquiteturais de software: escala, resiliência e observabilidade (https://www.alura.com.br/curso-online-padroes-arquiteturais-software)
 
 ### Entrega e integração contínuas (CI/CD):
 - CI/CD é a abreviação de Continuous Integration/Continuous Delivery, traduzindo para o português "entrega e integração contínuas". Trata-se de uma prática de desenvolvimento de software que visa tornar a integração de código mais eficiente por meio de builds e testes automatizados.
@@ -156,18 +148,14 @@
 - Realizar a entrega de atualizações de forma automatica e com segurança.
 - Realizar testes de conexão e testes de carga para evitar que a aplicação apresente problemas ao ser atualizada.
 #### Conteúdos
-- `Artigo` O que é CI/CD? (https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
-- `Artigo` Sobre integração contínua (https://docs.github.com/pt/actions/automating-builds-and-tests/about-continuous-integration)
-- `YouTube` Código Fonte TV: Pipeline (CD/CI) | Dicionário do Programador (https://www.youtube.com/watch?v=AZtTd3pFVTY)
+- `Artigo` Red Hat: O que é CI/CD? (https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
+- `Artigo` IBM: O que é pipeline CI/CD? (https://www.ibm.com/br-pt/think/topics/ci-cd-pipeline)
+- `Artigo` GitHub Docs: Integração contínua (https://docs.github.com/pt/actions/get-started/continuous-integration)
 #### Conteúdos Alura:
-- `Artigo` Entrega e integração contínua de aplicações Vue (https://www.alura.com.br/artigos/entrega-e-integracao-continua-de-aplicacoes-vue)
-- `Artigo` GitOps: o que é? (https://www.alura.com.br/artigos/o-que-e-git-ops)
 - `Artigo` Tipos de testes: quais os principais e por que utilizá-los? (https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los)
-- `Podcast` Integração Contínua, Deploy Contínuo e Github Actions (https://cursos.alura.com.br/extra/hipsterstech/integracao-continua-deploy-continuo-e-github-actions-hipsters-213-a335)
-- `Podcast` Testes Automatizados (https://cursos.alura.com.br/extra/hipsterstech/testes-automatizados-hipsters-51-a535)
-- `Curso` Curso Integração Contínua: mais qualidade e menos risco no desenvolvimento (https://cursos.alura.com.br/course/desenvolvimento-software-integracao-continua)
-- `Curso` Curso Entrega Contínua: confiabilidade e qualidade na implantação de software (https://cursos.alura.com.br/course/entrega-continua-confiabilidade-qualidade)
-- `Curso` Formação: Integração Contínua e Entrega Contínua (https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua)
+- `Curso` Integração Contínua: mais qualidade e menos risco no desenvolvimento (https://www.alura.com.br/curso-online-desenvolvimento-software-integracao-continua)
+- `Curso` Entrega Contínua: confiabilidade e qualidade na implantação de software (https://www.alura.com.br/curso-online-entrega-continua-confiabilidade-qualidade)
+- `Curso` Formação Integração Contínua e Entrega Contínua (https://www.alura.com.br/formacao-integracao-continua-entrega-continua)
 
 ### Contêineres:
 - Os contêineres são pacotes de software que contêm todos os elementos necessários para serem executados em qualquer ambiente. Gerenciamento de contêineres é uma área crucial na computação em nuvem e DevOps, que envolve o uso de tecnologias para automatizar o processo de criação, implantação, escalonamento e monitoramento de contêineres. Contêineres são unidades de software padronizadas que permitem aos desenvolvedores empacotar todas as dependências de um aplicativo (código, bibliotecas, configurações, etc.) em um único pacote. Isso permite que o aplicativo seja executado de forma consistente em qualquer ambiente de infraestrutura.
@@ -179,34 +167,19 @@
 - Conhecer a plataforma Docker
 - Conhecer Kubernetes
 #### Conteúdos
-- `Site` IBM: Contêineres (https://www.ibm.com/br-pt/cloud/learn/containers)
-- `Site` HPE: O que são contêineres? (https://www.hpe.com/br/pt/what-is/containers.html)
-- `Site` Google Cloud: O que são contêineres? (https://cloud.google.com/learn/what-are-containers?hl=pt-br)
-- `Site` Azure: O que é um contêiner? (https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-container/)
-- `Artigo` Red Hat: O que é Kubernetes (https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes)
-- `Artigo` Azure: O que é Kubernetes? (https://azure.microsoft.com/pt-br/topic/what-is-kubernetes/)
-- `Artigo` Kubernetes - Guia de Referência Gratuito (https://renatogroffe.medium.com/kubernetes-guia-de-refer%C3%AAncia-gratuito-a2c1be8e7593)
-- `YouTube` Código Fonte TV: Containers // Dicionário do Programador (https://www.youtube.com/watch?v=-pUZBovqRcU)
-- `YouTube` Código Fonte TV: Kubernetes // Dicionário do Programador (https://www.youtube.com/watch?v=mVL0nOM3AGo)
-- `YouTube` Insight Lab: Revisão Docker - Curso de Introdução ao Kubernetes (https://www.youtube.com/watch?v=bcRArpK00OU)
-- `YouTube` Pisani da ArcH: Kubernetes - entenda e comece a arquitetar agora mesmo (https://www.youtube.com/watch?v=XjaqTqm7g58)
+- `Artigo` IBM: O que são contêineres? (https://www.ibm.com/br-pt/think/topics/containers)
+- `Artigo` Google Cloud: O que são contêineres? (https://cloud.google.com/learn/what-are-containers?hl=pt-br)
+- `Artigo` Red Hat: O que é Kubernetes? (https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes)
+- `Artigo` Microsoft Learn: Escolher um serviço de contêiner do Azure (https://learn.microsoft.com/pt-br/azure/architecture/guide/choose-azure-container-service)
 #### Conteúdos Alura:
-- `Artigo` O que é Kubernetes (https://www.alura.com.br/artigos/o-que-e-kubernetes)
-- `Artigo` Criando volumes com Docker (https://www.alura.com.br/artigos/criando-volumes-com-docker)
-- `Artigo` Docker Compose para compor uma aplicação (https://www.alura.com.br/artigos/compondo-uma-aplicacao-com-o-docker-compose)
 - `YouTube` Alura: O que são Containers? (https://www.youtube.com/watch?v=jv4_sLlGOS0)
-- `YouTube` Alura: Containers, Docker e Kubernetes (com Giovanni Bassi) (https://www.youtube.com/watch?v=wxLvvMxzc1Q)
-- `Podcast` Hipsters.tech: Containers e Docker - Hipsters 75 (https://www.alura.com.br/podcast/hipsterstech-containers-e-docker-hipsters-75-a511)
-- `Podcast` Hipsters.tech: Kubernetes - Hipsters 177 (https://www.alura.com.br/podcast/kubernetes-hipsters-177-a389)
-- `Podcast` Hipsters.tech: Microsserviços e Kubernetes na Americanas.com - Hipsters On The Road 56 (https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857)
-- `Curso` Formação Orquestração de containers com Kubernetes (https://www.alura.com.br/formacao-kubernetes)
-- `Curso` Curso Docker: criando e gerenciando containers (https://www.alura.com.br/curso-online-docker-criando-gerenciando-containers)
-- `Curso` Curso Kubernetes: Pods, Services e ConfigMaps (https://www.alura.com.br/curso-online-kubernetes-pods-services-configmap)
-- `Curso` Curso Kubernetes: Deployments, Volumes e Escalabilidade (https://www.alura.com.br/curso-online-kubernetes-deployments-volumes-escalabilidade)
-- `Curso` Curso Google Kubernetes Engine (https://www.alura.com.br/curso-online-google-kubernetes-engine-primeiros-passos)
-- `Curso` Curso Kubernetes na Digital Ocean: gerenciando aplicações conteinerizadas (https://www.alura.com.br/curso-online-kubernetes-digital-ocean)
-- `Curso` Curso Amazon EKS: gerenciando aplicações conteinerizadas com Kubernetes (https://www.alura.com.br/curso-online-amazon-eks-kubernetes)
-- `Curso` Curso Azure: gerencie Kubernetes com AKS e ACR (https://www.alura.com.br/curso-online-azure-gerencie-kubernetes-com-aks-acr)
+- `YouTube` Alura: Docker para iniciantes (https://www.youtube.com/watch?v=TeKygYBK36M)
+- `Curso` Containers e Docker: empacotamento, isolamento e gestão (https://www.alura.com.br/curso-online-containers-na-pratica-com-docker)
+- `Artigo` Criando volumes com Docker (https://www.alura.com.br/artigos/criando-volumes-com-docker)
+- `Artigo` Kubernetes: como usá-lo para gerenciar suas aplicações (https://www.alura.com.br/artigos/kubernetes)
+- `YouTube` Alura: Kubernetes descomplicado: nodes e pods (https://www.youtube.com/watch?v=j-wceypIdw8)
+- `Curso` Orquestração de containers com Kubernetes (https://www.alura.com.br/formacao-kubernetes)
+- `Podcast` Hipsters.tech: Microsserviços e Kubernetes na Americanas.com (https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857)
 
 ### Engenharia de Confiabilidade de Sites (SRE):
 - A Engenharia de Confiabilidade de Sites (SRE) é a prática de usar ferramentas de software para automatizar tarefas de infraestrutura de TI, como gerenciamento de sistemas e monitoramento de aplicativos.
@@ -336,10 +309,11 @@
 - A governança de dados também promove a colaboração entre as equipes, estabelecendo processos de tomada de decisão baseados em dados confiáveis e padronizados. Isso resulta em uma melhor qualidade das análises, uma base sólida para tomada de decisões estratégicas e uma maior confiança nos dados utilizados para impulsionar as iniciativas de engenharia de dados.
 #### Conteúdos
 - `Site` Azure: O que é governança de dados? (https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-data-governance/)
-- `YouTube` Cultura de qualidade e governança de dados no Grupo Boticário (https://www.youtube.com/watch?v=LTxHPUykq6k)
+- `Artigo` Cartilha orienta sobre governança de dados (https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/arquivos/cartilhas/cartilha_de_governanca_de_dados_volume-1_conceitos_iniciais-2026.pdf)
+- `YouTube` 10 conceitos sobre governança de dados (https://www.youtube.com/watch?v=l-QMBmPnoWQ)
 - `YouTube` A política de governança de dados no Brasil (https://www.youtube.com/watch?v=Ac9J19C5x30)
-- `Artigo` Cartilha orienta sobre governança de dados (https://www.gov.br/economia/pt-br/assuntos/noticias/2022/dezembro/cartilha-orienta-sobre-governanca-de-dados)
 #### Conteúdos Alura:
-- `Artigo` O que é Governança de Dados? (https://www.alura.com.br/artigos/o-que-e-governanca-de-dados)
-- `Curso` “LGPD, conhecendo e entendendo seus impactos” (https://cursos.alura.com.br/course/lgpd-visao-impactos)
-- `Curso` “Governança de TI, gestão de demandas de serviços” (https://cursos.alura.com.br/course/governanca-ti-demandas-servicos)
+- `Artigo` Governança de dados: o que é e dicas de como fazer (https://www.alura.com.br/artigos/o-que-e-governanca-de-dados)
+- `Curso` “LGPD, conhecendo e entendendo seus impactos” (https://www.alura.com.br/curso-online-lgpd-conhecendo-legislacao-proteger-dados-pessoais)
+- `Curso` “Governança de TI, gestão de demandas de serviços” (https://www.alura.com.br/curso-online-governanca-ti-gestao-mudancas-organizacionais-ti)
+- `Curso` Governança de Dados na Prática: Mapas e Organogramas, Ciclo de Vida, Políticas, Metadados e Glossários (https://www.alura.com.br/curso-online-governanca-de-dados-na-pratica-mapas-e-organogramas-ciclo-de-vida-politicas-metadados-e-glossarios)

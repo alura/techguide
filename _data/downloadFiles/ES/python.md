@@ -21,9 +21,9 @@
 - `Artículo` Variables y tipos de datos básicos en Python (https://soka.gitlab.io/blog/post/2022-07-19-python-vars-intro-numbers/)
 - `Artículo` Sentencia If Else de Python: Explicación de las sentencias condicionales (https://www.freecodecamp.org/espanol/news/sentencia-if-else-de-python-explicacion-de-las-sentencias-condiciones/)
 - `Artículo` Pasos iniciales para utilizar la biblioteca Requests de Python (https://www.digitalocean.com/community/tutorials/how-to-get-started-with-the-requests-library-in-python-es)
-- `YouTube` Manejo de entrada y salida de datos | Curso de Python desde cero 🐍 (https://www.youtube.com/watch?v=Sei1sItfocw)
-- `YouTube` CURSO de PYTHON 2020 🐍 CONSTRUCTORES (https://www.youtube.com/watch?v=ElObT5rOx2M)
-- `YouTube` Curso Python 🐍| Tipos de datos en Python, Enteros, Float, String, Booleanos 🔢🔡 (https://www.youtube.com/watch?v=R3eQs-AsB_w)
+- `YouTube` Manejo de entrada y salida de datos | Curso de Python desde cero (https://www.youtube.com/watch?v=Sei1sItfocw)
+- `YouTube` CURSO de PYTHON 2020 CONSTRUCTORES (https://www.youtube.com/watch?v=ElObT5rOx2M)
+- `YouTube` Curso Python | Tipos de datos en Python, Enteros, Float, String, Booleanos (https://www.youtube.com/watch?v=R3eQs-AsB_w)
 #### Contenidos Alura:
 - `Artículo` Python - Una introducción al Lenguaje (https://www.aluracursos.com/blog/python-una-introduccion-al-lenguaje)
 - `Artículo` ¿Qué es Python? Historia, sintaxis y una guía para iniciarse en el lenguaje (https://www.aluracursos.com/blog/que-es-python-historia-guia-para-iniciar)
@@ -55,7 +55,7 @@
 - `Artículo` Programación Orientada a Objetos (https://ellibrodepython.com/programacion-orientada-a-objetos-python)
 - `YouTube` 4 Principios de la Programación Orientada a Objetos (https://www.youtube.com/watch?v=Uk1C1NARZjU)
 - `YouTube` Mini Curso: POO con PHP (básico) (https://youtu.be/Ben_VC2rm10)
-- `YouTube` 🟡¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (https://www.youtube.com/watch?v=KwT1F7uL5rA)
+- `YouTube` ¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (https://www.youtube.com/watch?v=KwT1F7uL5rA)
 #### Contenidos Alura:
 - `YouTube` Alura Latam: ¿Qué es la Programación Orientada a Objetos? (https://www.youtube.com/watch?v=Oigen2sjagk)
 - `Artículo` POO: ¿Qué es la programación orientada a objetos? (https://www.aluracursos.com/blog/poo-que-es-la-programacion-orientada-a-objetos)
@@ -116,7 +116,7 @@
 - `Artículo` Listas en Python, uso y creación (https://www.linkedin.com/pulse/listas-en-python-uso-y-creación-alejandro-alomia/?originalSubdomain=es)
 - `Artículo` Conjuntos, sets en Python (https://atareao.es/pyldora/conjuntos-sets-en-python/)
 - `Artículo` Diccionarios, Tuplas y Sets (https://makeitrealcamp.gitbook.io/guias-de-make-it-real/python/diccionarios-tuplas-y-sets)
-- `YouTube` Cómo hacer LISTAS 📒 en Python 🐍💻 #05 [Curso Python Data Science Español] (https://www.youtube.com/watch?v=z0xmmJ3BEPE)
+- `YouTube` Cómo hacer LISTAS en Python #05 [Curso Python Data Science Español] (https://www.youtube.com/watch?v=z0xmmJ3BEPE)
 - `YouTube` Sets - 19 - Python tutorial en español (https://www.youtube.com/watch?v=s3xbRvBaZcs)
 - `YouTube` Diccionario de funciones - 28 - Python Intermedio tutorial en español (https://www.youtube.com/watch?v=fkqeQUiVN-Q)
 - `YouTube` Listas, Tuples, Sets, Strings y Diccionarios en PYTHON (https://www.youtube.com/watch?v=CCUNuqqn7PQ)
@@ -324,7 +324,7 @@
 - `YouTube` ¿Que es un contenedor? (https://www.youtube.com/watch?v=x5zGoICZLnU)
 - `YouTube` ¿Qué es Docker y los contenedores? (https://www.youtube.com/watch?v=kkfZs0vJFyU)
 - `YouTube` Volúmenes y redes en Docker (https://www.youtube.com/watch?v=DIDel70dFlI&ab_channel=Programaci%C3%B3nenespa%C3%B1ol)
-- `YouTube` ¿Qué es KUBERNETES? ✅ Relación con DOCKER y CONTENEDORES ▶️ (https://www.youtube.com/watch?v=V86eTbswdQo)
+- `YouTube` ¿Qué es KUBERNETES? Relación con DOCKER y CONTENEDORES (https://www.youtube.com/watch?v=V86eTbswdQo)
 #### Contenidos Alura:
 - `Artículo` Empezando con Docker (https://www.aluracursos.com/blog/empezando-con-docker)
 - `Artículo` Creando volúmenes con Docker (https://www.aluracursos.com/blog/creando-volumenes-con-docker)
@@ -389,7 +389,7 @@
 #### Contenidos
 - `Artículo` Clases: métodos mágicos y propiedades (https://recursospython.com/guias-y-manuales/clases-metodos-magicos-y-propiedades/)
 - `Artículo` Python if __name__ == __main__ Explicado con ejemplos de código (https://www.freecodecamp.org/espanol/news/python-if-name-main/)
-- `YouTube` POO en Python 02. Métodos especiales👨‍🏫 💻 (https://www.youtube.com/watch?v=goFjfPklfcg)
+- `YouTube` POO en Python 02. Métodos especiales (https://www.youtube.com/watch?v=goFjfPklfcg)
 - `YouTube` Programación con Python 8 - Métodos mágicos (sobrecarga de operadores) (https://www.youtube.com/watch?v=JDLzMNzvLis)
 #### Contenidos Alura:
 - `Curso` Curso de String en Python: extrayendo información de una URL (https://app.aluracursos.com/course/string-python-extrayendo-informacion-url)
@@ -494,7 +494,7 @@
 - `Web` HTTP Dogs (https://http.dog/)
 - `YouTube` Peticiones, Métodos Http y Códigos de estado. (https://www.youtube.com/watch?v=gBK-Mfa0lw8)
 - `YouTube` SSL, TLS, HTTPS, HTTP - Explicado Fácilmente (https://www.youtube.com/watch?v=6HJAWFenYx8&ab_channel=ProfeSang)
-- `YouTube` ⭐Protocolo HTTP 🖥️ Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web 🌎 (https://www.youtube.com/watch?v=l2MihYAj0Iw)
+- `YouTube` Protocolo HTTP Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web (https://www.youtube.com/watch?v=l2MihYAj0Iw)
 - `YouTube` REST y los Verbos de HTTP (https://www.youtube.com/watch?v=OHBHeAPoZ8E)
 #### Contenidos Alura:
 - `Artículo` HTTP: Desmitificando el protocolo Web (https://www.aluracursos.com/blog/http-desmitificando-el-protocolo)
@@ -513,7 +513,7 @@
 - `Web` MDN Web Docs: JSON (https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/JSON)
 - `Web` MDN Web Docs: Trabajando con JSON (https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/JSON)
 - `YouTube` ¿Que és JSON y cómo funciona? (https://www.youtube.com/watch?v=z8qk7T_2sWg&ab_channel=SoyDalto)
-- `YouTube` ⭐¿Qué es JSON? ¿Cuál es su SINTAXIS? 🖥️¿Cómo crear un archivo JSON? | DESARROLLO WEB 🌎 (https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode)
+- `YouTube` ¿Qué es JSON? ¿Cuál es su SINTAXIS? ¿Cómo crear un archivo JSON? | DESARROLLO WEB (https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode)
 #### Contenidos Alura:
 - `Artículo` ¿Que es Json? (https://www.aluracursos.com/blog/que-es-json)
 - `Artículo` ¿JSON y Objeto JavaScript son lo mismo? (https://www.aluracursos.com/blog/json-y-objeto-javascript-son-lo-mismo)
@@ -529,7 +529,7 @@
 - `Web` Uso de argumentos de la línea de comandos para Terminal Windows (https://learn.microsoft.com/es-es/windows/terminal/command-line-arguments?tabs=windows)
 - `Artículo` Interfaz de línea de comandos o CLI (https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI)
 - `Artículo` El Manual de Comandos de Linux (https://www.freecodecamp.org/espanol/news/comandos-de-linux/)
-- `YouTube` Consola vs Terminal vs Shell vs CLI 💻 ¿Qué es la terminal? (https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX)
+- `YouTube` Consola vs Terminal vs Shell vs CLI ¿Qué es la terminal? (https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX)
 - `YouTube` Aprende la linea de comandos en un mac - bash scripting (https://www.youtube.com/watch?v=vfwA3pUnVOg&ab_channel=Datademia)
 - `YouTube` freeCodeCamp.org: Command Line Crash Course (https://www.youtube.com/watch?v=yz7nYlnXLfE)
 - `YouTube` Traversy Media: Command Line Crash Course For Beginners - Terminal Commands (https://www.youtube.com/watch?v=uwAqEzhyjtw)
@@ -558,7 +558,7 @@
 - `Artículo` Cloud Computing para principiantes (https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/)
 - `Artículo` ¿Qué es Google Cloud y para qué sirve? (https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform)
 - `YouTube` ¿Qué es computación en la nube? | ¿Qué es cloud computing? | Explicado en 4 minutos (https://youtu.be/MCKdahh2lSo)
-- `YouTube` 📌CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (https://youtu.be/VR8aXePkQ5M)
+- `YouTube` CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (https://youtu.be/VR8aXePkQ5M)
 - `YouTube` ¿Qué es AWS? (https://www.youtube.com/watch?v=x2vrg7HuM6g)
 - `YouTube` ¿ Cómo empiezo con Google Cloud? (Hablemos en Cloud) (https://www.youtube.com/watch?v=OiDWqu0oQfo)
 - `YouTube` Introducción a la infraestructura de Google Cloud (https://www.youtube.com/watch?v=209DGQCism4)
@@ -634,7 +634,7 @@
 - `Web` Design Patterns: conoce los diferentes tipos que existen y sus beneficios (https://www.hostgator.mx/blog/design-patterns-que-debes-saber/)
 - `Podcast` Patrones Diseño, ventajas y desventajas (https://open.spotify.com/episode/3VjQHnPvusU6zz5PylMVFu?si=a613cb4c157e4055)
 - `Podcast` Patrones Diseño (https://open.spotify.com/episode/6QO1HYdAgzrMGLVpz2kn0C?si=c95296f387c4490a)
-- `YouTube` 🔹 Patrones de diseño software: Repaso completo en 10 minutos (https://www.youtube.com/watch?v=6BHOeDL8vls)
+- `YouTube` Patrones de diseño software: Repaso completo en 10 minutos (https://www.youtube.com/watch?v=6BHOeDL8vls)
 #### Contenidos Alura:
 - `Artículo` Design Patterns: Breve introducción a los patrones de diseño (https://www.aluracursos.com/blog/design-patterns-introduccion-a-los-patrones-de-diseno)
 
@@ -648,8 +648,8 @@
 - `Web` Anaconda (https://www.anaconda.com/)
 - `Web` Te damos la bienvenida a Colaboratory (https://colab.research.google.com/)
 - `YouTube` Google Colab TUTORIAL para Principiantes (https://www.youtube.com/watch?v=U_g5KRiJ5DA)
-- `YouTube` Cómo usar JUPYTER NOTEBOOK 📝 qué es JUPYTERLAB [Curso Python Data Science Español] (https://www.youtube.com/watch?v=CwbMaSkKDZg)
-- `YouTube` Cómo HACER un Análisis de Datos en Python con Jupyter Notebook 🐍 (https://www.youtube.com/watch?v=VkU-9Us6Rpw)
+- `YouTube` Cómo usar JUPYTER NOTEBOOK qué es JUPYTERLAB [Curso Python Data Science Español] (https://www.youtube.com/watch?v=CwbMaSkKDZg)
+- `YouTube` Cómo HACER un Análisis de Datos en Python con Jupyter Notebook (https://www.youtube.com/watch?v=VkU-9Us6Rpw)
 #### Contenidos Alura:
 - `Artículo` Google Colab: ¿qué es y cómo usarlo? (https://www.aluracursos.com/blog/google-colab-que-es-y-como-usarlo)
 
@@ -659,7 +659,7 @@
 #### Contenidos
 - `Web` ¿Qué es extracción de datos y cómo funciona? (https://www.klippa.com/es/blog/informativo/extraccion-datos/)
 - `Artículo` Extracción de datos con Destructuring en Javascript (https://medium.com/@artjulius/extracción-de-datos-con-destructuring-en-javascript-8dc46d05af4f)
-- `Artículo` Automatizar mis descargas de datos makes me happy😊 (https://medium.com/tacosdedatos/automatizar-mis-descargas-de-datos-makes-me-happy-62df02b6bcc0)
+- `Artículo` Automatizar mis descargas de datos makes me happy (https://medium.com/tacosdedatos/automatizar-mis-descargas-de-datos-makes-me-happy-62df02b6bcc0)
 - `Artículo` Herramientas para extracción de datos estructurados (https://medium.com/@marianmoldovan/herramientas-para-extracción-de-datos-estructurados-715168f060a4)
 #### Contenidos Alura:
 - `Curso` Python Pandas: Tratamiento y análisis de datos (https://app.aluracursos.com/course/python-pandas-tratamiento-analisis-datos)

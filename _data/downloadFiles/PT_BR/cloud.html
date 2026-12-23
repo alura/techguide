@@ -79,52 +79,60 @@
       line-height: 1.7;
     }
 
-    li > code {
+    li>code {
       color: #002a42;
       background-color: #6dd5ec;
       padding: 2px 4px;
       border-radius: 4px;
       font-size: 0.9em;
     }
-    li > code[data-kind="article"],
-    li > code[data-kind="articulo"],
-    li > code[data-kind="artigo"] {
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
       background-color: #FDB9C6;
       color: #670032;
     }
-    li > code[data-kind="course"],
-    li > code[data-kind="curso"] {
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
       background-color: #BEEC6D;
       color: #043300;
     }
-    li > code[data-kind="youtube"] {
+
+    li>code[data-kind="youtube"] {
       background-color: #FF0000;
       color: #FFFFFF;
     }
-    li > code[data-kind="podcast"] {
+
+    li>code[data-kind="podcast"] {
       background-color: #AB7EE4;
       color: #300031;
     }
-    li > code[data-kind="content"],
-    li > code[data-kind="conteudo"],
-    li > code[data-kind="conteúdo"] {
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="aluraplus"],
-    li > code[data-kind="alura+"] {
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="challenge"],
-    li > code[data-kind="desafio"] {
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
       background-color: #162639;
       color: #FFFFFF;
     }
-    li > code[data-kind="book"],
-    li > code[data-kind="reto"],
-    li > code[data-kind="livro"],
-    li > code[data-kind="libro"] {
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
       background-color: #CADCEA;
       color: #333333;
     }
@@ -223,10 +231,25 @@
         padding: 20px;
       }
 
-      .nivel {
-        break-inside: avoid;
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
       }
 
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
       h1,
       h2,
       h3,
@@ -234,9 +257,11 @@
         break-after: avoid;
       }
 
-      .checkbox-wrapper input[type="checkbox"] {
-        -webkit-print-color-adjust: exact;
-        color-adjust: exact;
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
       }
     }
   </style>
@@ -257,36 +282,33 @@
 <li>Especializar-se em algum provedor</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> Computação em nuvem (<a href="https://medium.com/sysadminas/computa%C3%A7%C3%A3o-em-nuvem-515930304cf9">https://medium.com/sysadminas/computa%C3%A7%C3%A3o-em-nuvem-515930304cf9</a>)</li>
-<li><code data-kind="artigo">Artigo</code> O que é cloud? (<a href="https://gabriel-faraday.medium.com/o-que-%C3%A9-cloud-991109e708c6">https://gabriel-faraday.medium.com/o-que-%C3%A9-cloud-991109e708c6</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Gabs Ferreira: Por que investir e estudar cloud? (<a href="https://www.youtube.com/watch?v=Z45BTNeZ1l0">https://www.youtube.com/watch?v=Z45BTNeZ1l0</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Andre Iacono: O que é MICROSOFT AZURE? Qual Certificação começar em 2022? (<a href="https://www.youtube.com/watch?v=f-oVzkvMwnE">https://www.youtube.com/watch?v=f-oVzkvMwnE</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> O que é a computação em nuvem? (<a href="https://aws.amazon.com/pt/what-is-cloud-computing/">https://aws.amazon.com/pt/what-is-cloud-computing/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: Comparação entre IaaS, PaaS e SaaS (<a href="https://aws.amazon.com/pt/types-of-cloud-computing/">https://aws.amazon.com/pt/types-of-cloud-computing/</a>)</li>
 <li><code data-kind="youtube">YouTube</code> AWS: O que é a AWS? (<a href="https://www.youtube.com/watch?v=8JI9wQ8sUdQ">https://www.youtube.com/watch?v=8JI9wQ8sUdQ</a>)</li>
-<li><code data-kind="youtube">YouTube</code> O que é Google Cloud e por que aprender? (<a href="https://www.youtube.com/shorts/Lzq3f1DHWcI">https://www.youtube.com/shorts/Lzq3f1DHWcI</a>)</li>
-<li><code data-kind="artigo">Artigo</code> AWS vs Google Cloud vs Azure: o que cada um tem de melhor? (<a href="https://medium.com/data-hackers/aws-vs-google-cloud-vs-azure-o-que-cada-um-tem-de-melhor-52107174f7b7">https://medium.com/data-hackers/aws-vs-google-cloud-vs-azure-o-que-cada-um-tem-de-melhor-52107174f7b7</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Código Fonte TV: Azure (A plataforma Cloud da Microsoft) (<a href="https://www.youtube.com/watch?v=YgE-sZaCuJ0">https://www.youtube.com/watch?v=YgE-sZaCuJ0</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Mundo da Cloud: AWS do Zero ao Expert (<a href="https://www.youtube.com/watch?v=HiBCv9DolxI&list=PLtL97Owd1gkQ0dfqGW8OtJ-155Gs67Ecz">https://www.youtube.com/watch?v=HiBCv9DolxI&amp;list=PLtL97Owd1gkQ0dfqGW8OtJ-155Gs67Ecz</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Afinal, o que é o Google Cloud? (<a href="https://www.youtube.com/watch?v=3_BCvIgpqb0">https://www.youtube.com/watch?v=3_BCvIgpqb0</a>)</li>
+<li><code data-kind="site">Site</code> Google Cloud: Compare os serviços da AWS e do Azure com o Google Cloud (<a href="https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison?hl=pt-br">https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison?hl=pt-br</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="podcast">Podcast</code> Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (<a href="https://www.hipsters.tech/techguide-fundamentos-cloud-hipsters-ponto-tech-348/">https://www.hipsters.tech/techguide-fundamentos-cloud-hipsters-ponto-tech-348/</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Cloud: o que é, História e Guia da computação em nuvem (<a href="https://www.alura.com.br/artigos/cloud">https://www.alura.com.br/artigos/cloud</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive 005 (<a href="https://www.alura.com.br/podcast/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100">https://www.alura.com.br/podcast/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Histórias do Cloud - Hipsters 04 (<a href="https://www.alura.com.br/podcast/historias-do-cloud-hipsters-04-a582">https://www.alura.com.br/podcast/historias-do-cloud-hipsters-04-a582</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Heroku, Vercel e outras opções de cloud como plataforma (<a href="https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma">https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma</a>)</li>
-<li><code data-kind="artigo">Artigo</code> AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (<a href="https://www.alura.com.br/artigos/aws">https://www.alura.com.br/artigos/aws</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Terraform: criando máquinas na Azure (<a href="https://www.alura.com.br/artigos/terraform-maquinas-na-azure">https://www.alura.com.br/artigos/terraform-maquinas-na-azure</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Cloud: o que é, História e Guia da computação em nuvem (<a href="https://www.alura.com.br/artigos/cloud">https://www.alura.com.br/artigos/cloud</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Alura: O que é cloud? (<a href="https://www.YOUTUBE.com/watch?v=wev9fMrg-TU">https://www.YOUTUBE.com/watch?v=wev9fMrg-TU</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (<a href="https://hipsters.network/podcast/extra/hipsterstech/techguide-fundamentos-cloud-hipsters-ponto-tech-348-a1998">https://hipsters.network/podcast/extra/hipsterstech/techguide-fundamentos-cloud-hipsters-ponto-tech-348-a1998</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Heroku, Vercel e outras opções de cloud como plataforma (<a href="https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma">https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Alura: AWS, Google Cloud e Azure: Por onde começar? | Hipsters.Talks (<a href="https://www.YOUTUBE.com/watch?v=z9k6rsdmWc0&t=300s">https://www.YOUTUBE.com/watch?v=z9k6rsdmWc0&amp;t=300s</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (<a href="https://www.alura.com.br/artigos/aws">https://www.alura.com.br/artigos/aws</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Conheça o Microsoft Azure: a ferramenta de nuvem essencial (<a href="https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem">https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CLOUD PARA DEVS: Do Localhost ao Deploy Escalável (<a href="https://www.youtube.com/watch?v=EEmt-Jg6Awk">https://www.youtube.com/watch?v=EEmt-Jg6Awk</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive #005 (<a href="https://hipsters.network/podcast/extra/hipsterstech/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100">https://hipsters.network/podcast/extra/hipsterstech/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Locaweb: Cloud, hosting e soberania de dados no Brasil – Hipsters Ponto Tech #529 (<a href="https://hipsters.network/podcast/extra/hipsterstech/locaweb-cloud-hosting-e-soberania-de-dados-no-brasil-hipsters-ponto-tech-529-a10124">https://hipsters.network/podcast/extra/hipsterstech/locaweb-cloud-hosting-e-soberania-de-dados-no-brasil-hipsters-ponto-tech-529-a10124</a>)</li>
+<li><code data-kind="curso">Curso</code> Computação em Nuvem: fundamentos, modelos e segurança (<a href="https://www.alura.com.br/curso-online-computacao-nuvem-fundamentos-modelos-seguranca">https://www.alura.com.br/curso-online-computacao-nuvem-fundamentos-modelos-seguranca</a>)</li>
+<li><code data-kind="curso">Curso</code> Começando em Cloud Computing (<a href="https://www.alura.com.br/formacao-cloud-computing">https://www.alura.com.br/formacao-cloud-computing</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Alura: Certificação em Cloud: Azure, AWS, Google | Hipsters.Talks (<a href="https://www.YOUTUBE.com/watch?v=W4K82n_WK5g&t=290s">https://www.YOUTUBE.com/watch?v=W4K82n_WK5g&amp;t=290s</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Começando em Cloud Computing (<a href="https://cursos.alura.com.br/formacao-cloud-computing">https://cursos.alura.com.br/formacao-cloud-computing</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Amazon Web Services (<a href="https://cursos.alura.com.br/formacao-amazon-web-services">https://cursos.alura.com.br/formacao-amazon-web-services</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Google Certified Associate Cloud Engineer (<a href="https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer">https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Certificação AWS Certified Cloud Practitioner (<a href="https://cursos.alura.com.br/formacao-aws-certified-cloud-practitioner">https://cursos.alura.com.br/formacao-aws-certified-cloud-practitioner</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Containers com AWS ECS e EKS (<a href="https://cursos.alura.com.br/formacao-containers-aws">https://cursos.alura.com.br/formacao-containers-aws</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Google Cloud Platform (<a href="https://cursos.alura.com.br/formacao-google-cloud">https://cursos.alura.com.br/formacao-google-cloud</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Certificação Google Certified Associate Cloud Engineer (<a href="https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer">https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Azure (<a href="https://cursos.alura.com.br/formacao-conhecendo-azure">https://cursos.alura.com.br/formacao-conhecendo-azure</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Certificação AZ-900: Microsoft Azure Fundamentals (<a href="https://cursos.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals">https://cursos.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals</a>)</li>
+<li><code data-kind="curso">Curso</code> Começando na AWS com Lightsail, EC2, S3, VPC, RDS e DynamoDB (<a href="https://www.alura.com.br/formacao-amazon-web-services">https://www.alura.com.br/formacao-amazon-web-services</a>)</li>
+<li><code data-kind="curso">Curso</code> Certificação AWS Certified Cloud Practitioner (<a href="https://www.alura.com.br/formacao-aws-certified-cloud-practitioner">https://www.alura.com.br/formacao-aws-certified-cloud-practitioner</a>)</li>
+<li><code data-kind="curso">Curso</code> Azure (<a href="https://www.alura.com.br/formacao-conhecendo-azure">https://www.alura.com.br/formacao-conhecendo-azure</a>)</li>
+<li><code data-kind="curso">Curso</code> Certificação AZ-900: Microsoft Azure Fundamentals (<a href="https://www.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals">https://www.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals</a>)</li>
+<li><code data-kind="curso">Curso</code> Google Cloud Platform (<a href="https://www.alura.com.br/formacao-google-cloud">https://www.alura.com.br/formacao-google-cloud</a>)</li>
+<li><code data-kind="curso">Curso</code> Certificação Google Certified Associate Cloud Engineer (<a href="https://www.alura.com.br/formacao-google-certified-associate-cloud-engineer">https://www.alura.com.br/formacao-google-certified-associate-cloud-engineer</a>)</li>
 </ul>
 <h3>Virtualização - Fundamentos:</h3>
 <ul><li>Compreender o conceito de virtualização e seus benefícios.</li>
@@ -295,10 +317,15 @@
 <li>Explorar casos de uso e melhores práticas na implementação de soluções de virtualização.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> O que é Virtualização? (<a href="https://www.vmware.com/topics/glossary/content/virtualization">https://www.vmware.com/topics/glossary/content/virtualization</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> AWS: O que é virtualização? (<a href="https://aws.amazon.com/pt/what-is/virtualization/">https://aws.amazon.com/pt/what-is/virtualization/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Descomplicando a TI: O que é Virtualização? Entenda Máquinas Virtuais e Hypervisors (<a href="https://www.youtube.com/watch?v=mGy7Ovm9E5g">https://www.youtube.com/watch?v=mGy7Ovm9E5g</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Red Hat: O que é um hipervisor? (<a href="https://www.redhat.com/pt-br/topics/virtualization/what-is-a-hypervisor">https://www.redhat.com/pt-br/topics/virtualization/what-is-a-hypervisor</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Red Hat: KVM e VMware (<a href="https://www.redhat.com/pt-br/topics/virtualization/kvm-vs-vmware-comparison">https://www.redhat.com/pt-br/topics/virtualization/kvm-vs-vmware-comparison</a>)</li>
+<li><code data-kind="youtube">YouTube</code> TI Ninja: O que é Virtualização de Servidores? VMware, Hyper-V ou Proxmox em 2026 (<a href="https://www.youtube.com/watch?v=kpIs1njOLnQ">https://www.youtube.com/watch?v=kpIs1njOLnQ</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: Qual a diferença entre contêineres e máquinas virtuais? (<a href="https://aws.amazon.com/pt/compare/the-difference-between-containers-and-virtual-machines/">https://aws.amazon.com/pt/compare/the-difference-between-containers-and-virtual-machines/</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Docker: Criando e gerenciando containers (<a href="https://cursos.alura.com.br/course/docker-criando-gerenciando-containers">https://cursos.alura.com.br/course/docker-criando-gerenciando-containers</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> VirtualBox e Máquinas Virtuais (<a href="https://www.alura.com.br/artigos/virtualbox-maquinas-virtuais">https://www.alura.com.br/artigos/virtualbox-maquinas-virtuais</a>)</li>
 <li><code data-kind="curso">Curso</code> DevOps: construindo e gerindo containers com o Docker (<a href="https://www.alura.com.br/curso-online-devops-construindo-gerindo-containers-docker">https://www.alura.com.br/curso-online-devops-construindo-gerindo-containers-docker</a>)</li>
 </ul>
 <h3>Cloud - Armazenamento:</h3>
@@ -309,10 +336,17 @@
 <li>Explorar os serviços de armazenamento dos principais provedores de nuvem (AWS S3, Azure Blob Storage, Google Cloud Storage).</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> Guia definitivo dos tipos de armazenamento em nuvem (<a href="https://www.ibm.com/cloud/blog/storage-types">https://www.ibm.com/cloud/blog/storage-types</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> AWS: O que é armazenamento em nuvem? (<a href="https://aws.amazon.com/pt/what-is/cloud-storage/">https://aws.amazon.com/pt/what-is/cloud-storage/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: Comparação entre armazenamento de blocos, arquivos e objetos (<a href="https://aws.amazon.com/pt/compare/the-difference-between-block-file-object-storage/">https://aws.amazon.com/pt/compare/the-difference-between-block-file-object-storage/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Thainara Alves: O que é Amazon S3? Entenda S3, Buckets e Classes de Armazenamento (<a href="https://www.youtube.com/watch?v=vuNabv85HGw">https://www.youtube.com/watch?v=vuNabv85HGw</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Introdução ao Armazenamento de Blobs (<a href="https://learn.microsoft.com/pt-br/azure/storage/blobs/storage-blobs-introduction">https://learn.microsoft.com/pt-br/azure/storage/blobs/storage-blobs-introduction</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Google Cloud: Visão geral do Cloud Storage (<a href="https://docs.cloud.google.com/storage/docs/introduction?hl=pt-br">https://docs.cloud.google.com/storage/docs/introduction?hl=pt-br</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: Práticas recomendadas de segurança para o Amazon S3 (<a href="https://docs.aws.amazon.com/pt_br/AmazonS3/latest/userguide/security-best-practices.html">https://docs.aws.amazon.com/pt_br/AmazonS3/latest/userguide/security-best-practices.html</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Amazon S3: Manipule e armazene objetos na nuvem (<a href="https://cursos.alura.com.br/course/amazon-s3-manipule-armazene-objetos-nuvem">https://cursos.alura.com.br/course/amazon-s3-manipule-armazene-objetos-nuvem</a>)</li>
+<ul><li><code data-kind="curso">Curso</code> Amazon S3: Manipule e armazene objetos na nuvem (<a href="https://www.alura.com.br/curso-online-amazon-s3-manipule-armazene-objetos-nuvem">https://www.alura.com.br/curso-online-amazon-s3-manipule-armazene-objetos-nuvem</a>)</li>
+<li><code data-kind="curso">Curso</code> Azure Armazenamento: trabalhando com File e Blob (<a href="https://www.alura.com.br/curso-online-azure-file-blob-conta-de-armazenamento">https://www.alura.com.br/curso-online-azure-file-blob-conta-de-armazenamento</a>)</li>
+<li><code data-kind="curso">Curso</code> Google Cloud Storage: armazenamento de objetos na Google Cloud (<a href="https://www.alura.com.br/curso-online-google-cloud-storage">https://www.alura.com.br/curso-online-google-cloud-storage</a>)</li>
 </ul>
 <h3>Cloud - Redes:</h3>
 <ul><li>Entender os conceitos fundamentais de networking em nuvem.</li>
@@ -321,12 +355,18 @@
 <li>Explorar os serviços de networking oferecidos pelos principais provedores de nuvem.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> Networking na nuvem: um guia básico (<a href="https://www.networkworld.com/article/3276276/what-is-cloud-networking.html">https://www.networkworld.com/article/3276276/what-is-cloud-networking.html</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Azure Networking Services: uma visão geral (<a href="https://docs.microsoft.com/en-us/azure/networking/networking-overview">https://docs.microsoft.com/en-us/azure/networking/networking-overview</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> AWS: O que é rede na nuvem? (<a href="https://aws.amazon.com/pt/what-is/cloud-networking/">https://aws.amazon.com/pt/what-is/cloud-networking/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: Controle o tráfego com grupos de segurança (<a href="https://docs.aws.amazon.com/pt_br/vpc/latest/userguide/vpc-security-groups.html">https://docs.aws.amazon.com/pt_br/vpc/latest/userguide/vpc-security-groups.html</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: O que é uma VPN? (<a href="https://aws.amazon.com/pt/what-is/vpn/">https://aws.amazon.com/pt/what-is/vpn/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: Opções de conectividade entre a sua rede e a VPC (<a href="https://docs.aws.amazon.com/pt_br/whitepapers/latest/aws-vpc-connectivity-options/network-to-amazon-vpc-connectivity-options.html">https://docs.aws.amazon.com/pt_br/whitepapers/latest/aws-vpc-connectivity-options/network-to-amazon-vpc-connectivity-options.html</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Serviços e categorias de rede do Azure (<a href="https://learn.microsoft.com/pt-br/azure/networking/networking-overview">https://learn.microsoft.com/pt-br/azure/networking/networking-overview</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Google Cloud: Visão geral da nuvem privada virtual (VPC) (<a href="https://docs.cloud.google.com/vpc/docs/overview?hl=pt-br">https://docs.cloud.google.com/vpc/docs/overview?hl=pt-br</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Curso de AWS: Redes na nuvem com VPC (<a href="https://cursos.alura.com.br/course/amazon-vpc-configurando-redes-aws">https://cursos.alura.com.br/course/amazon-vpc-configurando-redes-aws</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Redes de computadores (<a href="https://www.alura.com.br/formacao-redes">https://www.alura.com.br/formacao-redes</a>)</li>
+<ul><li><code data-kind="youtube">YouTube</code> Alura: Boas práticas de como criar redes públicas e privadas na AWS (<a href="https://www.youtube.com/watch?v=VEuCUEOdVJw">https://www.youtube.com/watch?v=VEuCUEOdVJw</a>)</li>
+<li><code data-kind="curso">Curso</code> Redes de computadores (<a href="https://www.alura.com.br/formacao-redes">https://www.alura.com.br/formacao-redes</a>)</li>
+<li><code data-kind="curso">Curso</code> Amazon VPC: configurando redes na AWS (<a href="https://www.alura.com.br/curso-online-amazon-vpc-configurando-redes-aws">https://www.alura.com.br/curso-online-amazon-vpc-configurando-redes-aws</a>)</li>
+<li><code data-kind="curso">Curso</code> Redes em Cloud: projete e proteja VPCs e subnets (<a href="https://www.alura.com.br/curso-online-seguranca-redes-cloud">https://www.alura.com.br/curso-online-seguranca-redes-cloud</a>)</li>
 </ul>
 <h3>IaaS, PaaS, SaaS:</h3>
 <ul><li>Entender as diferenças entre IaaS, PaaS e SaaS.</li>
@@ -335,11 +375,12 @@
 <li>Explorar exemplos de serviços IaaS, PaaS e SaaS dos principais provedores de nuvem.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> IaaS vs. PaaS vs. SaaS: entenda as diferenças (<a href="https://www.ibm.com/cloud/learn/iaas-paas-saas">https://www.ibm.com/cloud/learn/iaas-paas-saas</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Como escolher entre IaaS, PaaS e SaaS (<a href="https://azure.microsoft.com/en-us/overview/what-are-iaas-paas-saas/">https://azure.microsoft.com/en-us/overview/what-are-iaas-paas-saas/</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> IBM: IaaS, PaaS e SaaS: qual a diferença? (<a href="https://www.ibm.com/br-pt/think/topics/iaas-paas-saas">https://www.ibm.com/br-pt/think/topics/iaas-paas-saas</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Google Cloud: PaaS x IaaS e SaaS: qual é a diferença? (<a href="https://cloud.google.com/learn/paas-vs-iaas-vs-saas?hl=pt-br">https://cloud.google.com/learn/paas-vs-iaas-vs-saas?hl=pt-br</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Responsabilidade compartilhada na nuvem (<a href="https://learn.microsoft.com/pt-br/azure/security/fundamentals/shared-responsibility">https://learn.microsoft.com/pt-br/azure/security/fundamentals/shared-responsibility</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Cloud: o que é, História e Guia da computação em nuvem (<a href="https://www.alura.com.br/artigos/cloud">https://www.alura.com.br/artigos/cloud</a>)</li>
+<ul><li><code data-kind="curso">Curso</code> Fundamentos de nuvem: construindo a base (<a href="https://www.alura.com.br/curso-online-fundamentos-nuvem-construindo-base">https://www.alura.com.br/curso-online-fundamentos-nuvem-construindo-base</a>)</li>
 </ul>
 <h3>Cloud - Provedores:</h3>
 <ul><li>Conhecer os principais provedores de serviços em nuvem e suas ofertas.</li>
@@ -348,15 +389,13 @@
 <li>Explorar as tendências e inovações no mercado de serviços em nuvem.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="youtube">YouTube</code> O que é Google Cloud e por que aprender? (<a href="https://www.youtube.com/shorts/Lzq3f1DHWcI">https://www.youtube.com/shorts/Lzq3f1DHWcI</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Gabs Ferreira: Por que investir e estudar cloud? (<a href="https://www.youtube.com/watch?v=Z45BTNeZ1l0">https://www.youtube.com/watch?v=Z45BTNeZ1l0</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Google Cloud: O que é um provedor de serviços em nuvem? (<a href="https://cloud.google.com/learn/what-is-a-cloud-service-provider?hl=pt-br">https://cloud.google.com/learn/what-is-a-cloud-service-provider?hl=pt-br</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Azure: Como escolher um provedor de serviços de nuvem (<a href="https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/choosing-a-cloud-service-provider">https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/choosing-a-cloud-service-provider</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Azure para profissionais da AWS (<a href="https://learn.microsoft.com/pt-br/azure/architecture/aws-professional/">https://learn.microsoft.com/pt-br/azure/architecture/aws-professional/</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="artigo">Artigo</code> AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (<a href="https://www.alura.com.br/artigos/aws">https://www.alura.com.br/artigos/aws</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Conheça o Microsoft Azure: ferramenta para criar serviços de nuvem (<a href="https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem">https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Cloud: o que é, História e Guia da computação em nuvem (<a href="https://www.alura.com.br/artigos/cloud">https://www.alura.com.br/artigos/cloud</a>)</li>
-<li><code data-kind="youtube">YouTube</code> AWS, Google Cloud e Azure: Por onde começar? (<a href="https://www.youtube.com/watch?v=z9k6rsdmWc0&t=300s">https://www.youtube.com/watch?v=z9k6rsdmWc0&amp;t=300s</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Começando em Cloud Computing (<a href="https://cursos.alura.com.br/formacao-cloud-computing">https://cursos.alura.com.br/formacao-cloud-computing</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Bancos de dados na nuvem: AWS, Azure e GCP em detalhes (<a href="https://www.alura.com.br/artigos/bancos-dados-nuvem">https://www.alura.com.br/artigos/bancos-dados-nuvem</a>)</li>
+<li><code data-kind="curso">Curso</code> Oracle Cloud Infrastructure: implantação de uma aplicação na nuvem (<a href="https://www.alura.com.br/curso-online-oracle-cloud-infrastructure-aplicacao-nuvem">https://www.alura.com.br/curso-online-oracle-cloud-infrastructure-aplicacao-nuvem</a>)</li>
 </ul>
 <h2>Nivel 2</h2>
 <h3>Cloud - Design da arquitetura:</h3>
@@ -366,7 +405,16 @@
 <li>Explorar ferramentas e serviços para o design de arquitetura em nuvem dos principais provedores.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> AWS Well-Architected Framework (inglês) (<a href="https://docs.aws.amazon.com/pt_br/wellarchitected/latest/framework/welcome.html">https://docs.aws.amazon.com/pt_br/wellarchitected/latest/framework/welcome.html</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Google Cloud: O que é a arquitetura de nuvem? (<a href="https://cloud.google.com/learn/what-is-cloud-architecture?hl=pt-br">https://cloud.google.com/learn/what-is-cloud-architecture?hl=pt-br</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Princípios de design para aplicativos do Azure (<a href="https://learn.microsoft.com/pt-br/azure/architecture/guide/design-principles/">https://learn.microsoft.com/pt-br/azure/architecture/guide/design-principles/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: Well-Architected Framework (<a href="https://docs.aws.amazon.com/pt_br/wellarchitected/latest/framework/welcome.html">https://docs.aws.amazon.com/pt_br/wellarchitected/latest/framework/welcome.html</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Padrões de design na nuvem (<a href="https://learn.microsoft.com/pt-br/azure/architecture/patterns/">https://learn.microsoft.com/pt-br/azure/architecture/patterns/</a>)</li>
+<li><code data-kind="site">Site</code> Google Cloud: Centro de arquitetura do Cloud (<a href="https://docs.cloud.google.com/architecture?hl=pt-br">https://docs.cloud.google.com/architecture?hl=pt-br</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="youtube">YouTube</code> Alura: Arquitetura de software no mundo real: sistemas que não caem (<a href="https://www.youtube.com/watch?v=BUsdil6IjK0">https://www.youtube.com/watch?v=BUsdil6IjK0</a>)</li>
+<li><code data-kind="curso">Curso</code> Amazon EC2: alta disponibilidade e escalabilidade em uma aplicação (<a href="https://www.alura.com.br/curso-online-amazon-ec2-alta-disponibilidade-escalabilidade-aplicacao">https://www.alura.com.br/curso-online-amazon-ec2-alta-disponibilidade-escalabilidade-aplicacao</a>)</li>
+<li><code data-kind="curso">Curso</code> Certificação Certified Solutions Architect - Associate (<a href="https://www.alura.com.br/formacao-aws-certified-solutions-architect-associate">https://www.alura.com.br/formacao-aws-certified-solutions-architect-associate</a>)</li>
 </ul>
 <h3>Recuperação de Desastres e Continuidade de Negócios:</h3>
 <ul><li>Entender a importância da recuperação de desastres e da continuidade dos negócios.</li>
@@ -375,7 +423,16 @@
 <li>Desenvolver um plano de continuidade de negócios que minimize o tempo de inatividade e a perda de dados.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> Guia para recuperação de desastres e continuidade de negócios (<a href="https://www.ibm.com/cloud/learn/disaster-recovery">https://www.ibm.com/cloud/learn/disaster-recovery</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> IBM: O que é continuidade de negócios e recuperação de desastres (BCDR)? (<a href="https://www.ibm.com/br-pt/think/topics/business-continuity-disaster-recovery">https://www.ibm.com/br-pt/think/topics/business-continuity-disaster-recovery</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Continuidade de negócios, alta disponibilidade e recuperação de desastres (<a href="https://learn.microsoft.com/pt-br/azure/reliability/concept-business-continuity-high-availability-disaster-recovery">https://learn.microsoft.com/pt-br/azure/reliability/concept-business-continuity-high-availability-disaster-recovery</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: Opções de recuperação de desastres na nuvem (<a href="https://docs.aws.amazon.com/pt_br/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html">https://docs.aws.amazon.com/pt_br/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: O que é o Backup do Azure? (<a href="https://learn.microsoft.com/pt-br/azure/backup/backup-overview">https://learn.microsoft.com/pt-br/azure/backup/backup-overview</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Google Cloud: Guia de planejamento de recuperação de desastres (<a href="https://docs.cloud.google.com/architecture/dr-scenarios-planning-guide?hl=pt-br">https://docs.cloud.google.com/architecture/dr-scenarios-planning-guide?hl=pt-br</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Confiabilidade e SRE: métricas, Error Budget e resiliência (<a href="https://www.alura.com.br/curso-online-fundamentos-de-sre">https://www.alura.com.br/curso-online-fundamentos-de-sre</a>)</li>
+<li><code data-kind="curso">Curso</code> Multicloud: da migração à otimização de custos (<a href="https://www.alura.com.br/curso-online-multicloud-migracao-otimizacao-custos">https://www.alura.com.br/curso-online-multicloud-migracao-otimizacao-custos</a>)</li>
+<li><code data-kind="curso">Curso</code> Gestão de incidentes: arquitetura em cenários de crise (<a href="https://www.alura.com.br/curso-online-gestao-de-incidentes-arquitetura-em-cenarios-de-crise">https://www.alura.com.br/curso-online-gestao-de-incidentes-arquitetura-em-cenarios-de-crise</a>)</li>
 </ul>
 <h3>Cloud - Segurança:</h3>
 <ul><li>Compreender os desafios de segurança em ambientes de nuvem.</li>
@@ -384,21 +441,37 @@
 <li>Implementar estratégias de segurança em conformidade com normas regulatórias.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> Melhores práticas de segurança em nuvem (<a href="https://azure.microsoft.com/en-us/resources/cloud-security-best-practices/">https://azure.microsoft.com/en-us/resources/cloud-security-best-practices/</a>)</li>
-<li><code data-kind="artigo">Artigo</code> AWS Well-Architected Framework - Segurança (<a href="https://aws.amazon.com/architecture/well-architected/security/">https://aws.amazon.com/architecture/well-architected/security/</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Google Cloud: O que é a segurança na nuvem? (<a href="https://cloud.google.com/learn/what-is-cloud-security?hl=pt-br">https://cloud.google.com/learn/what-is-cloud-security?hl=pt-br</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Melhores práticas e padrões de segurança do Azure (<a href="https://learn.microsoft.com/pt-br/azure/security/fundamentals/best-practices-and-patterns">https://learn.microsoft.com/pt-br/azure/security/fundamentals/best-practices-and-patterns</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: Práticas recomendadas de segurança no IAM (<a href="https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/best-practices.html">https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/best-practices.html</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Visão geral da criptografia do Azure (<a href="https://learn.microsoft.com/pt-br/azure/security/fundamentals/encryption-overview">https://learn.microsoft.com/pt-br/azure/security/fundamentals/encryption-overview</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: Well-Architected Framework - Pilar Segurança (<a href="https://docs.aws.amazon.com/pt_br/wellarchitected/latest/security-pillar/welcome.html">https://docs.aws.amazon.com/pt_br/wellarchitected/latest/security-pillar/welcome.html</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Azure Cloud: segurança e recursos avançados (<a href="https://cursos.alura.com.br/course/azure-cloud-seguranca-recursos-avancados">https://cursos.alura.com.br/course/azure-cloud-seguranca-recursos-avancados</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Cloud Security: como proteger seus dados na nuvem (<a href="https://www.alura.com.br/artigos/cloud-security">https://www.alura.com.br/artigos/cloud-security</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Segurança em cloud: boas práticas com erros comuns e dicas (<a href="https://www.youtube.com/watch?v=u6XRyD3qWqE">https://www.youtube.com/watch?v=u6XRyD3qWqE</a>)</li>
+<li><code data-kind="curso">Curso</code> IAM: gestão de identidades e acessos em ambientes cloud (<a href="https://www.alura.com.br/curso-online-gestao-identidades-acesso-iam">https://www.alura.com.br/curso-online-gestao-identidades-acesso-iam</a>)</li>
+<li><code data-kind="curso">Curso</code> Azure Cloud: segurança e recursos avançados (<a href="https://www.alura.com.br/curso-online-azure-cloud-seguranca-recursos-avancados">https://www.alura.com.br/curso-online-azure-cloud-seguranca-recursos-avancados</a>)</li>
+<li><code data-kind="curso">Curso</code> Segurança e monitoramento em nuvem: compliance, proteção e alertas (<a href="https://www.alura.com.br/curso-online-cloud-security-monitoramento-alertas">https://www.alura.com.br/curso-online-cloud-security-monitoramento-alertas</a>)</li>
+<li><code data-kind="curso">Curso</code> Segurança em nuvem com CSPM: monitoramento e conformidade automatizados (<a href="https://www.alura.com.br/curso-online-cloud-security-posture-management">https://www.alura.com.br/curso-online-cloud-security-posture-management</a>)</li>
 </ul>
-<h3>Cloud - Gestão de Infrastrutura:</h3>
+<h3>Cloud - Gestão de Infraestrutura:</h3>
 <ul><li>Aprender a gerenciar e otimizar recursos de nuvem.</li>
 <li>Entender como automatizar o provisionamento e a configuração de infraestruturas.</li>
 <li>Conhecer ferramentas de gestão de infraestrutura como código (IaC).</li>
 <li>Implementar práticas de monitoramento e manutenção para garantir a alta disponibilidade.</li>
 </ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> IBM: O que é gerenciamento de nuvem? (<a href="https://www.ibm.com/br-pt/think/topics/cloud-management">https://www.ibm.com/br-pt/think/topics/cloud-management</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: O que é o Azure Resource Manager? (<a href="https://learn.microsoft.com/pt-br/azure/azure-resource-manager/management/overview">https://learn.microsoft.com/pt-br/azure/azure-resource-manager/management/overview</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: O que é infraestrutura como código? (<a href="https://aws.amazon.com/pt/what-is/iac/">https://aws.amazon.com/pt/what-is/iac/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: O que é o AWS Systems Manager? (<a href="https://docs.aws.amazon.com/pt_br/systems-manager/latest/userguide/what-is-systems-manager.html">https://docs.aws.amazon.com/pt_br/systems-manager/latest/userguide/what-is-systems-manager.html</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Google Cloud: Pilar de excelência operacional (<a href="https://docs.cloud.google.com/architecture/framework/operational-excellence?hl=pt-br">https://docs.cloud.google.com/architecture/framework/operational-excellence?hl=pt-br</a>)</li>
+</ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Formação Infraestrutura como código (<a href="https://cursos.alura.com.br/formacao-infraestrutura-codigo">https://cursos.alura.com.br/formacao-infraestrutura-codigo</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação SRE (<a href="https://cursos.alura.com.br/formacao-sre">https://cursos.alura.com.br/formacao-sre</a>)</li>
+<ul><li><code data-kind="youtube">YouTube</code> Alura: Terraform na prática: infraestrutura como código (<a href="https://www.youtube.com/watch?v=gnh6nAyRylk">https://www.youtube.com/watch?v=gnh6nAyRylk</a>)</li>
+<li><code data-kind="curso">Curso</code> Terraform: gerenciar infraestrutura como código e modularizar recursos (<a href="https://www.alura.com.br/curso-online-terraform-provisionando-infraestrutura-na-nuvem">https://www.alura.com.br/curso-online-terraform-provisionando-infraestrutura-na-nuvem</a>)</li>
+<li><code data-kind="curso">Curso</code> Infraestrutura como código (<a href="https://www.alura.com.br/formacao-infraestrutura-codigo">https://www.alura.com.br/formacao-infraestrutura-codigo</a>)</li>
 </ul>
 <h3>Cloud - Monitoramento e Otimização:</h3>
 <ul><li>Compreender a importância do monitoramento contínuo e da otimização de recursos em nuvem.</li>
@@ -407,11 +480,19 @@
 <li>Implementar estratégias de escalabilidade e alocação de recursos.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> Introdução ao Monitoramento e Otimização em Nuvem (<a href="https://www.cloudhealthtech.com/blog/introduction-cloud-monitoring-optimization">https://www.cloudhealthtech.com/blog/introduction-cloud-monitoring-optimization</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> IBM: O que é monitoramento de nuvem? (<a href="https://www.ibm.com/br-pt/think/topics/cloud-monitoring">https://www.ibm.com/br-pt/think/topics/cloud-monitoring</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: O que é o Amazon CloudWatch? (<a href="https://docs.aws.amazon.com/pt_br/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html">https://docs.aws.amazon.com/pt_br/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Visão geral do Azure Monitor (<a href="https://learn.microsoft.com/pt-br/azure/azure-monitor/fundamentals/overview">https://learn.microsoft.com/pt-br/azure/azure-monitor/fundamentals/overview</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Dimensionamento automático (<a href="https://learn.microsoft.com/pt-br/azure/architecture/best-practices/auto-scaling">https://learn.microsoft.com/pt-br/azure/architecture/best-practices/auto-scaling</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Google Cloud: Pilar de otimização de custos (<a href="https://docs.cloud.google.com/architecture/framework/cost-optimization?hl=pt-br">https://docs.cloud.google.com/architecture/framework/cost-optimization?hl=pt-br</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="artigo">Artigo</code> FinOps (<a href="https://www.alura.com.br/artigos/finops-gestao-financeira-cloud">https://www.alura.com.br/artigos/finops-gestao-financeira-cloud</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação SRE (<a href="https://cursos.alura.com.br/formacao-sre">https://cursos.alura.com.br/formacao-sre</a>)</li>
+<ul><li><code data-kind="youtube">YouTube</code> Alura: Golden Signals: os 4 indicadores para monitorar suas aplicações (<a href="https://www.youtube.com/watch?v=vgFthZPJNUw">https://www.youtube.com/watch?v=vgFthZPJNUw</a>)</li>
+<li><code data-kind="curso">Curso</code> Observabilidade na AWS: utilizando o CloudWatch (<a href="https://www.alura.com.br/curso-online-observabilidade-aws-utilizando-cloudwatch">https://www.alura.com.br/curso-online-observabilidade-aws-utilizando-cloudwatch</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação SRE (<a href="https://www.alura.com.br/formacao-sre">https://www.alura.com.br/formacao-sre</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Observabilidade e SRE na B3 - Hipsters Ponto Tech #545 (<a href="https://www.hipsters.tech/estudo-de-caso-observabilidade-e-sre-na-b3-hipsters-ponto-tech-545/">https://www.hipsters.tech/estudo-de-caso-observabilidade-e-sre-na-b3-hipsters-ponto-tech-545/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> FinOps: entenda sua importância na gestão de cloud (<a href="https://www.alura.com.br/artigos/finops">https://www.alura.com.br/artigos/finops</a>)</li>
+<li><code data-kind="curso">Curso</code> FinOps para gestão financeira de cloud (<a href="https://www.alura.com.br/formacao-finops-gestao-financeira-cloud">https://www.alura.com.br/formacao-finops-gestao-financeira-cloud</a>)</li>
 </ul>
 <h3>Contêineres:</h3>
 <ul><li>Os contêineres são pacotes de software que contêm todos os elementos necessários para serem executados em qualquer ambiente. Gerenciamento de contêineres é uma área crucial na computação em nuvem e DevOps, que envolve o uso de tecnologias para automatizar o processo de criação, implantação, escalonamento e monitoramento de contêineres. Contêineres são unidades de software padronizadas que permitem aos desenvolvedores empacotar todas as dependências de um aplicativo (código, bibliotecas, configurações, etc.) em um único pacote. Isso permite que o aplicativo seja executado de forma consistente em qualquer ambiente de infraestrutura.</li>
@@ -424,35 +505,20 @@
 <li>Conhecer Kubernetes</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="site">Site</code> IBM: Contêineres (<a href="https://www.ibm.com/br-pt/cloud/learn/containers">https://www.ibm.com/br-pt/cloud/learn/containers</a>)</li>
-<li><code data-kind="site">Site</code> HPE: O que são contêineres? (<a href="https://www.hpe.com/br/pt/what-is/containers.html">https://www.hpe.com/br/pt/what-is/containers.html</a>)</li>
-<li><code data-kind="site">Site</code> Google Cloud: O que são contêineres? (<a href="https://cloud.google.com/learn/what-are-containers?hl=pt-br">https://cloud.google.com/learn/what-are-containers?hl=pt-br</a>)</li>
-<li><code data-kind="site">Site</code> Azure: O que é um contêiner? (<a href="https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-container/">https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-container/</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Red Hat: O que é Kubernetes (<a href="https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes">https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Azure: O que é Kubernetes? (<a href="https://azure.microsoft.com/pt-br/topic/what-is-kubernetes/">https://azure.microsoft.com/pt-br/topic/what-is-kubernetes/</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Kubernetes - Guia de Referência Gratuito (<a href="https://renatogroffe.medium.com/kubernetes-guia-de-refer%C3%AAncia-gratuito-a2c1be8e7593">https://renatogroffe.medium.com/kubernetes-guia-de-refer%C3%AAncia-gratuito-a2c1be8e7593</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Código Fonte TV: Containers // Dicionário do Programador (<a href="https://www.youtube.com/watch?v=-pUZBovqRcU">https://www.youtube.com/watch?v=-pUZBovqRcU</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Código Fonte TV: Kubernetes // Dicionário do Programador (<a href="https://www.youtube.com/watch?v=mVL0nOM3AGo">https://www.youtube.com/watch?v=mVL0nOM3AGo</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Insight Lab: Revisão Docker - Curso de Introdução ao Kubernetes (<a href="https://www.youtube.com/watch?v=bcRArpK00OU">https://www.youtube.com/watch?v=bcRArpK00OU</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Pisani da ArcH: Kubernetes - entenda e comece a arquitetar agora mesmo (<a href="https://www.youtube.com/watch?v=XjaqTqm7g58">https://www.youtube.com/watch?v=XjaqTqm7g58</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> IBM: O que são contêineres? (<a href="https://www.ibm.com/br-pt/think/topics/containers">https://www.ibm.com/br-pt/think/topics/containers</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Google Cloud: O que são contêineres? (<a href="https://cloud.google.com/learn/what-are-containers?hl=pt-br">https://cloud.google.com/learn/what-are-containers?hl=pt-br</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Red Hat: O que é Kubernetes? (<a href="https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes">https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Escolher um serviço de contêiner do Azure (<a href="https://learn.microsoft.com/pt-br/azure/architecture/guide/choose-azure-container-service">https://learn.microsoft.com/pt-br/azure/architecture/guide/choose-azure-container-service</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="artigo">Artigo</code> O que é Kubernetes (<a href="https://www.alura.com.br/artigos/o-que-e-kubernetes">https://www.alura.com.br/artigos/o-que-e-kubernetes</a>)</li>
+<ul><li><code data-kind="youtube">YouTube</code> Alura: O que são Containers? (<a href="https://www.youtube.com/watch?v=jv4_sLlGOS0">https://www.youtube.com/watch?v=jv4_sLlGOS0</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Docker para iniciantes (<a href="https://www.youtube.com/watch?v=TeKygYBK36M">https://www.youtube.com/watch?v=TeKygYBK36M</a>)</li>
+<li><code data-kind="curso">Curso</code> Containers e Docker: empacotamento, isolamento e gestão (<a href="https://www.alura.com.br/curso-online-containers-na-pratica-com-docker">https://www.alura.com.br/curso-online-containers-na-pratica-com-docker</a>)</li>
 <li><code data-kind="artigo">Artigo</code> Criando volumes com Docker (<a href="https://www.alura.com.br/artigos/criando-volumes-com-docker">https://www.alura.com.br/artigos/criando-volumes-com-docker</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Docker Compose para compor uma aplicação (<a href="https://www.alura.com.br/artigos/compondo-uma-aplicacao-com-o-docker-compose">https://www.alura.com.br/artigos/compondo-uma-aplicacao-com-o-docker-compose</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Alura: O que são Containers? (<a href="https://www.youtube.com/watch?v=jv4_sLlGOS0">https://www.youtube.com/watch?v=jv4_sLlGOS0</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Alura: Containers, Docker e Kubernetes (com Giovanni Bassi) (<a href="https://www.youtube.com/watch?v=wxLvvMxzc1Q">https://www.youtube.com/watch?v=wxLvvMxzc1Q</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Containers e Docker - Hipsters 75 (<a href="https://www.alura.com.br/podcast/hipsterstech-containers-e-docker-hipsters-75-a511">https://www.alura.com.br/podcast/hipsterstech-containers-e-docker-hipsters-75-a511</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Kubernetes - Hipsters 177 (<a href="https://www.alura.com.br/podcast/kubernetes-hipsters-177-a389">https://www.alura.com.br/podcast/kubernetes-hipsters-177-a389</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Microsserviços e Kubernetes na Americanas.com - Hipsters On The Road 56 (<a href="https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857">https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Orquestração de containers com Kubernetes (<a href="https://www.alura.com.br/formacao-kubernetes">https://www.alura.com.br/formacao-kubernetes</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Docker: criando e gerenciando containers (<a href="https://www.alura.com.br/curso-online-docker-criando-gerenciando-containers">https://www.alura.com.br/curso-online-docker-criando-gerenciando-containers</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Kubernetes: Pods, Services e ConfigMaps (<a href="https://www.alura.com.br/curso-online-kubernetes-pods-services-configmap">https://www.alura.com.br/curso-online-kubernetes-pods-services-configmap</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Kubernetes: Deployments, Volumes e Escalabilidade (<a href="https://www.alura.com.br/curso-online-kubernetes-deployments-volumes-escalabilidade">https://www.alura.com.br/curso-online-kubernetes-deployments-volumes-escalabilidade</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Google Kubernetes Engine (<a href="https://www.alura.com.br/curso-online-google-kubernetes-engine-primeiros-passos">https://www.alura.com.br/curso-online-google-kubernetes-engine-primeiros-passos</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Kubernetes na Digital Ocean: gerenciando aplicações conteinerizadas (<a href="https://www.alura.com.br/curso-online-kubernetes-digital-ocean">https://www.alura.com.br/curso-online-kubernetes-digital-ocean</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Amazon EKS: gerenciando aplicações conteinerizadas com Kubernetes (<a href="https://www.alura.com.br/curso-online-amazon-eks-kubernetes">https://www.alura.com.br/curso-online-amazon-eks-kubernetes</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Azure: gerencie Kubernetes com AKS e ACR (<a href="https://www.alura.com.br/curso-online-azure-gerencie-kubernetes-com-aks-acr">https://www.alura.com.br/curso-online-azure-gerencie-kubernetes-com-aks-acr</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Kubernetes: como usá-lo para gerenciar suas aplicações (<a href="https://www.alura.com.br/artigos/kubernetes">https://www.alura.com.br/artigos/kubernetes</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Kubernetes descomplicado: nodes e pods (<a href="https://www.youtube.com/watch?v=j-wceypIdw8">https://www.youtube.com/watch?v=j-wceypIdw8</a>)</li>
+<li><code data-kind="curso">Curso</code> Orquestração de containers com Kubernetes (<a href="https://www.alura.com.br/formacao-kubernetes">https://www.alura.com.br/formacao-kubernetes</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Microsserviços e Kubernetes na Americanas.com (<a href="https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857">https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857</a>)</li>
 </ul>
 <h3>Arquiteturas Serverless:</h3>
 <ul><li>Entender o conceito de serverless e como ele transforma o desenvolvimento de aplicações.</li>
@@ -461,13 +527,17 @@
 <li>Implementar aplicações serverless usando provedores de nuvem como AWS Lambda, Azure Functions e Google Cloud Functions.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> O que é Serverless Computing e por que é importante? (<a href="https://www.redhat.com/en/topics/cloud-native-apps/what-is-serverless">https://www.redhat.com/en/topics/cloud-native-apps/what-is-serverless</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Introdução ao Serverless e AWS Lambda (<a href="https://www.youtube.com/watch?v=eOBq__h4OJ4">https://www.youtube.com/watch?v=eOBq__h4OJ4</a>)</li>
-<li><code data-kind="curso">Curso</code> Construindo Aplicações Serverless com Google Cloud Functions (<a href="https://www.pluralsight.com/courses/google-cloud-functions-building">https://www.pluralsight.com/courses/google-cloud-functions-building</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Comparando plataformas Serverless: AWS Lambda vs. Azure Functions vs. Google Cloud Functions (<a href="https://www.serverless.com/aws-lambda-vs-google-cloud-functions-vs-azure-functions">https://www.serverless.com/aws-lambda-vs-google-cloud-functions-vs-azure-functions</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Red Hat: O que é serverless? (<a href="https://www.redhat.com/pt-br/topics/cloud-native-apps/what-is-serverless">https://www.redhat.com/pt-br/topics/cloud-native-apps/what-is-serverless</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: O que é o AWS Lambda? (<a href="https://docs.aws.amazon.com/pt_br/lambda/latest/dg/welcome.html">https://docs.aws.amazon.com/pt_br/lambda/latest/dg/welcome.html</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: O que é o Azure Functions? (<a href="https://learn.microsoft.com/pt-br/azure/azure-functions/functions-overview">https://learn.microsoft.com/pt-br/azure/azure-functions/functions-overview</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Google Cloud: O que é o Cloud Run? (<a href="https://docs.cloud.google.com/run/docs/overview/what-is-cloud-run?hl=pt-br">https://docs.cloud.google.com/run/docs/overview/what-is-cloud-run?hl=pt-br</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Serverless: Primeiros passos (<a href="https://www.alura.com.br/curso-online-serverless">https://www.alura.com.br/curso-online-serverless</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Arquitetura Serverless: um guia de funcionamento (<a href="https://www.alura.com.br/artigos/arquitetura-serverless">https://www.alura.com.br/artigos/arquitetura-serverless</a>)</li>
+<li><code data-kind="curso">Curso</code> AWS Lambda: escreva código sem se preocupar com infra (<a href="https://www.alura.com.br/curso-online-aws-lambda-codigo-sem-se-preocupar-infra">https://www.alura.com.br/curso-online-aws-lambda-codigo-sem-se-preocupar-infra</a>)</li>
+<li><code data-kind="curso">Curso</code> Azure Functions: incorpore funções a uma loja virtual (<a href="https://www.alura.com.br/curso-online-azure-functions-incorpore-funcoes-loja-virtual">https://www.alura.com.br/curso-online-azure-functions-incorpore-funcoes-loja-virtual</a>)</li>
+<li><code data-kind="curso">Curso</code> Google Cloud: implemente funções serverless no Cloud Run (<a href="https://www.alura.com.br/curso-online-google-cloud-implemente-funcoes-serverless-cloud-run">https://www.alura.com.br/curso-online-google-cloud-implemente-funcoes-serverless-cloud-run</a>)</li>
+<li><code data-kind="curso">Curso</code> Node.js: desenvolvendo aplicações serverless na nuvem (<a href="https://www.alura.com.br/curso-online-nodejs-desenvolvendo-aplicacoes-serverless-nuvem">https://www.alura.com.br/curso-online-nodejs-desenvolvendo-aplicacoes-serverless-nuvem</a>)</li>
 </ul>
 <h2>Nivel 3</h2>
 <h3>Redes - Avançado:</h3>
@@ -476,8 +546,19 @@
 <li>Explorar tecnologias de malha de serviço como Istio e Linkerd.</li>
 <li>Garantir segurança e conformidade em redes de nuvem complexas.</li>
 </ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> IBM: O que é rede definida por software (SDN)? (<a href="https://www.ibm.com/br-pt/think/topics/sdn">https://www.ibm.com/br-pt/think/topics/sdn</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: O que é uma CDN? (<a href="https://aws.amazon.com/pt/what-is/cdn/">https://aws.amazon.com/pt/what-is/cdn/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: O que é o Site-to-Site VPN? (<a href="https://docs.aws.amazon.com/pt_br/vpn/latest/s2svpn/VPC_VPN.html">https://docs.aws.amazon.com/pt_br/vpn/latest/s2svpn/VPC_VPN.html</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: O que é o Transit Gateway? (<a href="https://docs.aws.amazon.com/pt_br/vpc/latest/tgw/what-is-transit-gateway.html">https://docs.aws.amazon.com/pt_br/vpc/latest/tgw/what-is-transit-gateway.html</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Topologia de rede hub-spoke no Azure (<a href="https://learn.microsoft.com/pt-br/azure/architecture/networking/architecture/hub-spoke">https://learn.microsoft.com/pt-br/azure/architecture/networking/architecture/hub-spoke</a>)</li>
+<li><code data-kind="artigo">Artigo</code> IBM: O que é uma malha de serviços? (<a href="https://www.ibm.com/br-pt/think/topics/service-mesh">https://www.ibm.com/br-pt/think/topics/service-mesh</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Práticas recomendadas de segurança de rede do Azure (<a href="https://learn.microsoft.com/pt-br/azure/security/fundamentals/network-best-practices">https://learn.microsoft.com/pt-br/azure/security/fundamentals/network-best-practices</a>)</li>
+</ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Curso AWS Storage Híbrido: soluções de armazenamento na nuvem (<a href="https://cursos.alura.com.br/course/aws-storage-hibrido-armazenamento-nuvem">https://cursos.alura.com.br/course/aws-storage-hibrido-armazenamento-nuvem</a>)</li>
+<ul><li><code data-kind="curso">Curso</code> Google Cloud: implemente máquinas virtuais, escalabilidade e balanceamento de carga (<a href="https://www.alura.com.br/curso-online-google-cloud-implemente-maquinas-virtuais-escalabilidade-balanceamento-carga">https://www.alura.com.br/curso-online-google-cloud-implemente-maquinas-virtuais-escalabilidade-balanceamento-carga</a>)</li>
+<li><code data-kind="curso">Curso</code> Kubernetes: garantindo e protegendo a aplicação com o Istio (<a href="https://www.alura.com.br/curso-online-kubernetes-garantindo-protegendo-aplicacao-istio">https://www.alura.com.br/curso-online-kubernetes-garantindo-protegendo-aplicacao-istio</a>)</li>
+<li><code data-kind="curso">Curso</code> Zero Trust: implementando segurança digital moderna (<a href="https://www.alura.com.br/curso-online-arquitetura-zero-trust-cloud">https://www.alura.com.br/curso-online-arquitetura-zero-trust-cloud</a>)</li>
 </ul>
 <h3>Ambientes híbridos e multicloud:</h3>
 <ul><li>Entender os benefícios e desafios dos ambientes híbridos e multicloud.</li>
@@ -486,7 +567,14 @@
 <li>Avaliar soluções de fornecedores para ambientes híbridos e multicloud.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> Como Gerenciar Ambientes Híbridos e Multicloud (<a href="https://www.techrepublic.com/article/how-to-manage-a-hybrid-cloud-environment/">https://www.techrepublic.com/article/how-to-manage-a-hybrid-cloud-environment/</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> IBM: O que é nuvem híbrida? (<a href="https://www.ibm.com/br-pt/think/topics/hybrid-cloud">https://www.ibm.com/br-pt/think/topics/hybrid-cloud</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: O que é multinuvem? (<a href="https://aws.amazon.com/pt/what-is/multicloud/">https://aws.amazon.com/pt/what-is/multicloud/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Google Cloud: Criar arquiteturas híbridas e multicloud (<a href="https://docs.cloud.google.com/architecture/hybrid-multicloud-patterns?hl=pt-br">https://docs.cloud.google.com/architecture/hybrid-multicloud-patterns?hl=pt-br</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Visão geral do Azure Arc (<a href="https://learn.microsoft.com/pt-br/azure/azure-arc/overview">https://learn.microsoft.com/pt-br/azure/azure-arc/overview</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Multicloud: o que é, vantagens e desafios na implementação (<a href="https://www.alura.com.br/artigos/multicloud">https://www.alura.com.br/artigos/multicloud</a>)</li>
+<li><code data-kind="curso">Curso</code> MultiCloud: entendendo os desafios e soluções (<a href="https://www.alura.com.br/curso-online-multicloud-entendendo-desafios-solucoes">https://www.alura.com.br/curso-online-multicloud-entendendo-desafios-solucoes</a>)</li>
 </ul>
 <h3>Cloud - Governança e Compliance:</h3>
 <ul><li>Compreender os princípios de governança em ambientes de nuvem.</li>
@@ -495,8 +583,14 @@
 <li>Utilizar ferramentas para auditoria e monitoramento de conformidade.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> Governança na Nuvem: Melhores Práticas (<a href="https://www.cloudhealthtech.com/blog/cloud-governance-best-practices">https://www.cloudhealthtech.com/blog/cloud-governance-best-practices</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Ferramentas de Governança e Conformidade para AWS, Azure e GCP (<a href="https://www.gartner.com/en/documents/3989459">https://www.gartner.com/en/documents/3989459</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> IBM: O que é governança de nuvem? (<a href="https://www.ibm.com/br-pt/think/topics/cloud-governance">https://www.ibm.com/br-pt/think/topics/cloud-governance</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Documentação de conformidade do Azure (<a href="https://learn.microsoft.com/pt-br/azure/compliance/">https://learn.microsoft.com/pt-br/azure/compliance/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Avaliar os riscos de nuvem (<a href="https://learn.microsoft.com/pt-br/azure/cloud-adoption-framework/govern/assess-cloud-risks">https://learn.microsoft.com/pt-br/azure/cloud-adoption-framework/govern/assess-cloud-risks</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: O que é o AWS Config? (<a href="https://docs.aws.amazon.com/pt_br/config/latest/developerguide/WhatIsConfig.html">https://docs.aws.amazon.com/pt_br/config/latest/developerguide/WhatIsConfig.html</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Computação em Nuvem: práticas e governança com Azure (<a href="https://www.alura.com.br/curso-online-cloud-computing-fundamentos-de-iaas-paas-e-saas">https://www.alura.com.br/curso-online-cloud-computing-fundamentos-de-iaas-paas-e-saas</a>)</li>
+<li><code data-kind="curso">Curso</code> Governança de dados em cloud: estratégias, ferramentas e compliance (<a href="https://www.alura.com.br/curso-online-governanca-de-dados-governanca-de-dados-na-cloud">https://www.alura.com.br/curso-online-governanca-de-dados-governanca-de-dados-na-cloud</a>)</li>
 </ul>
 <h3>Cloud - Automação e Orquestração:</h3>
 <ul><li>Aprender a automatizar a provisionamento e a gestão de recursos em nuvem.</li>
@@ -504,9 +598,15 @@
 <li>Conhecer ferramentas e tecnologias para automação e orquestração em nuvem.</li>
 <li>Implementar práticas de DevOps para integração e entrega contínuas.</li>
 </ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> IBM: O que é automação na nuvem? (<a href="https://www.ibm.com/br-pt/think/topics/cloud-automation">https://www.ibm.com/br-pt/think/topics/cloud-automation</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Red Hat: Comparação entre Ansible e Terraform (<a href="https://www.redhat.com/pt-br/topics/automation/ansible-vs-terraform">https://www.redhat.com/pt-br/topics/automation/ansible-vs-terraform</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Red Hat: O que é orquestração? (<a href="https://www.redhat.com/pt-br/topics/automation/what-is-orchestration">https://www.redhat.com/pt-br/topics/automation/what-is-orchestration</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: O que é o Step Functions? (<a href="https://docs.aws.amazon.com/pt_br/step-functions/latest/dg/welcome.html">https://docs.aws.amazon.com/pt_br/step-functions/latest/dg/welcome.html</a>)</li>
+</ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Formação Infraestrutura como código (<a href="https://cursos.alura.com.br/formacao-infraestrutura-codigo">https://cursos.alura.com.br/formacao-infraestrutura-codigo</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Google Cloud Functions: código Serverless (<a href="https://cursos.alura.com.br/course/google-cloud-functions-codigo-serverless">https://cursos.alura.com.br/course/google-cloud-functions-codigo-serverless</a>)</li>
+<ul><li><code data-kind="curso">Curso</code> Ansible: implementando sua infraestrutura como código (<a href="https://www.alura.com.br/curso-online-ansible-implementando-infraestrutura-codigo">https://www.alura.com.br/curso-online-ansible-implementando-infraestrutura-codigo</a>)</li>
+<li><code data-kind="curso">Curso</code> Infrastructure as Code: automatizando e protegendo infraestruturas na nuvem (<a href="https://www.alura.com.br/curso-online-iac-seguro-cloud">https://www.alura.com.br/curso-online-iac-seguro-cloud</a>)</li>
 </ul>
 <h3>Aplicações Cloud-Native:</h3>
 <ul><li>Entender os princípios de aplicações nativas da nuvem.</li>
@@ -515,10 +615,13 @@
 <li>Implementar CI/CD e automação para aplicações nativas da nuvem.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> Introdução a Aplicações Nativas da Nuvem (inglês) (<a href="https://www.cncf.io/cloud-native-interactive-landscape/">https://www.cncf.io/cloud-native-interactive-landscape/</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> AWS: O que é nativo de nuvem? (<a href="https://aws.amazon.com/pt/what-is/cloud-native/">https://aws.amazon.com/pt/what-is/cloud-native/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: O que é Nativo de Nuvem? (<a href="https://learn.microsoft.com/pt-br/dotnet/architecture/cloud-native/definition">https://learn.microsoft.com/pt-br/dotnet/architecture/cloud-native/definition</a>)</li>
+<li><code data-kind="artigo">Artigo</code> The Twelve-Factor App: os doze fatores (<a href="https://12factor.net/pt_br/">https://12factor.net/pt_br/</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Formação Aprofunde em Kotlin e DevOps com uma aplicação Cloud Native (<a href="https://cursos.alura.com.br/formacao-cloud-native-kotlin">https://cursos.alura.com.br/formacao-cloud-native-kotlin</a>)</li>
+<ul><li><code data-kind="curso">Curso</code> Cloud Native: arquitetura, multicloud e FinOps (<a href="https://www.alura.com.br/curso-online-arquiteturas-cloud-native-e-multi-cloud">https://www.alura.com.br/curso-online-arquiteturas-cloud-native-e-multi-cloud</a>)</li>
+<li><code data-kind="curso">Curso</code> Aprofunde em Kotlin e DevOps com uma aplicação Cloud Native (<a href="https://www.alura.com.br/formacao-cloud-native-kotlin">https://www.alura.com.br/formacao-cloud-native-kotlin</a>)</li>
 </ul>
 <h3>DevOps na Cloud:</h3>
 <ul><li>Integrar práticas DevOps com serviços e ferramentas de nuvem.</li>
@@ -527,11 +630,14 @@
 <li>Otimizar processos de desenvolvimento e operações em ambientes de nuvem.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> DevOps na Nuvem: Princípios Fundamentais (<a href="https://devops.com/devops-in-the-cloud/">https://devops.com/devops-in-the-cloud/</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> AWS: O que é DevOps? (<a href="https://aws.amazon.com/pt/devops/what-is-devops/">https://aws.amazon.com/pt/devops/what-is-devops/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: O que é a infraestrutura como código (IaC)? (<a href="https://learn.microsoft.com/pt-br/devops/deliver/what-is-infrastructure-as-code">https://learn.microsoft.com/pt-br/devops/deliver/what-is-infrastructure-as-code</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: O que é o Azure Pipelines? (<a href="https://learn.microsoft.com/pt-br/azure/devops/pipelines/get-started/what-is-azure-pipelines">https://learn.microsoft.com/pt-br/azure/devops/pipelines/get-started/what-is-azure-pipelines</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Formação Infraestrutura como código (<a href="https://cursos.alura.com.br/formacao-infraestrutura-codigo">https://cursos.alura.com.br/formacao-infraestrutura-codigo</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Integração e Entrega contínua (<a href="https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua">https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> O que é DevOps? (<a href="https://www.alura.com.br/artigos/o-que-e-devops">https://www.alura.com.br/artigos/o-que-e-devops</a>)</li>
+<li><code data-kind="curso">Curso</code> Integração Contínua com Docker e GitHub Actions: do build ao deploy em nuvem (<a href="https://www.alura.com.br/curso-online-entrega-continua-docker-githubactions-python">https://www.alura.com.br/curso-online-entrega-continua-docker-githubactions-python</a>)</li>
+<li><code data-kind="curso">Curso</code> Platform Engineering: fundamentos, evolução e modelo de maturidade (<a href="https://www.alura.com.br/curso-online-fundamentos-de-platform-engineering">https://www.alura.com.br/curso-online-fundamentos-de-platform-engineering</a>)</li>
 </ul>
 <h2>Habilidade Auxiliar: Infraestrutura</h2>
 <h3>Desenvolvimento e Gestão de APIs:</h3>
@@ -540,11 +646,16 @@
 <li>Conhecer práticas de segurança, versionamento e gerenciamento do ciclo de vida de APIs.</li>
 <li>Utilizar ferramentas de gerenciamento de APIs para monitorar, analisar e escalar serviços.</li>
 </ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> AWS: O que é uma API RESTful? (<a href="https://aws.amazon.com/pt/what-is/restful-api/">https://aws.amazon.com/pt/what-is/restful-api/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Práticas recomendadas para design de API Web RESTful (<a href="https://learn.microsoft.com/pt-br/azure/architecture/best-practices/api-design">https://learn.microsoft.com/pt-br/azure/architecture/best-practices/api-design</a>)</li>
+<li><code data-kind="artigo">Artigo</code> IBM: O que é segurança de API? (<a href="https://www.ibm.com/br-pt/think/topics/api-security">https://www.ibm.com/br-pt/think/topics/api-security</a>)</li>
+<li><code data-kind="artigo">Artigo</code> IBM: O que é API Management? (<a href="https://www.ibm.com/br-pt/think/topics/api-management">https://www.ibm.com/br-pt/think/topics/api-management</a>)</li>
+</ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> APIs com Node.js e Express (<a href="https://cursos.alura.com.br/formacao-node-js-express">https://cursos.alura.com.br/formacao-node-js-express</a>)</li>
-<li><code data-kind="curso">Curso</code> Django REST APIs: crie aplicações REST em Python (<a href="https://cursos.alura.com.br/formacao-django-rest">https://cursos.alura.com.br/formacao-django-rest</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso de .NET 6: criando uma web API (<a href="https://cursos.alura.com.br/course/dotnet-criando-web-api">https://cursos.alura.com.br/course/dotnet-criando-web-api</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso de Spring Boot 3: desenvolva uma API Rest em Java (<a href="https://cursos.alura.com.br/course/spring-boot-3-desenvolva-api-rest-java">https://cursos.alura.com.br/course/spring-boot-3-desenvolva-api-rest-java</a>)</li>
+<ul><li><code data-kind="curso">Curso</code> Padrões de API: do HTTP à modelagem de APIs (<a href="https://www.alura.com.br/curso-online-padroes-api-http-modelagem-apis">https://www.alura.com.br/curso-online-padroes-api-http-modelagem-apis</a>)</li>
+<li><code data-kind="curso">Curso</code> Django REST Framework: crie APIs com Python (<a href="https://www.alura.com.br/formacao-django-rest">https://www.alura.com.br/formacao-django-rest</a>)</li>
+<li><code data-kind="curso">Curso</code> Amazon API Gateway: integrando e protegendo serviços (<a href="https://www.alura.com.br/curso-online-amazon-api-gateway">https://www.alura.com.br/curso-online-amazon-api-gateway</a>)</li>
 </ul>
 <h3>Arquitetura de Microsserviços:</h3>
 <ul><li>Microsserviços são uma abordagem de arquitetura na qual o software consiste de pequenos serviços independentes que se comunicam entre si e são organizados de acordo com seus domínios de negócio.</li>
@@ -554,21 +665,14 @@
 </ul>
 <h4>Conteúdos</h4>
 <ul><li><code data-kind="artigo">Artigo</code> Google Cloud: O que é a arquitetura de microsserviços? (<a href="https://cloud.google.com/learn/what-is-microservices-architecture?hl=pt-br">https://cloud.google.com/learn/what-is-microservices-architecture?hl=pt-br</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Amazon: O que são microsserviços? (<a href="https://aws.amazon.com/pt/microservices/">https://aws.amazon.com/pt/microservices/</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Otavio Lemos: Microsserviços | O mínimo que você precisa saber (<a href="https://www.youtube.com/watch?v=eN8dFfTrEtQ">https://www.youtube.com/watch?v=eN8dFfTrEtQ</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Douglas Mugnos: O que é arquitetura de microsserviços? Como ela funciona? (<a href="https://www.youtube.com/watch?v=_Oyy5PFOIcU">https://www.youtube.com/watch?v=_Oyy5PFOIcU</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Criar comunicação entre serviços para microsserviços (<a href="https://learn.microsoft.com/pt-br/azure/architecture/microservices/design/interservice-communication">https://learn.microsoft.com/pt-br/azure/architecture/microservices/design/interservice-communication</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
 <ul><li><code data-kind="podcast">Podcast</code> Hipsters.tech: TechGuide - Microsserviços – Hipsters Ponto Tech #349 (<a href="https://www.hipsters.tech/techguide-microsservicos-hipsters-ponto-tech-349/">https://www.hipsters.tech/techguide-microsservicos-hipsters-ponto-tech-349/</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Alura: O que são Microsserviços? (<a href="https://www.youtube.com/watch?v=jSnLOoGjQ80">https://www.youtube.com/watch?v=jSnLOoGjQ80</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Microserviços - Hipsters 17 (<a href="https://www.alura.com.br/podcast/microservicos-hipsters-17-a569">https://www.alura.com.br/podcast/microservicos-hipsters-17-a569</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Microsserviços na Caelum - Hipsters On The Road 6 (<a href="https://www.alura.com.br/podcast/microsservicos-na-caelum-hipsters-on-the-road-6-a436">https://www.alura.com.br/podcast/microsservicos-na-caelum-hipsters-on-the-road-6-a436</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Microsserviços autônomos na Usabilla - Hipsters On The Road 10 (<a href="https://www.alura.com.br/podcast/microsservicos-autonomos-na-usabilla-hipsters-on-the-road-10-a424">https://www.alura.com.br/podcast/microsservicos-autonomos-na-usabilla-hipsters-on-the-road-10-a424</a>)</li>
-<li><code data-kind="site">Site</code> Alura+: O que são Microsserviços? (<a href="https://cursos.alura.com.br/extra/alura-mais/o-que-sao-microsservicos--c699">https://cursos.alura.com.br/extra/alura-mais/o-que-sao-microsservicos--c699</a>)</li>
-<li><code data-kind="site">Site</code> Alura+: Tipos de Microservices (<a href="https://cursos.alura.com.br/extra/alura-mais/tipos-de-microservices-c698">https://cursos.alura.com.br/extra/alura-mais/tipos-de-microservices-c698</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Microsserviços: padrões de projeto (<a href="https://cursos.alura.com.br/course/microsservicos-padroes-projeto">https://cursos.alura.com.br/course/microsservicos-padroes-projeto</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Microsserviços: explorando os conceitos (<a href="https://cursos.alura.com.br/course/fundamentos-microsservicos-aprofundando-conceitos">https://cursos.alura.com.br/course/fundamentos-microsservicos-aprofundando-conceitos</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Microsserviços na prática: entendendo a tomada de decisões (<a href="https://cursos.alura.com.br/course/Microsservicos-pratica-tomada-decisoes">https://cursos.alura.com.br/course/Microsservicos-pratica-tomada-decisoes</a>)</li>
+<li><code data-kind="curso">Curso</code> Microsserviços: explorando os conceitos (<a href="https://www.alura.com.br/curso-online-fundamentos-microsservicos-aprofundando-conceitos">https://www.alura.com.br/curso-online-fundamentos-microsservicos-aprofundando-conceitos</a>)</li>
+<li><code data-kind="curso">Curso</code> Microsserviços: padrões de projeto (<a href="https://www.alura.com.br/curso-online-microsservicos-padroes-projeto">https://www.alura.com.br/curso-online-microsservicos-padroes-projeto</a>)</li>
+<li><code data-kind="curso">Curso</code> Microsserviços na prática: entendendo a tomada de decisões (<a href="https://www.alura.com.br/curso-online-Microsservicos-pratica-tomada-decisoes">https://www.alura.com.br/curso-online-Microsservicos-pratica-tomada-decisoes</a>)</li>
+<li><code data-kind="curso">Curso</code> Padrões arquiteturais de software: escala, resiliência e observabilidade (<a href="https://www.alura.com.br/curso-online-padroes-arquiteturais-software">https://www.alura.com.br/curso-online-padroes-arquiteturais-software</a>)</li>
 </ul>
 <h3>Entrega e integração contínuas (CI/CD):</h3>
 <ul><li>CI/CD é a abreviação de Continuous Integration/Continuous Delivery, traduzindo para o português &quot;entrega e integração contínuas&quot;. Trata-se de uma prática de desenvolvimento de software que visa tornar a integração de código mais eficiente por meio de builds e testes automatizados.</li>
@@ -578,19 +682,15 @@
 <li>Realizar testes de conexão e testes de carga para evitar que a aplicação apresente problemas ao ser atualizada.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> O que é CI/CD? (<a href="https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd">https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Sobre integração contínua (<a href="https://docs.github.com/pt/actions/automating-builds-and-tests/about-continuous-integration">https://docs.github.com/pt/actions/automating-builds-and-tests/about-continuous-integration</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Código Fonte TV: Pipeline (CD/CI) | Dicionário do Programador (<a href="https://www.youtube.com/watch?v=AZtTd3pFVTY">https://www.youtube.com/watch?v=AZtTd3pFVTY</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Red Hat: O que é CI/CD? (<a href="https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd">https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd</a>)</li>
+<li><code data-kind="artigo">Artigo</code> IBM: O que é pipeline CI/CD? (<a href="https://www.ibm.com/br-pt/think/topics/ci-cd-pipeline">https://www.ibm.com/br-pt/think/topics/ci-cd-pipeline</a>)</li>
+<li><code data-kind="artigo">Artigo</code> GitHub Docs: Integração contínua (<a href="https://docs.github.com/pt/actions/get-started/continuous-integration">https://docs.github.com/pt/actions/get-started/continuous-integration</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="artigo">Artigo</code> Entrega e integração contínua de aplicações Vue (<a href="https://www.alura.com.br/artigos/entrega-e-integracao-continua-de-aplicacoes-vue">https://www.alura.com.br/artigos/entrega-e-integracao-continua-de-aplicacoes-vue</a>)</li>
-<li><code data-kind="artigo">Artigo</code> GitOps: o que é? (<a href="https://www.alura.com.br/artigos/o-que-e-git-ops">https://www.alura.com.br/artigos/o-que-e-git-ops</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Tipos de testes: quais os principais e por que utilizá-los? (<a href="https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los">https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Integração Contínua, Deploy Contínuo e Github Actions (<a href="https://cursos.alura.com.br/extra/hipsterstech/integracao-continua-deploy-continuo-e-github-actions-hipsters-213-a335">https://cursos.alura.com.br/extra/hipsterstech/integracao-continua-deploy-continuo-e-github-actions-hipsters-213-a335</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Testes Automatizados (<a href="https://cursos.alura.com.br/extra/hipsterstech/testes-automatizados-hipsters-51-a535">https://cursos.alura.com.br/extra/hipsterstech/testes-automatizados-hipsters-51-a535</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Integração Contínua: mais qualidade e menos risco no desenvolvimento (<a href="https://cursos.alura.com.br/course/desenvolvimento-software-integracao-continua">https://cursos.alura.com.br/course/desenvolvimento-software-integracao-continua</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Entrega Contínua: confiabilidade e qualidade na implantação de software (<a href="https://cursos.alura.com.br/course/entrega-continua-confiabilidade-qualidade">https://cursos.alura.com.br/course/entrega-continua-confiabilidade-qualidade</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação: Integração Contínua e Entrega Contínua (<a href="https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua">https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Tipos de testes: quais os principais e por que utilizá-los? (<a href="https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los">https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los</a>)</li>
+<li><code data-kind="curso">Curso</code> Integração Contínua: mais qualidade e menos risco no desenvolvimento (<a href="https://www.alura.com.br/curso-online-desenvolvimento-software-integracao-continua">https://www.alura.com.br/curso-online-desenvolvimento-software-integracao-continua</a>)</li>
+<li><code data-kind="curso">Curso</code> Entrega Contínua: confiabilidade e qualidade na implantação de software (<a href="https://www.alura.com.br/curso-online-entrega-continua-confiabilidade-qualidade">https://www.alura.com.br/curso-online-entrega-continua-confiabilidade-qualidade</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Integração Contínua e Entrega Contínua (<a href="https://www.alura.com.br/formacao-integracao-continua-entrega-continua">https://www.alura.com.br/formacao-integracao-continua-entrega-continua</a>)</li>
 </ul>
 <h3>Cloud - Testes:</h3>
 <ul><li>Compreender os benefícios dos testes de software em ambientes de nuvem.</li>
@@ -598,8 +698,15 @@
 <li>Conhecer ferramentas e serviços de nuvem específicos para teste de software.</li>
 <li>Implementar práticas de teste contínuo e integração contínua (CI) para melhorar a qualidade do software.</li>
 </ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> AWS: Como testar funções e aplicações com tecnologia sem servidor (<a href="https://docs.aws.amazon.com/pt_br/lambda/latest/dg/testing-guide.html">https://docs.aws.amazon.com/pt_br/lambda/latest/dg/testing-guide.html</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Estratégias de arquitetura para teste de desempenho (<a href="https://learn.microsoft.com/pt-br/azure/well-architected/performance-efficiency/performance-test">https://learn.microsoft.com/pt-br/azure/well-architected/performance-efficiency/performance-test</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: O que é o Teste de Aplicativo do Azure? (<a href="https://learn.microsoft.com/pt-br/azure/app-testing/overview-what-is-azure-app-testing">https://learn.microsoft.com/pt-br/azure/app-testing/overview-what-is-azure-app-testing</a>)</li>
+<li><code data-kind="artigo">Artigo</code> IBM: O que são testes contínuos? (<a href="https://www.ibm.com/br-pt/think/topics/continuous-testing">https://www.ibm.com/br-pt/think/topics/continuous-testing</a>)</li>
+</ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Formação CI/CD (<a href="https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua">https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua</a>)</li>
+<ul><li><code data-kind="curso">Curso</code> Cypress: automatização de testes web e CI (<a href="https://www.alura.com.br/curso-online-cypress-automatizacao-testes-web-ci">https://www.alura.com.br/curso-online-cypress-automatizacao-testes-web-ci</a>)</li>
+<li><code data-kind="curso">Curso</code> Integração Contínua: Rollback e teste de carga (<a href="https://www.alura.com.br/curso-online-integracao-continua-rollback-teste-carga">https://www.alura.com.br/curso-online-integracao-continua-rollback-teste-carga</a>)</li>
 </ul>
 <h2>Habilidade Auxiliar: Data Science</h2>
 <h3>Big Data Analytics:</h3>
@@ -609,10 +716,13 @@
 <li>Avaliar casos de uso de Big Data Analytics em diferentes indústrias para melhorar a eficiência operacional, a experiência do cliente e a inovação.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> O que é Big Data Analytics e por que é importante? (<a href="https://www.oracle.com/br/big-data/what-is-big-data-analytics/">https://www.oracle.com/br/big-data/what-is-big-data-analytics/</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> IBM: O que é big data analytics? (<a href="https://www.ibm.com/br-pt/think/topics/big-data-analytics">https://www.ibm.com/br-pt/think/topics/big-data-analytics</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Azure: O que é análise de Big Data? (<a href="https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-big-data-analytics">https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-big-data-analytics</a>)</li>
+<li><code data-kind="artigo">Artigo</code> AWS: Qual é a diferença entre o Hadoop e o Spark? (<a href="https://aws.amazon.com/pt/compare/the-difference-between-hadoop-vs-spark/">https://aws.amazon.com/pt/compare/the-difference-between-hadoop-vs-spark/</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Formação Apache Spark com Python (<a href="https://cursos.alura.com.br/formacao-apache-spark-python">https://cursos.alura.com.br/formacao-apache-spark-python</a>)</li>
+<ul><li><code data-kind="curso">Curso</code> Formação Apache Spark com Python (<a href="https://www.alura.com.br/formacao-apache-spark-python">https://www.alura.com.br/formacao-apache-spark-python</a>)</li>
+<li><code data-kind="curso">Curso</code> AWS Data Lake: processando dados com AWS EMR (<a href="https://www.alura.com.br/curso-online-aws-data-lake-processando-dados-aws-emr">https://www.alura.com.br/curso-online-aws-data-lake-processando-dados-aws-emr</a>)</li>
 </ul>
 <h3>MLOps:</h3>
 <ul><li>O MLOps permite que os modelos de Machine Learning sejam implantados de maneira rápida e confiável, o que é especialmente importante em empresas que lidam com grandes volumes de dados.</li>
@@ -621,42 +731,34 @@
 <li>Ajuda a garantir a governança e a conformidade dos modelos de Machine Learning com as políticas e regulamentações da empresa.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> ML Ops: Machine Learning como Disciplina de Engenharia (<a href="https://medium.com/@cbreuel/ml-ops-machine-learning-como-disciplina-de-engenharia-a058770b93dc">https://medium.com/@cbreuel/ml-ops-machine-learning-como-disciplina-de-engenharia-a058770b93dc</a>)</li>
-<li><code data-kind="artigo">Artigo</code> MLOps: por onde começar (<a href="https://medium.com/datalab-log/mlops-por-onde-come%C3%A7ar-a7679db9b10e">https://medium.com/datalab-log/mlops-por-onde-começar-a7679db9b10e</a>)</li>
-<li><code data-kind="youtube">YouTube</code> O que é MLOps? (<a href="https://youtu.be/Z42UL_4AQvI">https://youtu.be/Z42UL_4AQvI</a>)</li>
-<li><code data-kind="youtube">YouTube</code> MLOps com Airflow: Pipeline automatizado de aprendizado de máquina (<a href="https://www.youtube.com/live/oO3ToUIo3cg?feature=share">https://www.youtube.com/live/oO3ToUIo3cg?feature=share</a>)</li>
-<li><code data-kind="artigo">Artigo</code> O que é MLOps e como funcionam operações de Machine Learning (<a href="https://blog.somostera.com/data-science/mlops">https://blog.somostera.com/data-science/mlops</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Introdução a MLOps - Conceitos e Prática (<a href="https://www.youtube.com/watch?v=JC__Hxs1Zlk">https://www.youtube.com/watch?v=JC__Hxs1Zlk</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> AWS: O que é MLOps? (<a href="https://aws.amazon.com/pt/what-is/mlops/">https://aws.amazon.com/pt/what-is/mlops/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Google Cloud: MLOps: pipelines de entrega contínua e automação no aprendizado de máquina (<a href="https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning?hl=pt-br">https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning?hl=pt-br</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Gerenciamento de modelo do MLOps com o Azure Machine Learning (<a href="https://learn.microsoft.com/pt-br/azure/machine-learning/concept-model-management-and-deployment">https://learn.microsoft.com/pt-br/azure/machine-learning/concept-model-management-and-deployment</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="artigo">Artigo</code> ML Engineer, o Dev em <T> (<a href="https://www.alura.com.br/artigos/ml-engineer-o-dev-em-t">https://www.alura.com.br/artigos/ml-engineer-o-dev-em-t</a>)</li>
-<li><code data-kind="curso">Curso</code> MLOps: deploy de modelos (<a href="https://cursos.alura.com.br/course/mlops-deploy-modelos">https://cursos.alura.com.br/course/mlops-deploy-modelos</a>)</li>
-<li><code data-kind="curso">Curso</code> MLOps: Machine Learning e APIs (<a href="https://cursos.alura.com.br/course/mlops-machine-learning-e-apis">https://cursos.alura.com.br/course/mlops-machine-learning-e-apis</a>)</li>
-<li><code data-kind="curso">Curso</code> MLflow: gestão do ciclo de vidas de modelos de ML (<a href="https://cursos.alura.com.br/course/mlflow-gestao-ciclo-vidas-modelos-ml">https://cursos.alura.com.br/course/mlflow-gestao-ciclo-vidas-modelos-ml</a>)</li>
-<li><code data-kind="youtube">YouTube</code> O que faz uma pessoa engenheira de Machine Learning? (<a href="https://www.youtube.com/watch?v=BRhz6v-jfMM&t=1s&ab_channel=Alura">https://www.youtube.com/watch?v=BRhz6v-jfMM&amp;t=1s&amp;ab_channel=Alura</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Engenharia de machine learning (<a href="https://www.alura.com.br/podcast/hipsterstech-engenharia-de-machine-learning-hipsters-ponto-tech-248-a853">https://www.alura.com.br/podcast/hipsterstech-engenharia-de-machine-learning-hipsters-ponto-tech-248-a853</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Machine Learning e o MLOps (<a href="https://www.alura.com.br/podcast/hipsterstech-machine-learning-e-o-mlops-hipsters-171-a398">https://www.alura.com.br/podcast/hipsterstech-machine-learning-e-o-mlops-hipsters-171-a398</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Ops em Machine Learning Revisitado (<a href="https://www.alura.com.br/podcast/hipsterstech-ops-em-machine-learning-revisitado-hipsters-ponto-tech-333-a1902">https://www.alura.com.br/podcast/hipsterstech-ops-em-machine-learning-revisitado-hipsters-ponto-tech-333-a1902</a>)</li>
+<ul><li><code data-kind="curso">Curso</code> MLOps: Machine Learning e APIs (<a href="https://www.alura.com.br/curso-online-mlops-machine-learning-e-apis">https://www.alura.com.br/curso-online-mlops-machine-learning-e-apis</a>)</li>
+<li><code data-kind="curso">Curso</code> MLflow: gestão e rastreabilidade do ciclo de vida de modelos (<a href="https://www.alura.com.br/curso-online-mlflow-gestao-rastreabilidade-modelos">https://www.alura.com.br/curso-online-mlflow-gestao-rastreabilidade-modelos</a>)</li>
+<li><code data-kind="curso">Curso</code> MLOps: implantação de modelos com automação e monitoramento (<a href="https://www.alura.com.br/curso-online-deploy-operacionalizacao-modelos">https://www.alura.com.br/curso-online-deploy-operacionalizacao-modelos</a>)</li>
 </ul>
 <h3>Data Warehouses:</h3>
 <ul><li>Um Data Warehouse é um sistema de armazenamento de dados projetado para análise de negócios, suportando processamento de transações e consultas complexas. Ele permite a consolidação de dados de várias fontes, fornecendo um ambiente unificado para análise de dados. Com recursos de normalização e limpeza de dados, garante a qualidade e a consistência dos dados armazenados. Soluções de Data Warehouse populares incluem Google BigQuery, Amazon Redshift e Snowflake, cada uma com suas próprias características e benefícios únicos.</li>
 <li>Data Warehouses desempenham um papel crucial na engenharia de dados. Eles fornecem uma infraestrutura que facilita a gestão, o processamento e a análise de grandes volumes de dados. Sua capacidade de armazenar e processar grandes quantidades de dados de várias fontes permite análises avançadas e suporte à tomada de decisões, o que é fundamental no atual cenário empresarial orientado por dados. Os engenheiros de dados projetam, constroem e mantêm data warehouses para garantir que os dados estejam acessíveis, seguros e prontos para análise. Além disso, soluções modernas de data warehouse, como o BigQuery, o Amazon Redshift e o Snowflake, oferecem capacidades de escalabilidade e flexibilidade para lidar com o crescente volume, velocidade e variedade de dados, tornando-se ainda mais valiosos para a engenharia de dados.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="site">Site</code> AWS: O que é um data warehouse? (<a href="https://aws.amazon.com/pt/data-warehouse/">https://aws.amazon.com/pt/data-warehouse/</a>)</li>
-<li><code data-kind="site">Site</code> Oracle: O que é um data warehouse? (<a href="https://www.oracle.com/br/database/what-is-a-data-warehouse/">https://www.oracle.com/br/database/what-is-a-data-warehouse/</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Aprofundando em Data Warehouse… (<a href="https://medium.com/@aasouzaconsult/aprofundando-em-data-warehouse-65ed2bca9a33">https://medium.com/@aasouzaconsult/aprofundando-em-data-warehouse-65ed2bca9a33</a>)</li>
-<li><code data-kind="site">Site</code> O que é o BigQuery? (<a href="https://cloud.google.com/bigquery/docs/introduction?hl=pt-br">https://cloud.google.com/bigquery/docs/introduction?hl=pt-br</a>)</li>
-<li><code data-kind="site">Site</code> GCP: O que é o BigQuery? (<a href="https://cloud.google.com/bigquery/docs/introduction?hl=pt-br">https://cloud.google.com/bigquery/docs/introduction?hl=pt-br</a>)</li>
+<ul><li><code data-kind="site">Site</code> AWS: O que é um data warehouse? (<a href="https://aws.amazon.com/pt/what-is/data-warehouse/">https://aws.amazon.com/pt/what-is/data-warehouse/</a>)</li>
+<li><code data-kind="site">Site</code> Google Cloud: O que é o BigQuery? (<a href="https://docs.cloud.google.com/bigquery/docs/introduction?hl=pt-br">https://docs.cloud.google.com/bigquery/docs/introduction?hl=pt-br</a>)</li>
 <li><code data-kind="site">Site</code> AWS: O que é o Amazon Redshift? (<a href="https://docs.aws.amazon.com/pt_br/redshift/latest/mgmt/welcome.html">https://docs.aws.amazon.com/pt_br/redshift/latest/mgmt/welcome.html</a>)</li>
-<li><code data-kind="site">Site</code> Snowflake: Conceitos-chave e arquitetura? (<a href="https://docs.snowflake.com/pt/user-guide/intro-key-concepts">https://docs.snowflake.com/pt/user-guide/intro-key-concepts</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Tutorial: Construindo seu primeiro Data Warehouse na Nuvem (<a href="https://www.youtube.com/watch?v=Aeg8o5xJoN8">https://www.youtube.com/watch?v=Aeg8o5xJoN8</a>)</li>
+<li><code data-kind="site">Site</code> Snowflake: Conceitos-chave e arquitetura (<a href="https://docs.snowflake.com/pt/user-guide/intro-key-concepts">https://docs.snowflake.com/pt/user-guide/intro-key-concepts</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Data Warehouse / Data Lake / Data Lakehouse // Dicionário do Programador (<a href="https://www.youtube.com/watch?v=V07Pk4de-5M">https://www.youtube.com/watch?v=V07Pk4de-5M</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="curso">Curso</code> Formação BigQuery (<a href="https://cursos.alura.com.br/formacao-bigquery">https://cursos.alura.com.br/formacao-bigquery</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação BI e Data Warehouse com SQL Server e Power BI (<a href="https://cursos.alura.com.br/formacao-business-intelligence-data-warehouse">https://cursos.alura.com.br/formacao-business-intelligence-data-warehouse</a>)</li>
-<li><code data-kind="curso">Curso</code> Data Warehouse com Data Marts e Power BI (<a href="https://cursos.alura.com.br/formacao-data-warehouse-data-marts-power-bi">https://cursos.alura.com.br/formacao-data-warehouse-data-marts-power-bi</a>)</li>
-<li><code data-kind="curso">Curso</code> “Data Warehouse com Data Lake e SQL Server&quot; (<a href="https://cursos.alura.com.br/formacao-business-intelligence-data-warehouse-data-lake-sql-server">https://cursos.alura.com.br/formacao-business-intelligence-data-warehouse-data-lake-sql-server</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Data Warehouse: o que é, para quê serve e como funciona (<a href="https://www.alura.com.br/artigos/data-warehouse">https://www.alura.com.br/artigos/data-warehouse</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Data Lake vs Data Warehouse (<a href="https://www.alura.com.br/artigos/data-lake-vs-data-warehouse">https://www.alura.com.br/artigos/data-lake-vs-data-warehouse</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Redshift, BigQuery ou Snowflake: qual data warehouse escolher? (<a href="https://www.alura.com.br/artigos/comparacao-redshift-bigquery-snowflake">https://www.alura.com.br/artigos/comparacao-redshift-bigquery-snowflake</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação BigQuery (<a href="https://www.alura.com.br/formacao-bigquery">https://www.alura.com.br/formacao-bigquery</a>)</li>
+<li><code data-kind="curso">Curso</code> Engenharia de Dados: MySQL para Modelagem Multidimensional e Data Warehousing (<a href="https://www.alura.com.br/curso-online-engenharia-de-dados-mysql-para-modelagem-multidimensional-e-data-warehousing">https://www.alura.com.br/curso-online-engenharia-de-dados-mysql-para-modelagem-multidimensional-e-data-warehousing</a>)</li>
+<li><code data-kind="curso">Curso</code> Trilha Data Warehouse com Data Lake e SQL Server (<a href="https://www.alura.com.br/formacao-business-intelligence-data-warehouse-data-lake-sql-server">https://www.alura.com.br/formacao-business-intelligence-data-warehouse-data-lake-sql-server</a>)</li>
+<li><code data-kind="curso">Curso</code> Trilha Data Warehouse com Data Marts e Power BI (<a href="https://www.alura.com.br/formacao-data-warehouse-data-marts-power-bi">https://www.alura.com.br/formacao-data-warehouse-data-marts-power-bi</a>)</li>
 </ul>
   </div>
 

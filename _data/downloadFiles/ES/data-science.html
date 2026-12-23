@@ -79,52 +79,60 @@
       line-height: 1.7;
     }
 
-    li > code {
+    li>code {
       color: #002a42;
       background-color: #6dd5ec;
       padding: 2px 4px;
       border-radius: 4px;
       font-size: 0.9em;
     }
-    li > code[data-kind="article"],
-    li > code[data-kind="articulo"],
-    li > code[data-kind="artigo"] {
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
       background-color: #FDB9C6;
       color: #670032;
     }
-    li > code[data-kind="course"],
-    li > code[data-kind="curso"] {
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
       background-color: #BEEC6D;
       color: #043300;
     }
-    li > code[data-kind="youtube"] {
+
+    li>code[data-kind="youtube"] {
       background-color: #FF0000;
       color: #FFFFFF;
     }
-    li > code[data-kind="podcast"] {
+
+    li>code[data-kind="podcast"] {
       background-color: #AB7EE4;
       color: #300031;
     }
-    li > code[data-kind="content"],
-    li > code[data-kind="conteudo"],
-    li > code[data-kind="conteúdo"] {
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="aluraplus"],
-    li > code[data-kind="alura+"] {
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="challenge"],
-    li > code[data-kind="desafio"] {
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
       background-color: #162639;
       color: #FFFFFF;
     }
-    li > code[data-kind="book"],
-    li > code[data-kind="reto"],
-    li > code[data-kind="livro"],
-    li > code[data-kind="libro"] {
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
       background-color: #CADCEA;
       color: #333333;
     }
@@ -223,10 +231,25 @@
         padding: 20px;
       }
 
-      .nivel {
-        break-inside: avoid;
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
       }
 
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
       h1,
       h2,
       h3,
@@ -234,9 +257,11 @@
         break-after: avoid;
       }
 
-      .checkbox-wrapper input[type="checkbox"] {
-        -webkit-print-color-adjust: exact;
-        color-adjust: exact;
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
       }
     }
   </style>
@@ -293,7 +318,7 @@
 <h4>Contenidos</h4>
 <ul><li><code data-kind="web">Web</code> ¿Qué es extracción de datos y cómo funciona? (<a href="https://www.klippa.com/es/blog/informativo/extraccion-datos/">https://www.klippa.com/es/blog/informativo/extraccion-datos/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Extracción de datos con Destructuring en Javascript (<a href="https://medium.com/@artjulius/extracci%C3%B3n-de-datos-con-destructuring-en-javascript-8dc46d05af4f">https://medium.com/@artjulius/extracción-de-datos-con-destructuring-en-javascript-8dc46d05af4f</a>)</li>
-<li><code data-kind="artículo">Artículo</code> Automatizar mis descargas de datos makes me happy😊 (<a href="https://medium.com/tacosdedatos/automatizar-mis-descargas-de-datos-makes-me-happy-62df02b6bcc0">https://medium.com/tacosdedatos/automatizar-mis-descargas-de-datos-makes-me-happy-62df02b6bcc0</a>)</li>
+<li><code data-kind="artículo">Artículo</code> Automatizar mis descargas de datos makes me happy (<a href="https://medium.com/tacosdedatos/automatizar-mis-descargas-de-datos-makes-me-happy-62df02b6bcc0">https://medium.com/tacosdedatos/automatizar-mis-descargas-de-datos-makes-me-happy-62df02b6bcc0</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Herramientas para extracción de datos estructurados (<a href="https://medium.com/@marianmoldovan/herramientas-para-extracci%C3%B3n-de-datos-estructurados-715168f060a4">https://medium.com/@marianmoldovan/herramientas-para-extracción-de-datos-estructurados-715168f060a4</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
@@ -342,8 +367,8 @@
 <li><code data-kind="web">Web</code> Anaconda (<a href="https://www.anaconda.com/">https://www.anaconda.com/</a>)</li>
 <li><code data-kind="web">Web</code> Te damos la bienvenida a Colaboratory (<a href="https://colab.research.google.com/">https://colab.research.google.com/</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Google Colab TUTORIAL para Principiantes (<a href="https://www.youtube.com/watch?v=U_g5KRiJ5DA">https://www.youtube.com/watch?v=U_g5KRiJ5DA</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Cómo usar JUPYTER NOTEBOOK 📝 qué es JUPYTERLAB [Curso Python Data Science Español] (<a href="https://www.youtube.com/watch?v=CwbMaSkKDZg">https://www.youtube.com/watch?v=CwbMaSkKDZg</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Cómo HACER un Análisis de Datos en Python con Jupyter Notebook 🐍 (<a href="https://www.youtube.com/watch?v=VkU-9Us6Rpw">https://www.youtube.com/watch?v=VkU-9Us6Rpw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Cómo usar JUPYTER NOTEBOOK qué es JUPYTERLAB [Curso Python Data Science Español] (<a href="https://www.youtube.com/watch?v=CwbMaSkKDZg">https://www.youtube.com/watch?v=CwbMaSkKDZg</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Cómo HACER un Análisis de Datos en Python con Jupyter Notebook (<a href="https://www.youtube.com/watch?v=VkU-9Us6Rpw">https://www.youtube.com/watch?v=VkU-9Us6Rpw</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> Google Colab: ¿qué es y cómo usarlo? (<a href="https://www.aluracursos.com/blog/google-colab-que-es-y-como-usarlo">https://www.aluracursos.com/blog/google-colab-que-es-y-como-usarlo</a>)</li>
@@ -360,9 +385,9 @@
 <ul><li><code data-kind="web">Web</code> R para principiantes (<a href="https://bookdown.org/jboscomendoza/r-principiantes4/">https://bookdown.org/jboscomendoza/r-principiantes4/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> ¿Qué es la programación en R? (<a href="https://talently.tech/blog/programacion-en-r/">https://talently.tech/blog/programacion-en-r/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Visualización de Datos con ggplot2 (<a href="https://rpubs.com/Data4HR/visualizacion-humanos-reales">https://rpubs.com/Data4HR/visualizacion-humanos-reales</a>)</li>
-<li><code data-kind="artículo">Artículo</code> ¿Tablas en PDF? También hay respuesta en R🙃 (<a href="https://medium.com/tacosdedatos/tablas-en-pdf-tambi%C3%A9n-hay-respuesta-en-r-23389d82b63c">https://medium.com/tacosdedatos/tablas-en-pdf-también-hay-respuesta-en-r-23389d82b63c</a>)</li>
+<li><code data-kind="artículo">Artículo</code> ¿Tablas en PDF? También hay respuesta en R (<a href="https://medium.com/tacosdedatos/tablas-en-pdf-tambi%C3%A9n-hay-respuesta-en-r-23389d82b63c">https://medium.com/tacosdedatos/tablas-en-pdf-también-hay-respuesta-en-r-23389d82b63c</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es R y para qué nos sirve? | Aprende a utilizar R (<a href="https://www.youtube.com/watch?v=3hR2A2nCI4U">https://www.youtube.com/watch?v=3hR2A2nCI4U</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 3 diferencias entre 💻 R vs Python 🐍 para DATA SCIENCE (<a href="https://www.youtube.com/watch?v=doLXHVBbknw&ab_channel=RafaGonzalezGouveia">https://www.youtube.com/watch?v=doLXHVBbknw&amp;ab_channel=RafaGonzalezGouveia</a>)</li>
+<li><code data-kind="youtube">YouTube</code> 3 diferencias entre R vs Python para DATA SCIENCE (<a href="https://www.youtube.com/watch?v=doLXHVBbknw&ab_channel=RafaGonzalezGouveia">https://www.youtube.com/watch?v=doLXHVBbknw&amp;ab_channel=RafaGonzalezGouveia</a>)</li>
 <li><code data-kind="curso">Curso</code> R. Curso de introducción a R. Aprende desde cero. (<a href="https://www.udemy.com/course/curso-de-introduccion-a-r/">https://www.udemy.com/course/curso-de-introduccion-a-r/</a>)</li>
 </ul>
 <h3>Estadísticas y Matemáticas - Fundamentos:</h3>
@@ -519,7 +544,7 @@
 <ul><li><code data-kind="artículo">Artículo</code> Conseguir datos de la web (<a href="https://medium.com/voces-en-espa%C3%B1ol/conseguir-datos-de-la-web-8bf75e97cda5">https://medium.com/voces-en-español/conseguir-datos-de-la-web-8bf75e97cda5</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es el Web Scraping? Y por qué todos deberían aprenderlo | Explicado en 3 Minutos (<a href="https://www.youtube.com/watch?v=asmAKBsxI4M">https://www.youtube.com/watch?v=asmAKBsxI4M</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Diferencias entre web scraping y crawling (<a href="https://www.youtube.com/watch?v=6DJkVrhB2pI">https://www.youtube.com/watch?v=6DJkVrhB2pI</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 🌍 Cómo Hacer WEB SCRAPING con PYTHON | Extraer Datos de una Web 🔎 (<a href="https://www.youtube.com/watch?v=98LadkdwJOQ">https://www.youtube.com/watch?v=98LadkdwJOQ</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Cómo Hacer WEB SCRAPING con PYTHON | Extraer Datos de una Web (<a href="https://www.youtube.com/watch?v=98LadkdwJOQ">https://www.youtube.com/watch?v=98LadkdwJOQ</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Web Scraping con Python y Selenium - Tutorial en Español desde cero 2022 Facil (<a href="https://www.youtube.com/watch?v=o8s9z6icgPY">https://www.youtube.com/watch?v=o8s9z6icgPY</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Como hacer Web Scraping con Python y Beautiful Soup (<a href="https://www.youtube.com/watch?v=RjfqdJEwWyU&ab_channel=NicolasMarinTorres">https://www.youtube.com/watch?v=RjfqdJEwWyU&amp;ab_channel=NicolasMarinTorres</a>)</li>
 </ul>
@@ -677,7 +702,7 @@
 <li><code data-kind="artículo">Artículo</code> Cloud Computing para principiantes (<a href="https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/">https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> ¿Qué es Google Cloud y para qué sirve? (<a href="https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform">https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es computación en la nube? | ¿Qué es cloud computing? | Explicado en 4 minutos (<a href="https://youtu.be/MCKdahh2lSo">https://youtu.be/MCKdahh2lSo</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 📌CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (<a href="https://youtu.be/VR8aXePkQ5M">https://youtu.be/VR8aXePkQ5M</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (<a href="https://youtu.be/VR8aXePkQ5M">https://youtu.be/VR8aXePkQ5M</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es AWS? (<a href="https://www.youtube.com/watch?v=x2vrg7HuM6g">https://www.youtube.com/watch?v=x2vrg7HuM6g</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿ Cómo empiezo con Google Cloud? (Hablemos en Cloud) (<a href="https://www.youtube.com/watch?v=OiDWqu0oQfo">https://www.youtube.com/watch?v=OiDWqu0oQfo</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Introducción a la infraestructura de Google Cloud (<a href="https://www.youtube.com/watch?v=209DGQCism4">https://www.youtube.com/watch?v=209DGQCism4</a>)</li>

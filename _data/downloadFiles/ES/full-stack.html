@@ -79,52 +79,60 @@
       line-height: 1.7;
     }
 
-    li > code {
+    li>code {
       color: #002a42;
       background-color: #6dd5ec;
       padding: 2px 4px;
       border-radius: 4px;
       font-size: 0.9em;
     }
-    li > code[data-kind="article"],
-    li > code[data-kind="articulo"],
-    li > code[data-kind="artigo"] {
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
       background-color: #FDB9C6;
       color: #670032;
     }
-    li > code[data-kind="course"],
-    li > code[data-kind="curso"] {
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
       background-color: #BEEC6D;
       color: #043300;
     }
-    li > code[data-kind="youtube"] {
+
+    li>code[data-kind="youtube"] {
       background-color: #FF0000;
       color: #FFFFFF;
     }
-    li > code[data-kind="podcast"] {
+
+    li>code[data-kind="podcast"] {
       background-color: #AB7EE4;
       color: #300031;
     }
-    li > code[data-kind="content"],
-    li > code[data-kind="conteudo"],
-    li > code[data-kind="conteúdo"] {
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="aluraplus"],
-    li > code[data-kind="alura+"] {
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="challenge"],
-    li > code[data-kind="desafio"] {
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
       background-color: #162639;
       color: #FFFFFF;
     }
-    li > code[data-kind="book"],
-    li > code[data-kind="reto"],
-    li > code[data-kind="livro"],
-    li > code[data-kind="libro"] {
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
       background-color: #CADCEA;
       color: #333333;
     }
@@ -223,10 +231,25 @@
         padding: 20px;
       }
 
-      .nivel {
-        break-inside: avoid;
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
       }
 
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
       h1,
       h2,
       h3,
@@ -234,9 +257,11 @@
         break-after: avoid;
       }
 
-      .checkbox-wrapper input[type="checkbox"] {
-        -webkit-print-color-adjust: exact;
-        color-adjust: exact;
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
       }
     }
   </style>
@@ -493,7 +518,7 @@
 <li><code data-kind="artículo">Artículo</code> Programación Orientada a Objetos (<a href="https://ellibrodepython.com/programacion-orientada-a-objetos-python">https://ellibrodepython.com/programacion-orientada-a-objetos-python</a>)</li>
 <li><code data-kind="youtube">YouTube</code> 4 Principios de la Programación Orientada a Objetos (<a href="https://www.youtube.com/watch?v=Uk1C1NARZjU">https://www.youtube.com/watch?v=Uk1C1NARZjU</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Mini Curso: POO con PHP (básico) (<a href="https://youtu.be/Ben_VC2rm10">https://youtu.be/Ben_VC2rm10</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 🟡¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (<a href="https://www.youtube.com/watch?v=KwT1F7uL5rA">https://www.youtube.com/watch?v=KwT1F7uL5rA</a>)</li>
+<li><code data-kind="youtube">YouTube</code> ¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (<a href="https://www.youtube.com/watch?v=KwT1F7uL5rA">https://www.youtube.com/watch?v=KwT1F7uL5rA</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="youtube">YouTube</code> Alura Latam: ¿Qué es la Programación Orientada a Objetos? (<a href="https://www.youtube.com/watch?v=Oigen2sjagk">https://www.youtube.com/watch?v=Oigen2sjagk</a>)</li>
@@ -599,9 +624,9 @@
 <li><code data-kind="artículo">Artículo</code> Variables y tipos de datos básicos en Python (<a href="https://soka.gitlab.io/blog/post/2022-07-19-python-vars-intro-numbers/">https://soka.gitlab.io/blog/post/2022-07-19-python-vars-intro-numbers/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Sentencia If Else de Python: Explicación de las sentencias condicionales (<a href="https://www.freecodecamp.org/espanol/news/sentencia-if-else-de-python-explicacion-de-las-sentencias-condiciones/">https://www.freecodecamp.org/espanol/news/sentencia-if-else-de-python-explicacion-de-las-sentencias-condiciones/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Pasos iniciales para utilizar la biblioteca Requests de Python (<a href="https://www.digitalocean.com/community/tutorials/how-to-get-started-with-the-requests-library-in-python-es">https://www.digitalocean.com/community/tutorials/how-to-get-started-with-the-requests-library-in-python-es</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Manejo de entrada y salida de datos | Curso de Python desde cero 🐍 (<a href="https://www.youtube.com/watch?v=Sei1sItfocw">https://www.youtube.com/watch?v=Sei1sItfocw</a>)</li>
-<li><code data-kind="youtube">YouTube</code> CURSO de PYTHON 2020 🐍 CONSTRUCTORES (<a href="https://www.youtube.com/watch?v=ElObT5rOx2M">https://www.youtube.com/watch?v=ElObT5rOx2M</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Curso Python 🐍| Tipos de datos en Python, Enteros, Float, String, Booleanos 🔢🔡 (<a href="https://www.youtube.com/watch?v=R3eQs-AsB_w">https://www.youtube.com/watch?v=R3eQs-AsB_w</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Manejo de entrada y salida de datos | Curso de Python desde cero (<a href="https://www.youtube.com/watch?v=Sei1sItfocw">https://www.youtube.com/watch?v=Sei1sItfocw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CURSO de PYTHON 2020 CONSTRUCTORES (<a href="https://www.youtube.com/watch?v=ElObT5rOx2M">https://www.youtube.com/watch?v=ElObT5rOx2M</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Curso Python | Tipos de datos en Python, Enteros, Float, String, Booleanos (<a href="https://www.youtube.com/watch?v=R3eQs-AsB_w">https://www.youtube.com/watch?v=R3eQs-AsB_w</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> Python - Una introducción al Lenguaje (<a href="https://www.aluracursos.com/blog/python-una-introduccion-al-lenguaje">https://www.aluracursos.com/blog/python-una-introduccion-al-lenguaje</a>)</li>
@@ -648,9 +673,9 @@
 <li><code data-kind="web">Web</code> Introducción a la Documentación de Angular (<a href="https://docs.angular.lat/docs">https://docs.angular.lat/docs</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Todo sobre Angular, la clave para acelerar tu desarrollo web (<a href="https://www.thepowermba.com/es/blog/todo-sobre-angular">https://www.thepowermba.com/es/blog/todo-sobre-angular</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Componentes en Angular (<a href="https://medium.com/notasdeangular/componentes-en-angular-f25138b00c83">https://medium.com/notasdeangular/componentes-en-angular-f25138b00c83</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Curso Angular en Español - Tutorial de Angular desde cero ▶️🤯 (<a href="https://www.youtube.com/watch?v=i-oYrcNtc2s">https://www.youtube.com/watch?v=i-oYrcNtc2s</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Curso Angular en Español - Tutorial de Angular desde cero (<a href="https://www.youtube.com/watch?v=i-oYrcNtc2s">https://www.youtube.com/watch?v=i-oYrcNtc2s</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Diferencias entre Angular y AngularJs 2020 | Son lo mismo? (<a href="https://www.youtube.com/watch?v=fMDiF6cXD28">https://www.youtube.com/watch?v=fMDiF6cXD28</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Programación Reactiva 👀 4 conceptos para empezar (<a href="https://www.youtube.com/watch?v=kkqn2Z2tl1k">https://www.youtube.com/watch?v=kkqn2Z2tl1k</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Programación Reactiva 4 conceptos para empezar (<a href="https://www.youtube.com/watch?v=kkqn2Z2tl1k">https://www.youtube.com/watch?v=kkqn2Z2tl1k</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> Creando aplicaciones Angular con Angular CLI (<a href="https://www.aluracursos.com/blog/creando-aplicaciones-con-angular-cli">https://www.aluracursos.com/blog/creando-aplicaciones-con-angular-cli</a>)</li>
@@ -683,9 +708,9 @@
 <li><code data-kind="artículo">Artículo</code> Desarollando una REST API usando NodeJS, Express y Typescript (<a href="https://medium.com/@ismaelbautista/desarollando-una-rest-api-usando-nodejs-express-y-typescript-37391345b90e">https://medium.com/@ismaelbautista/desarollando-una-rest-api-usando-nodejs-express-y-typescript-37391345b90e</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Estructura de una API Rest con NodeJS, Express y MongoDB (<a href="https://medium.com/williambastidasblog/estructura-de-una-api-rest-con-nodejs-express-y-mongodb-cdd97637b18b">https://medium.com/williambastidasblog/estructura-de-una-api-rest-con-nodejs-express-y-mongodb-cdd97637b18b</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Introducción a Express.js (<a href="https://www.youtube.com/watch?v=VmH4tPbbDsM">https://www.youtube.com/watch?v=VmH4tPbbDsM</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Por Qué Usar Express en Node.JS 🤔 Express vs HTTP Module (<a href="https://www.youtube.com/watch?v=ccsm8vGFMIA">https://www.youtube.com/watch?v=ccsm8vGFMIA</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Por Qué Usar Express en Node.JS Express vs HTTP Module (<a href="https://www.youtube.com/watch?v=ccsm8vGFMIA">https://www.youtube.com/watch?v=ccsm8vGFMIA</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Desarrollando una API con Express desde cero (<a href="https://www.youtube.com/watch?v=YmZE1HXjpd4">https://www.youtube.com/watch?v=YmZE1HXjpd4</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Qué es una Ruta en Express 😎 Router y Middleware (<a href="https://www.youtube.com/watch?v=j5UBvJhLA-k">https://www.youtube.com/watch?v=j5UBvJhLA-k</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Qué es una Ruta en Express Router y Middleware (<a href="https://www.youtube.com/watch?v=j5UBvJhLA-k">https://www.youtube.com/watch?v=j5UBvJhLA-k</a>)</li>
 </ul>
 <h3>React - Componentes:</h3>
 <ul><li>React te permite definir componentes como clases o funciones. Los componentes definidos como clases proporcionan más capacidades. Aceptan entradas arbitrarias (llamadas &quot;accesorios&quot;) y devuelven elementos React que describen lo que debería aparecer en la pantalla.</li>
@@ -917,9 +942,9 @@
 <li><code data-kind="artículo">Artículo</code> Cypress: ¿Qué es? ¿Por qué y cómo lo usamos en Get on Board? (<a href="https://medium.com/get-on-board-dev/cypress-qu%C3%A9-es-por-qu%C3%A9-y-c%C3%B3mo-lo-usamos-en-get-on-board-17688b453fdc">https://medium.com/get-on-board-dev/cypress-qué-es-por-qué-y-cómo-lo-usamos-en-get-on-board-17688b453fdc</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Una guía práctica para las pruebas de extremo a extremo con Cypress (<a href="https://mx.devoteam.com/expert-view/una-guia-practica-para-las-pruebas-de-extremo-a-extremo-con-cypress/">https://mx.devoteam.com/expert-view/una-guia-practica-para-las-pruebas-de-extremo-a-extremo-con-cypress/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Explorando Cypress: La guía definitiva basada en su documentación oficial (<a href="https://www.acontracorrientech.com/explorando-cypress-la-guia-definitiva-basada-en-la-documentacion-oficial/">https://www.acontracorrientech.com/explorando-cypress-la-guia-definitiva-basada-en-la-documentacion-oficial/</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Aprende Testing en Cypress como lo hace un Senior en la vida real 🧪 | FullStack Javascript Bootcamp (<a href="https://www.youtube.com/watch?v=HDFNjDKKO6A">https://www.youtube.com/watch?v=HDFNjDKKO6A</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Aprende Testing en Cypress como lo hace un Senior en la vida real | FullStack Javascript Bootcamp (<a href="https://www.youtube.com/watch?v=HDFNjDKKO6A">https://www.youtube.com/watch?v=HDFNjDKKO6A</a>)</li>
 <li><code data-kind="youtube">YouTube</code> PRUEBAS de API con CYPRESS IO | Tutorial de CYPRESS | Curso de CYPRESS (<a href="https://www.youtube.com/watch?v=IppTzTFY0l8">https://www.youtube.com/watch?v=IppTzTFY0l8</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 🤖🚀 Tutorial de Cypress | Primer Test en Cypress io | Cypress Español (<a href="https://www.youtube.com/watch?v=puyyzaZuIKI">https://www.youtube.com/watch?v=puyyzaZuIKI</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Tutorial de Cypress | Primer Test en Cypress io | Cypress Español (<a href="https://www.youtube.com/watch?v=puyyzaZuIKI">https://www.youtube.com/watch?v=puyyzaZuIKI</a>)</li>
 </ul>
 <h2>Nivel 3</h2>
 <h3>Arquitectura de Microservicios:</h3>
@@ -984,7 +1009,7 @@
 <li><code data-kind="youtube">YouTube</code> ¿Que es un contenedor? (<a href="https://www.youtube.com/watch?v=x5zGoICZLnU">https://www.youtube.com/watch?v=x5zGoICZLnU</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es Docker y los contenedores? (<a href="https://www.youtube.com/watch?v=kkfZs0vJFyU">https://www.youtube.com/watch?v=kkfZs0vJFyU</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Volúmenes y redes en Docker (<a href="https://www.youtube.com/watch?v=DIDel70dFlI&ab_channel=Programaci%C3%B3nenespa%C3%B1ol">https://www.youtube.com/watch?v=DIDel70dFlI&amp;ab_channel=Programaci%C3%B3nenespa%C3%B1ol</a>)</li>
-<li><code data-kind="youtube">YouTube</code> ¿Qué es KUBERNETES? ✅ Relación con DOCKER y CONTENEDORES ▶️ (<a href="https://www.youtube.com/watch?v=V86eTbswdQo">https://www.youtube.com/watch?v=V86eTbswdQo</a>)</li>
+<li><code data-kind="youtube">YouTube</code> ¿Qué es KUBERNETES? Relación con DOCKER y CONTENEDORES (<a href="https://www.youtube.com/watch?v=V86eTbswdQo">https://www.youtube.com/watch?v=V86eTbswdQo</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> Empezando con Docker (<a href="https://www.aluracursos.com/blog/empezando-con-docker">https://www.aluracursos.com/blog/empezando-con-docker</a>)</li>
@@ -1070,10 +1095,10 @@
 <ul><li><code data-kind="web">Web</code> Documentación: Cliente Apollo (<a href="https://www.apollographql.com/docs/react/">https://www.apollographql.com/docs/react/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Apollo, GraphQL, y cómo Redux me arruga la ropa (<a href="https://medium.com/@p4bloch/apollo-graphql-y-c%C3%B3mo-redux-me-arruga-la-ropa-12bd071fda9">https://medium.com/@p4bloch/apollo-graphql-y-cómo-redux-me-arruga-la-ropa-12bd071fda9</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Apollo Client, ahora con React Hooks (<a href="https://www.apollographql.com/blog/announcement/frontend/apollo-client-now-with-react-hooks/">https://www.apollographql.com/blog/announcement/frontend/apollo-client-now-with-react-hooks/</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Cómo usar GraphQL en React ⚛️con Apollo Client (<a href="https://www.youtube.com/watch?v=sVFocedf-iU">https://www.youtube.com/watch?v=sVFocedf-iU</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Cómo usar GraphQL en React con Apollo Client (<a href="https://www.youtube.com/watch?v=sVFocedf-iU">https://www.youtube.com/watch?v=sVFocedf-iU</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Creando el frontend con React, React-Router, GraphQl y Apollo Client (<a href="https://www.youtube.com/watch?v=xxUfQROMbzc">https://www.youtube.com/watch?v=xxUfQROMbzc</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Crea tu servidor GraphQL con Apollo Server (<a href="https://www.youtube.com/watch?v=zDrKmi9ph2Q">https://www.youtube.com/watch?v=zDrKmi9ph2Q</a>)</li>
-<li><code data-kind="youtube">YouTube</code> APRENDE a usar GRAPHQL en tu APP de REACT con APOLLO CLIENT 🚀 (<a href="https://www.youtube.com/watch?v=sVFocedf-iU">https://www.youtube.com/watch?v=sVFocedf-iU</a>)</li>
+<li><code data-kind="youtube">YouTube</code> APRENDE a usar GRAPHQL en tu APP de REACT con APOLLO CLIENT (<a href="https://www.youtube.com/watch?v=sVFocedf-iU">https://www.youtube.com/watch?v=sVFocedf-iU</a>)</li>
 </ul>
 <h3>Nest.js - Fundamentos:</h3>
 <ul><li>NestJS es un framework de Node con soporte total para TypeScript que se ejecuta sobre frameworks HTTP como expressJS o Fastify. Utiliza varios elementos de programación orientada a objetos y una serie de funcionalidades de TypeScript.</li>
@@ -1175,7 +1200,7 @@
 <li><code data-kind="web">Web</code> HTTP Dogs (<a href="https://http.dog/">https://http.dog/</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Peticiones, Métodos Http y Códigos de estado. (<a href="https://www.youtube.com/watch?v=gBK-Mfa0lw8">https://www.youtube.com/watch?v=gBK-Mfa0lw8</a>)</li>
 <li><code data-kind="youtube">YouTube</code> SSL, TLS, HTTPS, HTTP - Explicado Fácilmente (<a href="https://www.youtube.com/watch?v=6HJAWFenYx8&ab_channel=ProfeSang">https://www.youtube.com/watch?v=6HJAWFenYx8&amp;ab_channel=ProfeSang</a>)</li>
-<li><code data-kind="youtube">YouTube</code> ⭐Protocolo HTTP 🖥️ Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web 🌎 (<a href="https://www.youtube.com/watch?v=l2MihYAj0Iw">https://www.youtube.com/watch?v=l2MihYAj0Iw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Protocolo HTTP Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web (<a href="https://www.youtube.com/watch?v=l2MihYAj0Iw">https://www.youtube.com/watch?v=l2MihYAj0Iw</a>)</li>
 <li><code data-kind="youtube">YouTube</code> REST y los Verbos de HTTP (<a href="https://www.youtube.com/watch?v=OHBHeAPoZ8E">https://www.youtube.com/watch?v=OHBHeAPoZ8E</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
@@ -1196,7 +1221,7 @@
 <ul><li><code data-kind="web">Web</code> MDN Web Docs: JSON (<a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/JSON">https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/JSON</a>)</li>
 <li><code data-kind="web">Web</code> MDN Web Docs: Trabajando con JSON (<a href="https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/JSON">https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/JSON</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Que és JSON y cómo funciona? (<a href="https://www.youtube.com/watch?v=z8qk7T_2sWg&ab_channel=SoyDalto">https://www.youtube.com/watch?v=z8qk7T_2sWg&amp;ab_channel=SoyDalto</a>)</li>
-<li><code data-kind="youtube">YouTube</code> ⭐¿Qué es JSON? ¿Cuál es su SINTAXIS? 🖥️¿Cómo crear un archivo JSON? | DESARROLLO WEB 🌎 (<a href="https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode">https://www.youtube.com/watch?v=RhxOTqFbI5Q&amp;ab_channel=TodoCode</a>)</li>
+<li><code data-kind="youtube">YouTube</code> ¿Qué es JSON? ¿Cuál es su SINTAXIS? ¿Cómo crear un archivo JSON? | DESARROLLO WEB (<a href="https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode">https://www.youtube.com/watch?v=RhxOTqFbI5Q&amp;ab_channel=TodoCode</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> ¿Que es Json? (<a href="https://www.aluracursos.com/blog/que-es-json">https://www.aluracursos.com/blog/que-es-json</a>)</li>
@@ -1284,7 +1309,7 @@
 <li><code data-kind="web">Web</code> Design Patterns: conoce los diferentes tipos que existen y sus beneficios (<a href="https://www.hostgator.mx/blog/design-patterns-que-debes-saber/">https://www.hostgator.mx/blog/design-patterns-que-debes-saber/</a>)</li>
 <li><code data-kind="podcast">Podcast</code> Patrones Diseño, ventajas y desventajas (<a href="https://open.spotify.com/episode/3VjQHnPvusU6zz5PylMVFu?si=a613cb4c157e4055">https://open.spotify.com/episode/3VjQHnPvusU6zz5PylMVFu?si=a613cb4c157e4055</a>)</li>
 <li><code data-kind="podcast">Podcast</code> Patrones Diseño (<a href="https://open.spotify.com/episode/6QO1HYdAgzrMGLVpz2kn0C?si=c95296f387c4490a">https://open.spotify.com/episode/6QO1HYdAgzrMGLVpz2kn0C?si=c95296f387c4490a</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 🔹 Patrones de diseño software: Repaso completo en 10 minutos (<a href="https://www.youtube.com/watch?v=6BHOeDL8vls">https://www.youtube.com/watch?v=6BHOeDL8vls</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Patrones de diseño software: Repaso completo en 10 minutos (<a href="https://www.youtube.com/watch?v=6BHOeDL8vls">https://www.youtube.com/watch?v=6BHOeDL8vls</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> Design Patterns: Breve introducción a los patrones de diseño (<a href="https://www.aluracursos.com/blog/design-patterns-introduccion-a-los-patrones-de-diseno">https://www.aluracursos.com/blog/design-patterns-introduccion-a-los-patrones-de-diseno</a>)</li>
@@ -1312,7 +1337,7 @@
 <li><code data-kind="web">Web</code> Uso de argumentos de la línea de comandos para Terminal Windows (<a href="https://learn.microsoft.com/es-es/windows/terminal/command-line-arguments?tabs=windows">https://learn.microsoft.com/es-es/windows/terminal/command-line-arguments?tabs=windows</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Interfaz de línea de comandos o CLI (<a href="https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI">https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI</a>)</li>
 <li><code data-kind="artículo">Artículo</code> El Manual de Comandos de Linux (<a href="https://www.freecodecamp.org/espanol/news/comandos-de-linux/">https://www.freecodecamp.org/espanol/news/comandos-de-linux/</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Consola vs Terminal vs Shell vs CLI 💻 ¿Qué es la terminal? (<a href="https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX">https://www.youtube.com/watch?v=1YxHXBsVNGQ&amp;ab_channel=ProgramadorX</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Consola vs Terminal vs Shell vs CLI ¿Qué es la terminal? (<a href="https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX">https://www.youtube.com/watch?v=1YxHXBsVNGQ&amp;ab_channel=ProgramadorX</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Aprende la linea de comandos en un mac - bash scripting (<a href="https://www.youtube.com/watch?v=vfwA3pUnVOg&ab_channel=Datademia">https://www.youtube.com/watch?v=vfwA3pUnVOg&amp;ab_channel=Datademia</a>)</li>
 <li><code data-kind="youtube">YouTube</code> freeCodeCamp.org: Command Line Crash Course (<a href="https://www.youtube.com/watch?v=yz7nYlnXLfE">https://www.youtube.com/watch?v=yz7nYlnXLfE</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Traversy Media: Command Line Crash Course For Beginners - Terminal Commands (<a href="https://www.youtube.com/watch?v=uwAqEzhyjtw">https://www.youtube.com/watch?v=uwAqEzhyjtw</a>)</li>
@@ -1343,7 +1368,7 @@
 <li><code data-kind="artículo">Artículo</code> Cloud Computing para principiantes (<a href="https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/">https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> ¿Qué es Google Cloud y para qué sirve? (<a href="https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform">https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es computación en la nube? | ¿Qué es cloud computing? | Explicado en 4 minutos (<a href="https://youtu.be/MCKdahh2lSo">https://youtu.be/MCKdahh2lSo</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 📌CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (<a href="https://youtu.be/VR8aXePkQ5M">https://youtu.be/VR8aXePkQ5M</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (<a href="https://youtu.be/VR8aXePkQ5M">https://youtu.be/VR8aXePkQ5M</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es AWS? (<a href="https://www.youtube.com/watch?v=x2vrg7HuM6g">https://www.youtube.com/watch?v=x2vrg7HuM6g</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿ Cómo empiezo con Google Cloud? (Hablemos en Cloud) (<a href="https://www.youtube.com/watch?v=OiDWqu0oQfo">https://www.youtube.com/watch?v=OiDWqu0oQfo</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Introducción a la infraestructura de Google Cloud (<a href="https://www.youtube.com/watch?v=209DGQCism4">https://www.youtube.com/watch?v=209DGQCism4</a>)</li>

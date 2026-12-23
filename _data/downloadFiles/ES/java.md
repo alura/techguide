@@ -48,7 +48,7 @@
 - `Artículo` Programación Orientada a Objetos (https://ellibrodepython.com/programacion-orientada-a-objetos-python)
 - `YouTube` 4 Principios de la Programación Orientada a Objetos (https://www.youtube.com/watch?v=Uk1C1NARZjU)
 - `YouTube` Mini Curso: POO con PHP (básico) (https://youtu.be/Ben_VC2rm10)
-- `YouTube` 🟡¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (https://www.youtube.com/watch?v=KwT1F7uL5rA)
+- `YouTube` ¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (https://www.youtube.com/watch?v=KwT1F7uL5rA)
 #### Contenidos Alura:
 - `YouTube` Alura Latam: ¿Qué es la Programación Orientada a Objetos? (https://www.youtube.com/watch?v=Oigen2sjagk)
 - `Artículo` POO: ¿Qué es la programación orientada a objetos? (https://www.aluracursos.com/blog/poo-que-es-la-programacion-orientada-a-objetos)
@@ -82,8 +82,8 @@
 - `Web` Excepciones Java - Documentación de IBM (https://www.ibm.com/docs/es/i/7.1?topic=driver-java-exceptions)
 - `Artículo` Uso de excepciones en Java | IfgeekthenNTTdata (https://ifgeekthen.nttdata.com/es/uso-de-excepciones-en-java)
 - `Artículo` Tipos de excepciones en Java (https://www.linkedin.com/pulse/tipos-de-excepciones-en-java-oscar-eduardo-romero-mel%C3%A9ndez/?originalSubdomain=es)
-- `YouTube` THROW 🤾‍♀️ en JAVA ☕ Lanzar EXCEPCIONES 💥 - YouTube (https://www.youtube.com/watch?v=B6h6pIcj0WA)
-- `YouTube` 🚀 EXCEPCIONES en JAVA POO 🖥️ | TRY y CATCH | Explicación FÁCIL 💥#17 (https://www.youtube.com/watch?v=VHy6xFXJ1Rw&list=TLPQMDcwMzIwMjNzINQlG4Bhnw&index=4&ab_channel=TodoCode)
+- `YouTube` THROW en JAVA Lanzar EXCEPCIONES - YouTube (https://www.youtube.com/watch?v=B6h6pIcj0WA)
+- `YouTube` EXCEPCIONES en JAVA POO | TRY y CATCH | Explicación FÁCIL #17 (https://www.youtube.com/watch?v=VHy6xFXJ1Rw&list=TLPQMDcwMzIwMjNzINQlG4Bhnw&index=4&ab_channel=TodoCode)
 #### Contenidos Alura:
 - `Curso` Java Excepciones: Aprenda a crear, lanzar y controlar excepciones (https://app.aluracursos.com/course/java-excepciones)
 
@@ -96,7 +96,7 @@
 - `Web` Colección - Java Documentation (en inglés) (https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html)
 - `Artículo` Introducción a Colecciones en Java (https://www.adictosaltrabajo.com/2015/09/25/introduccion-a-colecciones-en-java/)
 - `Artículo` Map en Java, con ejemplos (https://jarroba.com/map-en-java-con-ejemplos/)
-- `YouTube` 🚀 ¿Qué son las COLLECTIONS en JAVA? POO 🖥️ | LIST, SET, QUEUE, MAP | Explicación FÁCIL 💥#12 (https://www.youtube.com/watch?v=mE1vnyn_QgU&ab_channel=TodoCode)
+- `YouTube` ¿Qué son las COLLECTIONS en JAVA? POO | LIST, SET, QUEUE, MAP | Explicación FÁCIL #12 (https://www.youtube.com/watch?v=mE1vnyn_QgU&ab_channel=TodoCode)
 - `YouTube` HASHCODE y EQUALS en JAVA - Tutorial Completo Fácil - YouTube (https://www.youtube.com/watch?v=4qjcWlnm6dg)
 #### Contenidos Alura:
 - `Curso` Curso Java y java.util: Colecciones, Wrappers y Lambda expressions (https://app.aluracursos.com/course/java-util-coleciones-wrappers-lambda-expressions)
@@ -112,7 +112,7 @@
 - `Artículo` Burlarse en Java: cómo automatizar una prueba unitaria de Java, incluidas las burlas y las afirmaciones (https://es.parasoft.com/blog/mocking-in-java-how-to-automate-a-java-unit-test-including-mocking-and-assertions/)
 - `Artículo` Testeando aplicaciones en Java (https://medium.com/@yonem9/testeando-aplicaciones-en-java-c46364191562)
 - `YouTube` PRUEBAS UNITARIAS en JAVA (JUNIT 5) (https://www.youtube.com/watch?v=74sClDEYSQ4&ab_channel=ProgramandoenJAVA)
-- `YouTube` MOCK vs STUB Aquí encuentras las diferencias ✅️ (https://www.youtube.com/watch?v=ArkckkM49LQ&ab_channel=CodingTogetherES)
+- `YouTube` MOCK vs STUB Aquí encuentras las diferencias (https://www.youtube.com/watch?v=ArkckkM49LQ&ab_channel=CodingTogetherES)
 - `Artículo` JUnit: Cómo ejecutar un test N iteraciones (https://dev.to/gekyzo/como-repetir-un-test-n-iteraciones-36pd)
 - `Artículo` JUnit Cómo parametrizar un test (https://dev.to/gekyzo/junit-como-ejecutar-un-test-con-parametros-4cp3)
 - `Artículo` JUnit Cómo repetir un test con parámetros (https://dev.to/gekyzo/junit-como-repetir-un-test-con-parametros-1l15)
@@ -230,8 +230,8 @@
 - `Artículo` ¿Qué es un Build? (https://www.itdo.com/blog/que-es-un-build/)
 - `Web` Apache Maven Project (en inglés pero puede traducir por navegador) (https://maven.apache.org/)
 - `Web` Gradle Build Tool (en inglés pero puede traducir por navegador) (https://gradle.org/)
-- `YouTube` ⭐¿Qué es MAVEN? ¿Cómo usar MAVEN? MAVEN vs Gradle 🖥️ | DESARROLLO JAVA 🌎 (https://www.youtube.com/watch?v=rE7zLuQv2IU)
-- `YouTube` 💪 Crear proyecto java web con 👉 MAVEN 👈 (https://www.youtube.com/watch?v=UOwC2hmv2Us)
+- `YouTube` ¿Qué es MAVEN? ¿Cómo usar MAVEN? MAVEN vs Gradle | DESARROLLO JAVA (https://www.youtube.com/watch?v=rE7zLuQv2IU)
+- `YouTube` Crear proyecto java web con MAVEN (https://www.youtube.com/watch?v=UOwC2hmv2Us)
 - `YouTube` Aprende Gradle desde cero (https://www.youtube.com/watch?v=53dmgTdWLnk)
 - `Web` Construir y probar Java con Gradle (https://docs.github.com/es/enterprise-cloud@latest/actions/automating-builds-and-tests/building-and-testing-java-with-gradle)
 - `Web` Construir y probar Java con Ant (https://docs.github.com/es/enterprise-cloud@latest/actions/automating-builds-and-tests/building-and-testing-java-with-ant)
@@ -306,7 +306,7 @@
 - `YouTube` ¿Que es un contenedor? (https://www.youtube.com/watch?v=x5zGoICZLnU)
 - `YouTube` ¿Qué es Docker y los contenedores? (https://www.youtube.com/watch?v=kkfZs0vJFyU)
 - `YouTube` Volúmenes y redes en Docker (https://www.youtube.com/watch?v=DIDel70dFlI&ab_channel=Programaci%C3%B3nenespa%C3%B1ol)
-- `YouTube` ¿Qué es KUBERNETES? ✅ Relación con DOCKER y CONTENEDORES ▶️ (https://www.youtube.com/watch?v=V86eTbswdQo)
+- `YouTube` ¿Qué es KUBERNETES? Relación con DOCKER y CONTENEDORES (https://www.youtube.com/watch?v=V86eTbswdQo)
 #### Contenidos Alura:
 - `Artículo` Empezando con Docker (https://www.aluracursos.com/blog/empezando-con-docker)
 - `Artículo` Creando volúmenes con Docker (https://www.aluracursos.com/blog/creando-volumenes-con-docker)
@@ -387,7 +387,7 @@
 - `Web` HTTP Dogs (https://http.dog/)
 - `YouTube` Peticiones, Métodos Http y Códigos de estado. (https://www.youtube.com/watch?v=gBK-Mfa0lw8)
 - `YouTube` SSL, TLS, HTTPS, HTTP - Explicado Fácilmente (https://www.youtube.com/watch?v=6HJAWFenYx8&ab_channel=ProfeSang)
-- `YouTube` ⭐Protocolo HTTP 🖥️ Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web 🌎 (https://www.youtube.com/watch?v=l2MihYAj0Iw)
+- `YouTube` Protocolo HTTP Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web (https://www.youtube.com/watch?v=l2MihYAj0Iw)
 - `YouTube` REST y los Verbos de HTTP (https://www.youtube.com/watch?v=OHBHeAPoZ8E)
 #### Contenidos Alura:
 - `Artículo` HTTP: Desmitificando el protocolo Web (https://www.aluracursos.com/blog/http-desmitificando-el-protocolo)
@@ -406,7 +406,7 @@
 - `Web` MDN Web Docs: JSON (https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/JSON)
 - `Web` MDN Web Docs: Trabajando con JSON (https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/JSON)
 - `YouTube` ¿Que és JSON y cómo funciona? (https://www.youtube.com/watch?v=z8qk7T_2sWg&ab_channel=SoyDalto)
-- `YouTube` ⭐¿Qué es JSON? ¿Cuál es su SINTAXIS? 🖥️¿Cómo crear un archivo JSON? | DESARROLLO WEB 🌎 (https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode)
+- `YouTube` ¿Qué es JSON? ¿Cuál es su SINTAXIS? ¿Cómo crear un archivo JSON? | DESARROLLO WEB (https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode)
 #### Contenidos Alura:
 - `Artículo` ¿Que es Json? (https://www.aluracursos.com/blog/que-es-json)
 - `Artículo` ¿JSON y Objeto JavaScript son lo mismo? (https://www.aluracursos.com/blog/json-y-objeto-javascript-son-lo-mismo)
@@ -422,7 +422,7 @@
 - `Web` Uso de argumentos de la línea de comandos para Terminal Windows (https://learn.microsoft.com/es-es/windows/terminal/command-line-arguments?tabs=windows)
 - `Artículo` Interfaz de línea de comandos o CLI (https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI)
 - `Artículo` El Manual de Comandos de Linux (https://www.freecodecamp.org/espanol/news/comandos-de-linux/)
-- `YouTube` Consola vs Terminal vs Shell vs CLI 💻 ¿Qué es la terminal? (https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX)
+- `YouTube` Consola vs Terminal vs Shell vs CLI ¿Qué es la terminal? (https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX)
 - `YouTube` Aprende la linea de comandos en un mac - bash scripting (https://www.youtube.com/watch?v=vfwA3pUnVOg&ab_channel=Datademia)
 - `YouTube` freeCodeCamp.org: Command Line Crash Course (https://www.youtube.com/watch?v=yz7nYlnXLfE)
 - `YouTube` Traversy Media: Command Line Crash Course For Beginners - Terminal Commands (https://www.youtube.com/watch?v=uwAqEzhyjtw)
@@ -451,7 +451,7 @@
 - `Artículo` Cloud Computing para principiantes (https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/)
 - `Artículo` ¿Qué es Google Cloud y para qué sirve? (https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform)
 - `YouTube` ¿Qué es computación en la nube? | ¿Qué es cloud computing? | Explicado en 4 minutos (https://youtu.be/MCKdahh2lSo)
-- `YouTube` 📌CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (https://youtu.be/VR8aXePkQ5M)
+- `YouTube` CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (https://youtu.be/VR8aXePkQ5M)
 - `YouTube` ¿Qué es AWS? (https://www.youtube.com/watch?v=x2vrg7HuM6g)
 - `YouTube` ¿ Cómo empiezo con Google Cloud? (Hablemos en Cloud) (https://www.youtube.com/watch?v=OiDWqu0oQfo)
 - `YouTube` Introducción a la infraestructura de Google Cloud (https://www.youtube.com/watch?v=209DGQCism4)
@@ -527,7 +527,7 @@
 - `Web` Design Patterns: conoce los diferentes tipos que existen y sus beneficios (https://www.hostgator.mx/blog/design-patterns-que-debes-saber/)
 - `Podcast` Patrones Diseño, ventajas y desventajas (https://open.spotify.com/episode/3VjQHnPvusU6zz5PylMVFu?si=a613cb4c157e4055)
 - `Podcast` Patrones Diseño (https://open.spotify.com/episode/6QO1HYdAgzrMGLVpz2kn0C?si=c95296f387c4490a)
-- `YouTube` 🔹 Patrones de diseño software: Repaso completo en 10 minutos (https://www.youtube.com/watch?v=6BHOeDL8vls)
+- `YouTube` Patrones de diseño software: Repaso completo en 10 minutos (https://www.youtube.com/watch?v=6BHOeDL8vls)
 #### Contenidos Alura:
 - `Artículo` Design Patterns: Breve introducción a los patrones de diseño (https://www.aluracursos.com/blog/design-patterns-introduccion-a-los-patrones-de-diseno)
 

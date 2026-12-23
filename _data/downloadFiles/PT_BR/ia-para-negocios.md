@@ -268,16 +268,22 @@
 - Criar gráficos
 #### Conteúdos
 - `Site` Microsoft: Treinamento em vídeo do Excel (https://support.microsoft.com/pt-br/office/treinamento-em-v%C3%ADdeo-do-excel-9bc05390-e94c-46af-a5b3-d7c22f6990bb)
-- `YouTube` Curso de Excel Online: O guia para Iniciantes no Excel (https://www.youtube.com/watch?v=6Mvh4ILpQZc)
-- `YouTube` Curso de Excel Online: Aprenda PROCV em 5 Exemplos no Excel (https://www.youtube.com/watch?v=vUobVi_uiYE)
-- `YouTube` Excel Online: Como Criar Gráfico Interativo no Excel para Iniciantes (https://www.youtube.com/watch?v=MifgTFzE1JQ&ab_channel=CursodeExcelOnline)
+- `YouTube` Aprenda Excel do Básico ao Avançado de Modo Prático (https://www.youtube.com/watch?v=BFswmJLguCs)
+- `YouTube` PROCV no Excel: Tutorial COMPLETO para Iniciantes (Fácil e Prático) (https://www.youtube.com/watch?v=jRoCGJlDMBU)
+- `YouTube` Gráfico Dinâmico no Excel Passo a Passo (https://www.youtube.com/watch?v=5pUaGtKMKWg)
 #### Conteúdos Alura:
 - `Artigo` Como usar o Excel? — um guia completo para iniciantes (https://www.alura.com.br/artigos/excel)
+- `Artigo` O Excel ainda é relevante para os profissionais modernos? (https://www.alura.com.br/artigos/excel-profissionais-modernos)
+- `Artigo` Excel Online: o que é, para que serve e como usá-lo (https://www.alura.com.br/artigos/excel-online)
+- `Artigo` Como usar o Excel para fazer controle financeiro eficaz (https://www.alura.com.br/artigos/excel-para-controle-financeiro)
+- `Artigo` Google Sheets ou Microsoft Excel: qual ferramenta escolher? (https://www.alura.com.br/artigos/google-sheets-ou-microsoft-excel-qual-ferramenta-escolher)
+- `Artigo` Funções X: ainda existem profissionais que não usam as funções PROCX e CORRESPX? (https://www.alura.com.br/artigos/funcoes-x-profissionais-funcoes-procx-correspx)
 - `YouTube` Alura: Como o Excel pode te ajudar no dia a dia (https://www.youtube.com/watch?v=oIpz1WaRT3E)
-- `YouTube` Alura: Excel Procx (https://www.youtube.com/watch?v=ml16FyTyP_U)
-- `Curso` Formação Excel (https://www.alura.com.br/formacao-excel)
-- `Curso` Formação Business Intelligence com Excel (https://cursos.alura.com.br/formacao-business-intelligence-excel)
-- `Curso` Formação Excel Finanças (https://www.alura.com.br/formacao-excel-financas)
+- `YouTube` Tutorial de 8 MINUTOS: como fazer PROCV e PROCX no EXCEL? (https://www.youtube.com/watch?v=gg_Eelo7gEcps://)
+- `Curso` Trilha Excel (https://www.alura.com.br/formacao-excel)
+- `Curso` Trilha Business Intelligence com Excel (https://www.alura.com.br/formacao-business-intelligence-excel)
+- `Curso` Trilha Excel Finanças (https://www.alura.com.br/formacao-excel-financas)
+- `Curso` Excel para análise de dados: funções, tabelas e gráficos (https://www.alura.com.br/curso-online-excel-analise-dados-funcoes-tabelas-graficos)
 
 ### Power BI:
 - O Microsoft Power BI é um serviço de análise de negócios e analise de dados da Microsoft. O objetivo do Power BI é fornecer visualizações interativas e recursos de business intelligence (BI) em uma interface para que os usuários finais criem relatórios e dashboards personalizados.
@@ -287,11 +293,14 @@
 - Os recursos são adequados para iniciantes que desejam aprender sobre o Power BI e também para usuários avançados em busca de aprimoramento.
 - O Guia oferece uma oportunidade de aprofundamento no mundo do Power BI, fornecendo conhecimentos abrangentes sobre visualização e análise de dados.
 #### Conteúdos
+- `Artigo` O que é Power Query? (https://learn.microsoft.com/pt-br/power-query/power-query-what-is-power-query)
 - `Artigo` Especificação da linguagem do Power Query M - Microsoft (https://learn.microsoft.com/pt-br/powerquery-m/power-query-m-language-specification)
 - `Curso` Microsoft Learn Power BI (https://learn.microsoft.com/pt-br/training/browse/?products=power-bi)
-- `Curso` Introdução às expressões no Power Automate (https://learn.microsoft.com/pt-br/training/modules/introduction-expressions/)
+- `Artigo` Visão geral do DAX (https://learn.microsoft.com/pt-br/dax/dax-overview)
+- `YouTube` Power BI for Data Analytics - Full Course for Beginners (https://www.youtube.com/watch?v=FwjaHCVNBWA)
 #### Conteúdos Alura:
-- `Curso` Formação Dominando o Power BI (https://cursos.alura.com.br/formacao-dominando-power-bi)
+- `Curso` Trilha Dominando o Power BI (https://cursos.alura.com.br/formacao-dominando-power-bi)
+- `Curso` Trilha Praticando Power BI (https://www.alura.com.br/formacao-praticando-power-bi)
 
 ### Análise e Visualização de Dados (BI):
 - Esses conteúdos abrangem o campo da análise de dados e visualização de informações, com foco no Power BI, Tableau, Qlik Sense e Google Sheets.
@@ -308,6 +317,7 @@
 - `Curso` Gerenciar workspaces e conjuntos de dados no Power BI (https://learn.microsoft.com/pt-br/training/paths/manage-workspaces-datasets-power-bi/?ns-enrollment-type=Collection&ns-enrollment-id=djwu3eywpk4nm)
 #### Conteúdos Alura:
 - `Artigo` O que é um dashboard? (https://www.alura.com.br/artigos/dashboard)
+- `Artigo` Análise de dados: como começar e se preparar para a área (https://www.alura.com.br/artigos/analise-de-dados)
 - `Podcast` Análise de Dados no Brasil (https://cursos.alura.com.br/extra/hipsterstech/analise-de-dados-no-brasil-hipsters-ponto-tech-402-a9261)
 - `Artigo` Qlik: O que é, quais seus Produtos e Licenças? (https://www.alura.com.br/artigos/qlik-o-que-e)
 - `Artigo` O que é Tableau, quais seus produtos e Como Funciona? (https://www.alura.com.br/artigos/o-que-e-tableau)
@@ -318,7 +328,6 @@
 - `Curso` Formação Tableau (https://www.alura.com.br/formacao-tableau)
 - `Curso` Formação Looker Studio (https://www.alura.com.br/formacao-google-looker-studio)
 - `Curso` Formação Qlik Sense (https://www.alura.com.br/formacao-qlik-sense)
-- `Curso` Formação MicroStrategy Workstation (https://cursos.alura.com.br/formacao-microstrategy-workstation)
 
 ### Storytelling com dados:
 - Storytelling é uma forma de contar histórias que engajam e chamam a atenção da pessoa que está ouvindo. Dentro da análise de dados, é algo muito importante para passar as informações ao receptor de modo que o mesmo compreenda não apenas os dados, mas também todo o contexto.
@@ -331,10 +340,11 @@
 - `YouTube` Aprendendo na Prática: [Storytelling com dados] Transforme a Forma Como Você Mostra Seus Dados (https://www.youtube.com/watch?v=8iZk1f8KA8s)
 - `Livro` Storytelling com dados: um guia sobre visualização de dados para profissionais de negócios (https://altabooks.com.br/produto/storytelling-com-dados/)
 #### Conteúdos Alura:
+- `Artigo` Storytelling com dados: transforme seus dados em narrativas envolventes (https://www.alura.com.br/artigos/storytelling-com-dados)
 - `Artigo` Destaque-se com storytelling (https://www.alura.com.br/artigos/destaque-se-com-storytelling)
 - `Artigo` Storytelling: técnicas para uma comunicação eficaz e envolvente (https://www.alura.com.br/artigos/storytelling-para-comunicacao)
-- `Curso` Curso Storytelling: visão de negócios e desenvolvimento pessoal (https://cursos.alura.com.br/course/storytelling-negocios-desenvolvimento-pessoal)
 - `Artigo` Soft Skills mais importantes para a área de dados (https://www.alura.com.br/artigos/soft-skills-mais-importantes-area-dados)
+- `Curso` Data Storytelling: transformando dados em histórias impactantes (https://cursos.alura.com.br/app/course/storytelling-com-dados-e-comunicacao-para-alta-gestao)
 
 ### Análise de negócios:
 - A análise de negócios auxilia os analistas de BI a coletar e analisar as necessidades empresariais, alinhando as soluções de BI com os objetivos.
@@ -356,25 +366,26 @@
 - A governança de dados também promove a colaboração entre as equipes, estabelecendo processos de tomada de decisão baseados em dados confiáveis e padronizados. Isso resulta em uma melhor qualidade das análises, uma base sólida para tomada de decisões estratégicas e uma maior confiança nos dados utilizados para impulsionar as iniciativas de engenharia de dados.
 #### Conteúdos
 - `Site` Azure: O que é governança de dados? (https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-data-governance/)
-- `YouTube` Cultura de qualidade e governança de dados no Grupo Boticário (https://www.youtube.com/watch?v=LTxHPUykq6k)
+- `Artigo` Cartilha orienta sobre governança de dados (https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/arquivos/cartilhas/cartilha_de_governanca_de_dados_volume-1_conceitos_iniciais-2026.pdf)
+- `YouTube` 10 conceitos sobre governança de dados (https://www.youtube.com/watch?v=l-QMBmPnoWQ)
 - `YouTube` A política de governança de dados no Brasil (https://www.youtube.com/watch?v=Ac9J19C5x30)
-- `Artigo` Cartilha orienta sobre governança de dados (https://www.gov.br/economia/pt-br/assuntos/noticias/2022/dezembro/cartilha-orienta-sobre-governanca-de-dados)
 #### Conteúdos Alura:
-- `Artigo` O que é Governança de Dados? (https://www.alura.com.br/artigos/o-que-e-governanca-de-dados)
-- `Curso` “LGPD, conhecendo e entendendo seus impactos” (https://cursos.alura.com.br/course/lgpd-visao-impactos)
-- `Curso` “Governança de TI, gestão de demandas de serviços” (https://cursos.alura.com.br/course/governanca-ti-demandas-servicos)
+- `Artigo` Governança de dados: o que é e dicas de como fazer (https://www.alura.com.br/artigos/o-que-e-governanca-de-dados)
+- `Curso` “LGPD, conhecendo e entendendo seus impactos” (https://www.alura.com.br/curso-online-lgpd-conhecendo-legislacao-proteger-dados-pessoais)
+- `Curso` “Governança de TI, gestão de demandas de serviços” (https://www.alura.com.br/curso-online-governanca-ti-gestao-mudancas-organizacionais-ti)
+- `Curso` Governança de Dados na Prática: Mapas e Organogramas, Ciclo de Vida, Políticas, Metadados e Glossários (https://www.alura.com.br/curso-online-governanca-de-dados-na-pratica-mapas-e-organogramas-ciclo-de-vida-politicas-metadados-e-glossarios)
 ## Habilidade Auxiliar: Gestão, processos e comunicação 
 
 ### Gestão de Processos de Negócios:
 - A Gestão de Processos de Negócios (BPM) é a um disciplina que utiliza vários métodos para descobrir, modelar, analisar, medir, melhorar, otimizar e automatizar processos de negócios.
 #### Conteúdos
 - `Artigo` Gestão de Processos de Negócios (https://felipeaugustosg.medium.com/gest%C3%A3o-de-processos-de-neg%C3%B3cios-9582cf2c762d)
-- `Artigo` BPM + Data Science = ? (https://www.linkedin.com/pulse/bpm-data-science-ewerton-silva/?originalSubdomain=pt)
+- `Artigo` O que é BPM (business process management)? (https://www.ibm.com/br-pt/think/topics/business-process-management)
 - `YouTube` Mauricio Aizawa - Organize na Prática: Gestão de Processos BPM - Do Fluxograma a Prática (https://www.youtube.com/watch?v=JG1aBDJ11LE)
-- `YouTube` Sheila Nicolini: BPM - Gerenciamento de Processo de Negócio (https://www.youtube.com/watch?v=MDY6heVzqEE)
-- `YouTube` Webinar Lecom: Data Science e BPM (https://www.youtube.com/watch?v=6FA2cYqkYSk)
+- `YouTube` Gestão por Processos - Gerenciamento de processos de negócios: BPM (“Business Process Management”) (https://www.youtube.com/watch?v=gD22R5r7s9Y)
 #### Conteúdos Alura:
-- `Curso` Formação Modelagem e melhorias de processos de negócios (https://cursos.alura.com.br/formacao-modelagem-melhorias-processos-negocios)
+- `Curso` Gestão de processos: o que é e como fazer (https://www.alura.com.br/artigos/gestao-de-processos)
+- `Curso` Formação Modelagem e melhorias de processos de negócios (https://www.alura.com.br/formacao-modelagem-melhorias-processos-negocios)
 
 ### Gestão de Projetos:
 - Compreender os fundamentos da gestão de projetos e sua aplicação no ambiente corporativo.
@@ -439,16 +450,14 @@
 #### Conteúdos
 - `Artigo` Um guia básico para criar uma interface antes de abrir o Figma (https://brasil.uxdesign.cc/um-guia-b%C3%A1sico-para-criar-uma-interface-antes-de-abrir-o-figma-87d1c651c91f)
 - `YouTube` Letícia Smirelli: Design de Dashboard utilizando Figma (https://www.youtube.com/watch?v=dphoDzhVgtQ)
+- `YouTube` Design de Dashboards com Figma para Power BI (https://youtube.com/playlist?list=PLDUa2NNytcFJ62oFQr80weOpBYiyey7H2&si=sw-0PzBUAt4GOUQJ)
 #### Conteúdos Alura:
-- `Curso` Formação Figma (https://cursos.alura.com.br/formacao-figma)
-- `Curso` Formação Canva (https://cursos.alura.com.br/formacao-canva)
+- `Curso` UX Design: construindo dashboard com Power BI (https://www.alura.com.br/curso-online-ux-design-construindo-dashboard-power-bi)
+- `Curso` UX Design: criando um storytelling com dados (https://www.alura.com.br/curso-online-ux-design-criando-storytelling-dados)
+- `Curso` Trilha Figma (https://www.alura.com.br/formacao-figma)
+- `Curso` Trilha Apresentações de alto impacto (https://www.alura.com.br/formacao-apresentacoes-alto-impacto)
+- `Curso` Formação Canva (https://www.alura.com.br/formacao-canva)
+- `Podcast` A plataforma CANVA -- Layers ponto tech #72 (https://hipsters.network/podcast/extra/layerstech/a-plataforma-canva-layers-ponto-tech-72-a1462)
+- `Curso` Canva: criando apresentações (https://www.alura.com.br/curso-online-canva-criando-apresentacoes)
 - `Artigo` Crie uma paleta de cores incrível para o seu site | Alura (https://www.alura.com.br/artigos/crie-paleta-cores-incrivel-seu-site)
-- `Conteúdo` Design de apresentações: trabalhando com o Power Point (https://www.alura.com.br/curso-online-apresentacao-power-point)
-- `Conteúdo` Comunicação corporativa: usando PowerPoint de forma efetiva (https://www.alura.com.br/curso-online-comunicacao-corporativa-powerpoint)
-- `Podcast` A plataforma CANVA -- Layers ponto tech #72 (https://cursos.alura.com.br/extra/layerstech/a-plataforma-canva-layers-ponto-tech-72-a1462)
-- `Conteúdo` Canva: viabilizando soluções para artes no Instagram e Twitter (https://www.alura.com.br/curso-online-canva-solucoes-artes-instagram-twitter)
-- `Conteúdo` Canva: criando o material gráfico para um podcast (https://www.alura.com.br/curso-online-introducao-canva-criando-material-grafico-podcast)
 - `Artigo` 10 tipografias gratuitas para um design incrível | Alura (https://www.alura.com.br/artigos/10-tipografias-gratuitas-design-incrivel)
-- `Conteúdo` Canva: editando imagens (https://www.alura.com.br/curso-online-canva-editando-imagens)
-- `Conteúdo` Canva: criando apresentações (https://www.alura.com.br/curso-online-canva-criando-apresentacoes)
-- `Podcast` Design Thinking -- Layers ponto tech #43 (https://www.layerspontotech.com.br/2021/08/30/design-thinking-layers-ponto-tech-43/)

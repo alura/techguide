@@ -79,52 +79,60 @@
       line-height: 1.7;
     }
 
-    li > code {
+    li>code {
       color: #002a42;
       background-color: #6dd5ec;
       padding: 2px 4px;
       border-radius: 4px;
       font-size: 0.9em;
     }
-    li > code[data-kind="article"],
-    li > code[data-kind="articulo"],
-    li > code[data-kind="artigo"] {
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
       background-color: #FDB9C6;
       color: #670032;
     }
-    li > code[data-kind="course"],
-    li > code[data-kind="curso"] {
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
       background-color: #BEEC6D;
       color: #043300;
     }
-    li > code[data-kind="youtube"] {
+
+    li>code[data-kind="youtube"] {
       background-color: #FF0000;
       color: #FFFFFF;
     }
-    li > code[data-kind="podcast"] {
+
+    li>code[data-kind="podcast"] {
       background-color: #AB7EE4;
       color: #300031;
     }
-    li > code[data-kind="content"],
-    li > code[data-kind="conteudo"],
-    li > code[data-kind="conteúdo"] {
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="aluraplus"],
-    li > code[data-kind="alura+"] {
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="challenge"],
-    li > code[data-kind="desafio"] {
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
       background-color: #162639;
       color: #FFFFFF;
     }
-    li > code[data-kind="book"],
-    li > code[data-kind="reto"],
-    li > code[data-kind="livro"],
-    li > code[data-kind="libro"] {
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
       background-color: #CADCEA;
       color: #333333;
     }
@@ -223,10 +231,25 @@
         padding: 20px;
       }
 
-      .nivel {
-        break-inside: avoid;
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
       }
 
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
       h1,
       h2,
       h3,
@@ -234,9 +257,11 @@
         break-after: avoid;
       }
 
-      .checkbox-wrapper input[type="checkbox"] {
-        -webkit-print-color-adjust: exact;
-        color-adjust: exact;
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
       }
     }
   </style>
@@ -568,7 +593,7 @@
 <li><code data-kind="artículo">Artículo</code> Cloud Computing para principiantes (<a href="https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/">https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> ¿Qué es Google Cloud y para qué sirve? (<a href="https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform">https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es computación en la nube? | ¿Qué es cloud computing? | Explicado en 4 minutos (<a href="https://youtu.be/MCKdahh2lSo">https://youtu.be/MCKdahh2lSo</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 📌CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (<a href="https://youtu.be/VR8aXePkQ5M">https://youtu.be/VR8aXePkQ5M</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (<a href="https://youtu.be/VR8aXePkQ5M">https://youtu.be/VR8aXePkQ5M</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es AWS? (<a href="https://www.youtube.com/watch?v=x2vrg7HuM6g">https://www.youtube.com/watch?v=x2vrg7HuM6g</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿ Cómo empiezo con Google Cloud? (Hablemos en Cloud) (<a href="https://www.youtube.com/watch?v=OiDWqu0oQfo">https://www.youtube.com/watch?v=OiDWqu0oQfo</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Introducción a la infraestructura de Google Cloud (<a href="https://www.youtube.com/watch?v=209DGQCism4">https://www.youtube.com/watch?v=209DGQCism4</a>)</li>
@@ -779,9 +804,9 @@
 <ul><li><code data-kind="web">Web</code> R para principiantes (<a href="https://bookdown.org/jboscomendoza/r-principiantes4/">https://bookdown.org/jboscomendoza/r-principiantes4/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> ¿Qué es la programación en R? (<a href="https://talently.tech/blog/programacion-en-r/">https://talently.tech/blog/programacion-en-r/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Visualización de Datos con ggplot2 (<a href="https://rpubs.com/Data4HR/visualizacion-humanos-reales">https://rpubs.com/Data4HR/visualizacion-humanos-reales</a>)</li>
-<li><code data-kind="artículo">Artículo</code> ¿Tablas en PDF? También hay respuesta en R🙃 (<a href="https://medium.com/tacosdedatos/tablas-en-pdf-tambi%C3%A9n-hay-respuesta-en-r-23389d82b63c">https://medium.com/tacosdedatos/tablas-en-pdf-también-hay-respuesta-en-r-23389d82b63c</a>)</li>
+<li><code data-kind="artículo">Artículo</code> ¿Tablas en PDF? También hay respuesta en R (<a href="https://medium.com/tacosdedatos/tablas-en-pdf-tambi%C3%A9n-hay-respuesta-en-r-23389d82b63c">https://medium.com/tacosdedatos/tablas-en-pdf-también-hay-respuesta-en-r-23389d82b63c</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es R y para qué nos sirve? | Aprende a utilizar R (<a href="https://www.youtube.com/watch?v=3hR2A2nCI4U">https://www.youtube.com/watch?v=3hR2A2nCI4U</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 3 diferencias entre 💻 R vs Python 🐍 para DATA SCIENCE (<a href="https://www.youtube.com/watch?v=doLXHVBbknw&ab_channel=RafaGonzalezGouveia">https://www.youtube.com/watch?v=doLXHVBbknw&amp;ab_channel=RafaGonzalezGouveia</a>)</li>
+<li><code data-kind="youtube">YouTube</code> 3 diferencias entre R vs Python para DATA SCIENCE (<a href="https://www.youtube.com/watch?v=doLXHVBbknw&ab_channel=RafaGonzalezGouveia">https://www.youtube.com/watch?v=doLXHVBbknw&amp;ab_channel=RafaGonzalezGouveia</a>)</li>
 <li><code data-kind="curso">Curso</code> R. Curso de introducción a R. Aprende desde cero. (<a href="https://www.udemy.com/course/curso-de-introduccion-a-r/">https://www.udemy.com/course/curso-de-introduccion-a-r/</a>)</li>
 </ul>
   </div>

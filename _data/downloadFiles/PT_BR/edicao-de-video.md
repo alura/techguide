@@ -149,14 +149,12 @@
 ### Framer Motion:
 - Criar animações
 #### Conteúdos
-- `Site` Documentação: Framer Motion (inglês) (https://www.framer.com/motion/)
-- `Artigo` Framer Motion + React (Exemplo de Utilização) (https://medium.com/@leonardord99/framer-motion-react-514f39a9d03e)
-- `Artigo` Galeria De Páginas Deslizantes Animadas Usando Framer-motion E React.js (https://acervolima.com/galeria-de-paginas-deslizantes-animadas-usando-framer-motion-e-react-js/)
-- `YouTube` PedroTech: Animations In React - Framer-Motion Tutorial (inglês) (https://www.youtube.com/watch?v=GOuwOI-WSkE)
+- `Site` Motion (antigo Framer Motion): Get started with React (inglês) (https://motion.dev/docs/react)
+- `Site` Motion: React animation (inglês) (https://motion.dev/docs/react-animation)
+- `Site` Motion: AnimatePresence (inglês) (https://motion.dev/docs/react-animate-presence)
+- `Artigo` web.dev: Como criar animações CSS de alto desempenho (https://web.dev/articles/animations-guide?hl=pt-br)
 #### Conteúdos Alura:
-- `Artigo` TL Draw: o que é e como escrever códigos com desenhos (https://www.alura.com.br/artigos/tl-draw)
-- `Curso` Framer: construindo um portal do colaborador com IA (https://cursos.alura.com.br/course/framer-construindo-portal-colaborador-ia)
-- `Curso` Framer: criando seu e-commerce com IA (https://cursos.alura.com.br/formacao-framer-criando-e-commerce-ia)
+- `Curso` Framer: crie sites interativos e acessíveis (https://www.alura.com.br/curso-online-framer-crie-sites-interativos-acessiveis)
 ## Habilidade Auxiliar: Digital Marketing 
 
 ### Explorando conceitos de Marketing Digital:

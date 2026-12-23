@@ -79,52 +79,60 @@
       line-height: 1.7;
     }
 
-    li > code {
+    li>code {
       color: #002a42;
       background-color: #6dd5ec;
       padding: 2px 4px;
       border-radius: 4px;
       font-size: 0.9em;
     }
-    li > code[data-kind="article"],
-    li > code[data-kind="articulo"],
-    li > code[data-kind="artigo"] {
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
       background-color: #FDB9C6;
       color: #670032;
     }
-    li > code[data-kind="course"],
-    li > code[data-kind="curso"] {
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
       background-color: #BEEC6D;
       color: #043300;
     }
-    li > code[data-kind="youtube"] {
+
+    li>code[data-kind="youtube"] {
       background-color: #FF0000;
       color: #FFFFFF;
     }
-    li > code[data-kind="podcast"] {
+
+    li>code[data-kind="podcast"] {
       background-color: #AB7EE4;
       color: #300031;
     }
-    li > code[data-kind="content"],
-    li > code[data-kind="conteudo"],
-    li > code[data-kind="conteúdo"] {
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="aluraplus"],
-    li > code[data-kind="alura+"] {
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="challenge"],
-    li > code[data-kind="desafio"] {
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
       background-color: #162639;
       color: #FFFFFF;
     }
-    li > code[data-kind="book"],
-    li > code[data-kind="reto"],
-    li > code[data-kind="livro"],
-    li > code[data-kind="libro"] {
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
       background-color: #CADCEA;
       color: #333333;
     }
@@ -223,10 +231,25 @@
         padding: 20px;
       }
 
-      .nivel {
-        break-inside: avoid;
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
       }
 
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
       h1,
       h2,
       h3,
@@ -234,9 +257,11 @@
         break-after: avoid;
       }
 
-      .checkbox-wrapper input[type="checkbox"] {
-        -webkit-print-color-adjust: exact;
-        color-adjust: exact;
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
       }
     }
   </style>
@@ -271,9 +296,9 @@
 <li><code data-kind="artículo">Artículo</code> Variables y tipos de datos básicos en Python (<a href="https://soka.gitlab.io/blog/post/2022-07-19-python-vars-intro-numbers/">https://soka.gitlab.io/blog/post/2022-07-19-python-vars-intro-numbers/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Sentencia If Else de Python: Explicación de las sentencias condicionales (<a href="https://www.freecodecamp.org/espanol/news/sentencia-if-else-de-python-explicacion-de-las-sentencias-condiciones/">https://www.freecodecamp.org/espanol/news/sentencia-if-else-de-python-explicacion-de-las-sentencias-condiciones/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Pasos iniciales para utilizar la biblioteca Requests de Python (<a href="https://www.digitalocean.com/community/tutorials/how-to-get-started-with-the-requests-library-in-python-es">https://www.digitalocean.com/community/tutorials/how-to-get-started-with-the-requests-library-in-python-es</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Manejo de entrada y salida de datos | Curso de Python desde cero 🐍 (<a href="https://www.youtube.com/watch?v=Sei1sItfocw">https://www.youtube.com/watch?v=Sei1sItfocw</a>)</li>
-<li><code data-kind="youtube">YouTube</code> CURSO de PYTHON 2020 🐍 CONSTRUCTORES (<a href="https://www.youtube.com/watch?v=ElObT5rOx2M">https://www.youtube.com/watch?v=ElObT5rOx2M</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Curso Python 🐍| Tipos de datos en Python, Enteros, Float, String, Booleanos 🔢🔡 (<a href="https://www.youtube.com/watch?v=R3eQs-AsB_w">https://www.youtube.com/watch?v=R3eQs-AsB_w</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Manejo de entrada y salida de datos | Curso de Python desde cero (<a href="https://www.youtube.com/watch?v=Sei1sItfocw">https://www.youtube.com/watch?v=Sei1sItfocw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CURSO de PYTHON 2020 CONSTRUCTORES (<a href="https://www.youtube.com/watch?v=ElObT5rOx2M">https://www.youtube.com/watch?v=ElObT5rOx2M</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Curso Python | Tipos de datos en Python, Enteros, Float, String, Booleanos (<a href="https://www.youtube.com/watch?v=R3eQs-AsB_w">https://www.youtube.com/watch?v=R3eQs-AsB_w</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> Python - Una introducción al Lenguaje (<a href="https://www.aluracursos.com/blog/python-una-introduccion-al-lenguaje">https://www.aluracursos.com/blog/python-una-introduccion-al-lenguaje</a>)</li>
@@ -307,7 +332,7 @@
 <li><code data-kind="artículo">Artículo</code> Programación Orientada a Objetos (<a href="https://ellibrodepython.com/programacion-orientada-a-objetos-python">https://ellibrodepython.com/programacion-orientada-a-objetos-python</a>)</li>
 <li><code data-kind="youtube">YouTube</code> 4 Principios de la Programación Orientada a Objetos (<a href="https://www.youtube.com/watch?v=Uk1C1NARZjU">https://www.youtube.com/watch?v=Uk1C1NARZjU</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Mini Curso: POO con PHP (básico) (<a href="https://youtu.be/Ben_VC2rm10">https://youtu.be/Ben_VC2rm10</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 🟡¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (<a href="https://www.youtube.com/watch?v=KwT1F7uL5rA">https://www.youtube.com/watch?v=KwT1F7uL5rA</a>)</li>
+<li><code data-kind="youtube">YouTube</code> ¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (<a href="https://www.youtube.com/watch?v=KwT1F7uL5rA">https://www.youtube.com/watch?v=KwT1F7uL5rA</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="youtube">YouTube</code> Alura Latam: ¿Qué es la Programación Orientada a Objetos? (<a href="https://www.youtube.com/watch?v=Oigen2sjagk">https://www.youtube.com/watch?v=Oigen2sjagk</a>)</li>
@@ -372,7 +397,7 @@
 <ul><li><code data-kind="artículo">Artículo</code> Listas en Python, uso y creación (<a href="https://www.linkedin.com/pulse/listas-en-python-uso-y-creaci%C3%B3n-alejandro-alomia/?originalSubdomain=es">https://www.linkedin.com/pulse/listas-en-python-uso-y-creación-alejandro-alomia/?originalSubdomain=es</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Conjuntos, sets en Python (<a href="https://atareao.es/pyldora/conjuntos-sets-en-python/">https://atareao.es/pyldora/conjuntos-sets-en-python/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Diccionarios, Tuplas y Sets (<a href="https://makeitrealcamp.gitbook.io/guias-de-make-it-real/python/diccionarios-tuplas-y-sets">https://makeitrealcamp.gitbook.io/guias-de-make-it-real/python/diccionarios-tuplas-y-sets</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Cómo hacer LISTAS 📒 en Python 🐍💻 #05 [Curso Python Data Science Español] (<a href="https://www.youtube.com/watch?v=z0xmmJ3BEPE">https://www.youtube.com/watch?v=z0xmmJ3BEPE</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Cómo hacer LISTAS en Python #05 [Curso Python Data Science Español] (<a href="https://www.youtube.com/watch?v=z0xmmJ3BEPE">https://www.youtube.com/watch?v=z0xmmJ3BEPE</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Sets - 19 - Python tutorial en español (<a href="https://www.youtube.com/watch?v=s3xbRvBaZcs">https://www.youtube.com/watch?v=s3xbRvBaZcs</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Diccionario de funciones - 28 - Python Intermedio tutorial en español (<a href="https://www.youtube.com/watch?v=fkqeQUiVN-Q">https://www.youtube.com/watch?v=fkqeQUiVN-Q</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Listas, Tuples, Sets, Strings y Diccionarios en PYTHON (<a href="https://www.youtube.com/watch?v=CCUNuqqn7PQ">https://www.youtube.com/watch?v=CCUNuqqn7PQ</a>)</li>
@@ -594,7 +619,7 @@
 <li><code data-kind="youtube">YouTube</code> ¿Que es un contenedor? (<a href="https://www.youtube.com/watch?v=x5zGoICZLnU">https://www.youtube.com/watch?v=x5zGoICZLnU</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es Docker y los contenedores? (<a href="https://www.youtube.com/watch?v=kkfZs0vJFyU">https://www.youtube.com/watch?v=kkfZs0vJFyU</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Volúmenes y redes en Docker (<a href="https://www.youtube.com/watch?v=DIDel70dFlI&ab_channel=Programaci%C3%B3nenespa%C3%B1ol">https://www.youtube.com/watch?v=DIDel70dFlI&amp;ab_channel=Programaci%C3%B3nenespa%C3%B1ol</a>)</li>
-<li><code data-kind="youtube">YouTube</code> ¿Qué es KUBERNETES? ✅ Relación con DOCKER y CONTENEDORES ▶️ (<a href="https://www.youtube.com/watch?v=V86eTbswdQo">https://www.youtube.com/watch?v=V86eTbswdQo</a>)</li>
+<li><code data-kind="youtube">YouTube</code> ¿Qué es KUBERNETES? Relación con DOCKER y CONTENEDORES (<a href="https://www.youtube.com/watch?v=V86eTbswdQo">https://www.youtube.com/watch?v=V86eTbswdQo</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> Empezando con Docker (<a href="https://www.aluracursos.com/blog/empezando-con-docker">https://www.aluracursos.com/blog/empezando-con-docker</a>)</li>
@@ -665,7 +690,7 @@
 <h4>Contenidos</h4>
 <ul><li><code data-kind="artículo">Artículo</code> Clases: métodos mágicos y propiedades (<a href="https://recursospython.com/guias-y-manuales/clases-metodos-magicos-y-propiedades/">https://recursospython.com/guias-y-manuales/clases-metodos-magicos-y-propiedades/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Python if <strong>name</strong> == <strong>main</strong> Explicado con ejemplos de código (<a href="https://www.freecodecamp.org/espanol/news/python-if-name-main/">https://www.freecodecamp.org/espanol/news/python-if-name-main/</a>)</li>
-<li><code data-kind="youtube">YouTube</code> POO en Python 02. Métodos especiales👨‍🏫 💻 (<a href="https://www.youtube.com/watch?v=goFjfPklfcg">https://www.youtube.com/watch?v=goFjfPklfcg</a>)</li>
+<li><code data-kind="youtube">YouTube</code> POO en Python 02. Métodos especiales (<a href="https://www.youtube.com/watch?v=goFjfPklfcg">https://www.youtube.com/watch?v=goFjfPklfcg</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Programación con Python 8 - Métodos mágicos (sobrecarga de operadores) (<a href="https://www.youtube.com/watch?v=JDLzMNzvLis">https://www.youtube.com/watch?v=JDLzMNzvLis</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
@@ -777,7 +802,7 @@
 <li><code data-kind="web">Web</code> HTTP Dogs (<a href="https://http.dog/">https://http.dog/</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Peticiones, Métodos Http y Códigos de estado. (<a href="https://www.youtube.com/watch?v=gBK-Mfa0lw8">https://www.youtube.com/watch?v=gBK-Mfa0lw8</a>)</li>
 <li><code data-kind="youtube">YouTube</code> SSL, TLS, HTTPS, HTTP - Explicado Fácilmente (<a href="https://www.youtube.com/watch?v=6HJAWFenYx8&ab_channel=ProfeSang">https://www.youtube.com/watch?v=6HJAWFenYx8&amp;ab_channel=ProfeSang</a>)</li>
-<li><code data-kind="youtube">YouTube</code> ⭐Protocolo HTTP 🖥️ Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web 🌎 (<a href="https://www.youtube.com/watch?v=l2MihYAj0Iw">https://www.youtube.com/watch?v=l2MihYAj0Iw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Protocolo HTTP Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web (<a href="https://www.youtube.com/watch?v=l2MihYAj0Iw">https://www.youtube.com/watch?v=l2MihYAj0Iw</a>)</li>
 <li><code data-kind="youtube">YouTube</code> REST y los Verbos de HTTP (<a href="https://www.youtube.com/watch?v=OHBHeAPoZ8E">https://www.youtube.com/watch?v=OHBHeAPoZ8E</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
@@ -798,7 +823,7 @@
 <ul><li><code data-kind="web">Web</code> MDN Web Docs: JSON (<a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/JSON">https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/JSON</a>)</li>
 <li><code data-kind="web">Web</code> MDN Web Docs: Trabajando con JSON (<a href="https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/JSON">https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/JSON</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Que és JSON y cómo funciona? (<a href="https://www.youtube.com/watch?v=z8qk7T_2sWg&ab_channel=SoyDalto">https://www.youtube.com/watch?v=z8qk7T_2sWg&amp;ab_channel=SoyDalto</a>)</li>
-<li><code data-kind="youtube">YouTube</code> ⭐¿Qué es JSON? ¿Cuál es su SINTAXIS? 🖥️¿Cómo crear un archivo JSON? | DESARROLLO WEB 🌎 (<a href="https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode">https://www.youtube.com/watch?v=RhxOTqFbI5Q&amp;ab_channel=TodoCode</a>)</li>
+<li><code data-kind="youtube">YouTube</code> ¿Qué es JSON? ¿Cuál es su SINTAXIS? ¿Cómo crear un archivo JSON? | DESARROLLO WEB (<a href="https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode">https://www.youtube.com/watch?v=RhxOTqFbI5Q&amp;ab_channel=TodoCode</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> ¿Que es Json? (<a href="https://www.aluracursos.com/blog/que-es-json">https://www.aluracursos.com/blog/que-es-json</a>)</li>
@@ -816,7 +841,7 @@
 <li><code data-kind="web">Web</code> Uso de argumentos de la línea de comandos para Terminal Windows (<a href="https://learn.microsoft.com/es-es/windows/terminal/command-line-arguments?tabs=windows">https://learn.microsoft.com/es-es/windows/terminal/command-line-arguments?tabs=windows</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Interfaz de línea de comandos o CLI (<a href="https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI">https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI</a>)</li>
 <li><code data-kind="artículo">Artículo</code> El Manual de Comandos de Linux (<a href="https://www.freecodecamp.org/espanol/news/comandos-de-linux/">https://www.freecodecamp.org/espanol/news/comandos-de-linux/</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Consola vs Terminal vs Shell vs CLI 💻 ¿Qué es la terminal? (<a href="https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX">https://www.youtube.com/watch?v=1YxHXBsVNGQ&amp;ab_channel=ProgramadorX</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Consola vs Terminal vs Shell vs CLI ¿Qué es la terminal? (<a href="https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX">https://www.youtube.com/watch?v=1YxHXBsVNGQ&amp;ab_channel=ProgramadorX</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Aprende la linea de comandos en un mac - bash scripting (<a href="https://www.youtube.com/watch?v=vfwA3pUnVOg&ab_channel=Datademia">https://www.youtube.com/watch?v=vfwA3pUnVOg&amp;ab_channel=Datademia</a>)</li>
 <li><code data-kind="youtube">YouTube</code> freeCodeCamp.org: Command Line Crash Course (<a href="https://www.youtube.com/watch?v=yz7nYlnXLfE">https://www.youtube.com/watch?v=yz7nYlnXLfE</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Traversy Media: Command Line Crash Course For Beginners - Terminal Commands (<a href="https://www.youtube.com/watch?v=uwAqEzhyjtw">https://www.youtube.com/watch?v=uwAqEzhyjtw</a>)</li>
@@ -847,7 +872,7 @@
 <li><code data-kind="artículo">Artículo</code> Cloud Computing para principiantes (<a href="https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/">https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> ¿Qué es Google Cloud y para qué sirve? (<a href="https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform">https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es computación en la nube? | ¿Qué es cloud computing? | Explicado en 4 minutos (<a href="https://youtu.be/MCKdahh2lSo">https://youtu.be/MCKdahh2lSo</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 📌CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (<a href="https://youtu.be/VR8aXePkQ5M">https://youtu.be/VR8aXePkQ5M</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (<a href="https://youtu.be/VR8aXePkQ5M">https://youtu.be/VR8aXePkQ5M</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es AWS? (<a href="https://www.youtube.com/watch?v=x2vrg7HuM6g">https://www.youtube.com/watch?v=x2vrg7HuM6g</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿ Cómo empiezo con Google Cloud? (Hablemos en Cloud) (<a href="https://www.youtube.com/watch?v=OiDWqu0oQfo">https://www.youtube.com/watch?v=OiDWqu0oQfo</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Introducción a la infraestructura de Google Cloud (<a href="https://www.youtube.com/watch?v=209DGQCism4">https://www.youtube.com/watch?v=209DGQCism4</a>)</li>
@@ -930,7 +955,7 @@
 <li><code data-kind="web">Web</code> Design Patterns: conoce los diferentes tipos que existen y sus beneficios (<a href="https://www.hostgator.mx/blog/design-patterns-que-debes-saber/">https://www.hostgator.mx/blog/design-patterns-que-debes-saber/</a>)</li>
 <li><code data-kind="podcast">Podcast</code> Patrones Diseño, ventajas y desventajas (<a href="https://open.spotify.com/episode/3VjQHnPvusU6zz5PylMVFu?si=a613cb4c157e4055">https://open.spotify.com/episode/3VjQHnPvusU6zz5PylMVFu?si=a613cb4c157e4055</a>)</li>
 <li><code data-kind="podcast">Podcast</code> Patrones Diseño (<a href="https://open.spotify.com/episode/6QO1HYdAgzrMGLVpz2kn0C?si=c95296f387c4490a">https://open.spotify.com/episode/6QO1HYdAgzrMGLVpz2kn0C?si=c95296f387c4490a</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 🔹 Patrones de diseño software: Repaso completo en 10 minutos (<a href="https://www.youtube.com/watch?v=6BHOeDL8vls">https://www.youtube.com/watch?v=6BHOeDL8vls</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Patrones de diseño software: Repaso completo en 10 minutos (<a href="https://www.youtube.com/watch?v=6BHOeDL8vls">https://www.youtube.com/watch?v=6BHOeDL8vls</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> Design Patterns: Breve introducción a los patrones de diseño (<a href="https://www.aluracursos.com/blog/design-patterns-introduccion-a-los-patrones-de-diseno">https://www.aluracursos.com/blog/design-patterns-introduccion-a-los-patrones-de-diseno</a>)</li>
@@ -946,8 +971,8 @@
 <li><code data-kind="web">Web</code> Anaconda (<a href="https://www.anaconda.com/">https://www.anaconda.com/</a>)</li>
 <li><code data-kind="web">Web</code> Te damos la bienvenida a Colaboratory (<a href="https://colab.research.google.com/">https://colab.research.google.com/</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Google Colab TUTORIAL para Principiantes (<a href="https://www.youtube.com/watch?v=U_g5KRiJ5DA">https://www.youtube.com/watch?v=U_g5KRiJ5DA</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Cómo usar JUPYTER NOTEBOOK 📝 qué es JUPYTERLAB [Curso Python Data Science Español] (<a href="https://www.youtube.com/watch?v=CwbMaSkKDZg">https://www.youtube.com/watch?v=CwbMaSkKDZg</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Cómo HACER un Análisis de Datos en Python con Jupyter Notebook 🐍 (<a href="https://www.youtube.com/watch?v=VkU-9Us6Rpw">https://www.youtube.com/watch?v=VkU-9Us6Rpw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Cómo usar JUPYTER NOTEBOOK qué es JUPYTERLAB [Curso Python Data Science Español] (<a href="https://www.youtube.com/watch?v=CwbMaSkKDZg">https://www.youtube.com/watch?v=CwbMaSkKDZg</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Cómo HACER un Análisis de Datos en Python con Jupyter Notebook (<a href="https://www.youtube.com/watch?v=VkU-9Us6Rpw">https://www.youtube.com/watch?v=VkU-9Us6Rpw</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> Google Colab: ¿qué es y cómo usarlo? (<a href="https://www.aluracursos.com/blog/google-colab-que-es-y-como-usarlo">https://www.aluracursos.com/blog/google-colab-que-es-y-como-usarlo</a>)</li>
@@ -959,7 +984,7 @@
 <h4>Contenidos</h4>
 <ul><li><code data-kind="web">Web</code> ¿Qué es extracción de datos y cómo funciona? (<a href="https://www.klippa.com/es/blog/informativo/extraccion-datos/">https://www.klippa.com/es/blog/informativo/extraccion-datos/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Extracción de datos con Destructuring en Javascript (<a href="https://medium.com/@artjulius/extracci%C3%B3n-de-datos-con-destructuring-en-javascript-8dc46d05af4f">https://medium.com/@artjulius/extracción-de-datos-con-destructuring-en-javascript-8dc46d05af4f</a>)</li>
-<li><code data-kind="artículo">Artículo</code> Automatizar mis descargas de datos makes me happy😊 (<a href="https://medium.com/tacosdedatos/automatizar-mis-descargas-de-datos-makes-me-happy-62df02b6bcc0">https://medium.com/tacosdedatos/automatizar-mis-descargas-de-datos-makes-me-happy-62df02b6bcc0</a>)</li>
+<li><code data-kind="artículo">Artículo</code> Automatizar mis descargas de datos makes me happy (<a href="https://medium.com/tacosdedatos/automatizar-mis-descargas-de-datos-makes-me-happy-62df02b6bcc0">https://medium.com/tacosdedatos/automatizar-mis-descargas-de-datos-makes-me-happy-62df02b6bcc0</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Herramientas para extracción de datos estructurados (<a href="https://medium.com/@marianmoldovan/herramientas-para-extracci%C3%B3n-de-datos-estructurados-715168f060a4">https://medium.com/@marianmoldovan/herramientas-para-extracción-de-datos-estructurados-715168f060a4</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
