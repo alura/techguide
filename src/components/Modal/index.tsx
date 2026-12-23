@@ -1,5 +1,6 @@
 import React from "react";
 import Box from "../Box";
+import { colors } from "@src/theme/tokens";
 
 interface ModalContextValue {
   isOpen: boolean;
@@ -71,9 +72,9 @@ export default function Modal() {
         left: "0",
         right: "0",
         bottom: "0",
-        backgroundColor: "rgba(1, 11, 24, 0.8)",
+        backgroundColor: colors.overlay,
         "z-index": "100",
-        color: "#FFFFFF",
+        color: colors.title,
         alignItems: "flex-end",
       }}
       onClick={(event) => {

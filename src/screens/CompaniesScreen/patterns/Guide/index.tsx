@@ -19,7 +19,7 @@ export function Guide({ link, title }: GuideProps) {
           },
           height: "100%",
           width: "100%",
-          fontWeight: "600",
+          fontWeight: "400",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",

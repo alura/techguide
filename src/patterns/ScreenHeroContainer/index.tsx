@@ -7,8 +7,8 @@ import SecondContentSection from "./patterns/SecondContentSection";
 import FAQContentSection from "./patterns/FAQContentSection";
 import HeroTitle from "./patterns/HeroTitle";
 import { PathScreenGetGuideBySlugQuery } from "@src/gql_types";
-import { LanguageSwitch } from "./patterns/LanguageSwitch/LanguageSwitch";
 import { ThirdContentSection } from "./patterns/ThirdContentSection/ThirdContentSection";
+import { colors } from "@src/theme/tokens";
 
 interface ScreenHeroContainerProps {
   guide?: PathScreenGetGuideBySlugQuery["guide"];
@@ -26,15 +26,15 @@ export default function ScreenHeroContainer({
         styleSheet={{
           flex: 1,
           justifyContent: "flex-start",
-          background: "linear-gradient(180deg, #0f1825 0%, #010a11 62.08%)",
+          background: colors.background,
           overflow: "hidden",
         }}
       >
-        <LanguageSwitch />
         <Box
           styleSheet={{
             width: "100%",
             margin: "0 auto",
+            paddingTop: { xs: "40px", md: "64px" },
             paddingHorizontal: {
               xs: "1rem",
               md: "2.5rem",
@@ -51,28 +51,10 @@ export default function ScreenHeroContainer({
               justifyContent: "center",
               alignItems: "center",
               backgroundSize: "cover",
-              color: "#FFFFFF",
+              color: colors.title,
             }}
             tag="section"
           >
-            <Box
-              styleSheet={{
-                display: {
-                  xs: "none",
-                  md: "flex",
-                },
-                top: "10rem",
-                left: "-20rem",
-                width: "45.4375rem",
-                height: "65.875rem",
-                position: "absolute",
-                background:
-                  "url(/assets/image/home-illustration-one.svg) no-repeat",
-                backgroundPositionY: "-54px",
-                zIndex: "1",
-                filter: "blur(9px)",
-              }}
-            />
             <Box
               styleSheet={{
                 position: "relative",
@@ -84,25 +66,6 @@ export default function ScreenHeroContainer({
               <HeroTitle />
               {children}
             </Box>
-            <Box
-              styleSheet={{
-                display: {
-                  xs: "none",
-                  md: "flex",
-                },
-                top: "12rem",
-                right: "-20rem",
-                transform: "scaleX(-1)",
-                width: "45.4375rem",
-                height: "65.875rem",
-                position: "absolute",
-                background:
-                  "url(/assets/image/home-illustration-one.svg) no-repeat",
-                backgroundPositionY: "-54px",
-                zIndex: "1",
-                filter: "blur(9px)",
-              }}
-            />
           </Box>
         </Box>
       </Box>

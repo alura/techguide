@@ -6,6 +6,7 @@ import { Container } from "./patterns/Container";
 import { Box, Image, Text } from "@src/components";
 import { parseContent } from "@src/infra/i18n/parseContent";
 import { Guide } from "./patterns/Guide";
+import { colors } from "@src/theme/tokens";
 
 function CompaniesScreen() {
   const i18n = useI18n();
@@ -19,9 +20,8 @@ function CompaniesScreen() {
             key={company.name}
             styleSheet={{
               marginTop: "111px",
-              background:
-                "linear-gradient(180deg, rgba(255, 255, 255, 0.03) -30.29%, rgba(255, 255, 255, 0) 144.92%)",
-              border: "1px solid #242A2E",
+              background: colors.surface,
+              border: `1px solid ${colors.line}`,
               backdropFilter: "blur(22.8691px)",
               borderRadius: "14px",
               padding: "0 30px 40px 30px",
@@ -33,8 +33,8 @@ function CompaniesScreen() {
                 height: "90px",
                 padding: "12px",
                 borderRadius: "14px",
-                backgroundColor: "#FFFFFF",
-                boxShadow: "0px 11.9189px 51.2514px #8AA2AA",
+                backgroundColor: colors.title,
+                boxShadow: `0px 11.9189px 51.2514px ${colors.line}`,
                 transform: "translate(0, -50%)",
                 margin: "0 auto",
               }}
@@ -54,7 +54,7 @@ function CompaniesScreen() {
               styleSheet={{
                 fontWeight: "400",
                 fontSize: "18px",
-                color: "#8992A1",
+                color: colors.textMuted,
                 textAlign: "center",
                 maxWidth: "520px",
                 alignSelf: "center",
