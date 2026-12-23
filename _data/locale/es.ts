@@ -8,8 +8,8 @@ export default {
   "MENU.LANGUAGE_LABEL": "Idioma",
   "MENU.LOGO_ALT": "Alura Tech Guide",
   "MENU.LOGO_ALURA_ALT": "Logo Alura",
-  "MENU.CTA_TEXT": "<Emoji name='fire'/> Construye tu &lt;T&gt;",
-  "SCREEN_HERO_CONTAINER.PRE_TITLE": "<Emoji name='star'/> ¡Guía tu carrera!",
+  "MENU.CTA_TEXT": "Construye tu &lt;T&gt;",
+  "SCREEN_HERO_CONTAINER.PRE_TITLE": "¡Guía tu carrera!",
   "SCREEN_HERO_CONTAINER.TITLE": "Descubre posibles caminos<br /> para convertirte en un profesional <strong>&lt;en T&gt;</strong>",
   "SCREEN_HERO_CONTAINER.SUB_TITLE": "Alura ha creado el TechGuide.sh para ayudarte en tu camino de aprendizaje. Un mapeo de las principales tecnologías que demanda el mercado, con nuestras sugerencias y opiniones.",
 
@@ -77,7 +77,8 @@ export default {
         "¡Sí! Las contribuciones son bienvenidas. Para hacerlo, utiliza nuestro mecanismo de contribución de repositorio en <a href='https://github.com/alura/techguide'>GitHub</a>."
     }
   ],
-  "GUIDES.SHOW_ALL": "Ver todos",
+  "GUIDES.SHOW_ALL": "Ver las {n} carreras",
+  "GUIDES.SUMMARY": "{levels} niveles · {cards} temas",
   "GUIDES.SHOW_MORE": "Mostrar menos opciones",
   "GUIDES.NOT.FOUND": "No se encontraron guías",
   "GUIDE.FILTERS": [
@@ -101,13 +102,17 @@ export default {
       "label": "Datos",
       "value": "data"
     },
+    {
+      "label": "Otros",
+      "value": "others"
+    }
 /*    {
       "label": "Outros",
       "value": "others"
     },*/
   ],
   "IMAGES.DISCOVER_IMAGE": "/assets/image/discover-illustration-es.svg",
-  "7DAYSOFCODE.PRE_TITLE": "<Emoji name='star'/> ¡Retarte a ti mismo!",
+  "7DAYSOFCODE.PRE_TITLE": "¡Retarte a ti mismo!",
   "7DAYSOFCODE.TITLE": "Pon en práctica tus conocimientos en <strong>desafíos diarios</strong>",
   "7DAYSOFCODE.DESCRIPTION": "Siete desafíos. En la tecnología estás aprendiendo. Practica, estudia y muestra tu portafolio.",
   "7DAYSOFCODE.CTA": "¡Practica ahora!",

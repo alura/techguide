@@ -34,8 +34,8 @@ const dark = {
   fiap: "#ed185b",
   // Career areas, by the tag used in the guide YAML
   "area-ia": "#4fb3d9",
-  "area-data": "#e14b5a",
-  "area-back-end": "#8a63e6",
+  "area-data": "#e65f6c",
+  "area-back-end": "#9775ea",
   "area-design": "#4a90e2",
   "area-front-end": "#e07a3f",
   "area-mobile": "#4fd1c5",
@@ -84,6 +84,14 @@ export function blockColor(priority: number, main: boolean) {
     : withAlpha("blockSide", alpha * 0.26);
 }
 
+// Optional cards: only an outline and a light tint, whatever the priority
+export function optionalBlock(main: boolean) {
+  return {
+    background: main ? withAlpha("block", 0.1) : withAlpha("blockSide", 0.03),
+    border: `1px dashed ${main ? colors.accent : colors.textMuted}`,
+  };
+}
+
 const AREAS = [
   "ia",
   "data",
@@ -97,10 +105,20 @@ const AREAS = [
   "infosec",
 ];
 
-// The first area in the list wins when the guide has more than one tag
-export function areaColor(tags: string[], fallback = colors.title) {
-  const area = AREAS.find((name) => tags.includes(name));
-  return area ? colors[`area-${area}` as ColorName] : fallback;
+// Areas without a filter of their own in the home
+const AREA_LABELS = { devops: "DevOps", cloud: "Cloud", infosec: "Infosec" };
+
+type Filters = { label: string; value: string }[];
+
+// The first area in the list wins when the guide has more than one tag. The name
+// comes from the filters of the home, already translated.
+export function areaOf(tags: string[], filters: Filters) {
+  const area = AREAS.find((name) => tags.includes(name)) ?? "others";
+  return {
+    label:
+      AREA_LABELS[area] ?? filters.find(({ value }) => value === area)?.label,
+    color: colors[`area-${area}` as ColorName] ?? colors.textMuted,
+  };
 }
 
 export const fonts = {

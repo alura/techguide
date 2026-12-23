@@ -8,8 +8,8 @@ export default {
   "MENU.LANGUAGE_LABEL": "Idioma",
   "MENU.LOGO_ALT": "Alura Tech Guide",
   "MENU.LOGO_ALURA_ALT": "Logo Alura",
-  "MENU.CTA_TEXT": "<Emoji name='fire'/> Monte seu &lt;T&gt;",
-  "SCREEN_HERO_CONTAINER.PRE_TITLE": "<Emoji name='star'/> Guie sua carreira!",
+  "MENU.CTA_TEXT": "Monte seu &lt;T&gt;",
+  "SCREEN_HERO_CONTAINER.PRE_TITLE": "Guie sua carreira!",
   "SCREEN_HERO_CONTAINER.TITLE": "Descubra possíveis caminhos<br /> para se tornar profissional <strong>&lt;em T&gt;</strong>",
   "SCREEN_HERO_CONTAINER.SUB_TITLE": "A Alura criou o TechGuide.sh para ajudar na sua jornada de aprendizado. Um mapeamento das principais tecnologias demandadas pelo mercado, com nossas sugestões e opiniões.",
 
@@ -78,7 +78,8 @@ export default {
         "Sim! Contribuições são bem-vindas. Para isso, use o mecanismo de contribuição do nossos repositório no <a href='https://github.com/alura/techguide'>GitHub</a>."
     }
   ],
-  "GUIDES.SHOW_ALL": "Ver todos",
+  "GUIDES.SHOW_ALL": "Ver todas as {n} carreiras",
+  "GUIDES.SUMMARY": "{levels} níveis · {cards} assuntos",
   "GUIDES.SHOW_MORE": "Mostrar menos opções",
   "GUIDES.NOT.FOUND": "Nenhum guia encontrado",
   "GUIDE.FILTERS": [
@@ -120,7 +121,7 @@ export default {
     },
   ],
   "IMAGES.DISCOVER_IMAGE": "/assets/image/discover-illustration.svg",
-  "7DAYSOFCODE.PRE_TITLE": "<Emoji name='star'/> Desafie-se!",
+  "7DAYSOFCODE.PRE_TITLE": "Desafie-se!",
   "7DAYSOFCODE.TITLE": "Coloque em prática os seus conhecimentos em <strong>desafios diários</strong>",
   "7DAYSOFCODE.DESCRIPTION": "Desafios em 7 dias. Na tecnologia que você está aprendendo. Pratique, estude e mostre seu portfolio.",
   "7DAYSOFCODE.CTA": "Pratique agora!",

@@ -1,4 +1,5 @@
 import React from "react";
+import { Box, Text } from "@src/components";
 import { HomeGetAllGuidesQuery } from "@src/gql_types";
 import { pageHOC } from "@src/wrappers/pageHOC";
 import GuidesGrid from "./patterns/GuidesGrid";
@@ -14,8 +15,27 @@ function HomeScreen({ guides }: HomeScreenProps) {
 
   return (
     <ScreenHeroContainer>
-      <GuidesFilter filter={filter} setFilter={setFilter} />
-      <GuidesGrid tagToFilter={filter} guides={guides} />
+      <Box
+        styleSheet={{
+          width: "100%",
+          maxWidth: "1200px",
+          marginTop: { xs: "48px", md: "80px" },
+          marginHorizontal: "auto",
+        }}
+      >
+        <Text
+          tag="h2"
+          styleSheet={{
+            marginBottom: "18px",
+            fontWeight: "300",
+            fontSize: { xs: "26px", md: "34px" },
+            lineHeight: "1.1",
+          }}
+          i18nKey="MENU.CAREERS"
+        />
+        <GuidesFilter filter={filter} setFilter={setFilter} />
+        <GuidesGrid tagToFilter={filter} guides={guides} />
+      </Box>
     </ScreenHeroContainer>
   );
 }

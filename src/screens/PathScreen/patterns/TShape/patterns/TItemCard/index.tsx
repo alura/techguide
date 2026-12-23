@@ -6,7 +6,12 @@ import { useModal } from "@src/components/Modal";
 import ItemContent from "./ItemContent";
 import { OptionalIcon } from "@src/theme/icons/OptionalIcon";
 import { useI18n } from "@src/infra/i18n";
-import { blockColor, colors, withAlpha } from "@src/theme/tokens";
+import {
+  blockColor,
+  colors,
+  optionalBlock,
+  withAlpha,
+} from "@src/theme/tokens";
 
 export function TItemCard({ cards: receivedCards, main, categoryName }: any) {
   const i18n = useI18n();
@@ -190,6 +195,7 @@ function Item({ onClick, categoryName, index, main, card, extra }: any) {
         textAlign: "center",
         background: blockColor(card?.priority ?? 1, Boolean(main)),
         border: 0,
+        ...(content.optional && optionalBlock(Boolean(main))),
         hover: {
           color: colors.accent,
           background: withAlpha("block", 1),

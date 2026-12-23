@@ -225,10 +225,7 @@ export default function ItemContent({
               color: colors.accent,
             }}
           >
-            {i18n.content("PATH.T_BLOCK_SUGGESTED_CONTENT")}{" "}
-            <span style={{ marginLeft: "5px", display: "inline-block" }}>
-              ✏️✏️✏️
-            </span>
+            {i18n.content("PATH.T_BLOCK_SUGGESTED_CONTENT")}
           </Text>
 
           <Box>
