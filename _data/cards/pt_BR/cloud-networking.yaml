@@ -9,15 +9,33 @@ key-objectives:
 aditional-objectives:
 contents:
   - type: ARTICLE
-    title: "Networking na nuvem: um guia básico"
-    link: https://www.networkworld.com/article/3276276/what-is-cloud-networking.html
+    title: "AWS: O que é rede na nuvem?"
+    link: https://aws.amazon.com/pt/what-is/cloud-networking/
   - type: ARTICLE
-    title: "Azure Networking Services: uma visão geral"
-    link: https://docs.microsoft.com/en-us/azure/networking/networking-overview
+    title: "AWS: Controle o tráfego com grupos de segurança"
+    link: https://docs.aws.amazon.com/pt_br/vpc/latest/userguide/vpc-security-groups.html
+  - type: ARTICLE
+    title: "AWS: O que é uma VPN?"
+    link: https://aws.amazon.com/pt/what-is/vpn/
+  - type: ARTICLE
+    title: "AWS: Opções de conectividade entre a sua rede e a VPC"
+    link: https://docs.aws.amazon.com/pt_br/whitepapers/latest/aws-vpc-connectivity-options/network-to-amazon-vpc-connectivity-options.html
+  - type: ARTICLE
+    title: "Microsoft Learn: Serviços e categorias de rede do Azure"
+    link: https://learn.microsoft.com/pt-br/azure/networking/networking-overview
+  - type: ARTICLE
+    title: "Google Cloud: Visão geral da nuvem privada virtual (VPC)"
+    link: https://docs.cloud.google.com/vpc/docs/overview?hl=pt-br
 alura-contents:
+  - type: YOUTUBE
+    title: "Alura: Boas práticas de como criar redes públicas e privadas na AWS"
+    link: https://www.youtube.com/watch?v=VEuCUEOdVJw
   - type: COURSE
-    title: "Curso de AWS: Redes na nuvem com VPC"
-    link: https://cursos.alura.com.br/course/amazon-vpc-configurando-redes-aws
-  - type: COURSE
-    title: "Formação Redes de computadores"
+    title: "Redes de computadores"
     link: https://www.alura.com.br/formacao-redes
+  - type: COURSE
+    title: "Amazon VPC: configurando redes na AWS"
+    link: https://www.alura.com.br/curso-online-amazon-vpc-configurando-redes-aws
+  - type: COURSE
+    title: "Redes em Cloud: projete e proteja VPCs e subnets"
+    link: https://www.alura.com.br/curso-online-seguranca-redes-cloud
