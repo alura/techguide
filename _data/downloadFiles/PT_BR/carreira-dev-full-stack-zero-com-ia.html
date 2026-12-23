@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Template - TechGuide</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #fff;
+      padding: 40px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 3px solid #0066cc;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #0066cc;
+      margin-bottom: 10px;
+    }
+
+    .header .subtitle {
+      font-size: 1.1rem;
+      color: #666;
+      font-weight: 400;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      color: #0066cc;
+      margin: 30px 0 20px 0;
+      padding-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #333;
+      margin: 25px 0 15px 0;
+      padding-left: 10px;
+      border-left: 4px solid #0066cc;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #444;
+      margin: 20px 0 10px 0;
+    }
+
+    ul {
+      margin: 15px 0;
+      padding-left: 25px;
+      list-style-type: disc;
+    }
+
+    li {
+      margin: 8px 0;
+      line-height: 1.7;
+    }
+
+    li>code {
+      color: #002a42;
+      background-color: #6dd5ec;
+      padding: 2px 4px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
+      background-color: #FDB9C6;
+      color: #670032;
+    }
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
+      background-color: #BEEC6D;
+      color: #043300;
+    }
+
+    li>code[data-kind="youtube"] {
+      background-color: #FF0000;
+      color: #FFFFFF;
+    }
+
+    li>code[data-kind="podcast"] {
+      background-color: #AB7EE4;
+      color: #300031;
+    }
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
+      background-color: #d4d4d4;
+      color: #494848;
+    }
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
+      background-color: #d4d4d4;
+      color: #494848;
+    }
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
+      background-color: #162639;
+      color: #FFFFFF;
+    }
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
+      background-color: #CADCEA;
+      color: #333333;
+    }
+
+    .nivel {
+      background: #f8f9fa;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #0066cc;
+    }
+
+    .nivel h2 {
+      border-left: none;
+      padding-left: 0;
+      margin-top: 0;
+    }
+
+    .habilidade-auxiliar {
+      background: #fff3cd;
+      border-left: 5px solid #ffc107;
+    }
+
+    .habilidade-auxiliar h2 {
+      color: #856404;
+    }
+
+    .checkbox-wrapper {
+      display: inline-flex;
+      position: relative;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    .checkbox-wrapper input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      width: 18px;
+      height: 18px;
+      border: 2px solid #0066cc;
+      border-radius: 4px;
+      background: white;
+      cursor: pointer;
+      position: relative;
+      transition: all 0.2s ease;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:checked {
+      background: #0066cc;
+      border-color: #0066cc;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:checked::after {
+      content: '✓';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:hover {
+      border-color: #0052a3;
+      box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.1);
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .description {
+      font-style: italic;
+      color: #666;
+      margin: 10px 0;
+      padding: 10px;
+      background: #f8f9fa;
+      border-radius: 4px;
+      border-left: 3px solid #0066cc;
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 2px solid #e0e0e0;
+      text-align: center;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    @media print {
+      body {
+        padding: 20px;
+      }
+
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
+      }
+
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
+      h1,
+      h2,
+      h3,
+      h4 {
+        break-after: avoid;
+      }
+
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <h1>Full Stack IA</h1>
+    <div class="subtitle">TechGuide - Alura, FIAP e PM3</div>
+  </div>
+
+  <div class="content">
+    <h2>Nivel 1</h2>
+<h3>Entendendo a carreira Dev Full Stack do futuro: do zero com IA:</h3>
+<ul><li>Entenda a relação entre desenvolvimento de software e modelos de IA e avalie quando delegar tarefas à IA.</li>
+<li>Explique como mapear requisitos de negócio e traduzir vocabulário técnico em especificações para LLMs.</li>
+<li>Projete fluxos de integração entre aplicações e serviços de IA considerando infraestrutura, segurança e observabilidade.</li>
+<li>Aplique técnicas de engenharia de prompts para obter respostas mais relevantes e controladas de IAs generativas.</li>
+<li>Utilize IAs generativas para acelerar tarefas repetitivas e produzir artefatos úteis para o portfólio.</li>
+<li>Implemente práticas de revisão, manutenção e colaboração multidisciplinar para garantir qualidade do código gerado.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Entendendo a carreira Dev Full Stack do futuro: do zero com IA (<a href="https://cursos.alura.com.br/course/dev-full-stack-futuro">https://cursos.alura.com.br/course/dev-full-stack-futuro</a>)</li>
+</ul>
+<h3>Internet: entendendo os fundamentos da web:</h3>
+<ul><li>Compreenda a evolução histórica e os fundamentos da internet</li>
+<li>Identifique os tipos de redes e elementos da infraestrutura digital</li>
+<li>Reconheça o papel dos protocolos HTTP, DNS e TCP na comunicação entre dispositivos</li>
+<li>Explore a importância dos cabos submarinos e da arquitetura cliente-servidor</li>
+<li>Utilize ferramentas como DevTools e Terminal para monitorar a performance dos sites</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Internet: entendendo os fundamentos da web (<a href="https://cursos.alura.com.br/course/internet-entendendo-fundamentos-da-web">https://cursos.alura.com.br/course/internet-entendendo-fundamentos-da-web</a>)</li>
+</ul>
+<h3>HTML e CSS: ambiente, estrutura e estilo:</h3>
+<ul><li>Compreenda os fundamentos do HTML e a semântica das tags.</li>
+<li>Aplique estilos e técnicas de responsividade com CSS.</li>
+<li>Organize e estruture o código para facilitar a manutenção.</li>
+<li>Explore as funcionalidades do Visual Studio Code para aumentar a produtividade.</li>
+<li>Utilize o Git e GitHub para controlar versões e colaborar em projetos.</li>
+<li>Publique sites estáticos utilizando o GitHub Pages.</li>
+<li>Integre layouts e interfaces por meio do Figma para aprimorar a experiência do usuário.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> HTML e CSS: ambiente, estrutura e estilo (<a href="https://cursos.alura.com.br/course/html-css-ambiente-estrutura-estilo">https://cursos.alura.com.br/course/html-css-ambiente-estrutura-estilo</a>)</li>
+</ul>
+<h3>HTML e CSS: formulários, SEO e acessibilidade:</h3>
+<ul><li>Estruture formulários HTML utilizando elementos semânticos.</li>
+<li>Valide dados com foco na experiência do usuário.</li>
+<li>Aplique diretrizes de acessibilidade digital (WCAG e ARIA).</li>
+<li>Utilize ferramentas como Google Lighthouse e WAVE para avaliação de sites.</li>
+<li>Implemente estratégias de SEO técnico e de conteúdo para aprimorar a performance.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> HTML e CSS: formulários, SEO e acessibilidade (<a href="https://cursos.alura.com.br/course/html-css-formularios-seo-acessibilidade">https://cursos.alura.com.br/course/html-css-formularios-seo-acessibilidade</a>)</li>
+</ul>
+<h3>HTML e CSS: responsividade em layouts:</h3>
+<ul><li>Compreenda a estrutura e organização de um projeto web.</li>
+<li>Aplique técnicas de HTML semântico para criar layouts acessíveis.</li>
+<li>Implemente regras de responsividade utilizando CSS avançado e media queries.</li>
+<li>Utilize Flexbox e CSS Grid para desenvolver interfaces flexíveis.</li>
+<li>Gerencie versões e atualize o código com Git e GitHub.</li>
+<li>Otimize imagens e meta tags para melhorar a performance e o SEO do site.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> HTML e CSS: responsividade em layouts (<a href="https://cursos.alura.com.br/course/html-css-responsividade-layouts">https://cursos.alura.com.br/course/html-css-responsividade-layouts</a>)</li>
+</ul>
+<h3>JavaScript: aprendendo a programar:</h3>
+<ul><li>Compreenda o que é programar, a evolução das linguagens de programação e o conceito de algoritmo.</li>
+<li>Entenda como transformar problemas em sequências de passos lógicos usando fluxogramas.</li>
+<li>Configure o ambiente de desenvolvimento para executar scripts em JavaScript.</li>
+<li>Manipule variáveis, operadores para criar scripts simples.</li>
+<li>Desenvolva scripts com lógica condicional usando operadores e estruturas.</li>
+<li>Implemente funções e laços de repetição para automação de tarefas.</li>
+<li>Trabalhe com arrays e objetos para estruturar dados complexos.</li>
+<li>Conheça recursos modernos do JavaScript.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> JavaScript: aprendendo a programar (<a href="https://cursos.alura.com.br/course/javascript-aprendendo-programar">https://cursos.alura.com.br/course/javascript-aprendendo-programar</a>)</li>
+</ul>
+<h3>JavaScript: DOM, eventos e requisições:</h3>
+<ul><li>Crie interfaces dinâmicas manipulando o DOM para atualizar conteúdos e responder a eventos de usuário.</li>
+<li>Organize estilos com o padrão BEM para manter consistência e clareza no código CSS.</li>
+<li>Implemente interações com eventos, delegação e manipulação segura de elementos duplicados.</li>
+<li>Integre chamadas assíncronas usando fetch, Promises e async/await para comunicar-se com APIs.</li>
+<li>Modularize e gerencie dependências do projeto com Node, npm e ferramentas de build como Vite.</li>
+<li>Depure e otimize aplicações usando ferramentas do navegador e boas práticas de performance e acessibilidade.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> JavaScript: DOM, eventos e requisições (<a href="https://cursos.alura.com.br/course/javascript-dom-eventos-requisicoes">https://cursos.alura.com.br/course/javascript-dom-eventos-requisicoes</a>)</li>
+</ul>
+<h3>React: aprenda a pensar em componentes:</h3>
+<ul><li>Compreenda por que o React existe e aplique as regras do JSX ao criar componentes reutilizáveis.</li>
+<li>Migre funcionalidades de um projeto JavaScript para uma arquitetura baseada em componentes React.</li>
+<li>Gerencie estados e efeitos usando hooks como useState, useEffect e useRef para controlar interações e timers.</li>
+<li>Tipifique componentes e dados com TypeScript usando interfaces, union types e generics para reduzir erros.</li>
+<li>Estilize componentes de forma isolada com CSS Modules e organize layouts com Flexbox e SVGs.</li>
+<li>Prepare builds e realize o deploy de aplicações React utilizando Vite, GitHub e plataformas como Vercel.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> React: aprenda a pensar em componentes (<a href="https://cursos.alura.com.br/course/react-aprenda-pensar-componentes">https://cursos.alura.com.br/course/react-aprenda-pensar-componentes</a>)</li>
+</ul>
+<h3>React: construa uma aplicação front-end completa:</h3>
+<ul><li>Implemente navegação em múltiplas páginas com rotas absolutas e relativas usando React Router.</li>
+<li>Integre a aplicação com APIs remotas realizando requisições HTTP e manipulando dados assíncronos.</li>
+<li>Implemente autenticação com JWT e proteja rotas sensíveis na interface.</li>
+<li>Implemente upload de imagens e formulários com FormData, tratando cabeçalhos e respostas do servidor.</li>
+<li>Aplique estratégias de tratamento de erros com Error Boundaries e Suspense para aumentar a resiliência.</li>
+<li>Escreva testes automatizados com Vitest e React Testing Library para garantir a robustez das funcionalidades.</li>
+<li>Utilize TypeScript para tipar componentes e melhorar a manutenção e a segurança do código.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> React: construa uma aplicação front-end completa (<a href="https://cursos.alura.com.br/course/react-construa-aplicacao-frontend-completa">https://cursos.alura.com.br/course/react-construa-aplicacao-frontend-completa</a>)</li>
+</ul>
+<h2>Nivel 2</h2>
+<h3>Java: desenvolvendo com orientação a objetos:</h3>
+<ul><li>Entenda os pilares da orientação a objetos e aplique-os na modelagem de classes de domínio.</li>
+<li>Modele e relacione entidades do domínio de e‑commerce usando herança e composição.</li>
+<li>Implemente tratamento de exceções para tornar a aplicação mais resiliente e previsível.</li>
+<li>Utilize coleções, generics, enums e records para organizar e manipular dados de forma robusta.</li>
+<li>Aplique streams e expressões lambda para processar coleções de maneira declarativa e eficiente.</li>
+<li>Refatore e organize o código adotando boas práticas e separação de responsabilidades.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Java: desenvolvendo com orientação a objetos (<a href="https://cursos.alura.com.br/course/java-desenvolvendo-com-orientacao-a-objetos">https://cursos.alura.com.br/course/java-desenvolvendo-com-orientacao-a-objetos</a>)</li>
+</ul>
+<h3>Spring Boot: desenvolvendo uma API RESTful:</h3>
+<ul><li>Implemente endpoints REST (GET, POST, PUT, DELETE) para expor as funcionalidades do serviço Pomodoro.</li>
+<li>Aplique códigos de status HTTP e padronize respostas usando ResponseEntity.</li>
+<li>Transforme objetos Java em JSON para padronizar a comunicação entre front-end e back-end.</li>
+<li>Persista e manipule dados com JPA e PostgreSQL, mapeando entidades e utilizando repositórios.</li>
+<li>Valide dados de entrada e saída com DTOs e Bean Validation para garantir integridade.</li>
+<li>Documente a API com Spring Doc OpenAPI e gere especificações acessíveis via Swagger.</li>
+<li>Conteinerize a aplicação com Docker e estruture serviços utilizando Docker Compose.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Spring Boot: desenvolvendo uma API RESTful (<a href="https://cursos.alura.com.br/course/spring-boot-desenvolvendo-api-restful">https://cursos.alura.com.br/course/spring-boot-desenvolvendo-api-restful</a>)</li>
+</ul>
+<h3>Spring Boot: APIs REST profissionais com segurança e testes:</h3>
+<ul><li>Estruture projetos em camadas separando controllers, services e repositories para melhorar a manutenção</li>
+<li>Modele relacionamentos entre entidades com JPA aplicando @OneToMany, @ManyToOne e @ManyToMany e escolhendo estratégias de carregamento</li>
+<li>Implemente endpoints CRUD robustos usando DTOs, mapeadores e validações de entrada</li>
+<li>Gerencie uploads de arquivos com validação de formato e tamanho e geração de identificadores únicos</li>
+<li>Proteja rotas e recursos aplicando Spring Security, codificação de senhas e autenticação/autorizações via JWT</li>
+<li>Otimize consultas evitando o problema N+1 usando JOINs, paginação e ordenação com Pageable</li>
+<li>Escreva e execute testes unitários e de integração para validar controllers, services e fluxos críticos</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Spring Boot: APIs REST profissionais com segurança e testes (<a href="https://cursos.alura.com.br/course/apis-profissionais-com-spring-boot">https://cursos.alura.com.br/course/apis-profissionais-com-spring-boot</a>)</li>
+</ul>
+<h2>Nivel 3</h2>
+<h3>Desenvolvimento assistido por IA: prompts, harness e MCP na prática:</h3>
+<ul><li>Construa prompts, metaprompts e estratégias de role prompting para orientar LLMs a produzir respostas consistentes.</li>
+<li>Refine artefatos de contexto e gerencie a janela de contexto para manter coerência em interações complexas.</li>
+<li>Implemente harnesses que verifiquem, validem e guiem ações dos modelos durante fluxos assistidos por IA.</li>
+<li>Integre MCP Server e MCP Client com mecanismos de autenticação para conectar LLMs a bancos de dados e repositórios externos.</li>
+<li>Crie Skills e Hooks para automatizar gatilhos, componentes reutilizáveis e workflows em aplicações assistidas por IA.</li>
+<li>Aplique práticas de desenvolvimento assistido por IA, incluindo revisão de código, testes automatizados e TDD para garantir qualidade.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Desenvolvimento assistido por IA: prompts, harness e MCP na prática (<a href="https://cursos.alura.com.br/course/desenvolvimento-ia-prompts-harness-mcp">https://cursos.alura.com.br/course/desenvolvimento-ia-prompts-harness-mcp</a>)</li>
+</ul>
+<h3>Dev full Stack: traçando os próximos passos:</h3>
+<ul><li>Conheça os sete caminhos de especialização após Full Stack: front-end, back-end, dados, DevOps, mobile, IA e UX.</li>
+<li>Entenda que dados vai além do banco de dados, focando em manipulação, transporte e análise com Machine Learning.</li>
+<li>Explore múltiplas abordagens para mobile: React Native, Flutter ou desenvolvimento nativo.</li>
+<li>Entenda o DevOps/SRE como área com alta demanda e poucos profissionais.</li>
+<li>Compreenda que UX é uma carreira complementar valiosa para quem domina tecnologia e experiência do usuário.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Dev full Stack: traçando os próximos passos (<a href="https://cursos.alura.com.br/course/dev-fullstack-tracando-proximos-passos">https://cursos.alura.com.br/course/dev-fullstack-tracando-proximos-passos</a>)</li>
+</ul>
+<h2>Habilidade Auxiliar: Ferramentas, dados e infraestrutura</h2>
+<h3>Git e GitHub - Fundamentos:</h3>
+<ul><li>Git é um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes com velocidade e eficiência.</li>
+<li>GitHub é um serviço de hospedagem para desenvolvimento de software e controle de versão usando Git.</li>
+<li>Criar um repositório</li>
+<li>Clonar um repositório</li>
+<li>Fazer commit, push e pull de e para o repositório</li>
+<li>Reverter um commit</li>
+<li>Criar branches e pul requests</li>
+<li>Lidar com merge e conflitos</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> GitHub Documentação (<a href="https://docs.github.com/pt">https://docs.github.com/pt</a>)</li>
+<li><code data-kind="site">Site</code> GitHub Pages Documentação (<a href="https://docs.github.com/pt/pages/getting-started-with-github-pages/about-github-pages">https://docs.github.com/pt/pages/getting-started-with-github-pages/about-github-pages</a>)</li>
+<li><code data-kind="site">Site</code> Git School - Visualizing Git (<a href="https://git-school.github.io/visualizing-git/">https://git-school.github.io/visualizing-git/</a>)</li>
+<li><code data-kind="site">Site</code> Dangit, Git!?! (<a href="https://dangitgit.com/">https://dangitgit.com/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Rafaella Ballerini: O que é Git e GitHub? - definição e conceitos importantes 1/2 (<a href="https://www.youtube.com/watch?v=DqTITcMq68k">https://www.youtube.com/watch?v=DqTITcMq68k</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Rafaella Ballerini: Como usar Git e GitHub na prática! - desde o primeiro commit até o pull request! 2/2 (<a href="https://www.youtube.com/watch?v=UBAX-13g8OM">https://www.youtube.com/watch?v=UBAX-13g8OM</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mario Souto - Dev Soutinho: Git: Entendendo de vez como funciona do melhor e mais visual jeito possível (<a href="https://www.youtube.com/watch?v=4-tfJ-ZyA0Q">https://www.youtube.com/watch?v=4-tfJ-ZyA0Q</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mario Souto - Dev Soutinho: Como colocar seu projeto no ar DE GRAÇA via GitHub! | Hospedagem com GitHub Pages (<a href="https://www.youtube.com/watch?v=BU-w2_Aae54">https://www.youtube.com/watch?v=BU-w2_Aae54</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CodandoTV(Rods) - 5 coisas que você precisa saber sobre Git (<a href="https://youtu.be/MqoqPzjQyCY?si=VI_mT8EowuemptmU">https://youtu.be/MqoqPzjQyCY?si=VI_mT8EowuemptmU</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub (<a href="https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A">https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Git e Github: O que são, Como Configurar e Primeiros Passos (<a href="https://www.alura.com.br/artigos/o-que-e-git-github">https://www.alura.com.br/artigos/o-que-e-git-github</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Mais git com o hub: a linha de comando do Github (<a href="https://www.alura.com.br/artigos/github-na-linha-de-comando">https://www.alura.com.br/artigos/github-na-linha-de-comando</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters 184: Guia do Iniciante em Github (<a href="https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378">https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378</a>)</li>
+<li><code data-kind="site">Site</code> GitHub: diferentes maneiras de compartilhar seu projeto (<a href="https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002">https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002</a>)</li>
+<li><code data-kind="site">Site</code> Websérie: Git e Github para Sobrevivência (<a href="https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia">https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters 109: Git e Github (<a href="https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474">https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (<a href="https://www.youtube.com/watch?v=BAmvmaKQklQ">https://www.youtube.com/watch?v=BAmvmaKQklQ</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Git e GitHub: compartilhando e colaborando em projetos (<a href="https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos">https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Git e GitHub: dominando controle de versão de código (<a href="https://cursos.alura.com.br/course/git-github-dominando-controle-versao-codigo">https://cursos.alura.com.br/course/git-github-dominando-controle-versao-codigo</a>)</li>
+<li><code data-kind="desafio">Desafio</code> 7 Days of Code: GitHub (<a href="https://7daysofcode.io/matricula/github">https://7daysofcode.io/matricula/github</a>)</li>
+</ul>
+<h3>Linha de comando - Fundamentos:</h3>
+<ul><li>CLI é um programa de linha de comando que aceita entradas de texto para executar funções do sistema operacional.</li>
+<li>Conhecer os principais comandos</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> Microsoft Docs: Como usar argumentos de linha de comando para terminal do Windows (<a href="https://docs.microsoft.com/pt-br/windows/terminal/command-line-arguments?tabs=windows">https://docs.microsoft.com/pt-br/windows/terminal/command-line-arguments?tabs=windows</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Estevan Maito: Linha de comando básica - 8 comandos mais frequentes - WINDOWS e LINUX (<a href="https://www.youtube.com/watch?v=rKBqXJZocYk">https://www.youtube.com/watch?v=rKBqXJZocYk</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Ninja do Linux: Comandos básicos da linha de comando do Linux (<a href="https://www.youtube.com/watch?v=rs_yshFGu8E">https://www.youtube.com/watch?v=rs_yshFGu8E</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> CMD: dicas para trabalhar no prompt do Windows (<a href="https://www.alura.com.br/artigos/cmd-dicas-para-trabalhar-no-prompt-do-windows">https://www.alura.com.br/artigos/cmd-dicas-para-trabalhar-no-prompt-do-windows</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Como configurar variáveis de ambiente no Windows, Linux e macOS (<a href="https://www.alura.com.br/artigos/configurar-variaveis-ambiente-windows-linux-macos">https://www.alura.com.br/artigos/configurar-variaveis-ambiente-windows-linux-macos</a>)</li>
+<li><code data-kind="site">Site</code> Primeiras aulas do Curso Windows Prompt: Trabalhando na linha de comando (<a href="https://www.alura.com.br/conteudo/windows-prompt-utilizando-cmd">https://www.alura.com.br/conteudo/windows-prompt-utilizando-cmd</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Windows Prompt: Trabalhando na linha de comando (<a href="https://www.alura.com.br/curso-online-prompt">https://www.alura.com.br/curso-online-prompt</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Terminal: aprenda comandos para executar tarefas (<a href="https://cursos.alura.com.br/course/terminal-comandos-executar-tarefas">https://cursos.alura.com.br/course/terminal-comandos-executar-tarefas</a>)</li>
+</ul>
+<h3>HTTP - Fundamentos:</h3>
+<ul><li>HTTP significa Hyper Text Transfer Protocol. A comunicação entre computadores cliente e servidores web é feita enviando solicitações HTTP e recebendo respostas HTTP.</li>
+<li>Entender a diferença dos verbos HTTP</li>
+<li>Testar os requests e ver os status codes no navegador</li>
+<li>Saber fazer uma requisição HTTP na linha de comando com WGET</li>
+<li>Baixar uma imagem com WGET</li>
+<li>Fazer um post</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> MDN Web Docs: Uma visão geral do HTTP (<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Overview">https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Overview</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: Métodos de requisição HTTP (<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Methods">https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Methods</a>)</li>
+<li><code data-kind="site">Site</code> HTTP Cats (<a href="https://http.cat/">https://http.cat/</a>)</li>
+<li><code data-kind="site">Site</code> HTTP Dogs (<a href="https://http.dog/">https://http.dog/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Fabiano Gabardo Lemos: Requisições HTTP - GET, POST, PUT, PATCH DELETE (<a href="https://www.youtube.com/watch?v=kncOJZrnkTg">https://www.youtube.com/watch?v=kncOJZrnkTg</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Programador a Bordo: Protocolo HTTP e TCP/IP - Introdução (<a href="https://www.youtube.com/watch?v=V4XZ81vRGtM">https://www.youtube.com/watch?v=V4XZ81vRGtM</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> HTTP: Desmistificando o protocolo da Web (<a href="https://www.alura.com.br/artigos/desmistificando-o-protocolo-http-parte-1">https://www.alura.com.br/artigos/desmistificando-o-protocolo-http-parte-1</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Métodos de requisição do HTTP (<a href="https://www.alura.com.br/artigos/metodos-de-requisicao-do-http">https://www.alura.com.br/artigos/metodos-de-requisicao-do-http</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Qual é a diferença entre HTTP e HTTPS? (<a href="https://www.alura.com.br/artigos/qual-e-diferenca-entre-http-e-https">https://www.alura.com.br/artigos/qual-e-diferenca-entre-http-e-https</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: HTTP/2: magia com o novo protocolo - Hipsters 13 (<a href="https://www.alura.com.br/podcast/http-2-magia-com-o-novo-protocolo-hipsters-13-a573">https://www.alura.com.br/podcast/http-2-magia-com-o-novo-protocolo-hipsters-13-a573</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso HTTP: Entendendo a web por baixo dos panos (<a href="https://www.alura.com.br/curso-online-http-entendendo-web-por-baixo-dos-panos">https://www.alura.com.br/curso-online-http-entendendo-web-por-baixo-dos-panos</a>)</li>
+</ul>
+<h3>JSON:</h3>
+<ul><li>JSON significa JavaScript Object Notation (notação de objeto JavaScript). É um formato de texto para armazenar e transmitir dados.</li>
+<li>Criar um objeto</li>
+<li>Transformar um objeto em uma string</li>
+<li>Transformar uma string em objeto</li>
+<li>Manipular um objeto</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> MDN Web Docs: JSON (<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON">https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: Trabalhando com JSON (<a href="https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/Objects/JSON">https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/Objects/JSON</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Introdução ao JSON (<a href="https://juliocarneiro.medium.com/introdu%C3%A7%C3%A3o-ao-json-7825b1a550ff">https://juliocarneiro.medium.com/introdu%C3%A7%C3%A3o-ao-json-7825b1a550ff</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Marco Bruno: O que é JSON e como criar um objeto (<a href="https://www.youtube.com/watch?v=oCY5YEEjlwE">https://www.youtube.com/watch?v=oCY5YEEjlwE</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é JSON? (<a href="https://www.alura.com.br/artigos/o-que-e-json">https://www.alura.com.br/artigos/o-que-e-json</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso MySQL e JSON: persistindo JSON de maneira eficiente (<a href="https://www.alura.com.br/curso-online-mysql-json-persistencia">https://www.alura.com.br/curso-online-mysql-json-persistencia</a>)</li>
+</ul>
+<h3>SQL - Fundamentos:</h3>
+<ul><li>SQL (Structured Query Language, traduzindo, Linguagem de Consulta Estruturada) é uma linguagem de programação padronizada que é usada para gerenciar bancos de dados relacionais e realizar várias operações sobre os dados neles contidos.</li>
+<li>Conhecer os comandos mais comuns do SQL</li>
+<li>Usar SELECT para consultar uma tabela</li>
+<li>Usar INSERT para inserir dados em uma tabela</li>
+<li>Usar UPDATE para atualizar uma tabela</li>
+<li>Usar DELETE para remover dados de uma tabela</li>
+<li>Usar JOIN para conectar os dados de múltiplas tabelas</li>
+<li>Conhecer as cláusulas (FROM, ORDER BY, etc)</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> SQL — O que é e como funciona na prática? (<a href="https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a">https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL: comandos básicos (<a href="https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909">https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CreateSe: Comandos básicos do SQL (<a href="https://www.youtube.com/watch?v=_rZxrqn0X-4">https://www.youtube.com/watch?v=_rZxrqn0X-4</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é SQL? (<a href="https://www.alura.com.br/artigos/o-que-e-sql">https://www.alura.com.br/artigos/o-que-e-sql</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (<a href="https://www.alura.com.br/artigos/join-em-sql">https://www.alura.com.br/artigos/join-em-sql</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: O que é SQL e NoSQL? (<a href="https://www.youtube.com/watch?v=aure5d3B88g">https://www.youtube.com/watch?v=aure5d3B88g</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Conhecendo SQL (<a href="https://www.alura.com.br/formacao-conhecendo-sql">https://www.alura.com.br/formacao-conhecendo-sql</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso SQL com MySQL: manipule e consulte dados (<a href="https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql">https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação SQL com MySQL Server da Oracle (<a href="https://cursos.alura.com.br/formacao-oracle-mysql">https://cursos.alura.com.br/formacao-oracle-mysql</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL e NoSQL: trabalhando com bancos relacionais e não relacionais (<a href="https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais">https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais</a>)</li>
+<li><code data-kind="curso">Curso</code> Microsoft SQL Server 2022: conhecendo SQL (<a href="https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql">https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso de PostgreSQL (<a href="https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos">https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos</a>)</li>
+<li><code data-kind="curso">Curso</code> SQL com Oracle Database: manipule e consulte dados (<a href="https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados">https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados</a>)</li>
+<li><code data-kind="podcast">Podcast</code> SQL e MySQL (<a href="https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270">https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270</a>)</li>
+</ul>
+<h3>Bancos de Dados - Fundamentos:</h3>
+<ul><li>Os bancos de dados são sistemas de armazenamento de dados que permitem a organização, a manipulação e o acesso eficiente às informações. Existem dois principais tipos de bancos de dados, sendo eles SQL (Structured Query Language) e NoSQL (Not Only SQL).</li>
+<li>O conhecimento dos fundamentos de bancos de dados, tanto SQL quanto NoSQL, é essencial na engenharia de dados. Os bancos de dados são a base para armazenar e manipular os dados utilizados nas análises e nos processos de tomada de decisão. Compreender os diferentes tipos de bancos de dados permite aos engenheiros de dados escolher a solução mais adequada para cada caso, levando em consideração os requisitos de escalabilidade, desempenho, consistência e flexibilidade. Além disso, a habilidade de escrever consultas SQL e de utilizar as características específicas dos bancos de dados NoSQL é essencial para extrair, transformar e carregar dados de forma eficiente e eficaz.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> DB-Engines Ranking (<a href="https://db-engines.com/en/ranking">https://db-engines.com/en/ranking</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Código Fonte TV: SQL // Dicionário do Programador (<a href="https://www.youtube.com/watch?v=kMznyI7r2Tc">https://www.youtube.com/watch?v=kMznyI7r2Tc</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Código Fonte TV: NoSQL // Dicionário do Programador (<a href="https://www.youtube.com/watch?v=1B64oqE8PLs">https://www.youtube.com/watch?v=1B64oqE8PLs</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL — O que é e como funciona na prática? (<a href="https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a">https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL: comandos básicos (<a href="https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909">https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909</a>)</li>
+<li><code data-kind="site">Site</code> AWS: O que é banco de dados relacional? (<a href="https://aws.amazon.com/pt/relational-database/">https://aws.amazon.com/pt/relational-database/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> 10 conceitos essenciais de SQL que todo dev deve saber (<a href="https://www.youtube.com/watch?v=cIUTAyomVPQ">https://www.youtube.com/watch?v=cIUTAyomVPQ</a>)</li>
+<li><code data-kind="site">Site</code> AWS: O que é NoSQL? (<a href="https://aws.amazon.com/pt/nosql/">https://aws.amazon.com/pt/nosql/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> NoSQL — O que são? Onde habitam? Do que se alimentam? (<a href="https://medium.com/permalink-univesp/nosql-o-que-s%C3%A3o-onde-habitam-do-que-se-alimentam-2ccd4cc39571">https://medium.com/permalink-univesp/nosql-o-que-s%C3%A3o-onde-habitam-do-que-se-alimentam-2ccd4cc39571</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="youtube">YouTube</code> Alura: O que é SQL e NoSQL? (<a href="https://www.youtube.com/watch?v=aure5d3B88g">https://www.youtube.com/watch?v=aure5d3B88g</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL e NoSQL: trabalhando com bancos relacionais e não relacionais (<a href="https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais">https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Banco de Dados: o que é, principais tipos e um guia para iniciar (<a href="https://www.alura.com.br/artigos/banco-de-dados">https://www.alura.com.br/artigos/banco-de-dados</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Dicas para desenvolver um projeto de banco de dados relacional (<a href="https://cursos.alura.com.br/extra/alura-mais/dicas-para-desenvolver-um-projeto-de-banco-de-dados-relacional-c9093">https://cursos.alura.com.br/extra/alura-mais/dicas-para-desenvolver-um-projeto-de-banco-de-dados-relacional-c9093</a>)</li>
+<li><code data-kind="artigo">Artigo</code> JOIN e seus tipos (<a href="https://www.alura.com.br/artigos/join-e-seus-tipos">https://www.alura.com.br/artigos/join-e-seus-tipos</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Trabalhando com funções de agregação (<a href="https://www.alura.com.br/artigos/trabalhando-funcoes-de-agregacao">https://www.alura.com.br/artigos/trabalhando-funcoes-de-agregacao</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL: Comandos básicos (<a href="https://www.alura.com.br/artigos/sql-comandos-basicos">https://www.alura.com.br/artigos/sql-comandos-basicos</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL: consultas com SELECT (<a href="https://www.alura.com.br/artigos/sql-consultas-com-select">https://www.alura.com.br/artigos/sql-consultas-com-select</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso SQL com MySQL: manipule e consulte dados (<a href="https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql">https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql</a>)</li>
+<li><code data-kind="podcast">Podcast</code> NoSQL: por quê? (<a href="https://cursos.alura.com.br/extra/hipsterstech/nosql-por-que-hipsters-22-a564">https://cursos.alura.com.br/extra/hipsterstech/nosql-por-que-hipsters-22-a564</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso MongoDB: conhecendo um banco de dados NoSQL (<a href="https://cursos.alura.com.br/course/mongodb-banco-dados-nosql">https://cursos.alura.com.br/course/mongodb-banco-dados-nosql</a>)</li>
+</ul>
+<h3>Contêineres:</h3>
+<ul><li>Os contêineres são pacotes de software que contêm todos os elementos necessários para serem executados em qualquer ambiente. Gerenciamento de contêineres é uma área crucial na computação em nuvem e DevOps, que envolve o uso de tecnologias para automatizar o processo de criação, implantação, escalonamento e monitoramento de contêineres. Contêineres são unidades de software padronizadas que permitem aos desenvolvedores empacotar todas as dependências de um aplicativo (código, bibliotecas, configurações, etc.) em um único pacote. Isso permite que o aplicativo seja executado de forma consistente em qualquer ambiente de infraestrutura.</li>
+<li>A tecnologia de contêineres, como exemplificada pelo Docker, fornece um ambiente consistente e portátil para desenvolvimento, teste e implantação de aplicativos, o que é vital para o trabalho eficiente de engenharia de dados. Além disso, o Kubernetes, um sistema de orquestração de contêineres, permite o gerenciamento, a automação e a escalabilidade de aplicações baseadas em contêineres em ambientes de produção. Dominar esses conceitos e tecnologias possibilita a engenheiros de dados construir e manter pipelines de dados eficientes e confiáveis.</li>
+<li>O Kubernetes (também conhecido como k8s ou kube) é uma plataforma de orquestração de containers open source que automatiza grande parte dos processos manuais necessários para implantar, gerenciar e escalar aplicações em containers.</li>
+<li>Isolar seu software para funcionar independentemente</li>
+<li>Implantar software em clusters</li>
+<li>Modularizar seu sistema em pacotes menores</li>
+<li>Conhecer a plataforma Docker</li>
+<li>Conhecer Kubernetes</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> IBM: Contêineres (<a href="https://www.ibm.com/br-pt/cloud/learn/containers">https://www.ibm.com/br-pt/cloud/learn/containers</a>)</li>
+<li><code data-kind="site">Site</code> HPE: O que são contêineres? (<a href="https://www.hpe.com/br/pt/what-is/containers.html">https://www.hpe.com/br/pt/what-is/containers.html</a>)</li>
+<li><code data-kind="site">Site</code> Google Cloud: O que são contêineres? (<a href="https://cloud.google.com/learn/what-are-containers?hl=pt-br">https://cloud.google.com/learn/what-are-containers?hl=pt-br</a>)</li>
+<li><code data-kind="site">Site</code> Azure: O que é um contêiner? (<a href="https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-container/">https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-container/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Red Hat: O que é Kubernetes (<a href="https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes">https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Azure: O que é Kubernetes? (<a href="https://azure.microsoft.com/pt-br/topic/what-is-kubernetes/">https://azure.microsoft.com/pt-br/topic/what-is-kubernetes/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Kubernetes - Guia de Referência Gratuito (<a href="https://renatogroffe.medium.com/kubernetes-guia-de-refer%C3%AAncia-gratuito-a2c1be8e7593">https://renatogroffe.medium.com/kubernetes-guia-de-refer%C3%AAncia-gratuito-a2c1be8e7593</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Código Fonte TV: Containers // Dicionário do Programador (<a href="https://www.youtube.com/watch?v=-pUZBovqRcU">https://www.youtube.com/watch?v=-pUZBovqRcU</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Código Fonte TV: Kubernetes // Dicionário do Programador (<a href="https://www.youtube.com/watch?v=mVL0nOM3AGo">https://www.youtube.com/watch?v=mVL0nOM3AGo</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Insight Lab: Revisão Docker - Curso de Introdução ao Kubernetes (<a href="https://www.youtube.com/watch?v=bcRArpK00OU">https://www.youtube.com/watch?v=bcRArpK00OU</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Pisani da ArcH: Kubernetes - entenda e comece a arquitetar agora mesmo (<a href="https://www.youtube.com/watch?v=XjaqTqm7g58">https://www.youtube.com/watch?v=XjaqTqm7g58</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é Kubernetes (<a href="https://www.alura.com.br/artigos/o-que-e-kubernetes">https://www.alura.com.br/artigos/o-que-e-kubernetes</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Criando volumes com Docker (<a href="https://www.alura.com.br/artigos/criando-volumes-com-docker">https://www.alura.com.br/artigos/criando-volumes-com-docker</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Docker Compose para compor uma aplicação (<a href="https://www.alura.com.br/artigos/compondo-uma-aplicacao-com-o-docker-compose">https://www.alura.com.br/artigos/compondo-uma-aplicacao-com-o-docker-compose</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: O que são Containers? (<a href="https://www.youtube.com/watch?v=jv4_sLlGOS0">https://www.youtube.com/watch?v=jv4_sLlGOS0</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Containers, Docker e Kubernetes (com Giovanni Bassi) (<a href="https://www.youtube.com/watch?v=wxLvvMxzc1Q">https://www.youtube.com/watch?v=wxLvvMxzc1Q</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Containers e Docker - Hipsters 75 (<a href="https://www.alura.com.br/podcast/hipsterstech-containers-e-docker-hipsters-75-a511">https://www.alura.com.br/podcast/hipsterstech-containers-e-docker-hipsters-75-a511</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Kubernetes - Hipsters 177 (<a href="https://www.alura.com.br/podcast/kubernetes-hipsters-177-a389">https://www.alura.com.br/podcast/kubernetes-hipsters-177-a389</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Microsserviços e Kubernetes na Americanas.com - Hipsters On The Road 56 (<a href="https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857">https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Orquestração de containers com Kubernetes (<a href="https://www.alura.com.br/formacao-kubernetes">https://www.alura.com.br/formacao-kubernetes</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Docker: criando e gerenciando containers (<a href="https://www.alura.com.br/curso-online-docker-criando-gerenciando-containers">https://www.alura.com.br/curso-online-docker-criando-gerenciando-containers</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Kubernetes: Pods, Services e ConfigMaps (<a href="https://www.alura.com.br/curso-online-kubernetes-pods-services-configmap">https://www.alura.com.br/curso-online-kubernetes-pods-services-configmap</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Kubernetes: Deployments, Volumes e Escalabilidade (<a href="https://www.alura.com.br/curso-online-kubernetes-deployments-volumes-escalabilidade">https://www.alura.com.br/curso-online-kubernetes-deployments-volumes-escalabilidade</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Google Kubernetes Engine (<a href="https://www.alura.com.br/curso-online-google-kubernetes-engine-primeiros-passos">https://www.alura.com.br/curso-online-google-kubernetes-engine-primeiros-passos</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Kubernetes na Digital Ocean: gerenciando aplicações conteinerizadas (<a href="https://www.alura.com.br/curso-online-kubernetes-digital-ocean">https://www.alura.com.br/curso-online-kubernetes-digital-ocean</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Amazon EKS: gerenciando aplicações conteinerizadas com Kubernetes (<a href="https://www.alura.com.br/curso-online-amazon-eks-kubernetes">https://www.alura.com.br/curso-online-amazon-eks-kubernetes</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Azure: gerencie Kubernetes com AKS e ACR (<a href="https://www.alura.com.br/curso-online-azure-gerencie-kubernetes-com-aks-acr">https://www.alura.com.br/curso-online-azure-gerencie-kubernetes-com-aks-acr</a>)</li>
+</ul>
+<h3>Entrega e integração contínuas (CI/CD):</h3>
+<ul><li>CI/CD é a abreviação de Continuous Integration/Continuous Delivery, traduzindo para o português &quot;entrega e integração contínuas&quot;. Trata-se de uma prática de desenvolvimento de software que visa tornar a integração de código mais eficiente por meio de builds e testes automatizados.</li>
+<li>Automatizar a integração de código entre varias partes da equipe se tornou cada vez mais importante, ja que assim é possivel acelerar o desenvolvimento e diminiur o tempo de entrega de software.</li>
+<li>Executar testes automatizados da aplicação para verificar seu funcionamento.</li>
+<li>Realizar a entrega de atualizações de forma automatica e com segurança.</li>
+<li>Realizar testes de conexão e testes de carga para evitar que a aplicação apresente problemas ao ser atualizada.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é CI/CD? (<a href="https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd">https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Sobre integração contínua (<a href="https://docs.github.com/pt/actions/automating-builds-and-tests/about-continuous-integration">https://docs.github.com/pt/actions/automating-builds-and-tests/about-continuous-integration</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Código Fonte TV: Pipeline (CD/CI) | Dicionário do Programador (<a href="https://www.youtube.com/watch?v=AZtTd3pFVTY">https://www.youtube.com/watch?v=AZtTd3pFVTY</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Entrega e integração contínua de aplicações Vue (<a href="https://www.alura.com.br/artigos/entrega-e-integracao-continua-de-aplicacoes-vue">https://www.alura.com.br/artigos/entrega-e-integracao-continua-de-aplicacoes-vue</a>)</li>
+<li><code data-kind="artigo">Artigo</code> GitOps: o que é? (<a href="https://www.alura.com.br/artigos/o-que-e-git-ops">https://www.alura.com.br/artigos/o-que-e-git-ops</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Tipos de testes: quais os principais e por que utilizá-los? (<a href="https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los">https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Integração Contínua, Deploy Contínuo e Github Actions (<a href="https://cursos.alura.com.br/extra/hipsterstech/integracao-continua-deploy-continuo-e-github-actions-hipsters-213-a335">https://cursos.alura.com.br/extra/hipsterstech/integracao-continua-deploy-continuo-e-github-actions-hipsters-213-a335</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Testes Automatizados (<a href="https://cursos.alura.com.br/extra/hipsterstech/testes-automatizados-hipsters-51-a535">https://cursos.alura.com.br/extra/hipsterstech/testes-automatizados-hipsters-51-a535</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Integração Contínua: mais qualidade e menos risco no desenvolvimento (<a href="https://cursos.alura.com.br/course/desenvolvimento-software-integracao-continua">https://cursos.alura.com.br/course/desenvolvimento-software-integracao-continua</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Entrega Contínua: confiabilidade e qualidade na implantação de software (<a href="https://cursos.alura.com.br/course/entrega-continua-confiabilidade-qualidade">https://cursos.alura.com.br/course/entrega-continua-confiabilidade-qualidade</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação: Integração Contínua e Entrega Contínua (<a href="https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua">https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua</a>)</li>
+</ul>
+<h2>Habilidade Auxiliar: Qualidade de código e design</h2>
+<h3>Clean Code:</h3>
+<ul><li>Aplicar técnicas simples que visam facilitar a escrita e leitura de um código</li>
+<li>Refatorar seu código para que fique mais claro</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Clean Code: O que é? Porque usar? (<a href="https://medium.com/desenvolvendo-com-paixao/1-clean-code-o-que-%C3%A9-porque-usar-1e4f9f4454c6">https://medium.com/desenvolvendo-com-paixao/1-clean-code-o-que-%C3%A9-porque-usar-1e4f9f4454c6</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Filipe Deschamps: CLEAN CODE 1 - Introdução (<a href="https://www.youtube.com/watch?v=9w3o9NHXqu0">https://www.youtube.com/watch?v=9w3o9NHXqu0</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Filipe Deschamps: CLEAN CODE 2 - O que é código limpo? (<a href="https://www.youtube.com/watch?v=ZVtGbO_CnfA">https://www.youtube.com/watch?v=ZVtGbO_CnfA</a>)</li>
+<li><code data-kind="livro">Livro</code> Código limpo: habilidades práticas do Agile software (<a href="https://www.amazon.com.br/C%C3%B3digo-limpo-Robert-C-Martin/dp/8576082675">https://www.amazon.com.br/C%C3%B3digo-limpo-Robert-C-Martin/dp/8576082675</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Clean Code: O que é, Casos de Uso, Exemplo de Código Limpo (<a href="https://www.alura.com.br/artigos/o-que-e-clean-code">https://www.alura.com.br/artigos/o-que-e-clean-code</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Clean Code e Solid (<a href="https://www.youtube.com/watch?v=XV9B4LX_re8">https://www.youtube.com/watch?v=XV9B4LX_re8</a>)</li>
+<li><code data-kind="livro">Livro</code> Orientação a Objetos e SOLID para Ninjas (<a href="https://www.casadocodigo.com.br/products/livro-oo-solid?_pos=2&_sid=fe732c657&_ss=r">https://www.casadocodigo.com.br/products/livro-oo-solid?_pos=2&amp;_sid=fe732c657&amp;_ss=r</a>)</li>
+</ul>
+<h3>Testes de software:</h3>
+<ul><li>Testes de software referem-se ao processo de avaliar e validar um software para garantir que ele esteja funcionando corretamente e atenda aos requisitos estabelecidos. Esses testes envolvem a execução de diferentes cenários e casos de uso, identificando bugs, erros e garantindo a qualidade do software.</li>
+<li>Na engenharia de dados, os testes de software são essenciais para garantir a precisão e confiabilidade dos pipelines de dados e dos sistemas de armazenamento, processamento e distribuição de dados. Ao realizar testes rigorosos, os engenheiros de dados podem identificar e corrigir erros ou inconsistências nos dados, garantindo a integridade e a consistência dos fluxos de dados. Além disso, os testes de software ajudam a validar as transformações e os processos de manipulação de dados, certificando-se de que os dados sejam processados corretamente e estejam em conformidade com as regras de negócio. Isso resulta em um ambiente de engenharia de dados mais confiável, seguro e de alta qualidade, garantindo que os dados sejam consistentes e precisos para análise, tomada de decisões e outras atividades relacionadas aos dados.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Você sabe o que é teste de software e por que ele é necessário? (<a href="https://medium.com/cwi-software/voc%C3%AA-sabe-o-que-%C3%A9-teste-de-software-e-por-que-ele-%C3%A9-necess%C3%A1rio-23158c439267">https://medium.com/cwi-software/voc%C3%AA-sabe-o-que-%C3%A9-teste-de-software-e-por-que-ele-%C3%A9-necess%C3%A1rio-23158c439267</a>)</li>
+<li><code data-kind="artigo">Artigo</code> O que são testes unitários e como executá-los em Python (<a href="https://medium.com/itautech/o-que-s%C3%A3o-testes-unit%C3%A1rios-e-como-execut%C3%A1-los-em-python-4d4a1b780fd6">https://medium.com/itautech/o-que-s%C3%A3o-testes-unit%C3%A1rios-e-como-execut%C3%A1-los-em-python-4d4a1b780fd6</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Como testar seus ETLs e tornar seu sistema de Dados mais confiável (<a href="https://medium.com/@bernardo.costa/como-testar-seus-etls-e-tornar-seu-sistema-de-dados-mais-confi%C3%A1vel-20811d4d4a6">https://medium.com/@bernardo.costa/como-testar-seus-etls-e-tornar-seu-sistema-de-dados-mais-confi%C3%A1vel-20811d4d4a6</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mauro de Boni: Curso de Teste de Software para iniciantes (<a href="https://www.youtube.com/watch?v=dc3DBWgt8gw&list=PLx6gdu4s3nkf4OcLZ--TgMCHr22H7TDCs">https://www.youtube.com/watch?v=dc3DBWgt8gw&amp;list=PLx6gdu4s3nkf4OcLZ--TgMCHr22H7TDCs</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Tutorial: Testes Unitários e Python — Parte I (<a href="https://medium.com/mercos-engineering/tutorial-testes-unit%C3%A1rios-e-python-parte-i-bb77182db93f">https://medium.com/mercos-engineering/tutorial-testes-unit%C3%A1rios-e-python-parte-i-bb77182db93f</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Testes Unitários e Python — Parte II: Mocks, APIs &amp; Star Wars (<a href="https://medium.com/mercos-engineering/testes-unit%C3%A1rios-e-python-parte-ii-mocks-apis-star-wars-ou-como-consumir-uma-api-rest-3a24d153db59">https://medium.com/mercos-engineering/testes-unit%C3%A1rios-e-python-parte-ii-mocks-apis-star-wars-ou-como-consumir-uma-api-rest-3a24d153db59</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Curso Python e TDD: explorando testes unitários (<a href="https://cursos.alura.com.br/course/python-tdd-explorando-testes-unitarios">https://cursos.alura.com.br/course/python-tdd-explorando-testes-unitarios</a>)</li>
+<li><code data-kind="curso">Curso</code> Java e refatoração: melhorando códigos com boas práticas (<a href="https://cursos.alura.com.br/course/java-refatoracao-melhorando-codigos-boas-praticas">https://cursos.alura.com.br/course/java-refatoracao-melhorando-codigos-boas-praticas</a>)</li>
+</ul>
+<h3>SOLID:</h3>
+<ul><li>O Solid possui cinco princípios considerados como boas práticas no desenvolvimento de software que ajudam os programadores a escrever os códigos mais limpos, separando as responsabilidades, diminuindo acoplamentos, facilitando na refatoração e estimulando o reaproveitamento do código.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Princípios de S.O.L.I.D em C# — Guia prático (<a href="https://medium.com/beelabacademy/princ%C3%ADpios-de-s-o-l-i-d-em-c-guia-pr%C3%A1tico-cbb1e6584284">https://medium.com/beelabacademy/princ%C3%ADpios-de-s-o-l-i-d-em-c-guia-pr%C3%A1tico-cbb1e6584284</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Filipe Deschamps: SOLID fica fácil com Essas Ilustrações (<a href="https://www.youtube.com/watch?v=6SfrO3D4dHM">https://www.youtube.com/watch?v=6SfrO3D4dHM</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Central dotNET: Princípios de SOLID com C# (<a href="https://www.youtube.com/watch?v=iU4BMUcjg8g">https://www.youtube.com/watch?v=iU4BMUcjg8g</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Felipe Pinheiro - Tech: Princípios SOLID, o que é DIP? (<a href="https://www.youtube.com/watch?v=q0BGgQJcp7w">https://www.youtube.com/watch?v=q0BGgQJcp7w</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Dev Eficiente: SOLID - Uma reflexão sobre o Princípio da responsabilidade única (<a href="https://www.youtube.com/watch?v=GGe0o_v5vjM">https://www.youtube.com/watch?v=GGe0o_v5vjM</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> SOLID: o que é e quais os 5 princípios da Programação Orientada a Objetos (POO) (<a href="https://www.alura.com.br/artigos/solid">https://www.alura.com.br/artigos/solid</a>)</li>
+<li><code data-kind="podcast">Podcast</code> SOLID: Código bom e bonito - Hipsters Ponto Tech 219 (<a href="https://www.alura.com.br/podcast/hipsterstech-solid-codigo-bom-e-bonito-hipsters-ponto-tech-219-a649">https://www.alura.com.br/podcast/hipsterstech-solid-codigo-bom-e-bonito-hipsters-ponto-tech-219-a649</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Clean Code e Solid (<a href="https://www.youtube.com/watch?v=XV9B4LX_re8">https://www.youtube.com/watch?v=XV9B4LX_re8</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso C#: aplique princípios SOLID (<a href="https://cursos.alura.com.br/course/csharp-aplique-principios-solid">https://cursos.alura.com.br/course/csharp-aplique-principios-solid</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Boas práticas de programação: melhore o código de uma API Java (<a href="https://cursos.alura.com.br/course/boas-praticas-programacao-melhore-codigo-api-java">https://cursos.alura.com.br/course/boas-praticas-programacao-melhore-codigo-api-java</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso SOLID com PHP: princípios da programação orientada a objetos (<a href="https://cursos.alura.com.br/course/solid-php-principios-orientacao-a-objetos">https://cursos.alura.com.br/course/solid-php-principios-orientacao-a-objetos</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso iOS: escrevendo código de qualidade com SOLID em Swift (<a href="https://www.alura.com.br/curso-online-ios-escrevendo-codigo-qualidade-solid-swift">https://www.alura.com.br/curso-online-ios-escrevendo-codigo-qualidade-solid-swift</a>)</li>
+<li><code data-kind="curso">Curso</code> SOLID com TypeScript: aplicando boas práticas em orientação a objetos (<a href="https://www.alura.com.br/curso-online-solid-typescript-boas-praticas-orientacao-objetos">https://www.alura.com.br/curso-online-solid-typescript-boas-praticas-orientacao-objetos</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Boas práticas em C# (<a href="https://cursos.alura.com.br/formacao-boas-praticas-c-sharp">https://cursos.alura.com.br/formacao-boas-praticas-c-sharp</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Boas práticas em PHP (<a href="https://cursos.alura.com.br/formacao-boas-praticas-php">https://cursos.alura.com.br/formacao-boas-praticas-php</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Boas práticas em Java (<a href="https://cursos.alura.com.br/formacao-boas-praticas-java">https://cursos.alura.com.br/formacao-boas-praticas-java</a>)</li>
+<li><code data-kind="site">Site</code> Livro Casa do Código: Desbravando SOLID - Práticas avançadas para códigos de qualidade em Java moderno (<a href="https://www.casadocodigo.com.br/products/livro-desbravando-solid">https://www.casadocodigo.com.br/products/livro-desbravando-solid</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CodandoTV(Rods): SOLID e o &#39;D&#39; do Principio da Inversão de Dependência usando a Injeção de Dependência para ajudar (<a href="https://youtu.be/xpcCDCH5k4Y">https://youtu.be/xpcCDCH5k4Y</a>)</li>
+</ul>
+<h3>Design Patterns:</h3>
+<ul><li>Na engenharia de software, um &quot;padrão de projeto&quot; (Design Pattern em inglês) é uma solução geral e reutilizável para um problema que ocorre normalmente dentro de um determinado contexto de projeto de software.</li>
+<li>Conhecer e aplicar os principais Design Patterns</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Design Patterns — O que são e quais os benefícios? (<a href="https://djesusnet.medium.com/design-patterns-gof-o-que-s%C3%A3o-e-quais-os-benef%C3%ADcios-9cd0cfdd6ebf">https://djesusnet.medium.com/design-patterns-gof-o-que-s%C3%A3o-e-quais-os-benef%C3%ADcios-9cd0cfdd6ebf</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Design Patterns (<a href="https://medium.com/xp-inc/design-patterns-727494af001d">https://medium.com/xp-inc/design-patterns-727494af001d</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Matheus Castiglioni: O que são design patterns (padrões de projetos) e para que servem? (<a href="https://www.YOUTUBE.com/watch?v=KNWd1aWtsMw">https://www.YOUTUBE.com/watch?v=KNWd1aWtsMw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> RinaldoDev: Design Patterns - o que são? Por que aprender a utilizar? (<a href="https://www.YOUTUBE.com/watch?v=AWOf6Wo6gtg">https://www.YOUTUBE.com/watch?v=AWOf6Wo6gtg</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="podcast">Podcast</code> Hipsters.tech: TechGuide - Design Patterns – Hipsters Ponto Tech #347 (<a href="https://www.hipsters.tech/techguide-design-patterns-hipsters-ponto-tech-347/">https://www.hipsters.tech/techguide-design-patterns-hipsters-ponto-tech-347/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Design patterns: Breve introdução aos padrões de projeto (<a href="https://www.alura.com.br/artigos/design-patterns-introducao-padroes-projeto">https://www.alura.com.br/artigos/design-patterns-introducao-padroes-projeto</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Design Patterns - Hipsters 206 (<a href="https://www.alura.com.br/podcast/design-patterns-hipsters-206-a345">https://www.alura.com.br/podcast/design-patterns-hipsters-206-a345</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Design Patterns em Java I: boas práticas de programação (<a href="https://www.alura.com.br/curso-online-introducao-design-patterns-java">https://www.alura.com.br/curso-online-introducao-design-patterns-java</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Design Patterns C# I: boas práticas de programação (<a href="https://www.alura.com.br/curso-online-design-patterns-dotnet">https://www.alura.com.br/curso-online-design-patterns-dotnet</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Design Patterns em PHP: padrões comportamental (<a href="https://www.alura.com.br/curso-online-php-design-pattern-comportamental">https://www.alura.com.br/curso-online-php-design-pattern-comportamental</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Design Patterns em PHP: padrões estruturais (<a href="https://www.alura.com.br/curso-online-php-design-pattern-estrutural">https://www.alura.com.br/curso-online-php-design-pattern-estrutural</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Design Patterns em PHP: padrões criacionais (<a href="https://www.alura.com.br/curso-online-php-design-pattern-criacional">https://www.alura.com.br/curso-online-php-design-pattern-criacional</a>)</li>
+</ul>
+<h3>TypeScript - Fundamentos:</h3>
+<ul><li>TypeScript é uma linguagem de programação fortemente tipada que se baseia em JavaScript.</li>
+<li>Entender a fundo o que são tipos e a importância da tipagem</li>
+<li>Aprender o que é o TypeScript, por que foi criado, como ele funciona e sua relação com o JavaScript</li>
+<li>Conhecer as ferramentas do TypeScript (integração com o editor de código, verificador estático e compilador)</li>
+<li>Escrever código em TypeScript com suas ferramentas (interfaces, enum, decorators, etc)</li>
+<li>Desenvolver aplicações em TypeScript</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> Microsoft Docs: Compreendendo o TypeScript (<a href="https://docs.microsoft.com/pt-br/archive/msdn-magazine/2015/january/typescript-understanding-typescript">https://docs.microsoft.com/pt-br/archive/msdn-magazine/2015/january/typescript-understanding-typescript</a>)</li>
+<li><code data-kind="artigo">Artigo</code> TypeScript: O guia definitivo (<a href="https://oieduardorabelo.medium.com/typescript-o-guia-definitivo-1a63b04259cc">https://oieduardorabelo.medium.com/typescript-o-guia-definitivo-1a63b04259cc</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mario Souto - Dev Soutinho: Linguagens Sem Tipos, dá pra ficar bom programando nelas? JavaScript vs TypeScript (<a href="https://www.youtube.com/watch?v=t-9-pkh5FDQ">https://www.youtube.com/watch?v=t-9-pkh5FDQ</a>)</li>
+<li><code data-kind="site">Site</code> Documentação: TypeScript para o Novo Programador (<a href="https://www.typescriptlang.org/pt/docs/handbook/typescript-from-scratch.html">https://www.typescriptlang.org/pt/docs/handbook/typescript-from-scratch.html</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Javascript ou Typescript? (<a href="https://www.alura.com.br/artigos/javascript-ou-typescript">https://www.alura.com.br/artigos/javascript-ou-typescript</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: O Hype do TypeScript - Hipsters Ponto Tech #207 (<a href="https://www.alura.com.br/podcast/o-hype-do-typescript-hipsters-207-a344">https://www.alura.com.br/podcast/o-hype-do-typescript-hipsters-207-a344</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: TechGuide: Typescript - Hipsters Ponto Tech #378 (<a href="https://www.alura.com.br/podcast/hipsterstech-techguide-typescript-hipsters-ponto-tech-378-a9120">https://www.alura.com.br/podcast/hipsterstech-techguide-typescript-hipsters-ponto-tech-378-a9120</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Quais são as principais vantagens do Typescript? (<a href="https://www.youtube.com/watch?v=snwevp02sIw">https://www.youtube.com/watch?v=snwevp02sIw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Imersão React Live 02 - TypeScript no nosso projeto React (<a href="https://www.youtube.com/watch?v=SpWFDTvgS9k">https://www.youtube.com/watch?v=SpWFDTvgS9k</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação TypeScript: desenvolva front-end com mais produtividade (<a href="https://cursos.alura.com.br/formacao-typescript-desenvolva-front-end-produtividade">https://cursos.alura.com.br/formacao-typescript-desenvolva-front-end-produtividade</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Typescript (<a href="https://www.alura.com.br/formacao-typescript">https://www.alura.com.br/formacao-typescript</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação React com Typescript (<a href="https://www.alura.com.br/formacao-react-ts">https://www.alura.com.br/formacao-react-ts</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Typescript: construção de uma API com tipagem segura (<a href="https://cursos.alura.com.br/course/typescript-construcao-api-tipagem-segura">https://cursos.alura.com.br/course/typescript-construcao-api-tipagem-segura</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso TypeScript: desenvolvendo validações e tratando erros (<a href="https://cursos.alura.com.br/course/typescript-desenvolvendo-validacoes-tratando-erros">https://cursos.alura.com.br/course/typescript-desenvolvendo-validacoes-tratando-erros</a>)</li>
+<li><code data-kind="curso">Curso</code> Padrões de projeto com TypeScript: aprimorando uma API com arquitetura limpa (<a href="https://www.alura.com.br/curso-online-padroes-projeto-typescript-api-arquitetura-limpa">https://www.alura.com.br/curso-online-padroes-projeto-typescript-api-arquitetura-limpa</a>)</li>
+</ul>
+<h3>Figma - Fundamentos:</h3>
+<ul><li>Figma é uma aplicação web colaborativa para design de interfaces. O conjunto de recursos do Figma se concentra na interface do usuário e no design da experiência do usuário, com ênfase na colaboração em tempo real, utilizando uma variedade de editores de gráficos vetoriais e ferramentas de prototipagem.</li>
+<li>Criar layouts de páginas e componentes</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> Figma Básico - Primeiros passos com Figma (<a href="https://www.figma.com/community/file/1190593276621265988">https://www.figma.com/community/file/1190593276621265988</a>)</li>
+<li><code data-kind="artigo">Artigo</code> O que é o Figma e por que usar ele? (<a href="https://medium.com/nerdzao/o-que-%C3%A9-o-figma-e-por-que-usar-ele-a71fbf1dbdd8">https://medium.com/nerdzao/o-que-%C3%A9-o-figma-e-por-que-usar-ele-a71fbf1dbdd8</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Entenda o que é e como usar o Figma para criar designs (<a href="https://blog.b2bstack.com.br/figma/">https://blog.b2bstack.com.br/figma/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Marco Bruno: Como usar o Figma! (<a href="https://www.youtube.com/watch?v=qoE-2YFeW-Q">https://www.youtube.com/watch?v=qoE-2YFeW-Q</a>)</li>
+<li><code data-kind="youtube">YouTube</code> 4 Exemplos de Componentes interativos no Figma (<a href="https://www.youtube.com/watch?v=mGL3jrY-OBc">https://www.youtube.com/watch?v=mGL3jrY-OBc</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Figma: o que é a ferramenta, Design e uso (<a href="https://www.alura.com.br/artigos/figma">https://www.alura.com.br/artigos/figma</a>)</li>
+<li><code data-kind="site">Site</code> Como Front-End utiliza o Figma - Alura+ (<a href="https://cursos.alura.com.br/extra/alura-mais/como-front-end-utiliza-o-figma-c858">https://cursos.alura.com.br/extra/alura-mais/como-front-end-utiliza-o-figma-c858</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Top 5 plugins no Figma para trabalhar com Design System (<a href="https://www.alura.com.br/artigos/top-5-plugins-figma-trabalhar-com-design-system">https://www.alura.com.br/artigos/top-5-plugins-figma-trabalhar-com-design-system</a>)</li>
+<li><code data-kind="artigo">Artigo</code> 5 plugins essenciais que você precisa ter no seu Figma (<a href="https://www.alura.com.br/artigos/5-plugins-essenciais-do-figma">https://www.alura.com.br/artigos/5-plugins-essenciais-do-figma</a>)</li>
+<li><code data-kind="artigo">Artigo</code> 10 truques incríveis e pouco conhecidos no Figma (<a href="https://www.alura.com.br/artigos/10-truques-incriveis-pouco-conhecidos-figma">https://www.alura.com.br/artigos/10-truques-incriveis-pouco-conhecidos-figma</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Layers.tech: Figma do Design ao Código 03 (<a href="https://www.alura.com.br/podcast/layerstech-figma-do-design-ao-codigo-layers-ponto-tech-03-a726">https://www.alura.com.br/podcast/layerstech-figma-do-design-ao-codigo-layers-ponto-tech-03-a726</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Como fazer estilos locais mais rapidamente no Figma? (<a href="https://www.youtube.com/watch?v=fCHd2_lAcQQ">https://www.youtube.com/watch?v=fCHd2_lAcQQ</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Figma (<a href="https://www.alura.com.br/formacao-figma">https://www.alura.com.br/formacao-figma</a>)</li>
+</ul>
+<h3>Design System:</h3>
+<ul><li>Um Design System (sistema de design) é uma coleção de componentes reutilizáveis, guiados por padrões claros, que podem ser colocados juntos para construir aplicações.</li>
+<li>Criar e manter bibliotecas que serão consumidas e usadas como padrão para a construção de um projeto</li>
+<li>Design tokens</li>
+<li>Estilos fundamentais</li>
+<li>Construção de componentes</li>
+<li>Microinterações</li>
+<li>Documentação</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Design System: o que é e quais os benefícios? (<a href="https://medium.com/ipnet-growth-partner/design-system-o-que-e-438773dd811">https://medium.com/ipnet-growth-partner/design-system-o-que-e-438773dd811</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Afinal, o que é Design System? (<a href="https://brasil.uxdesign.cc/afinal-o-que-%C3%A9-design-system-448c257b0021">https://brasil.uxdesign.cc/afinal-o-que-%C3%A9-design-system-448c257b0021</a>)</li>
+<li><code data-kind="artigo">Artigo</code> O que são Design Tokens (<a href="https://medium.com/pretux/design-tokens-112b2ee11ddf">https://medium.com/pretux/design-tokens-112b2ee11ddf</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Caio Gonzalez: O que é Design System? / Guia para começar o seu próprio Design System (<a href="https://www.youtube.com/watch?v=ajqbXpFVaAw">https://www.youtube.com/watch?v=ajqbXpFVaAw</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é Design System? (<a href="https://www.alura.com.br/artigos/o-que-e-design-system">https://www.alura.com.br/artigos/o-que-e-design-system</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Design Systems: exemplos práticos (<a href="https://www.alura.com.br/artigos/design-systems-exemplos-praticos">https://www.alura.com.br/artigos/design-systems-exemplos-praticos</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Design System &amp; Style Guide (<a href="https://www.youtube.com/watch?v=rSLvpOqC5wQ">https://www.youtube.com/watch?v=rSLvpOqC5wQ</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Design Systems (com Charles Assunção) (<a href="https://www.youtube.com/watch?v=MLGFctEtmYQ">https://www.youtube.com/watch?v=MLGFctEtmYQ</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Design Systems - Hipsters 170 (<a href="https://www.alura.com.br/podcast/hipsterstech-design-systems-hipsters-170-a399">https://www.alura.com.br/podcast/hipsterstech-design-systems-hipsters-170-a399</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Layers.tech: Design System – Layers ponto tech 36 (<a href="https://www.alura.com.br/podcast/layerstech-design-system-layers-ponto-tech-36-a1056">https://www.alura.com.br/podcast/layerstech-design-system-layers-ponto-tech-36-a1056</a>)</li>
+<li><code data-kind="curso">Curso</code> Design System: definindo estilos e tokens (<a href="https://cursos.alura.com.br/course/design-system-definindo-estilos-tokens">https://cursos.alura.com.br/course/design-system-definindo-estilos-tokens</a>)</li>
+<li><code data-kind="curso">Curso</code> Design System: projetando e construindo componentes (<a href="https://cursos.alura.com.br/course/design-system-projetando-construindo-componentes">https://cursos.alura.com.br/course/design-system-projetando-construindo-componentes</a>)</li>
+<li><code data-kind="curso">Curso</code> Design System: documentando um design system (<a href="https://cursos.alura.com.br/course/design-system-documentando-design-system">https://cursos.alura.com.br/course/design-system-documentando-design-system</a>)</li>
+<li><code data-kind="desafio">Desafio</code> Experimente o que é ser um(a) profissional de Ux (<a href="https://www.alura.com.br/challenges/ux-4">https://www.alura.com.br/challenges/ux-4</a>)</li>
+</ul>
+  </div>
+
+  <div class="footer">
+    <p>TechGuide - Alura</p>
+    <p>Alura, PM3 e FIAP</p>
+    <p>O Techguide.sh é um projeto open source</p>
+  </div>
+</body>
+
+</html>

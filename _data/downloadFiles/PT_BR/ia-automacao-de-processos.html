@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Template - TechGuide</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #fff;
+      padding: 40px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 3px solid #0066cc;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #0066cc;
+      margin-bottom: 10px;
+    }
+
+    .header .subtitle {
+      font-size: 1.1rem;
+      color: #666;
+      font-weight: 400;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      color: #0066cc;
+      margin: 30px 0 20px 0;
+      padding-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #333;
+      margin: 25px 0 15px 0;
+      padding-left: 10px;
+      border-left: 4px solid #0066cc;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #444;
+      margin: 20px 0 10px 0;
+    }
+
+    ul {
+      margin: 15px 0;
+      padding-left: 25px;
+      list-style-type: disc;
+    }
+
+    li {
+      margin: 8px 0;
+      line-height: 1.7;
+    }
+
+    li>code {
+      color: #002a42;
+      background-color: #6dd5ec;
+      padding: 2px 4px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
+      background-color: #FDB9C6;
+      color: #670032;
+    }
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
+      background-color: #BEEC6D;
+      color: #043300;
+    }
+
+    li>code[data-kind="youtube"] {
+      background-color: #FF0000;
+      color: #FFFFFF;
+    }
+
+    li>code[data-kind="podcast"] {
+      background-color: #AB7EE4;
+      color: #300031;
+    }
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
+      background-color: #d4d4d4;
+      color: #494848;
+    }
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
+      background-color: #d4d4d4;
+      color: #494848;
+    }
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
+      background-color: #162639;
+      color: #FFFFFF;
+    }
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
+      background-color: #CADCEA;
+      color: #333333;
+    }
+
+    .nivel {
+      background: #f8f9fa;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #0066cc;
+    }
+
+    .nivel h2 {
+      border-left: none;
+      padding-left: 0;
+      margin-top: 0;
+    }
+
+    .habilidade-auxiliar {
+      background: #fff3cd;
+      border-left: 5px solid #ffc107;
+    }
+
+    .habilidade-auxiliar h2 {
+      color: #856404;
+    }
+
+    .checkbox-wrapper {
+      display: inline-flex;
+      position: relative;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    .checkbox-wrapper input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      width: 18px;
+      height: 18px;
+      border: 2px solid #0066cc;
+      border-radius: 4px;
+      background: white;
+      cursor: pointer;
+      position: relative;
+      transition: all 0.2s ease;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:checked {
+      background: #0066cc;
+      border-color: #0066cc;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:checked::after {
+      content: '✓';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:hover {
+      border-color: #0052a3;
+      box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.1);
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .description {
+      font-style: italic;
+      color: #666;
+      margin: 10px 0;
+      padding: 10px;
+      background: #f8f9fa;
+      border-radius: 4px;
+      border-left: 3px solid #0066cc;
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 2px solid #e0e0e0;
+      text-align: center;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    @media print {
+      body {
+        padding: 20px;
+      }
+
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
+      }
+
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
+      h1,
+      h2,
+      h3,
+      h4 {
+        break-after: avoid;
+      }
+
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <h1>IA para Automação de Processos</h1>
+    <div class="subtitle">TechGuide - Alura, FIAP e PM3</div>
+  </div>
+
+  <div class="content">
+    <h2>Nivel 1</h2>
+<h3>Letramento em IA: competências essenciais e domínio crítico:</h3>
+<ul><li>Entenda as diferenças entre IA tradicional, aprendizagem de máquina, aprendizagem profunda e IA generativa.</li>
+<li>Identifique quais tarefas são adequadas para automação com IA e quando exigir supervisão humana.</li>
+<li>Ajuste parâmetros de modelos de linguagem, como temperatura, para equilibrar criatividade e coerência.</li>
+<li>Estruture e refine prompts para obter respostas mais precisas e reduzir vieses e alucinações.</li>
+<li>Aplique práticas de segurança e conformidade com a LGPD ao usar ferramentas de IA em ambientes corporativos.</li>
+<li>Extraia insights acionáveis de dados não estruturados para apoiar decisões estratégicas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Letramento em IA: competências essenciais e domínio crítico (<a href="https://cursos.alura.com.br/course/letramento-em-ia-competencias-essenciais-dominio-critico">https://cursos.alura.com.br/course/letramento-em-ia-competencias-essenciais-dominio-critico</a>)</li>
+</ul>
+<h3>Gestão de Processos: mapeamento e automação com Lean e RPA:</h3>
+<ul><li>Mapeie os processos existentes e identifique oportunidades de melhoria.</li>
+<li>Utilize ferramentas de análise como SIPOC, fluxogramas e o Diagrama de Ishikawa para detectar gargalos.</li>
+<li>Aplique a metodologia PDCA para estruturar ciclos de melhoria contínua.</li>
+<li>Implemente os princípios do Lean Thinking e a automação por meio do RPA para otimizar os fluxos.</li>
+<li>Integre conceitos ágeis e técnicas de liderança para conduzir iniciativas de aprimoramento organizacional.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Gestão de Processos: mapeamento e automação com Lean e RPA (<a href="https://cursos.alura.com.br/course/gestao-processos-mapeamento-automacao-lean-rpa">https://cursos.alura.com.br/course/gestao-processos-mapeamento-automacao-lean-rpa</a>)</li>
+</ul>
+<h3>IA no trabalho: produtividade com assistentes e agentes:</h3>
+<ul><li>Diferencie assistentes e agentes inteligentes e identifique casos de uso adequados para cada um.</li>
+<li>Planeje comportamentos de agentes usando matrizes e fluxos condicionais para resolver problemas complexos.</li>
+<li>Projete prompts e templates que personalizem respostas com variáveis contextuais.</li>
+<li>Estruture workflows e arquiteturas multiagentes para distribuir tarefas e combinar precisão e criatividade.</li>
+<li>Integre assistentes com ferramentas auxiliares (busca de arquivos, Code Interpreter) para análise e automação.</li>
+<li>Implemente estratégias de supervisão humana e avaliação ética para reduzir vieses e melhorar resultados.</li>
+<li>Desenvolva assistentes aplicados a marketing e resumos de reuniões usando templates e fluxos condicionais.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> IA no trabalho: produtividade com assistentes e agentes (<a href="https://cursos.alura.com.br/course/ia-no-trabalho-produtividade-com-assistentes-e-agentes">https://cursos.alura.com.br/course/ia-no-trabalho-produtividade-com-assistentes-e-agentes</a>)</li>
+</ul>
+<h3>Prompt Engineering: projetando e automatizando interações com LLMs:</h3>
+<ul><li>Entenda como estruturar prompts utilizando contexto, exemplos e boas práticas para obter respostas mais precisas de LLMs.</li>
+<li>Aplique técnicas de Prompt Engineering, como zero-shot, one-shot e few-shot, para diferentes cenários de uso.</li>
+<li>Avalie e refine prompts utilizando critérios de qualidade, reduzindo alucinações e aumentando a confiabilidade das respostas.</li>
+<li>Controle o consumo de tokens, defina formatos de saída estruturados e utilize guardrails para tornar as respostas mais consistentes.</li>
+<li>Automatize fluxos de trabalho integrando LLMs com n8n e Google Sheets para processar e atualizar dados de forma eficiente.</li>
+<li>Desenvolva soluções práticas que combinam Prompt Engineering e automação para aplicações baseadas em inteligência artificial generativa.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Prompt Engineering: projetando e automatizando interações com LLMs (<a href="https://cursos.alura.com.br/course/prompt-engineering-ai">https://cursos.alura.com.br/course/prompt-engineering-ai</a>)</li>
+</ul>
+<h3>Power Automate: criando fluxos de trabalho automatizados e otimizando rotinas:</h3>
+<ul><li>Conheça a ferramenta Microsoft Power Automate</li>
+<li>Automatize tarefas repetitivas e rotineiras</li>
+<li>Crie fluxos com início manual</li>
+<li>Utilize templates para criar fluxos</li>
+<li>Automatize processos</li>
+<li>Aprenda a utilizar conectores</li>
+<li>Integre produtos em nuvem Microsoft</li>
+<li>Administre e monitore fluxos criados</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Power Automate: criando fluxos de trabalho automatizados e otimizando rotinas (<a href="https://cursos.alura.com.br/course/power-automate-criando-fluxos-trabalho-automatizados-otimizando-rotinas">https://cursos.alura.com.br/course/power-automate-criando-fluxos-trabalho-automatizados-otimizando-rotinas</a>)</li>
+</ul>
+<h3>Copilot Studio: fundamentos e automação:</h3>
+<ul><li>Domine os conceitos básicos do Copilot Studio para criar assistentes virtuais</li>
+<li>Aprenda a construir chatbots com respostas dinâmicas baseadas em dados</li>
+<li>Automatize processos simples usando IA generativa e integrações</li>
+<li>Desenvolva um projeto financeiro (como um assistente de orçamento) que pode ser adaptado a outras áreas</li>
+<li>Entenda como publicar e monitorar seu copilot em diferentes canais</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Copilot Studio: fundamentos e automação (<a href="https://cursos.alura.com.br/course/copilot-studio-fundamentos-automacao">https://cursos.alura.com.br/course/copilot-studio-fundamentos-automacao</a>)</li>
+</ul>
+<h3>Power Automate: Automatizando tarefas de um analista de dados:</h3>
+<ul><li>Analise a integração entre Power BI e Power Automate</li>
+<li>Integre planilhas Excel online com o SharePoint</li>
+<li>Desenvolva fluxos automatizados para validação de informações</li>
+<li>Organize dados e crie relatórios dinâmicos</li>
+<li>Automatize a atualização e distribuição de dados</li>
+<li>Otimize processos internos com ferramentas Microsoft</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Power Automate: Automatizando tarefas de um analista de dados (<a href="https://cursos.alura.com.br/course/power-automate-automatizando-tarefas-de-um-analista-de-dados">https://cursos.alura.com.br/course/power-automate-automatizando-tarefas-de-um-analista-de-dados</a>)</li>
+</ul>
+<h3>Automação de processos com n8n: modelagem de fluxos e integração de sistemas:</h3>
+<ul><li>Mapeie processos empresariais utilizando fluxogramas e ferramentas visuais.</li>
+<li>Desenhe fluxos de trabalho que identifiquem entradas, atividades e saídas.</li>
+<li>Aplique técnicas de automação com n8n para integrar diferentes sistemas.</li>
+<li>Configure gatilhos e automatize comunicações via Google Sheets e Gmail.</li>
+<li>Integre interações humanas (Human in the loop) e IAs em processos automatizados.</li>
+<li>Utilize frameworks de decisão e criar sub-workflows para otimizar a governança dos processos.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Automação de processos com n8n: modelagem de fluxos e integração de sistemas (<a href="https://cursos.alura.com.br/course/automacao-processos-modelagem-de-fluxos-n8n">https://cursos.alura.com.br/course/automacao-processos-modelagem-de-fluxos-n8n</a>)</li>
+</ul>
+<h3>Automação de processos com n8n: coleta e análise de dados:</h3>
+<ul><li>Domine o n8n para integrar diversas fontes de dados e automatizar fluxos de trabalho em tempo real.</li>
+<li>Crie formulários inteligentes com campos ocultos e parâmetros de URL para capturar dados críticos.</li>
+<li>Implemente lógicas condicionais para atualizar ou adicionar informações em planilhas de forma automática.</li>
+<li>Automatize relatórios mensais utilizando agendadores, filtros e agregadores de dados no n8n.</li>
+<li>Calcule métricas de satisfação como o NPS, transformando notas qualitativas em indicadores estratégicos.</li>
+<li>Construa dashboards no Looker Studio com visualizações geográficas, temporais e segmentadas.</li>
+<li>Integre Inteligência Artificial aos seus fluxos para gerar análises e relatórios automatizados.</li>
+<li>Adote uma mentalidade orientada a dados para transformar grandes volumes de informação em decisões práticas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Automação de processos com n8n: coleta e análise de dados (<a href="https://cursos.alura.com.br/course/automacao-n8n-coleta-analise-de-dados">https://cursos.alura.com.br/course/automacao-n8n-coleta-analise-de-dados</a>)</li>
+</ul>
+<h3>Gemini no Google Sheets: planilhas com IA e fluxos entre aplicativos:</h3>
+<ul><li>Organize e valide dados no Google Sheets com apoio da IA.</li>
+<li>Crie tabelas dinâmicas e gráficos personalizados usando o Gemini.</li>
+<li>Integre informações entre Google Sheets, Docs e Slides.</li>
+<li>Automatize análises de campanhas com o Gemini.</li>
+<li>Consolide dados de múltiplas fontes com NotebookLM.</li>
+<li>Tenha o primeiro contato com o Looker Studio, conectando-o ao Sheets.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Gemini no Google Sheets: planilhas com IA e fluxos entre aplicativos (<a href="https://cursos.alura.com.br/course/gemini-google-sheets">https://cursos.alura.com.br/course/gemini-google-sheets</a>)</li>
+</ul>
+<h3>Claude Cowork: produtividade e gestão de projetos inteligente:</h3>
+<ul><li>Estruture projetos no Claude Cowork com CLAUDE.md para organizar OKRs, iniciativas e arquivos.</li>
+<li>Conduza entrevistas guiadas com o LLM para levantar contexto e montar seus OKRs com precisão.</li>
+<li>Configure regras no CLAUDE.md para reduzir alucinações e respostas complacentes do LLM.</li>
+<li>Crie skills que padronizam procedimentos, como o checkpoint semanal de OKRs em planilha xlsx.</li>
+<li>Automatize lembretes e tarefas agendadas para manter o acompanhamento semanal das metas.</li>
+<li>Organize projetos em pastas separadas e defina regras globais que valem em todo o Cowork.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Claude Cowork: produtividade e gestão de projetos inteligente (<a href="https://cursos.alura.com.br/course/claude-cowork-produtividade-e-gestao-de-projetos-inteligente">https://cursos.alura.com.br/course/claude-cowork-produtividade-e-gestao-de-projetos-inteligente</a>)</li>
+</ul>
+<h3>Codex: assistentes, skills e fluxos de trabalho inteligentes:</h3>
+<ul><li>Crie um assistente pessoal para auxiliar no trabalho e gestão de projetos.</li>
+<li>Organize projetos e pastas no Codex para manter a consistência e facilitar a colaboração.</li>
+<li>Crie e ajuste Skills para automatizar tarefas recorrentes e padronizar o comportamento do assistente.</li>
+<li>Defina regras e instruções de contexto para reduzir erros e alucinações nas respostas.</li>
+<li>Integre o assistente com ferramentas externas para gerenciar tarefas e conteúdos.</li>
+<li>Padronize templates e documentação para garantir rastreabilidade e qualidade das informações.</li>
+<li>Implemente controles de acesso e políticas de governança para proteger dados sensíveis.</li>
+<li>Avalie e refine automações para aumentar a eficiência operacional e o alinhamento com stakeholders.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Codex: assistentes, skills e fluxos de trabalho inteligentes (<a href="https://cursos.alura.com.br/course/codex-assistentes-skills-e-fluxos-de-trabalho-inteligentes">https://cursos.alura.com.br/course/codex-assistentes-skills-e-fluxos-de-trabalho-inteligentes</a>)</li>
+</ul>
+<h2>Nivel 2</h2>
+<h3>Excel: manipulação avançada de dados e automação com IA:</h3>
+<ul><li>Analise e remova dados duplicados utilizando funções de manipulação de texto</li>
+<li>Combine funções matriciais com fórmulas customizadas para transformar dados</li>
+<li>Aplique métodos de preenchimento relâmpago para detectar padrões em planilhas</li>
+<li>Explore a integração de macros, VBA e inteligência artificial para automatizar processos</li>
+<li>Implemente queries dinâmicas com Power Query para consolidar informações</li>
+<li>Aprimore a análise de dados preparando-os para visualizações e tomadas de decisão</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Excel: manipulação avançada de dados e automação com IA (<a href="https://cursos.alura.com.br/course/excel-para-analise-de-dados-limpeza-e-tratamento-de-dados">https://cursos.alura.com.br/course/excel-para-analise-de-dados-limpeza-e-tratamento-de-dados</a>)</li>
+</ul>
+<h3>Agentes de IA com Gemini: automatize fluxos de trabalho no Google Workspace:</h3>
+<ul><li>Construa automações no Workspace Studio com gatilhos, ações sequenciais e integrações para fluxos de trabalho.</li>
+<li>Integre o Gemini Enterprise a conectores e fontes de dados para gerar relatórios e insights automatizados.</li>
+<li>Projete e ajuste agentes e subagentes para tarefas específicas, como alertas e resumos automáticos.</li>
+<li>Desenvolva prompts e estratégias semânticas para orientar respostas mais precisas e consistentes da IA.</li>
+<li>Explore boas práticas de segurança para proteger dados e garantir compliance.</li>
+<li>Avalie oportunidades de automação com critérios de repetição, regras, risco e receita e proponha melhorias iterativas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Agentes de IA com Gemini: automatize fluxos de trabalho no Google Workspace (<a href="https://cursos.alura.com.br/course/gemini-agentes-ia">https://cursos.alura.com.br/course/gemini-agentes-ia</a>)</li>
+</ul>
+<h3>Copilot Studio: criando solução multiagentes:</h3>
+<ul><li>Crie agentes integrados, que colaboram entre si, usando Microsoft Copilot Studio.</li>
+<li>Integre seu agente a ferramentas externas para consultar e manipular planilhas Excel.</li>
+<li>Desenvolva fluxos do Power Automate, parametrizados, que enviam emails via Outlook e os dispare dinamicamente pelo agente de IA.</li>
+<li>Entenda o que é dynamic chaining e como os agentes podem utilizar o contexto de conversa para preencher informações automaticamente para executar tarefas.</li>
+<li>Medir e otimizar a performance do agente com métricas de uso, feedback do usuário e melhores práticas de prompts e segurança em produção.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Copilot Studio: criando solução multiagentes (<a href="https://cursos.alura.com.br/course/copilot-studio-criando-solucao-multiagentes">https://cursos.alura.com.br/course/copilot-studio-criando-solucao-multiagentes</a>)</li>
+</ul>
+<h3>Claude Cowork: integrações via MCP e automação de projetos:</h3>
+<ul><li>Compare APIs REST e o protocolo MCP para entender como agentes de IA acessam outros sistemas.</li>
+<li>Conecte Google Calendar e ClickUp ao Claude Cowork por MCP, com permissões definidas por ação.</li>
+<li>Estruture a documentação de cada projeto com escopo, stakeholders, atas e regras de comunicação.</li>
+<li>Crie skills que registram reuniões, decisões e stakeholders direto na documentação do projeto.</li>
+<li>Automatize validações com hooks em Python que detectam conflitos de decisão entre reuniões.</li>
+<li>Monte rotinas de início e fim do dia para retomar cada projeto com contexto e prioridades.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Claude Cowork: integrações via MCP e automação de projetos (<a href="https://cursos.alura.com.br/course/claude-cowork-integracao-e-fluxos-de-projeto">https://cursos.alura.com.br/course/claude-cowork-integracao-e-fluxos-de-projeto</a>)</li>
+</ul>
+<h3>Claude Cowork: orquestração de agentes:</h3>
+<ul><li>Crie subagentes no Claude Cowork para analisar vários projetos em paralelo, com contexto isolado.</li>
+<li>Gerencie a janela de contexto para evitar informações esquecidas em conversas longas.</li>
+<li>Orquestre agentes de riscos e de stakeholders para priorizar ações entre vários projetos.</li>
+<li>Decida entre skill e agente conforme a complexidade da tarefa e a necessidade de interação.</li>
+<li>Automatize o tratamento de dados com scripts Python e deixe a interpretação para o Claude.</li>
+<li>Gere dashboards em HTML a partir das métricas calculadas para apoiar decisões da liderança.</li>
+<li>Utilize o Claude in Chrome para navegar em sites e resumir artigos a partir de um plano aprovado.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Claude Cowork: orquestração de agentes (<a href="https://cursos.alura.com.br/course/claude-cowork-orquestracao-de-agentes">https://cursos.alura.com.br/course/claude-cowork-orquestracao-de-agentes</a>)</li>
+</ul>
+<h3>Automação de processos com n8n: integração de bases de conhecimento:</h3>
+<ul><li>Desenvolva chatbots avançados integrando n8n, Slack e modelos de IA como OpenAI e Gemini.</li>
+<li>Domine a técnica de RAG para criar agentes que consultam bases de dados proprietárias em tempo real.</li>
+<li>Converta documentos em inteligência utilizando vetorização de textos e Vector Stores.</li>
+<li>Crie agentes autônomos capazes de decidir quais ferramentas e fontes de dados usar para cada resposta.</li>
+<li>Implemente fluxos de otimização para IA limpando, unificando e processando dados antes da automação.</li>
+<li>Aplique governança e segurança garantindo o controle de permissões e a proteção de dados sensíveis.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Automação de processos com n8n: integração de bases de conhecimento (<a href="https://cursos.alura.com.br/course/automacao-n8n-integracao-bases-de-conhecimento">https://cursos.alura.com.br/course/automacao-n8n-integracao-bases-de-conhecimento</a>)</li>
+</ul>
+<h3>Automação de processos com n8n: integração de APIs REST:</h3>
+<ul><li>Mapeie e gerencie dados recebidos de APIs.</li>
+<li>Entenda o funcionamento do nó HTTP Request no n8n e identifique as opções de configuração mais comuns.</li>
+<li>Realize requisições com os verbos HTTP e interprete respostas em JSON para integrar serviços proprietários.</li>
+<li>Crie workflows no n8n que automatizem chamadas a APIs, organizem dados e gerem relatórios.</li>
+<li>Utilize o Postman para testar endpoints, validar parâmetros em query e body e diagnosticar respostas.</li>
+<li>Implemente práticas operacionais e de segurança, como uso de variáveis de ambiente e consulta à documentação das APIs.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Automação de processos com n8n: integração de APIs REST (<a href="https://cursos.alura.com.br/course/automacao-n8n-integracao-apis-rest">https://cursos.alura.com.br/course/automacao-n8n-integracao-apis-rest</a>)</li>
+</ul>
+<h2>Nivel 3</h2>
+<h3>Governança de Inteligência Artificial: fundamentos, riscos e boas práticas:</h3>
+<ul><li>Defina uma estrutura de governança que integre IA, dados e TI para sustentar responsabilidades e decisões.</li>
+<li>Avalie riscos associados a modelos de IA e elabore estratégias práticas de mitigação.</li>
+<li>Garanta qualidade, rastreabilidade e preparo dos dados para sustentar o desempenho dos modelos.</li>
+<li>Aplique princípios de privacidade e conformidade com a LGPD e normas internacionais em cenários reais.</li>
+<li>Estabeleça processos de monitoramento, auditoria e retreinamento contínuo de modelos em produção.</li>
+<li>Documente e padronize práticas para promover explicabilidade, equidade e transparência em decisões automatizadas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Governança de Inteligência Artificial: fundamentos, riscos e boas práticas (<a href="https://cursos.alura.com.br/course/fundamentos-governanca-ia">https://cursos.alura.com.br/course/fundamentos-governanca-ia</a>)</li>
+</ul>
+<h3>Automação de processos com n8n: multiagentes, guardrails e subworkflows:</h3>
+<ul><li>Estruture agentes de IA especializados para executar tarefas específicas, como organização de calendário, Notion e Trello.</li>
+<li>Projete fluxos de trabalho multiagente com um agente coordenador para orquestrar tarefas complexas.</li>
+<li>Implemente regras, permissões e guardrails para garantir segurança e governança das automações.</li>
+<li>Utilize memória e subworkflows reutilizáveis para preservar contexto e escalar interações.</li>
+<li>Inclua o &#39;human in the loop&#39; e defina gatilhos conversacionais para controlar decisões críticas.</li>
+<li>Monitore e otimize a distribuição de tarefas entre agentes para reduzir custos e evitar loops indesejados.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Automação de processos com n8n: multiagentes, guardrails e subworkflows (<a href="https://cursos.alura.com.br/course/automacao-n8n-multiagentes">https://cursos.alura.com.br/course/automacao-n8n-multiagentes</a>)</li>
+</ul>
+<h3>Ética em Inteligência Artificial: mitigando vieses e garantindo transparência:</h3>
+<ul><li>Identifique e analise vieses algorítmicos em diferentes etapas do desenvolvimento de IA.</li>
+<li>Aplique técnicas práticas para mitigar vieses e promover maior equidade nos modelos.</li>
+<li>Compreenda os impactos éticos da IA e tome decisões mais responsáveis em projetos reais.</li>
+<li>Utilize conceitos de explicabilidade e interpretabilidade para tornar modelos mais transparentes.</li>
+<li>Relacione práticas de IA responsável com requisitos regulatórios como LGPD e AI Act.</li>
+<li>Estruture processos de monitoramento e gestão de riscos em sistemas inteligentes.</li>
+<li>Desenvolva soluções de IA mais confiáveis, auditáveis e alinhadas com princípios éticos.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Ética em Inteligência Artificial: mitigando vieses e garantindo transparência (<a href="https://cursos.alura.com.br/course/etica-gestao-vieses-regulacao-ia">https://cursos.alura.com.br/course/etica-gestao-vieses-regulacao-ia</a>)</li>
+</ul>
+<h3>Model Context Protocol (MCP): otimização de agentes de IA com n8n:</h3>
+<ul><li>Entenda o papel do MCP e identifique quando adotá-lo na arquitetura para conectar agentes de IA a sistemas legados.</li>
+<li>Conecte agentes de IA a endpoints REST utilizando JSON-RPC como adaptador de protocolo.</li>
+<li>Projete e personalize workflows no n8n para expor e centralizar ferramentas usadas por agentes.</li>
+<li>Modele operações CRUD e use variáveis dinâmicas para orquestrar chamadas REST seguras e previsíveis.</li>
+<li>Implemente estratégias de filas e gerenciamento de execução concorrente para melhorar a escalabilidade.</li>
+<li>Otimize o consumo de tokens e planeje geração de relatórios em fluxos que envolvem agentes de IA.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Model Context Protocol (MCP): otimização de agentes de IA com n8n (<a href="https://cursos.alura.com.br/course/mcp-otimizacao-agentes-ia-com-n8n">https://cursos.alura.com.br/course/mcp-otimizacao-agentes-ia-com-n8n</a>)</li>
+</ul>
+<h3>Estratégias de IA: transformar iniciativas em impacto de negócio:</h3>
+<ul><li>Diferencie uso de IA e impacto, identificando iniciativas que geram resultados concretos.</li>
+<li>Conecte iniciativas de IA aos objetivos estratégicos e OKRs da organização.</li>
+<li>Priorize projetos de IA com base em causalidade, impacto e probabilidade de retorno.</li>
+<li>Defina métricas de impacto reais, evitando métricas de vaidade e focando em tempo, qualidade e autonomia.</li>
+<li>Calcule o ROI incluindo custos diretos e indiretos e interprete aprendizados de projetos com ROI negativo.</li>
+<li>Monte apresentações executivas com narrativas orientadas por dados para persuadir stakeholders e justificar investimentos.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Estratégias de IA: transformar iniciativas em impacto de negócio (<a href="https://cursos.alura.com.br/course/estrategia-ia-transformar-iniciativas-impacto-projeto">https://cursos.alura.com.br/course/estrategia-ia-transformar-iniciativas-impacto-projeto</a>)</li>
+</ul>
+<h3>Liderança na era da IA: Fundamentos e visão estratégica​:</h3>
+<ul><li>Identifique oportunidades estratégicas para aplicar IA no contexto organizacional.</li>
+<li>Estruture um plano de implantação de IA com objetivos, métricas e indicadores de retorno.</li>
+<li>Implemente práticas de governança e responsabilidade na utilização de modelos de IA.</li>
+<li>Mensure o desempenho e o retorno dos projetos de IA por meio de métricas relevantes.</li>
+<li>Conduza a gestão da mudança e capacitação de equipes para adoção da IA.</li>
+<li>Avalie riscos éticos e mitigue vieses, garantindo supervisão humana nos processos automatizados.</li>
+<li>Adote abordagens no-code e low-code para acelerar protótipos e integrações.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Liderança na era da IA: Fundamentos e visão estratégica​ (<a href="https://cursos.alura.com.br/course/lideranca-na-era-ia">https://cursos.alura.com.br/course/lideranca-na-era-ia</a>)</li>
+</ul>
+<h2>Habilidade Auxiliar: Dados, integrações e segurança</h2>
+<h3>SQL - Fundamentos:</h3>
+<ul><li>SQL (Structured Query Language, traduzindo, Linguagem de Consulta Estruturada) é uma linguagem de programação padronizada que é usada para gerenciar bancos de dados relacionais e realizar várias operações sobre os dados neles contidos.</li>
+<li>Conhecer os comandos mais comuns do SQL</li>
+<li>Usar SELECT para consultar uma tabela</li>
+<li>Usar INSERT para inserir dados em uma tabela</li>
+<li>Usar UPDATE para atualizar uma tabela</li>
+<li>Usar DELETE para remover dados de uma tabela</li>
+<li>Usar JOIN para conectar os dados de múltiplas tabelas</li>
+<li>Conhecer as cláusulas (FROM, ORDER BY, etc)</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> SQL — O que é e como funciona na prática? (<a href="https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a">https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL: comandos básicos (<a href="https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909">https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CreateSe: Comandos básicos do SQL (<a href="https://www.youtube.com/watch?v=_rZxrqn0X-4">https://www.youtube.com/watch?v=_rZxrqn0X-4</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é SQL? (<a href="https://www.alura.com.br/artigos/o-que-e-sql">https://www.alura.com.br/artigos/o-que-e-sql</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (<a href="https://www.alura.com.br/artigos/join-em-sql">https://www.alura.com.br/artigos/join-em-sql</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: O que é SQL e NoSQL? (<a href="https://www.youtube.com/watch?v=aure5d3B88g">https://www.youtube.com/watch?v=aure5d3B88g</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Conhecendo SQL (<a href="https://www.alura.com.br/formacao-conhecendo-sql">https://www.alura.com.br/formacao-conhecendo-sql</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso SQL com MySQL: manipule e consulte dados (<a href="https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql">https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação SQL com MySQL Server da Oracle (<a href="https://cursos.alura.com.br/formacao-oracle-mysql">https://cursos.alura.com.br/formacao-oracle-mysql</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL e NoSQL: trabalhando com bancos relacionais e não relacionais (<a href="https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais">https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais</a>)</li>
+<li><code data-kind="curso">Curso</code> Microsoft SQL Server 2022: conhecendo SQL (<a href="https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql">https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso de PostgreSQL (<a href="https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos">https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos</a>)</li>
+<li><code data-kind="curso">Curso</code> SQL com Oracle Database: manipule e consulte dados (<a href="https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados">https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados</a>)</li>
+<li><code data-kind="podcast">Podcast</code> SQL e MySQL (<a href="https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270">https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270</a>)</li>
+</ul>
+<h3>HTTP - Fundamentos:</h3>
+<ul><li>HTTP significa Hyper Text Transfer Protocol. A comunicação entre computadores cliente e servidores web é feita enviando solicitações HTTP e recebendo respostas HTTP.</li>
+<li>Entender a diferença dos verbos HTTP</li>
+<li>Testar os requests e ver os status codes no navegador</li>
+<li>Saber fazer uma requisição HTTP na linha de comando com WGET</li>
+<li>Baixar uma imagem com WGET</li>
+<li>Fazer um post</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> MDN Web Docs: Uma visão geral do HTTP (<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Overview">https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Overview</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: Métodos de requisição HTTP (<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Methods">https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Methods</a>)</li>
+<li><code data-kind="site">Site</code> HTTP Cats (<a href="https://http.cat/">https://http.cat/</a>)</li>
+<li><code data-kind="site">Site</code> HTTP Dogs (<a href="https://http.dog/">https://http.dog/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Fabiano Gabardo Lemos: Requisições HTTP - GET, POST, PUT, PATCH DELETE (<a href="https://www.youtube.com/watch?v=kncOJZrnkTg">https://www.youtube.com/watch?v=kncOJZrnkTg</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Programador a Bordo: Protocolo HTTP e TCP/IP - Introdução (<a href="https://www.youtube.com/watch?v=V4XZ81vRGtM">https://www.youtube.com/watch?v=V4XZ81vRGtM</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> HTTP: Desmistificando o protocolo da Web (<a href="https://www.alura.com.br/artigos/desmistificando-o-protocolo-http-parte-1">https://www.alura.com.br/artigos/desmistificando-o-protocolo-http-parte-1</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Métodos de requisição do HTTP (<a href="https://www.alura.com.br/artigos/metodos-de-requisicao-do-http">https://www.alura.com.br/artigos/metodos-de-requisicao-do-http</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Qual é a diferença entre HTTP e HTTPS? (<a href="https://www.alura.com.br/artigos/qual-e-diferenca-entre-http-e-https">https://www.alura.com.br/artigos/qual-e-diferenca-entre-http-e-https</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: HTTP/2: magia com o novo protocolo - Hipsters 13 (<a href="https://www.alura.com.br/podcast/http-2-magia-com-o-novo-protocolo-hipsters-13-a573">https://www.alura.com.br/podcast/http-2-magia-com-o-novo-protocolo-hipsters-13-a573</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso HTTP: Entendendo a web por baixo dos panos (<a href="https://www.alura.com.br/curso-online-http-entendendo-web-por-baixo-dos-panos">https://www.alura.com.br/curso-online-http-entendendo-web-por-baixo-dos-panos</a>)</li>
+</ul>
+<h3>JSON:</h3>
+<ul><li>JSON significa JavaScript Object Notation (notação de objeto JavaScript). É um formato de texto para armazenar e transmitir dados.</li>
+<li>Criar um objeto</li>
+<li>Transformar um objeto em uma string</li>
+<li>Transformar uma string em objeto</li>
+<li>Manipular um objeto</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> MDN Web Docs: JSON (<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON">https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: Trabalhando com JSON (<a href="https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/Objects/JSON">https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/Objects/JSON</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Introdução ao JSON (<a href="https://juliocarneiro.medium.com/introdu%C3%A7%C3%A3o-ao-json-7825b1a550ff">https://juliocarneiro.medium.com/introdu%C3%A7%C3%A3o-ao-json-7825b1a550ff</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Marco Bruno: O que é JSON e como criar um objeto (<a href="https://www.youtube.com/watch?v=oCY5YEEjlwE">https://www.youtube.com/watch?v=oCY5YEEjlwE</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é JSON? (<a href="https://www.alura.com.br/artigos/o-que-e-json">https://www.alura.com.br/artigos/o-que-e-json</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso MySQL e JSON: persistindo JSON de maneira eficiente (<a href="https://www.alura.com.br/curso-online-mysql-json-persistencia">https://www.alura.com.br/curso-online-mysql-json-persistencia</a>)</li>
+</ul>
+<h3>Bancos de Dados - Fundamentos:</h3>
+<ul><li>Os bancos de dados são sistemas de armazenamento de dados que permitem a organização, a manipulação e o acesso eficiente às informações. Existem dois principais tipos de bancos de dados, sendo eles SQL (Structured Query Language) e NoSQL (Not Only SQL).</li>
+<li>O conhecimento dos fundamentos de bancos de dados, tanto SQL quanto NoSQL, é essencial na engenharia de dados. Os bancos de dados são a base para armazenar e manipular os dados utilizados nas análises e nos processos de tomada de decisão. Compreender os diferentes tipos de bancos de dados permite aos engenheiros de dados escolher a solução mais adequada para cada caso, levando em consideração os requisitos de escalabilidade, desempenho, consistência e flexibilidade. Além disso, a habilidade de escrever consultas SQL e de utilizar as características específicas dos bancos de dados NoSQL é essencial para extrair, transformar e carregar dados de forma eficiente e eficaz.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> DB-Engines Ranking (<a href="https://db-engines.com/en/ranking">https://db-engines.com/en/ranking</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Código Fonte TV: SQL // Dicionário do Programador (<a href="https://www.youtube.com/watch?v=kMznyI7r2Tc">https://www.youtube.com/watch?v=kMznyI7r2Tc</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Código Fonte TV: NoSQL // Dicionário do Programador (<a href="https://www.youtube.com/watch?v=1B64oqE8PLs">https://www.youtube.com/watch?v=1B64oqE8PLs</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL — O que é e como funciona na prática? (<a href="https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a">https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL: comandos básicos (<a href="https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909">https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909</a>)</li>
+<li><code data-kind="site">Site</code> AWS: O que é banco de dados relacional? (<a href="https://aws.amazon.com/pt/relational-database/">https://aws.amazon.com/pt/relational-database/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> 10 conceitos essenciais de SQL que todo dev deve saber (<a href="https://www.youtube.com/watch?v=cIUTAyomVPQ">https://www.youtube.com/watch?v=cIUTAyomVPQ</a>)</li>
+<li><code data-kind="site">Site</code> AWS: O que é NoSQL? (<a href="https://aws.amazon.com/pt/nosql/">https://aws.amazon.com/pt/nosql/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> NoSQL — O que são? Onde habitam? Do que se alimentam? (<a href="https://medium.com/permalink-univesp/nosql-o-que-s%C3%A3o-onde-habitam-do-que-se-alimentam-2ccd4cc39571">https://medium.com/permalink-univesp/nosql-o-que-s%C3%A3o-onde-habitam-do-que-se-alimentam-2ccd4cc39571</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="youtube">YouTube</code> Alura: O que é SQL e NoSQL? (<a href="https://www.youtube.com/watch?v=aure5d3B88g">https://www.youtube.com/watch?v=aure5d3B88g</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL e NoSQL: trabalhando com bancos relacionais e não relacionais (<a href="https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais">https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Banco de Dados: o que é, principais tipos e um guia para iniciar (<a href="https://www.alura.com.br/artigos/banco-de-dados">https://www.alura.com.br/artigos/banco-de-dados</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Dicas para desenvolver um projeto de banco de dados relacional (<a href="https://cursos.alura.com.br/extra/alura-mais/dicas-para-desenvolver-um-projeto-de-banco-de-dados-relacional-c9093">https://cursos.alura.com.br/extra/alura-mais/dicas-para-desenvolver-um-projeto-de-banco-de-dados-relacional-c9093</a>)</li>
+<li><code data-kind="artigo">Artigo</code> JOIN e seus tipos (<a href="https://www.alura.com.br/artigos/join-e-seus-tipos">https://www.alura.com.br/artigos/join-e-seus-tipos</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Trabalhando com funções de agregação (<a href="https://www.alura.com.br/artigos/trabalhando-funcoes-de-agregacao">https://www.alura.com.br/artigos/trabalhando-funcoes-de-agregacao</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL: Comandos básicos (<a href="https://www.alura.com.br/artigos/sql-comandos-basicos">https://www.alura.com.br/artigos/sql-comandos-basicos</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL: consultas com SELECT (<a href="https://www.alura.com.br/artigos/sql-consultas-com-select">https://www.alura.com.br/artigos/sql-consultas-com-select</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso SQL com MySQL: manipule e consulte dados (<a href="https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql">https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql</a>)</li>
+<li><code data-kind="podcast">Podcast</code> NoSQL: por quê? (<a href="https://cursos.alura.com.br/extra/hipsterstech/nosql-por-que-hipsters-22-a564">https://cursos.alura.com.br/extra/hipsterstech/nosql-por-que-hipsters-22-a564</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso MongoDB: conhecendo um banco de dados NoSQL (<a href="https://cursos.alura.com.br/course/mongodb-banco-dados-nosql">https://cursos.alura.com.br/course/mongodb-banco-dados-nosql</a>)</li>
+</ul>
+<h3>Power BI:</h3>
+<ul><li>O Microsoft Power BI é um serviço de análise de negócios e analise de dados da Microsoft. O objetivo do Power BI é fornecer visualizações interativas e recursos de business intelligence (BI) em uma interface para que os usuários finais criem relatórios e dashboards personalizados.</li>
+<li>Os cursos abrangem desde uma introdução ao Power BI até tópicos avançados, como mergulho na linguagem M, modelagem de dados e aplicação de DAX ao negócio.</li>
+<li>Os artigos fornecem insights e exemplos práticos sobre o desenvolvimento de dimensão calendário com a linguagem M.</li>
+<li>Os podcasts abordam temas como inteligência aplicada no Power BI.</li>
+<li>Os recursos são adequados para iniciantes que desejam aprender sobre o Power BI e também para usuários avançados em busca de aprimoramento.</li>
+<li>O Guia oferece uma oportunidade de aprofundamento no mundo do Power BI, fornecendo conhecimentos abrangentes sobre visualização e análise de dados.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Especificação da linguagem do Power Query M - Microsoft (<a href="https://learn.microsoft.com/pt-br/powerquery-m/power-query-m-language-specification">https://learn.microsoft.com/pt-br/powerquery-m/power-query-m-language-specification</a>)</li>
+<li><code data-kind="curso">Curso</code> Microsoft Learn Power BI (<a href="https://learn.microsoft.com/pt-br/training/browse/?products=power-bi">https://learn.microsoft.com/pt-br/training/browse/?products=power-bi</a>)</li>
+<li><code data-kind="curso">Curso</code> Introdução às expressões no Power Automate (<a href="https://learn.microsoft.com/pt-br/training/modules/introduction-expressions/">https://learn.microsoft.com/pt-br/training/modules/introduction-expressions/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Formação Dominando o Power BI (<a href="https://cursos.alura.com.br/formacao-dominando-power-bi">https://cursos.alura.com.br/formacao-dominando-power-bi</a>)</li>
+</ul>
+<h3>Governança de Dados:</h3>
+<ul><li>Governança de dados é um conjunto de políticas, processos e práticas que estabelecem a responsabilidade, a integridade, a qualidade e o uso adequado dos dados em uma organização. Ela envolve a definição de regras e padrões para a coleta, armazenamento, gerenciamento, compartilhamento e uso dos dados, garantindo que sejam confiáveis, consistentes e seguros ao longo de sua vida útil.</li>
+<li>A governança de dados desempenha um papel fundamental na engenharia de dados, pois garante que os dados sejam gerenciados de forma eficiente, confiável e em conformidade com as regulamentações e políticas internas. Ela estabelece diretrizes para a gestão dos dados, incluindo a definição de metadados, a identificação de proprietários de dados, a documentação de políticas de acesso e privacidade, a implementação de medidas de segurança e a garantia da qualidade dos dados.</li>
+<li>A governança de dados também promove a colaboração entre as equipes, estabelecendo processos de tomada de decisão baseados em dados confiáveis e padronizados. Isso resulta em uma melhor qualidade das análises, uma base sólida para tomada de decisões estratégicas e uma maior confiança nos dados utilizados para impulsionar as iniciativas de engenharia de dados.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> Azure: O que é governança de dados? (<a href="https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-data-governance/">https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-data-governance/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Cultura de qualidade e governança de dados no Grupo Boticário (<a href="https://www.youtube.com/watch?v=LTxHPUykq6k">https://www.youtube.com/watch?v=LTxHPUykq6k</a>)</li>
+<li><code data-kind="youtube">YouTube</code> A política de governança de dados no Brasil (<a href="https://www.youtube.com/watch?v=Ac9J19C5x30">https://www.youtube.com/watch?v=Ac9J19C5x30</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Cartilha orienta sobre governança de dados (<a href="https://www.gov.br/economia/pt-br/assuntos/noticias/2022/dezembro/cartilha-orienta-sobre-governanca-de-dados">https://www.gov.br/economia/pt-br/assuntos/noticias/2022/dezembro/cartilha-orienta-sobre-governanca-de-dados</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é Governança de Dados? (<a href="https://www.alura.com.br/artigos/o-que-e-governanca-de-dados">https://www.alura.com.br/artigos/o-que-e-governanca-de-dados</a>)</li>
+<li><code data-kind="curso">Curso</code> “LGPD, conhecendo e entendendo seus impactos” (<a href="https://cursos.alura.com.br/course/lgpd-visao-impactos">https://cursos.alura.com.br/course/lgpd-visao-impactos</a>)</li>
+<li><code data-kind="curso">Curso</code> “Governança de TI, gestão de demandas de serviços” (<a href="https://cursos.alura.com.br/course/governanca-ti-demandas-servicos">https://cursos.alura.com.br/course/governanca-ti-demandas-servicos</a>)</li>
+</ul>
+<h3>Conscientização de Segurança:</h3>
+<ul><li>À medida que os ataques cibernéticos se tornam mais prevalentes e sofisticados, as empresas devem confiar mais em seus funcionários para garantir que eles não coloquem os dados em risco ou sejam vítimas de ransomware. Mas os funcionários estão mais ocupados do que nunca. E, criar uma cultura de cibersegurança no trabalho torna-se mais importante e mais desafiador quando os funcionários trabalham em casa.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> A mudança de cultura com a conscientização de segurança da informação (<a href="https://medium.com/@rogosantos/a-mudan%C3%A7a-de-cultura-com-a-conscientiza%C3%A7%C3%A3o-de-seguran%C3%A7a-da-informa%C3%A7%C3%A3o-b6f701f0f6f4">https://medium.com/@rogosantos/a-mudan%C3%A7a-de-cultura-com-a-conscientiza%C3%A7%C3%A3o-de-seguran%C3%A7a-da-informa%C3%A7%C3%A3o-b6f701f0f6f4</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Segurança da informação: focando no fator humano (<a href="https://medium.com/@boschtechbr/seguran%C3%A7a-da-informa%C3%A7%C3%A3o-focando-no-fator-humano-e67fe163c341">https://medium.com/@boschtechbr/seguran%C3%A7a-da-informa%C3%A7%C3%A3o-focando-no-fator-humano-e67fe163c341</a>)</li>
+<li><code data-kind="artigo">Artigo</code> A importância de conscientizar (<a href="https://medium.com/@rogosantos/a-import%C3%A2ncia-de-conscientizar-funcion%C3%A1rios-sobre-ciberseguran%C3%A7a-desde-o-primeiro-dia-83efcadd8ec9">https://medium.com/@rogosantos/a-import%C3%A2ncia-de-conscientizar-funcion%C3%A1rios-sobre-ciberseguran%C3%A7a-desde-o-primeiro-dia-83efcadd8ec9</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Métricas para programas de conscientização em segurança da informação (<a href="https://www.youtube.com/watch?v=vkBxVu7k7Q8">https://www.youtube.com/watch?v=vkBxVu7k7Q8</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Conscientização de usuários em segurança da informação (<a href="https://www.youtube.com/watch?v=vkBxVu7k7Q8">https://www.youtube.com/watch?v=vkBxVu7k7Q8</a>)</li>
+<li><code data-kind="youtube">YouTube</code> 7 ações que, isoladas, não são um programa de conscientização em SI (<a href="https://www.youtube.com/watch?v=96mC_EJN0jg">https://www.youtube.com/watch?v=96mC_EJN0jg</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Política de Segurança da Informação (<a href="https://www.youtube.com/watch?v=nQ2ptWBr-Rw">https://www.youtube.com/watch?v=nQ2ptWBr-Rw</a>)</li>
+</ul>
+<h2>Habilidade Auxiliar: Gestão de processos e mudança</h2>
+<h3>Gestão de Processos de Negócios:</h3>
+<ul><li>A Gestão de Processos de Negócios (BPM) é a um disciplina que utiliza vários métodos para descobrir, modelar, analisar, medir, melhorar, otimizar e automatizar processos de negócios.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Gestão de Processos de Negócios (<a href="https://felipeaugustosg.medium.com/gest%C3%A3o-de-processos-de-neg%C3%B3cios-9582cf2c762d">https://felipeaugustosg.medium.com/gest%C3%A3o-de-processos-de-neg%C3%B3cios-9582cf2c762d</a>)</li>
+<li><code data-kind="artigo">Artigo</code> BPM + Data Science = ? (<a href="https://www.linkedin.com/pulse/bpm-data-science-ewerton-silva/?originalSubdomain=pt">https://www.linkedin.com/pulse/bpm-data-science-ewerton-silva/?originalSubdomain=pt</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mauricio Aizawa - Organize na Prática: Gestão de Processos BPM - Do Fluxograma a Prática (<a href="https://www.youtube.com/watch?v=JG1aBDJ11LE">https://www.youtube.com/watch?v=JG1aBDJ11LE</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Sheila Nicolini: BPM - Gerenciamento de Processo de Negócio (<a href="https://www.youtube.com/watch?v=MDY6heVzqEE">https://www.youtube.com/watch?v=MDY6heVzqEE</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Webinar Lecom: Data Science e BPM (<a href="https://www.youtube.com/watch?v=6FA2cYqkYSk">https://www.youtube.com/watch?v=6FA2cYqkYSk</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Formação Modelagem e melhorias de processos de negócios (<a href="https://cursos.alura.com.br/formacao-modelagem-melhorias-processos-negocios">https://cursos.alura.com.br/formacao-modelagem-melhorias-processos-negocios</a>)</li>
+</ul>
+<h3>Gestão de Projetos:</h3>
+<ul><li>Compreender os fundamentos da gestão de projetos e sua aplicação no ambiente corporativo.</li>
+<li>Explorar metodologias ágeis como Scrum e Kanban para otimizar a execução de projetos.</li>
+<li>Aprender a utilizar ferramentas e técnicas de controle e desenvolvimento de produtos para melhorar o gerenciamento de projetos.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é gestão de projetos: entenda a importância e como fazer em 5 passos (<a href="https://www.euax.com.br/2022/06/o-que-e-gestao-de-projetos/">https://www.euax.com.br/2022/06/o-que-e-gestao-de-projetos/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Product Management: agilize o desenvolvimento de produtos (<a href="https://cursos.alura.com.br/course/product-management-desenvolvimento-produtos">https://cursos.alura.com.br/course/product-management-desenvolvimento-produtos</a>)</li>
+<li><code data-kind="curso">Curso</code> Ferramentas para agilidade: visão geral sobre controle de projetos e produtos (<a href="https://cursos.alura.com.br/course/ferramentas-agilidade-visao-sobre-controle-projetos-produtos">https://cursos.alura.com.br/course/ferramentas-agilidade-visao-sobre-controle-projetos-produtos</a>)</li>
+<li><code data-kind="curso">Curso</code> Scrum: agilidade em seu projeto (<a href="https://cursos.alura.com.br/course/scrum-agilidade-seu-projeto">https://cursos.alura.com.br/course/scrum-agilidade-seu-projeto</a>)</li>
+<li><code data-kind="curso">Curso</code> Kanban: análises para implementação (<a href="https://cursos.alura.com.br/course/kanban-analises-implementacao">https://cursos.alura.com.br/course/kanban-analises-implementacao</a>)</li>
+</ul>
+<h3>Transformação Digital e Inovação Empresarial:</h3>
+<ul><li>Compreender os fundamentos da transformação digital e sua importância para o sucesso organizacional.</li>
+<li>Explorar os pilares culturais, estratégicos e tecnológicos que sustentam a transformação digital.</li>
+<li>Aprender como implementar processos de inovação para aumentar a eficiência e a competitividade.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Transformação digital e inovação empresarial em 5 passos (<a href="https://exame.com/colunistas/opiniao/transformacao-digital-e-inovacao-empresarial-em-5-passos/">https://exame.com/colunistas/opiniao/transformacao-digital-e-inovacao-empresarial-em-5-passos/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> O que é TRANSFORMAÇÃO DIGITAL? com Paulo Silveira (<a href="https://www.youtube.com/watch?v=Z-N5Fr9P-GU">https://www.youtube.com/watch?v=Z-N5Fr9P-GU</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Transformação digital: pilares culturais (<a href="https://cursos.alura.com.br/course/transformacao-digital-pilares-culturais">https://cursos.alura.com.br/course/transformacao-digital-pilares-culturais</a>)</li>
+<li><code data-kind="curso">Curso</code> Transformação digital: alinhamento estratégico (<a href="https://cursos.alura.com.br/course/transformacao-digital-alinhamento-estrategico">https://cursos.alura.com.br/course/transformacao-digital-alinhamento-estrategico</a>)</li>
+<li><code data-kind="curso">Curso</code> Transformação digital: inicie a implementação do movimento (<a href="https://cursos.alura.com.br/course/transformacao-digital-implementacao-movimento">https://cursos.alura.com.br/course/transformacao-digital-implementacao-movimento</a>)</li>
+<li><code data-kind="curso">Curso</code> Transformação digital: tecnologias (<a href="https://cursos.alura.com.br/course/transformacao-digital-tecnologias">https://cursos.alura.com.br/course/transformacao-digital-tecnologias</a>)</li>
+<li><code data-kind="curso">Curso</code> Inovação: descubra como e onde inovar (<a href="https://cursos.alura.com.br/course/inovacao-descubra-inovar">https://cursos.alura.com.br/course/inovacao-descubra-inovar</a>)</li>
+<li><code data-kind="curso">Curso</code> Inovação ágil: gerencie projetos inovadores com eficiência e agilidade (<a href="https://cursos.alura.com.br/course/inovacao-agil-projetos-inovadores-eficiencia-agilidade">https://cursos.alura.com.br/course/inovacao-agil-projetos-inovadores-eficiencia-agilidade</a>)</li>
+<li><code data-kind="curso">Curso</code> Inovação Aberta: táticas e ferramentas para implementação (<a href="https://cursos.alura.com.br/course/inovacao-aberta-taticas-ferramentas-implementacao">https://cursos.alura.com.br/course/inovacao-aberta-taticas-ferramentas-implementacao</a>)</li>
+</ul>
+<h3>OKRs:</h3>
+<ul><li>OKRs (Objectives and Key Results) são uma metodologia de definição de metas que alinham objetivos claros e resultados mensuráveis para alcançar desempenho e foco organizacional.</li>
+<li>Defina objetivos claros e inspiradores.</li>
+<li>Estabeleça resultados mensuráveis que indicam o sucesso.</li>
+<li>Mantenha OKRs visíveis a todos na organização.</li>
+<li>Garanta que OKRs de diferentes níveis estejam alinhados.</li>
+<li>Revise e ajuste OKRs em ciclos trimestrais.</li>
+<li>Defina metas desafiadoras para incentivar o crescimento.</li>
+<li>Concentre esforços nas prioridades estratégicas.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> OKR: o que é a metodologia e como definir seus objetivos (<a href="https://www.cursospm3.com.br/blog/okr-o-que-e-como-definir-seus-objetivos/">https://www.cursospm3.com.br/blog/okr-o-que-e-como-definir-seus-objetivos/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> OKR: o que é e como implementar (<a href="https://www.qulture.rocks/blog/okrs-o-que-sao-como-implementar">https://www.qulture.rocks/blog/okrs-o-que-sao-como-implementar</a>)</li>
+<li><code data-kind="artigo">Artigo</code> OKR: o que é, como a metodologia pode ajudar sua empresa e exemplos para você implementar (<a href="https://www.rdstation.com/blog/marketing/o-que-okr/">https://www.rdstation.com/blog/marketing/o-que-okr/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="podcast">Podcast</code> OKRs funcionam? - Hipsters Ponto Tech #274 (<a href="https://cursos.alura.com.br/extra/hipsterstech/okrs-funcionam-hipsters-ponto-tech-274-a1170">https://cursos.alura.com.br/extra/hipsterstech/okrs-funcionam-hipsters-ponto-tech-274-a1170</a>)</li>
+<li><code data-kind="curso">Curso</code> OKR: construindo metas ágeis (<a href="https://cursos.alura.com.br/course/okr-construindo-metas-ageis">https://cursos.alura.com.br/course/okr-construindo-metas-ageis</a>)</li>
+<li><code data-kind="curso">Curso</code> OKR: direcionando seu negócio para resultados (<a href="https://cursos.alura.com.br/course/okr-direcionando-negocio-resultados">https://cursos.alura.com.br/course/okr-direcionando-negocio-resultados</a>)</li>
+</ul>
+<h3>Habilidades de comunicação:</h3>
+<ul><li>Um bom nível de comunicação facilita o atingimento de objetivos, resolução de problemas, além de aumentar a produtividade, porque cada profissional saberá exatamente o que se espera dele e transmitir com clareza suas ideias.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="youtube">YouTube</code> As 3 Principais Habilidades de Comunicação para se Destacar Em 2024 | Óh Quem Fala (<a href="https://www.youtube.com/watch?v=0gtLy5Spq2s">https://www.youtube.com/watch?v=0gtLy5Spq2s</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Elementos da comunicação - Brasil Escola (<a href="https://www.youtube.com/watch?v=i-3h6ptGEMs">https://www.youtube.com/watch?v=i-3h6ptGEMs</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Resumo fácil para entender os elementos da comunicação (<a href="https://www.youtube.com/watch?v=fKFxDD2xjBU">https://www.youtube.com/watch?v=fKFxDD2xjBU</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Formação Comunicação (<a href="https://cursos.alura.com.br/formacao-comunicacao">https://cursos.alura.com.br/formacao-comunicacao</a>)</li>
+</ul>
+  </div>
+
+  <div class="footer">
+    <p>TechGuide - Alura</p>
+    <p>Alura, PM3 e FIAP</p>
+    <p>O Techguide.sh é um projeto open source</p>
+  </div>
+</body>
+
+</html>
