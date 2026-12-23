@@ -5,6 +5,8 @@ import { pageHOC } from "@src/wrappers/pageHOC";
 import GuidesGrid from "./patterns/GuidesGrid";
 import ScreenHeroContainer from "@src/patterns/ScreenHeroContainer";
 import { GuidesFilter } from "./patterns/GuidesFilter/GuidesFilter";
+import { matchesFilter } from "./matchesFilter";
+import { useI18n } from "@src/infra/i18n";
 
 interface HomeScreenProps {
   guides: HomeGetAllGuidesQuery["guides"];
@@ -12,6 +14,11 @@ interface HomeScreenProps {
 
 function HomeScreen({ guides }: HomeScreenProps) {
   const [filter, setFilter] = React.useState("all");
+  const i18n = useI18n();
+  const categories = i18n.contentRaw("GUIDE.FILTERS");
+  const filters = categories.filter(({ value }) =>
+    guides.some((guide) => matchesFilter(guide.tags, value, categories))
+  );
 
   return (
     <ScreenHeroContainer>
@@ -31,9 +38,9 @@ function HomeScreen({ guides }: HomeScreenProps) {
             fontSize: { xs: "26px", md: "34px" },
             lineHeight: "1.1",
           }}
-          i18nKey="MENU.CAREERS"
+          i18nKey="MENU.GUIDES"
         />
-        <GuidesFilter filter={filter} setFilter={setFilter} />
+        <GuidesFilter filters={filters} filter={filter} setFilter={setFilter} />
         <GuidesGrid tagToFilter={filter} guides={guides} />
       </Box>
     </ScreenHeroContainer>

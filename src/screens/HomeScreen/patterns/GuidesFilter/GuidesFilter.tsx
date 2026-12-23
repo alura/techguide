@@ -1,7 +1,7 @@
 import React from "react";
 import { Box } from "@src/components";
 import styled from "styled-components";
-import { useI18n } from "@src/infra/i18n";
+import { Categories } from "../../matchesFilter";
 import { colors, labelStyle } from "@src/theme/tokens";
 
 const FilterTag = styled.label`
@@ -32,13 +32,16 @@ const FilterTag = styled.label`
 `;
 
 interface GuidesFilterProps {
+  filters: Categories;
   filter: string;
   // eslint-disable-next-line no-unused-vars
   setFilter: (filter: string) => void;
 }
-export function GuidesFilter({ filter, setFilter }: GuidesFilterProps) {
-  const i18n = useI18n();
-
+export function GuidesFilter({
+  filters,
+  filter,
+  setFilter,
+}: GuidesFilterProps) {
   return (
     <Box
       styleSheet={{
@@ -51,7 +54,7 @@ export function GuidesFilter({ filter, setFilter }: GuidesFilterProps) {
       role="tablist"
       aria-orientation="horizontal"
     >
-      {i18n.contentRaw("GUIDE.FILTERS").map(({ label, value }) => (
+      {filters.map(({ label, value }) => (
         <FilterTag
           tabIndex={0}
           htmlFor={`filterradio_${value}`}

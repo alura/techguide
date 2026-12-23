@@ -3,6 +3,7 @@ import { Link, Text } from "@src/components";
 import { HomeGetAllGuidesQuery } from "@src/gql_types";
 import styled from "styled-components";
 import { useI18n } from "@src/infra/i18n";
+import { matchesFilter } from "../../matchesFilter";
 import { areaOf, colors, fonts, labelStyle } from "@src/theme/tokens";
 
 const LIMIT = 12;
@@ -84,21 +85,11 @@ interface GuidesGridProps {
 export default function GuidesGrid({ guides, tagToFilter }: GuidesGridProps) {
   const [displayAll, setDisplayAll] = React.useState(false);
   const i18n = useI18n();
-  const filters = i18n.contentRaw("GUIDE.FILTERS");
-  const guideFilterTags = filters.map(({ value }) => value);
+  const categories = i18n.contentRaw("GUIDE.FILTERS");
 
-  const guidesToDisplay = guides.filter((guide) => {
-    if (tagToFilter === "all") return true;
-    if (guide.tags.includes(tagToFilter)) return true;
-    if (
-      tagToFilter === "others" &&
-      !guide.tags.some((tag) => guideFilterTags.includes(tag))
-    ) {
-      return true;
-    }
-
-    return false;
-  });
+  const guidesToDisplay = guides.filter((guide) =>
+    matchesFilter(guide.tags, tagToFilter, categories)
+  );
   const showAllIsVisible = guidesToDisplay.length > LIMIT && !displayAll;
 
   if (guidesToDisplay.length === 0) {
@@ -112,7 +103,7 @@ export default function GuidesGrid({ guides, tagToFilter }: GuidesGridProps) {
           ? guidesToDisplay.slice(0, LIMIT)
           : guidesToDisplay
         ).map((guide) => {
-          const area = areaOf(guide.tags, filters);
+          const area = areaOf(guide.tags, categories);
           return (
             <GuideCard key={guide.slug}>
               <Link

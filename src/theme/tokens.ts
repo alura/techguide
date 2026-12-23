@@ -32,7 +32,7 @@ const dark = {
   sevenDaysOfCode: "#f9ff00",
   onSevenDaysOfCode: "#0c0c0e",
   fiap: "#ed185b",
-  // Career areas, by the tag used in the guide YAML
+  // Guide categories, by the tag used in the guide YAML
   "area-ia": "#4fb3d9",
   "area-data": "#e65f6c",
   "area-back-end": "#9775ea",
@@ -105,18 +105,14 @@ const AREAS = [
   "infosec",
 ];
 
-// Areas without a filter of their own in the home
-const AREA_LABELS = { devops: "DevOps", cloud: "Cloud", infosec: "Infosec" };
-
-type Filters = { label: string; value: string }[];
+type Categories = { label: string; value: string }[];
 
 // The first area in the list wins when the guide has more than one tag. The name
-// comes from the filters of the home, already translated.
-export function areaOf(tags: string[], filters: Filters) {
+// comes from GUIDE.FILTERS, already translated.
+export function areaOf(tags: string[], categories: Categories) {
   const area = AREAS.find((name) => tags.includes(name)) ?? "others";
   return {
-    label:
-      AREA_LABELS[area] ?? filters.find(({ value }) => value === area)?.label,
+    label: categories.find(({ value }) => value === area)?.label,
     color: colors[`area-${area}` as ColorName] ?? colors.textMuted,
   };
 }
