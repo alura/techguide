@@ -11,39 +11,27 @@ key-objectives:
 aditional-objectives:
 contents:
   - type: SITE
-    title: "MDN Web Docs: Usando Service Worker"
-    link: https://developer.mozilla.org/pt-BR/docs/Web/API/Service_Worker_API/Using_Service_Workers
+    title: "MDN Web Docs: API do Service Worker"
+    link: https://developer.mozilla.org/pt-BR/docs/Web/API/Service_Worker_API
+  - type: SITE
+    title: "web.dev: Service workers"
+    link: https://web.dev/learn/pwa/service-workers?hl=pt-br
+  - type: SITE
+    title: "web.dev: Armazenamento em cache"
+    link: https://web.dev/learn/pwa/caching?hl=pt-br
   - type: ARTICLE
-    title: "Os primeiros passos para tornar uma aplicação web offline"
-    link: https://medium.com/aurum-tech/os-primeiros-passos-para-tornar-uma-aplica%C3%A7%C3%A3o-web-offline-8dee5958818b
-  - type: ARTICLE
-    title: "Como o JavaScript funciona: Service Workers, seu ciclo de vida e casos de uso"
-    link: https://medium.com/reactbrasil/como-o-javascript-funciona-service-workers-seu-ciclo-de-vida-e-casos-de-uso-8404870ee728
-  - type: ARTICLE
-    title: "Service Workers in React (inglês)"
-    link: https://levelup.gitconnected.com/service-workers-in-react-8bcaccfd0356
-  - type: YOUTUBE
-    title: "Matheus da Guia de Campos: Configurando service-worker em sua aplicação Reactjs para cache de páginas estáticas"
-    link: https://www.youtube.com/watch?v=dBigOB4p1zY
+    title: "web.dev: Visão geral das notificações push"
+    link: https://web.dev/articles/push-notifications-overview?hl=pt-br
+  - type: SITE
+    title: "Vite PWA: React (inglês)"
+    link: https://vite-pwa-org.netlify.app/frameworks/react
 alura-contents:
-  - type: ARTICLE
-    title: "Offline Web"
-    link: https://www.alura.com.br/artigos/palestra-offline-web-com-service-workers
   - type: ARTICLE
     title: "Desvendando os service workers: ciclo de vida e atualização"
     link: https://www.alura.com.br/artigos/service-worker
   - type: ARTICLE
     title: "Quais as boas práticas de segurança para PWAs?"
     link: https://www.alura.com.br/artigos/praticas-de-seguranca-pwas
-  - type: ARTICLE
-    title: "Cuidados com CSRF/XSRF ao utilizar a Push API"
-    link: https://www.alura.com.br/artigos/cuidados-com-csrf
-  - type: podcast
-    title: "Hipsters.tech: Progressive Web Apps - Hipsters 03"
-    link: https://www.alura.com.br/podcast/progressive-web-apps-hipsters-03-a583
-  - type: YOUTUBE
-    title: "O que é uma Progressive Web App (PWA)?"
-    link: https://www.youtube.com/watch?v=UeMkXvmk68Q
   - type: COURSE
     title: "Formação React: construindo PWA’s modernas e eficientes"
     link: https://www.alura.com.br/formacao-react-construindo-pwas-modernas-eficientes
