@@ -6,7 +6,6 @@ import { slugify } from "@src/infra/slugify";
 import { paginate } from "@src/infra/paginate";
 import { Card, CardInput, CardsInput, SiteLocale } from "@api/gql_types";
 import { gqlInput } from "@api/infra/graphql/gqlInput";
-import { storage } from "@api/infra/storage";
 
 const ALLOW_LIST = [];
 
@@ -16,92 +15,106 @@ const pathToCardsByLocale = {
   [SiteLocale.Es]: path.resolve(".", "_data", "cards", "es"),
 };
 
+// Each card of a guide is resolved on its own, and hundreds of them ask for the
+// cards at the same time. Sharing the promise (and not only its result) makes the
+// files be read once per locale, instead of once per request until the first one
+// finishes, which used to run the build out of memory.
+const cardsByLocale = new Map<SiteLocale, Promise<Card[]>>();
+
+function loadCards(locale: SiteLocale): Promise<Card[]> {
+  const cached = cardsByLocale.get(locale);
+  if (cached) return cached;
+
+  const loading = readCards(locale);
+  cardsByLocale.set(locale, loading);
+  loading.catch(() => cardsByLocale.delete(locale));
+
+  return loading;
+}
+
+async function readCards(locale: SiteLocale): Promise<Card[]> {
+  const pathToCards = pathToCardsByLocale[locale];
+
+  const cardFileNames = (await fs.readdir(pathToCards)).filter(
+    (fileName) => !ALLOW_LIST.includes(fileName)
+  );
+
+  const cardsPromise = cardFileNames.map(async (fileName) => {
+    const slug = slugify(fileName.split(".")[0]);
+
+    const fileContent = await readYamlFile<any>(
+      path.resolve(pathToCards, fileName)
+    );
+
+    return {
+      ...fileContent,
+      id: fileContent?.id || slug,
+      slug: slug,
+      name: fileContent.name,
+      logo: fileContent.logo,
+      shortDescription: fileContent["short-description"],
+      keyObjectives: fileContent["key-objectives"]?.map((keyObjective) => {
+        const slug = slugify(keyObjective);
+        return {
+          id: slug,
+          slug: slug,
+          name: keyObjective,
+        };
+      }),
+      aditionalObjectives: fileContent["aditional-objectives"]?.map(
+        (aditionalObjective) => {
+          const slug = slugify(aditionalObjective);
+          return {
+            id: slug,
+            slug: slug,
+            name: aditionalObjective,
+          };
+        }
+      ),
+      contents: fileContent.contents?.map((content) => {
+        const slug = slugify(content.title);
+        return {
+          ...content,
+          type: content.type.toUpperCase(),
+          id: slug,
+          slug: slug,
+          title: content.title,
+        };
+      }),
+      aluraContents: fileContent["alura-contents"]?.map((content) => {
+        const slug = slugify(content.title);
+        return {
+          ...content,
+          type: content.type.toUpperCase(),
+          id: slug,
+          slug: slug,
+          title: content.title,
+        };
+      }),
+      fiapContents: fileContent["fiap-contents"]?.map((content) => {
+        const slug = slugify(content.title);
+        return {
+          ...content,
+          type: content.type.toUpperCase(),
+          id: slug,
+          slug: slug,
+          title: content.title,
+        };
+      }),
+    };
+  });
+
+  const cardsSettled = await Promise.allSettled<Card>(cardsPromise);
+  return cardsSettled
+    .filter((card) => card.status === "fulfilled")
+    .map((card) => (card as any).value);
+}
+
 export function cardsRepository() {
   const repository = {
     async getAll({ input }: { input: CardsInput }): Promise<Card[]> {
       const { filter = {}, offset, limit, locale } = input;
-      const pathToCards = pathToCardsByLocale[locale || SiteLocale.PtBr];
-
-      const cardFileNames = await (
-        await Promise.all(await fs.readdir(pathToCards))
-      ).filter((fileName) => !ALLOW_LIST.includes(fileName));
-
-      const cardsPromise = cardFileNames.map(async (fileName) => {
-        const slug = slugify(fileName.split(".")[0]);
-        // eslint-disable-next-line no-console
-        // console.log("--", fileName);
-
-        const cardCache = await storage.get(`card-${locale}-${slug}`);
-        if (cardCache) return cardCache;
-
-        const fileContent = await readYamlFile<any>(
-          path.resolve(pathToCards, fileName)
-        );
-
-        return {
-          ...fileContent,
-          id: fileContent?.id || slug,
-          slug: slug,
-          name: fileContent.name,
-          logo: fileContent.logo,
-          shortDescription: fileContent["short-description"],
-          keyObjectives: fileContent["key-objectives"]?.map((keyObjective) => {
-            const slug = slugify(keyObjective);
-            return {
-              id: slug,
-              slug: slug,
-              name: keyObjective,
-            };
-          }),
-          aditionalObjectives: fileContent["aditional-objectives"]?.map(
-            (aditionalObjective) => {
-              const slug = slugify(aditionalObjective);
-              return {
-                id: slug,
-                slug: slug,
-                name: aditionalObjective,
-              };
-            }
-          ),
-          contents: fileContent.contents?.map((content) => {
-            const slug = slugify(content.title);
-            return {
-              ...content,
-              type: content.type.toUpperCase(),
-              id: slug,
-              slug: slug,
-              title: content.title,
-            };
-          }),
-          aluraContents: fileContent["alura-contents"]?.map((content) => {
-            const slug = slugify(content.title);
-            return {
-              ...content,
-              type: content.type.toUpperCase(),
-              id: slug,
-              slug: slug,
-              title: content.title,
-            };
-          }),
-          fiapContents: fileContent["fiap-contents"]?.map((content) => {
-            const slug = slugify(content.title);
-            return {
-              ...content,
-              type: content.type.toUpperCase(),
-              id: slug,
-              slug: slug,
-              title: content.title,
-            };
-          }),
-        };
-      });
-
-      const cardsSettled = await Promise.allSettled<Card>(cardsPromise);
-      const cards = cardsSettled
-        .filter((card) => card.status === "fulfilled")
-        .map((card) => (card as any).value);
-
-      cards.forEach((card) => storage.set(`card-${locale}-${card.slug}`, card));
+      const cards = await loadCards(locale || SiteLocale.PtBr);
 
       const output = paginate<Card>(cards.filter(sift(filter)), limit, offset);
 
