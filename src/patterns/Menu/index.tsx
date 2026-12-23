@@ -60,7 +60,7 @@ export default function Menu() {
             }}
           >
             <MenuLink href="/" active={HOME_PATHS.includes(pathname)}>
-              {i18n.content("MENU.CAREERS")}
+              {i18n.content("MENU.GUIDES")}
             </MenuLink>
             {/* The 404 page does not have this section */}
             {pathname !== "/404" && (

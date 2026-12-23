@@ -3,22 +3,22 @@ export default {
   "HEAD.TITLE": "Tech Guide: guías del Profesional en T",
   "HEAD.DESCRIPTION": "Encuentre la guía perfecta para tu carrera tecnológica. Consejos, sugerencias, prioridades y enlaces a contenidos. Todo con el enfoque del profesional en T.",
   "HEAD.SHARE_IMAGE": "https://techguide.sh/assets/image/share-image-es.png",
-  "MENU.CAREERS": "Carreras",
+  "MENU.GUIDES": "Guías",
   "MENU.NAV_LABEL": "Principal",
   "MENU.LANGUAGE_LABEL": "Idioma",
   "MENU.LOGO_ALT": "Alura Tech Guide",
   "MENU.LOGO_ALURA_ALT": "Logo Alura",
   "MENU.CTA_TEXT": "Construye tu &lt;T&gt;",
-  "SCREEN_HERO_CONTAINER.PRE_TITLE": "¡Guía tu carrera!",
+  "SCREEN_HERO_CONTAINER.PRE_TITLE": "¡Guía tu trayectoria!",
   "SCREEN_HERO_CONTAINER.TITLE": "Descubre posibles caminos<br /> para convertirte en un profesional <strong>&lt;en T&gt;</strong>",
   "SCREEN_HERO_CONTAINER.SUB_TITLE": "Alura ha creado el TechGuide.sh para ayudarte en tu camino de aprendizaje. Un mapeo de las principales tecnologías que demanda el mercado, con nuestras sugerencias y opiniones.",
 
   "SCREEN_HERO_CONTAINER.FIRST_SECTION.TITLE": "Una guía en forma de &ltT&gt;",
   "SCREEN_HERO_CONTAINER.FIRST_SECTION.SUB_TITLE": "Profesionales en &lt;T&gt; tienen profundidad (especialistas) en un área concreta, además de poseer conocimientos generalistas en temas auxiliares.",
-  "SCREEN_HERO_CONTAINER.FIRST_SECTION.BTN": "¡Elegir mi carrera!",
-  "SCREEN_HERO_CONTAINER.SECOND_SECTION.TITLE": "Descubre qué debes dominar en distintos momentos de tu carrera profesional",
-  "SCREEN_HERO_CONTAINER.SECOND_SECTION.SUB_TITLE": "Dependiendo de tu carrera y nivel, cada tecnología tiene un peso diferente. Conoce nuestra opinión basada en el mercado sobre qué estudiar y con qué profundidad.",
-  "SCREEN_HERO_CONTAINER.SECOND_SECTION.BTN": "¡Elegir mi carrera!",
+  "SCREEN_HERO_CONTAINER.FIRST_SECTION.BTN": "¡Elegir mi guía!",
+  "SCREEN_HERO_CONTAINER.SECOND_SECTION.TITLE": "Descubre qué debes dominar en distintos momentos de tu trayectoria profesional",
+  "SCREEN_HERO_CONTAINER.SECOND_SECTION.SUB_TITLE": "Dependiendo de tu área y nivel, cada tecnología tiene un peso diferente. Conoce nuestra opinión basada en el mercado sobre qué estudiar y con qué profundidad.",
+  "SCREEN_HERO_CONTAINER.SECOND_SECTION.BTN": "¡Elegir mi guía!",
 
   "FEATURE_FLAG.BUILD_YOUR_T": false,
   "PATH.T_BLOCK_SUGGESTED_CONTENT": "Contenido Recomendado",
@@ -43,10 +43,10 @@ export default {
   "TSHAPE.DEPTH.LEVEL_NAME": "Nivel",
   "TSHAPE.DEPTH.LEVEL_SUFIX": "de profundidad",
 
-  "TSHAPE.BUTTON.BACK_TO_HOME": "<Icon name='arrowLeft' /> Volver a la selección de carrera",
+  "TSHAPE.BUTTON.BACK_TO_HOME": "<Icon name='arrowLeft' /> Volver a la selección de guías",
   "TSHAPE.BUTTON.DOWNLOAD_T_FILE": "Descargar esta guía",
 
-  "FOOTER.DESCRIPTION": "Desarrolla tu carrera en &lt;T&gt; · Versión: ",
+  "FOOTER.DESCRIPTION": "Desarrolla tu trayectoria en &lt;T&gt; · Versión: ",
   "FOOTER.OPEN_SOURCE_CTA": "Tech Guide es un proyecto open source, <Link href='https://github.com/alura/techguide' text='consulta nuestro README' />",
   "FOOTER.BRING_BY": "Presentado por",
   "FAQ.GLOBAL.TITLE": "FAQ sobre el TechGuide.sh",
@@ -67,9 +67,9 @@ export default {
         "Nuestra recomendación es que te centres más en la parte profunda de la T, pero sin descuidar la parte horizontal. El orden de qué y cuando estudiar depende de ti, pero queremos ser una guía para ayudarte a orientar esas elecciones."
     },
     {
-      "title": "04 - ¿Puedo sugerir nuevas carreras?",
+      "title": "04 - ¿Puedo sugerir nuevas guías?",
       "answer":
-        "¡Sí! Utiliza nuestro mecanismo de contribución de repositorio en <a href='https://github.com/alura/techguide'>GitHub</a>. En este momento, nos estamos enfocando en corregir errores y mejorar las carreras existentes."
+        "¡Sí! Utiliza nuestro mecanismo de contribución de repositorio en <a href='https://github.com/alura/techguide'>GitHub</a>. En este momento, nos estamos enfocando en corregir errores y mejorar las guías existentes."
     },
     {
       "title": "05 - ¿Puedo sugerir cambios o correcciones?",
@@ -77,39 +77,25 @@ export default {
         "¡Sí! Las contribuciones son bienvenidas. Para hacerlo, utiliza nuestro mecanismo de contribución de repositorio en <a href='https://github.com/alura/techguide'>GitHub</a>."
     }
   ],
-  "GUIDES.SHOW_ALL": "Ver las {n} carreras",
+  "GUIDES.SHOW_ALL": "Ver las {n} guías",
   "GUIDES.SUMMARY": "{levels} niveles · {cards} temas",
   "GUIDES.SHOW_MORE": "Mostrar menos opciones",
   "GUIDES.NOT.FOUND": "No se encontraron guías",
   "GUIDE.FILTERS": [
-    {
-      "label": "Todos",
-      "value": "all"
-    },
-    {
-      "label": "Front-end",
-      "value": "front-end"
-    },
-    {
-      "label": "Back-end",
-      "value": "back-end"
-    },
-/*    {
-      "label": "Mobile",
-      "value": "mobile"
-    },*/
-    {
-      "label": "Datos",
-      "value": "data"
-    },
-    {
-      "label": "Otros",
-      "value": "others"
-    }
-/*    {
-      "label": "Outros",
-      "value": "others"
-    },*/
+    { "label": "Todos", "value": "all" },
+    { "label": "Mobile", "value": "mobile" },
+    { "label": "Back-end", "value": "back-end" },
+    { "label": "Front-end", "value": "front-end" },
+    { "label": "DevOps", "value": "devops" },
+    { "label": "UX y Diseño", "value": "design" },
+    { "label": "Datos", "value": "data" },
+    { "label": "Gestión y Negocios", "value": "management" },
+    { "label": "Inteligencia Artificial", "value": "ia" },
+    { "label": "Ciberseguridad", "value": "infosec" },
+    { "label": "Cloud", "value": "cloud" },
+    { "label": "Inglés", "value": "english" },
+    { "label": "Español", "value": "spanish" },
+    { "label": "Otros", "value": "others" }
   ],
   "IMAGES.DISCOVER_IMAGE": "/assets/image/discover-illustration-es.svg",
   "7DAYSOFCODE.PRE_TITLE": "¡Retarte a ti mismo!",
