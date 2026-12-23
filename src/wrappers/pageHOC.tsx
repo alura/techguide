@@ -1,6 +1,7 @@
 import React from "react";
 import Head from "next/head";
 import { I18nProvider, useI18n } from "@src/infra/i18n";
+import { themes } from "@src/theme/tokens";
 import { ModalProviderWithActiveCard } from "@src/components/Modal/ModalProviderWithInitialCard";
 
 export function CommonHead({
@@ -90,12 +91,12 @@ export function CommonHead({
         href="/assets/favicon/favicon-16x16.png"
       />
       <link rel="manifest" href="/assets/favicon/manifest.json" />
-      <meta name="msapplication-TileColor" content="#0E1724" />
+      <meta name="msapplication-TileColor" content={themes.dark.background} />
       <meta
         name="msapplication-TileImage"
         content="/assets/favicon/ms-icon-144x144.png"
       />
-      <meta name="theme-color" content="#0E1724" />
+      <meta name="theme-color" content={themes.dark.background} />
 
       {/* <!-- Primary Meta Tags --> */}
       <title>{title}</title>

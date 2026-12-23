@@ -6,6 +6,7 @@ import { slugify } from "@src/infra/slugify";
 import { paginate } from "@src/infra/paginate";
 import { Card, CardInput, CardsInput, SiteLocale } from "@api/gql_types";
 import { gqlInput } from "@api/infra/graphql/gqlInput";
+import { stripEmojis } from "@api/infra/stripEmojis";
 
 const ALLOW_LIST = [];
 
@@ -50,7 +51,7 @@ async function readCards(locale: SiteLocale): Promise<Card[]> {
       ...fileContent,
       id: fileContent?.id || slug,
       slug: slug,
-      name: fileContent.name,
+      name: stripEmojis(fileContent.name),
       logo: fileContent.logo,
       shortDescription: fileContent["short-description"],
       keyObjectives: fileContent["key-objectives"]?.map((keyObjective) => {
@@ -58,7 +59,7 @@ async function readCards(locale: SiteLocale): Promise<Card[]> {
         return {
           id: slug,
           slug: slug,
-          name: keyObjective,
+          name: stripEmojis(keyObjective),
         };
       }),
       aditionalObjectives: fileContent["aditional-objectives"]?.map(
@@ -67,7 +68,7 @@ async function readCards(locale: SiteLocale): Promise<Card[]> {
           return {
             id: slug,
             slug: slug,
-            name: aditionalObjective,
+            name: stripEmojis(aditionalObjective),
           };
         }
       ),
@@ -78,7 +79,7 @@ async function readCards(locale: SiteLocale): Promise<Card[]> {
           type: content.type.toUpperCase(),
           id: slug,
           slug: slug,
-          title: content.title,
+          title: stripEmojis(content.title),
         };
       }),
       aluraContents: fileContent["alura-contents"]?.map((content) => {
@@ -88,7 +89,7 @@ async function readCards(locale: SiteLocale): Promise<Card[]> {
           type: content.type.toUpperCase(),
           id: slug,
           slug: slug,
-          title: content.title,
+          title: stripEmojis(content.title),
         };
       }),
       fiapContents: fileContent["fiap-contents"]?.map((content) => {
@@ -98,7 +99,7 @@ async function readCards(locale: SiteLocale): Promise<Card[]> {
           type: content.type.toUpperCase(),
           id: slug,
           slug: slug,
-          title: content.title,
+          title: stripEmojis(content.title),
         };
       }),
     };
@@ -112,6 +113,11 @@ async function readCards(locale: SiteLocale): Promise<Card[]> {
 
 export function cardsRepository() {
   const repository = {
+    async getSlugs({ locale }: { locale: SiteLocale }): Promise<Set<string>> {
+      const cards = await loadCards(locale || SiteLocale.PtBr);
+
+      return new Set(cards.map((card) => card.slug));
+    },
     async getAll({ input }: { input: CardsInput }): Promise<Card[]> {
       const { filter = {}, offset, limit, locale } = input;
       const cards = await loadCards(locale || SiteLocale.PtBr);

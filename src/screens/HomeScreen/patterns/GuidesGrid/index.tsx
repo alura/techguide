@@ -1,47 +1,80 @@
 import React from "react";
-import { Box, Link, Text } from "@src/components";
+import { Link, Text } from "@src/components";
 import { HomeGetAllGuidesQuery } from "@src/gql_types";
 import styled from "styled-components";
 import { useI18n } from "@src/infra/i18n";
+import { matchesFilter } from "../../matchesFilter";
+import { areaOf, colors, fonts, labelStyle } from "@src/theme/tokens";
 
-const StyledBox = styled.li<any>`
+const LIMIT = 12;
+
+const ListOfGuides = styled.ul`
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 12px;
+  list-style: none;
+`;
+
+const GuideCard = styled.li`
   display: flex;
-  flex: 1;
-  text-align: center;
-  justify-content: center;
-  cursor: pointer;
-  height: 100%;
-  flex: 0 0 calc(100% - 16px);
-  align-items: center;
-  height: 7.9706rem;
-  font-weight: 600;
-  border-radius: 14px;
-  box-shadow: inset 0 0 0 1px #ffffff;
-  text-align: center;
-  margin-bottom: 0.5em;
-  font-size: 0.875rem;
-  background: linear-gradient(145.25deg, transparent 4.09%, transparent 81.45%);
-  position: relative;
-  &::after {
-    content: "";
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(145.25deg, #6affff 4.09%, #00aec9 81.45%);
-    box-shadow: 0px 11px 51px #127797;
-    border-radius: 14px;
-    cursor: pointer;
-    position: absolute;
-    z-index: -1;
-    opacity: 0;
-    transition: opacity 0.2s;
+  min-height: 132px;
+  background: ${colors.surface};
+  border: 1px solid ${colors.line};
+  border-radius: 4px;
+  transition: box-shadow 0.3s, border-color 0.3s;
+  a {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 18px;
+    text-decoration: none;
   }
-  &:hover {
-    &::after {
-      opacity: 1;
+  .area {
+    font-family: ${labelStyle.fontFamily};
+    font-weight: ${labelStyle.fontWeight};
+    letter-spacing: ${labelStyle.letterSpacing};
+    text-transform: ${labelStyle.textTransform};
+    font-size: 12px;
+  }
+  .name {
+    font-family: ${fonts.title};
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: ${colors.title};
+    transition: color 0.3s;
+  }
+  .summary {
+    font-size: 13px;
+    color: ${colors.textMuted};
+  }
+  &:hover,
+  &:focus-within {
+    border-color: transparent;
+    box-shadow: 0 0 0 2px ${colors.focus};
+    .name {
+      color: ${colors.accent};
     }
   }
-  @media screen and (min-width: 768px) {
-    flex: 0 0 calc(25% - 16px);
+`;
+
+const ShowAllButton = styled.button`
+  align-self: center;
+  min-height: 44px;
+  margin-top: 16px;
+  padding: 0 20px;
+  font-family: ${fonts.text};
+  font-size: 16px;
+  font-weight: 500;
+  color: ${colors.title};
+  background: ${colors.surface};
+  border: 1px solid ${colors.lineStrong};
+  border-radius: 8px;
+  cursor: pointer;
+  &:hover {
+    background: ${colors.surfaceHover};
   }
 `;
 
@@ -52,136 +85,56 @@ interface GuidesGridProps {
 export default function GuidesGrid({ guides, tagToFilter }: GuidesGridProps) {
   const [displayAll, setDisplayAll] = React.useState(false);
   const i18n = useI18n();
-  const guideFilterTags = (i18n.contentRaw("GUIDE.FILTERS") as any).map(
-    ({ value }) => value
+  const categories = i18n.contentRaw("GUIDE.FILTERS");
+
+  const guidesToDisplay = guides.filter((guide) =>
+    matchesFilter(guide.tags, tagToFilter, categories)
   );
-  const limit = 12;
+  const showAllIsVisible = guidesToDisplay.length > LIMIT && !displayAll;
 
-  const guidesToDisplay = guides.filter((guide) => {
-    if (tagToFilter === "all") return true;
-    if (guide.tags.includes(tagToFilter)) return true;
-    if (
-      tagToFilter === "others" &&
-      !guide.tags.some((tag) => guideFilterTags.includes(tag))
-    ) {
-      return true;
-    }
-
-    return false;
-  });
-  const showAllIsVisible = guidesToDisplay.length > limit;
+  if (guidesToDisplay.length === 0) {
+    return <Text>{i18n.content("GUIDES.NOT.FOUND")}</Text>;
+  }
 
   return (
-    <ListOfGuides>
-      {guidesToDisplay.length === 0 && (
-        <Box>
-          <Text>{i18n.content("GUIDES.NOT.FOUND")}</Text>
-        </Box>
+    <>
+      <ListOfGuides>
+        {(showAllIsVisible
+          ? guidesToDisplay.slice(0, LIMIT)
+          : guidesToDisplay
+        ).map((guide) => {
+          const area = areaOf(guide.tags, categories);
+          return (
+            <GuideCard key={guide.slug}>
+              <Link
+                href={`/path/${guide.slug}`}
+                styleSheet={{
+                  hover: { opacity: "1" },
+                  focus: { opacity: "1" },
+                }}
+              >
+                <span className="area" style={{ color: area.color }}>
+                  {area.label}
+                </span>
+                <span className="name">{guide.name}</span>
+                <span className="summary">
+                  {i18n
+                    .contentRaw("GUIDES.SUMMARY")
+                    .replace("{levels}", guide.totalLevels)
+                    .replace("{cards}", guide.totalCards)}
+                </span>
+              </Link>
+            </GuideCard>
+          );
+        })}
+      </ListOfGuides>
+      {showAllIsVisible && (
+        <ShowAllButton type="button" onClick={() => setDisplayAll(true)}>
+          {i18n
+            .contentRaw("GUIDES.SHOW_ALL")
+            .replace("{n}", String(guidesToDisplay.length))}
+        </ShowAllButton>
       )}
-      {(displayAll ? guidesToDisplay : guidesToDisplay.slice(0, limit)).map(
-        (guide) => (
-          <Guide key={guide.slug}>
-            <Link
-              href={`/path/${guide.slug}`}
-              styleSheet={{
-                display: "flex",
-                textDecoration: "none",
-                flex: "1",
-                width: "100%",
-                height: "100%",
-                justifyContent: "center",
-                hover: { opacity: "1 !important" },
-              }}
-            >
-              {guide.name}
-            </Link>
-          </Guide>
-        )
-      )}
-      {showAllIsVisible && !displayAll && (
-        <Box
-          styleSheet={{
-            width: {
-              xs: "calc(100% - 12px)",
-            },
-            fontSize: "23px",
-          }}
-        >
-          <Guide>
-            <Box
-              tag="button"
-              onClick={() => {
-                setDisplayAll(!displayAll);
-              }}
-              styleSheet={{
-                width: "100%",
-                display: "flex",
-                justifyContent: "center",
-                alignItems: "center",
-                minHeight: "92px",
-                backgroundColor: "transparent",
-                color: "inherit",
-                border: "none",
-                cursor: "pointer",
-              }}
-            >
-              {i18n.content("GUIDES.SHOW_ALL")}
-            </Box>
-          </Guide>
-        </Box>
-      )}
-    </ListOfGuides>
+    </>
   );
-}
-
-function ListOfGuides({ children }: { children: React.ReactNode }) {
-  return (
-    <Box
-      tag="ul"
-      styleSheet={{
-        display: "flex",
-        flexWrap: "wrap",
-        justifyContent: "center",
-        flexDirection: "row",
-        alignItems: {
-          xs: "flex-start",
-          md: "center",
-        },
-        gridTemplateColumns: {
-          xs: "initial",
-          md: "repeat(4,1fr)",
-        },
-        gridColumnGap: {
-          xs: "initial",
-          md: "16px",
-        },
-        gridRowGap: {
-          xs: "initial",
-          md: "16px",
-        },
-        color: "#FFFFFF",
-        marginTop: "3.125em",
-        marginHorizontal: "auto",
-        borderRadius: "0.875rem",
-        position: "relative",
-        padding: {
-          xs: "1.375em",
-          md: "1.5625em 1.5em",
-        },
-        maxWidth: {
-          xs: "275px",
-          md: "800px",
-        },
-        width: "100%",
-        zIndex: "2",
-        border: "1px solid #6affff",
-      }}
-    >
-      {children}
-    </Box>
-  );
-}
-
-function Guide({ children }: { children: React.ReactNode }) {
-  return <StyledBox>{children}</StyledBox>;
 }

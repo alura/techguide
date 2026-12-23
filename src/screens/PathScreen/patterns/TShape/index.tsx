@@ -7,6 +7,7 @@ import { parseContent } from "@src/infra/i18n/parseContent";
 import { OptionalIcon } from "@src/theme/icons/OptionalIcon";
 import { LeadForm } from "./patterns/LeadForm";
 import { useCardFromUrl } from "./useCardFromUrl";
+import { colors, fonts, labelStyle, withAlpha } from "@src/theme/tokens";
 
 interface TShapeProps {
   guide: PathScreenGetGuideBySlugQuery["guide"];
@@ -75,11 +76,11 @@ export default function TShape({ guide, externalGuideCreator }: TShapeProps) {
           {externalGuideMetadata?.logo && (
             <Box
               styleSheet={{
-                backgroundColor: "#FFFFFF",
+                backgroundColor: colors.title,
                 maxWidth: "173px",
                 padding: "12px",
                 borderRadius: "11px",
-                boxShadow: "0px 11.9189px 51.2514px #8AA2AA",
+                boxShadow: `0px 11.9189px 51.2514px ${colors.line}`,
                 margin: "auto",
               }}
             >
@@ -97,9 +98,8 @@ export default function TShape({ guide, externalGuideCreator }: TShapeProps) {
           {externalGuideMetadata?.guideDescription && (
             <Box
               styleSheet={{
-                background:
-                  "linear-gradient(180deg, rgba(255, 255, 255, 0.03) -30.29%, rgba(255, 255, 255, 0) 144.92%)",
-                border: "1px solid #242A2E",
+                background: colors.surface,
+                border: `1px solid ${colors.line}`,
                 backdropFilter: "blur(22.8691px)",
                 borderRadius: "14px",
                 padding: "18px",
@@ -114,7 +114,7 @@ export default function TShape({ guide, externalGuideCreator }: TShapeProps) {
                 styleSheet={{
                   fontWeight: "400",
                   fontSize: "14px",
-                  color: "#8992A1",
+                  color: colors.textMuted,
                   maxWidth: "520px",
                 }}
               >
@@ -152,27 +152,27 @@ export default function TShape({ guide, externalGuideCreator }: TShapeProps) {
               <Text
                 styleSheet={{
                   width: "100%",
-                  color: "#FFFFFF",
+                  color: colors.title,
                   margin: 0,
                   minHeight: {
                     xs: "80px",
                     sm: "106px",
                   },
-                  fontSize: { xs: "8px", sm: "12px", md: "20px", lg: "25px" },
+                  fontFamily: fonts.title,
+                  fontSize: { xs: "11px", sm: "14px", md: "20px", lg: "25px" },
                   padding: { xs: "0.9375em 6px", md: "16px" },
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
-                  fontWeight: "600",
-                  background:
-                    "linear-gradient(304.78deg, rgba(13, 14, 13, 0.44) -6.31%, rgba(178, 191, 171, 0) 110.8%)",
+                  fontWeight: { xs: "400", md: "300" },
+                  background: colors.surface,
                   backdropFilter: "blur(2.8586rem)",
                   borderRadius: "4px",
                   textAlign: "center",
                   marginBottom: "9px",
                   ...(isMain && {
-                    background: "#03c2e0",
-                    boxShadow: "0px 0.625rem 2.6875rem #127797",
+                    color: colors.onAction,
+                    background: colors.action,
                   }),
                 }}
               >
@@ -191,14 +191,13 @@ export default function TShape({ guide, externalGuideCreator }: TShapeProps) {
                           md: "row",
                         },
                         textAlign: "center",
-                        background: "#08181F",
-                        border: "1px solid #03C2E0",
+                        background: withAlpha("block", 0.2),
+                        border: `1px solid ${colors.actionHover}`,
                         borderRadius: "4px",
                         marginBottom: "8px",
-                        textTransform: "uppercase",
-                        fontStyle: "italic",
+                        ...labelStyle,
                         fontSize: {
-                          xs: "6px",
+                          xs: "9px",
                           sm: "12px",
                           md: "1vw",
                           lg: "12px",
@@ -209,7 +208,7 @@ export default function TShape({ guide, externalGuideCreator }: TShapeProps) {
                         tag="span"
                         styleSheet={{
                           display: "inline-card",
-                          color: "#03C2E0",
+                          color: colors.accent,
                           whiteSpace: "break-spaces",
                         }}
                       >
@@ -273,18 +272,18 @@ export default function TShape({ guide, externalGuideCreator }: TShapeProps) {
                   justifyContent: "center",
                   flexDirection: "row",
                   borderRadius: "8px",
-                  border: "1px solid #0052FF",
+                  border: `1px solid ${colors.action}`,
                   textDecoration: "none",
                   padding: "14px",
                   fontSize: "14px",
-                  backgroundColor: "#0052FF",
+                  backgroundColor: colors.action,
                   hover: {
                     opacity: 1,
-                    backgroundColor: "transparent",
+                    backgroundColor: colors.actionHover,
                   },
                   focus: {
                     opacity: 1,
-                    backgroundColor: "transparent",
+                    backgroundColor: colors.actionHover,
                   },
                 }}
               >
@@ -305,17 +304,18 @@ export default function TShape({ guide, externalGuideCreator }: TShapeProps) {
             justifyContent: "center",
             flexDirection: "row",
             borderRadius: "8px",
-            border: "1px solid #0052FF",
+            border: `1px solid ${colors.lineStrong}`,
+            backgroundColor: colors.surface,
             textDecoration: "none",
             padding: "14px",
             fontSize: "14px",
             hover: {
               opacity: 1,
-              backgroundColor: "#0052FF",
+              backgroundColor: colors.surfaceHover,
             },
             focus: {
               opacity: 1,
-              backgroundColor: "#0052FF",
+              backgroundColor: colors.surfaceHover,
             },
           }}
         >
@@ -371,12 +371,12 @@ function VideoBlock({ video }: VideoBlockProps) {
               md: "flex-start",
             },
             textTransform: "uppercase",
-            color: "#8992a1",
+            color: colors.textMuted,
             fontWeight: "600",
             fontSize: "0.875rem",
             lineHeight: "180%",
             backgroundColor: {
-              xs: "rgba(0, 0, 0, 0.5)",
+              xs: colors.panel,
               md: "transparent",
             },
             borderRadius: "1000px",
@@ -387,7 +387,7 @@ function VideoBlock({ video }: VideoBlockProps) {
         <Text
           tag="h2"
           styleSheet={{
-            color: "white",
+            color: colors.title,
             fontSize: {
               xs: "1.5rem",
               md: "2.875rem",
@@ -408,9 +408,8 @@ function VideoBlock({ video }: VideoBlockProps) {
             boxSizing: "inherit",
             margin: "0",
             padding: "0",
-            fontFamily: "'Inter', sans-serif",
             fontSize: "1rem",
-            color: "#8992a1",
+            color: colors.textMuted,
             marginBottom: "2.5em",
           }}
         >
@@ -426,9 +425,8 @@ function VideoBlock({ video }: VideoBlockProps) {
             boxSizing: "inherit",
             margin: "0",
             padding: "0",
-            fontFamily: "'Inter', sans-serif",
             fontSize: "1rem",
-            color: "#FFFFFFF",
+            color: colors.title,
             fontWeight: "600",
             marginBottom: "2.5em",
           }}

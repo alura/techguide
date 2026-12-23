@@ -1,4 +1,5 @@
 import React from "react";
+import { colors, fonts } from "@src/theme/tokens";
 
 export function HubspotForm({
   formId,
@@ -63,10 +64,10 @@ export function HubspotForm({
           border-radius: 12px;
           background: linear-gradient(
             135deg,
-            rgba(255, 255, 255, 0.05) 0%,
-            rgba(255, 255, 255, 0.02) 100%
+            ${colors.surfaceHover} 0%,
+            ${colors.surfaceHover} 100%
           );
-          border: 1px solid rgba(255, 255, 255, 0.1);
+          border: 1px solid ${colors.lineStrong};
           backdrop-filter: blur(10px);
         }
 
@@ -82,12 +83,11 @@ export function HubspotForm({
         /* Label styles */
         .hubspot-form .hs-form-field label {
           display: block !important;
-          color: white !important;
+          color: ${colors.onAction} !important;
           font-size: 14px !important;
           font-weight: 500 !important;
           margin-bottom: 8px !important;
-          font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
-            Roboto, sans-serif !important;
+          font-family: ${fonts.text} !important;
         }
 
         /* Specific styles for text and email inputs */
@@ -95,13 +95,12 @@ export function HubspotForm({
         .hubspot-form input[type="email"] {
           width: 100% !important;
           padding: 12px 16px !important;
-          border: 2px solid rgba(255, 255, 255, 0.1) !important;
+          border: 2px solid ${colors.lineStrong} !important;
           border-radius: 8px !important;
-          background: rgba(255, 255, 255, 0.05) !important;
-          color: white !important;
+          background: ${colors.surfaceHover} !important;
+          color: ${colors.onAction} !important;
           font-size: 14px !important;
-          font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
-            Roboto, sans-serif !important;
+          font-family: ${fonts.text} !important;
           transition: all 0.3s ease !important;
           outline: none !important;
           margin-bottom: 8px !important;
@@ -113,28 +112,27 @@ export function HubspotForm({
 
         .hubspot-form input[type="text"]:focus,
         .hubspot-form input[type="email"]:focus {
-          border-color: #0066cc !important;
-          background: rgba(255, 255, 255, 0.08) !important;
-          box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1) !important;
+          border-color: ${colors.accent} !important;
+          background: ${colors.surfaceHover} !important;
+          box-shadow: 0 0 0 1px ${colors.focus} !important;
         }
 
         .hubspot-form input[type="text"]::placeholder,
         .hubspot-form input[type="email"]::placeholder {
-          color: rgba(255, 255, 255, 0.5) !important;
+          color: ${colors.textMuted} !important;
         }
 
         /* Button styles */
         .hubspot-form .hs-button {
           margin-top: 23px;
-          background: #0052ff;
-          color: white !important;
-          border: 1px solid #0052ff !important;
+          background: ${colors.action};
+          color: ${colors.onAction} !important;
+          border: 1px solid ${colors.action} !important;
           padding: 14px 28px !important;
           border-radius: 8px !important;
           font-size: 16px !important;
           font-weight: 600 !important;
-          font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
-            Roboto, sans-serif !important;
+          font-family: ${fonts.text} !important;
           cursor: pointer !important;
           transition: all 0.3s ease !important;
           text-transform: none !important;
@@ -144,23 +142,21 @@ export function HubspotForm({
         }
 
         .hubspot-form .hs-button:hover {
-          background-color: transparent;
-          color: #0052ff;
-          border: 1px solid #0052ff;
+          background: ${colors.actionHover};
+          border-color: ${colors.actionHover} !important;
         }
 
         .hubspot-form .hs-button:active {
           transform: translateY(0) !important;
-          box-shadow: 0 2px 8px rgba(0, 102, 204, 0.3) !important;
+          box-shadow: none !important;
         }
 
         /* Error message styles */
         .hubspot-form .hs-error-msgs {
-          color: #ff6b6b !important;
+          color: ${colors.danger} !important;
           font-size: 12px !important;
           margin-top: 4px !important;
-          font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
-            Roboto, sans-serif !important;
+          font-family: ${fonts.text} !important;
         }
 
         .hubspot-form .hs-error-msgs ul {
@@ -171,15 +167,14 @@ export function HubspotForm({
 
         /* Privacy notice styles */
         .hubspot-form .hs-form-field .hs-form-field__reminder {
-          color: rgba(255, 255, 255, 0.7) !important;
+          color: ${colors.text} !important;
           font-size: 12px !important;
           margin-top: 8px !important;
-          font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
-            Roboto, sans-serif !important;
+          font-family: ${fonts.text} !important;
         }
 
         .hubspot-form .hs-form-field .hs-form-field__reminder a {
-          color: #0066cc !important;
+          color: ${colors.accent} !important;
           text-decoration: underline !important;
         }
 

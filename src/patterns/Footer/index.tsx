@@ -1,179 +1,120 @@
 import React from "react";
-import { Box, Icon, Image, Link, Text } from "@src/components";
+import { Box, Icon, Link, Logo, Text } from "@src/components";
 import pkg from "../../../package.json";
 import { useI18n } from "@src/infra/i18n";
+import { colors } from "@src/theme/tokens";
+
+const socialLinks = [
+  { icon: "youtube", name: "YouTube", key: "FOOTER.YOUTUBE" },
+  { icon: "facebook", name: "Facebook", key: "FOOTER.FACEBOOK" },
+  { icon: "twitter", name: "Twitter", key: "FOOTER.TWITTER" },
+  { icon: "instagram", name: "Instagram", key: "FOOTER.INSTAGRAM" },
+  { icon: "tiktok", name: "TikTok", key: "FOOTER.TIKTOK" },
+  { icon: "playstore", name: "Google Play", key: "FOOTER.PLAYSTORE" },
+  { icon: "appstore", name: "App Store", key: "FOOTER.APPSTORE" },
+] as const;
+
+const linkStyle = {
+  color: colors.title,
+  textDecoration: "none",
+  hover: { opacity: "1", color: colors.accent },
+  focus: { opacity: "1" },
+};
 
 export default function Footer() {
   const i18n = useI18n();
+  const brands = [
+    { name: "Alura", href: i18n.content<string>("FOOTER.ALURA.LINK") },
+    { name: "PM3", href: "https://www.cursospm3.com.br/" },
+    { name: "FIAP", href: "https://www.fiap.com.br/" },
+  ];
+
   return (
     <Box
       tag="footer"
       styleSheet={{
-        color: "#8992a1",
-        backgroundColor: "#080f1b",
         alignItems: "center",
-        padding: {
-          xs: "4.9375em 0",
-          md: "3.75em 0",
-        },
+        padding: "40px max(4vw, 16px)",
+        fontSize: "14px",
+        lineHeight: "1.55",
+        color: colors.textMuted,
+        backgroundColor: colors.background,
+        borderTop: `1px solid ${colors.line}`,
       }}
     >
       <Box
         styleSheet={{
           width: "100%",
-          alignItems: "center",
-          flexDirection: {
-            xs: "column",
-            md: "row",
-          },
-          paddingHorizontal: {
-            md: "2.5rem",
-          },
-          maxWidth: "80rem",
+          maxWidth: "1200px",
+          gap: "28px",
+          flexDirection: { xs: "column", md: "row" },
+          alignItems: { xs: "flex-start", md: "center" },
+          justifyContent: "space-between",
         }}
       >
-        <Box>
-          <Link href="/">
-            <Image
-              styleSheet={{
-                width: { xs: "69px", md: "45px" },
-                height: { xs: "69px", md: "45px" },
-                marginBottom: {
-                  xs: "2.5em",
-                  md: "0",
-                },
-              }}
-              src="/assets/image/logo.svg"
-              alt="Logo da plataforma Tech Guide"
-            />
-          </Link>
-        </Box>
-        <Box
-          styleSheet={{
-            flex: 1,
-            padding: "0 1em",
-            fontSize: "0.75rem",
-            fontWeight: "600",
-            lineHeight: "1.5",
-            textAlign: {
-              xs: "center",
-              md: "initial",
-            },
-            marginBottom: {
-              xs: "2em",
-              md: "0",
-            },
-          }}
-        >
-          <Text
-            tag="p"
-            styleSheet={{
-              marginBottom: "4px",
-            }}
+        <Box styleSheet={{ gap: "14px", flexShrink: "1" }}>
+          <Link
+            href="/"
+            aria-label={i18n.content("MENU.LOGO_ALT")}
+            styleSheet={{ display: "flex", textDecoration: "none" }}
           >
+            <Logo />
+          </Link>
+          <Text>
             {i18n.content("FOOTER.DESCRIPTION")}
             {pkg.version}
-          </Text>
-          <Text
-            tag="p"
-            styleSheet={{
-              marginBottom: "4px",
-            }}
-          >
-            <Link
-              href={i18n.content("FOOTER.ALURA.LINK")}
-              styleSheet={{
-                textDecoration: "none",
-                color: "#FFFFFF",
-              }}
-            >
-              Alura,
-            </Link>{" "}
-            <Link
-              href="https://www.cursospm3.com.br/"
-              styleSheet={{
-                textDecoration: "none",
-                color: "#FFFFFF",
-              }}
-            >
-              PM3
-            </Link>{" "}
-            e{" "}
-            <Link
-              href="https://www.fiap.com.br/"
-              styleSheet={{
-                textDecoration: "none",
-                color: "#FFFFFF",
-              }}
-            >
-              FIAP
-            </Link>
           </Text>
           <Text>
             {i18n.content("FOOTER.OPEN_SOURCE_CTA", {
               link: ({ children, text, ...props }: any) => (
-                <>
-                  <Link
-                    {...props}
-                    styleSheet={{
-                      textDecoration: "none",
-                      color: "#FFFFFF",
-                    }}
-                  >
-                    {children}
-                    {text}
-                  </Link>
-                </>
+                <Link {...props} styleSheet={linkStyle}>
+                  {children}
+                  {text}
+                </Link>
               ),
             })}
           </Text>
-        </Box>
-        <Box tag="nav">
-          <Box
-            styleSheet={{
-              color: "white",
-              flexDirection: "row",
-              fontSize: "22px",
-              gap: "0.625em",
-            }}
-            tag="ul"
-          >
-            <Box tag="li">
-              <Link href={i18n.content("FOOTER.YOUTUBE")}>
-                <Icon name="youtube" />
-              </Link>
-            </Box>
-            <Box tag="li">
-              <Link href={i18n.content("FOOTER.FACEBOOK")}>
-                <Icon name="facebook" />
-              </Link>
-            </Box>
-            <Box tag="li">
-              <Link href={i18n.content("FOOTER.TWITTER")}>
-                <Icon name="twitter" />
-              </Link>
-            </Box>
-            <Box tag="li">
-              <Link href={i18n.content("FOOTER.INSTAGRAM")}>
-                <Icon name="instagram" />
-              </Link>
-            </Box>
-            <Box tag="li">
-              <Link href={i18n.content("FOOTER.PLAYSTORE")}>
-                <Icon name="playstore" />
-              </Link>
-            </Box>
-            <Box tag="li">
-              <Link href={i18n.content("FOOTER.APPSTORE")}>
-                <Icon name="appstore" />
-              </Link>
-            </Box>
-            <Box tag="li">
-              <Link href={i18n.content("FOOTER.TIKTOK")}>
-                <Icon name="tiktok" />
-              </Link>
-            </Box>
+          <Box tag="ul" styleSheet={{ flexDirection: "row", gap: "18px" }}>
+            {brands.map(({ name, href }) => (
+              <Box tag="li" key={name}>
+                <Link href={href} styleSheet={linkStyle}>
+                  {name}
+                </Link>
+              </Box>
+            ))}
           </Box>
+        </Box>
+        <Box
+          tag="ul"
+          styleSheet={{
+            flexDirection: "row",
+            flexWrap: "wrap",
+            fontSize: "22px",
+            gap: "4px",
+            marginLeft: { xs: "-10px", md: "0" },
+          }}
+        >
+          {/* Not every language has all the networks */}
+          {socialLinks
+            .filter(({ key }) => i18n.contentRaw(key))
+            .map(({ icon, name, key }) => (
+              <Box tag="li" key={key}>
+                <Link
+                  href={i18n.content(key)}
+                  aria-label={name}
+                  styleSheet={{
+                    ...linkStyle,
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    width: "40px",
+                    height: "40px",
+                  }}
+                >
+                  <Icon name={icon} />
+                </Link>
+              </Box>
+            ))}
         </Box>
       </Box>
     </Box>

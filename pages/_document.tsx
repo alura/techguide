@@ -8,6 +8,7 @@ import Document, {
 } from "next/document";
 import Script from "next/script";
 import { ServerStyleSheet } from "styled-components";
+import { fonts } from "@src/theme/tokens";
 
 function getCanonicalUrl(ctx: DocumentContext) {
   const isProd = process.env.NODE_ENV === "production";
@@ -50,16 +51,8 @@ export default class MyDocument extends Document<DocumentProps> {
         <Head>
           <link rel="preconnect" href="https://fonts.googleapis.com" />
           <link rel="preconnect" href="https://fonts.gstatic.com" />
-          <link
-            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-            rel="stylesheet"
-          />
+          <link href={fonts.url} rel="stylesheet" />
           <link rel="canonical" href={this.props.canonicalUrl} />
-          <style
-            dangerouslySetInnerHTML={{
-              __html: `body { font-family: "Inter", sans-serif; }`,
-            }}
-          />
           <Script
             strategy="afterInteractive"
             src="//js.hsforms.net/forms/embed/v2.js"

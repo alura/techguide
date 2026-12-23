@@ -1,14 +1,8 @@
 import React from "react";
 import htmlReactParse, { domToReact, Element } from "html-react-parser";
-import { Emoji, Icon, Link } from "@src/components";
+import { Icon, Link } from "@src/components";
 
 const intlKeyReplaceBase = {
-  emoji: (props: any) => (
-    <>
-      <Emoji name={props.name} />
-      {props.children}
-    </>
-  ),
   icon: (props: any) => (
     <>
       <Icon name={props.name} />

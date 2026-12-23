@@ -69,6 +69,14 @@ Regras que o código aplica mas nenhum validador confere. Cada uma já quebrou a
 7. **Um guide pode ter menos de três níveis de expertise.** O código das páginas
    percorre os grupos existentes; não voltar a usar índice fixo (`expertises[2]`).
 
+8. **As `tags` do guide são as categorias da plataforma da Alura.** A lista vale para os
+   três idiomas e fica em `GUIDE.FILTERS` (`_data/locale/`): `mobile`, `back-end`,
+   `front-end`, `devops`, `design`, `data`, `management`, `ia`, `infosec`, `cloud`,
+   `english`, `spanish`. O filtro só aparece quando algum guide usa a categoria. Tag fora
+   da lista cai em "Outros".
+9. **Nos textos do site, o conteúdo se chama "guia", nunca "carreira".** Carreira é outro
+   produto na Alura. Para a vida profissional de quem lê, usar "trajetória".
+
 Convenções medidas no repositório: `title:` sempre com aspas, `name:` e itens de
 lista sem aspas. Seguir isso mantém o diff limpo.
 

@@ -6,6 +6,12 @@ import { useModal } from "@src/components/Modal";
 import ItemContent from "./ItemContent";
 import { OptionalIcon } from "@src/theme/icons/OptionalIcon";
 import { useI18n } from "@src/infra/i18n";
+import {
+  blockColor,
+  colors,
+  optionalBlock,
+  withAlpha,
+} from "@src/theme/tokens";
 
 export function TItemCard({ cards: receivedCards, main, categoryName }: any) {
   const i18n = useI18n();
@@ -65,7 +71,7 @@ export function TItemCard({ cards: receivedCards, main, categoryName }: any) {
             categoryName={categoryName}
             onClick={() => setExtraVisible(!extraVisible)}
             main={main}
-            card={{ item: { name: "..." } }}
+            card={{ item: { name: "..." }, priority: 1 }}
           />
         )}
       </Box>
@@ -187,44 +193,30 @@ function Item({ onClick, categoryName, index, main, card, extra }: any) {
         alignItems: "center",
         justifyContent: "center",
         textAlign: "center",
-        ...(main && {
-          background:
-            "linear-gradient( 123.51deg, rgba(255, 255, 255, 0.4) -14.11%, rgba(255, 255, 255, 0.4) -14.11%, rgba(255, 255, 255, 0) 86.78% )",
-        }),
+        background: blockColor(card?.priority ?? 1, Boolean(main)),
         border: 0,
-        ...(!main && {
-          borderLeft: "1px solid #f5fbf213",
-          borderRight: "1px solid #f5fbf244",
-          backgroundImage:
-            "linear-gradient(90deg, #f5fbf213, #f5fbf244), linear-gradient(90deg, #f5fbf213, #f5fbf244)",
-          backgroundSize: "100% 1px",
-          backgroundPosition: "0 0, 0 100%",
-          backgroundRepeat: "no-repeat",
-        }),
+        ...(content.optional && optionalBlock(Boolean(main))),
         hover: {
-          ...(!main && {
-            border: "1px solid transparent",
-          }),
-          color: "#03c2e0",
-          background: "rgba(3, 194, 224, 0.2)",
+          color: colors.accent,
+          background: withAlpha("block", 1),
           backdropFilter: "blur(0.9159rem)",
           cursor: "pointer",
-          boxShadow: "inset 0 0 0 1px #03c2e0",
+          boxShadow: `inset 0 0 0 1px ${colors.accent}`,
         },
       }}
     >
       <Text
         styleSheet={{
-          fontWeight: "600",
-          maxWidth: "80%",
-          color: "#FFFFFF",
+          fontWeight: "500",
+          maxWidth: { xs: "92%", md: "80%" },
+          color: colors.title,
           margin: {
             xs: "4px",
             sm: "4px",
             md: "8px",
           },
           fontSize: {
-            xs: "8px",
+            xs: "10px",
             sm: "12px",
             md: "1vw",
             lg: "12px",

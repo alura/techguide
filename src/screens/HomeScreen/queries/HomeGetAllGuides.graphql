@@ -3,5 +3,7 @@ query HomeGetAllGuides($locale: SiteLocale, $input: GuidesInput) {
     name
     slug
     tags
+    totalLevels
+    totalCards
   }
 }
