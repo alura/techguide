@@ -18,7 +18,8 @@ interface MarkdownTemplate {
   name: string;
   level1: GuideExpertise;
   level2: GuideExpertise;
-  level3: GuideExpertise;
+  // Some guides have only two levels
+  level3?: GuideExpertise;
   collaboration1: GuideCollaboration;
   collaboration2: GuideCollaboration;
 }
@@ -39,11 +40,9 @@ export function templateMarkdown(
 ${level1.cards.map((card) => formatBlock(card, locale)).join("\n")}
 ## ${stringsByLocale[locale]["SHAREABLE_GUIDE.LEVEL_2"]}
 ${level2.cards.map((card) => formatBlock(card, locale)).join("\n")}
-## ${stringsByLocale[locale]["SHAREABLE_GUIDE.LEVEL_3"]}
-${level3.cards.map((card) => formatBlock(card, locale)).join("\n")}
-## ${stringsByLocale[locale]["SHAREABLE_GUIDE.COLLABORATION_1"]}: ${
-    collaboration1.name
-  } 
+${formatLevel3(level3, locale)}## ${
+    stringsByLocale[locale]["SHAREABLE_GUIDE.COLLABORATION_1"]
+  }: ${collaboration1.name} 
 ${collaboration1.cards.map((card) => formatBlock(card, locale)).join("\n")}
 ## ${stringsByLocale[locale]["SHAREABLE_GUIDE.COLLABORATION_2"]}: ${
     collaboration2.name
@@ -54,6 +53,14 @@ ${collaboration2.cards.map((card) => formatBlock(card, locale)).join("\n")}
 }
 
 // Utils
+
+function formatLevel3(level3: GuideExpertise | undefined, locale: SiteLocale) {
+  if (!level3) return "";
+
+  return `## ${stringsByLocale[locale]["SHAREABLE_GUIDE.LEVEL_3"]}
+${level3.cards.map((card) => formatBlock(card, locale)).join("\n")}
+`;
+}
 
 function formatBlock(block: GuideCard, locale: SiteLocale) {
   const itemName = block.item?.name;
