@@ -2,7 +2,7 @@
 export default {
   "HEAD.TITLE": "Tech Guide: guías del Profesional en T",
   "HEAD.DESCRIPTION": "Encuentre la guía perfecta para tu carrera tecnológica. Consejos, sugerencias, prioridades y enlaces a contenidos. Todo con el enfoque del profesional en T.",
-  "HEAD.SHARE_IMAGE": "https://techguide.sh/assets/image/share-image-es.png",
+  "HEAD.SHARE_IMAGE": "https://techguide.sh/assets/image/tech-guide-share-es.png",
   "MENU.GUIDES": "Guías",
   "MENU.NAV_LABEL": "Principal",
   "MENU.LANGUAGE_LABEL": "Idioma",
