@@ -148,7 +148,7 @@
 - `Curso` UX Writing: redação para experiências digitais (https://cursos.alura.com.br/course/ux-writing-redacao-experiencias-digitais)
 - `Curso` UX Writing: projetando um chatbot (https://cursos.alura.com.br/course/ux-writing-projetando-chatbot)
 
-### Pesquisas, testes e validações:
+### Pesquisas, testes e validações - UX Research:
 - A construção de artefatos para fortaceler os dados e informações são de extrema importância no processo de pesquisa como um todo. Vale ressaltar que no momento de desenvolvimento ideias e telas, também realizamos pesquisas, mas dessa vez voltadas para o produto e não apenas para a pessoa usuária. vamos dar um passo em direção a solução e conhecer de forma rápida quais artefatos podem nos ajudar a melhorar a experiência do produto e conhecer técnicas que auxiliam no desenvolvimento de telas como card sorting e Tree Testing.
 - Vamos conhecer também as etapas que validam nossas criações, é o momento de colocar o produto na mão da pessoa usuária e fazer os testes de usabilidade, afinal projetamos o produto digital para ela! Aprenderemos a coletar feedbacks e avaliar se a interface criada realmente tem usabilidade ou não.
 #### Conteúdos
@@ -157,9 +157,12 @@
 - `Artigo` Em terra de plataformas o usuário é rei: como testar e validar seu conteúdo (https://brasil.uxdesign.cc/em-terra-de-plataformas-o-usu%C3%A1rio-%C3%A9-rei-como-testar-e-validar-seu-conte%C3%BAdo-fef3c7e39cea)
 #### Conteúdos Alura:
 - `Artigo` UX Research: Como fazer testes remotos? (https://www.alura.com.br/artigos/como-fazer-testes-remotos)
+- `Podcast` A acessibilidade (https://cursos.alura.com.br/extra/layerstech/a-acessibilidade-layers-ponto-tech-82-a1551)
+- `Podcast` O teste de usabilidade (https://cursos.alura.com.br/extra/layerstech/o-teste-de-usabilidade-layers-ponto-tech-105-a1843)
 - `Curso` UX Research: imersão em artefatos de pesquisas quantitativas (https://cursos.alura.com.br/course/ux-research-imersao-artefatos-pesquisas-quantitativas)
 - `Curso` UX Research: trazendo a acessibilidade para projetos digitais (https://cursos.alura.com.br/course/ux-research-trazendo-acessibilidade-projetos-digitais)
-- `Curso` UX Research: avaliando interfaces com heurísticas (https://cursos.alura.com.br/course/ux-research-interfaces-heuristicas)
+- `Curso` kUX Research: avaliando interfaces com heurísticas (https://cursos.alura.com.br/course/ux-research-interfaces-heuristicas)
+- `Curso` UI Design: teste de usabilidade (https://cursos.alura.com.br/course/ui-design-teste-usabilidade)
 
 ### Analisando a estratégia com dados - UX Strategy:
 - A área de estratégia esta sempre muito ligada à dados palpáveis que vão direcionar o pensamento das soluções tomadas, será que vale a pena mudar uma tela? Esses dados e métricas ajudam a responder esta pergunta, e é papel da pessoa de UX strategy possuir, ler e trabalhar essas informações.
