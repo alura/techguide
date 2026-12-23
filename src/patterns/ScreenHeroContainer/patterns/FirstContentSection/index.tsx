@@ -1,6 +1,7 @@
 import { Box, Image, Link, Text } from "@src/components";
 import { useI18n } from "@src/infra/i18n";
 import React from "react";
+import { colors } from "@src/theme/tokens";
 
 export default function FirstContentSection() {
   const i18n = useI18n();
@@ -8,9 +9,9 @@ export default function FirstContentSection() {
     <Box
       className="about"
       styleSheet={{
-        background: "linear-gradient(180deg, #101926 0%, #010d1a 62.08%)",
+        background: colors.background,
         padding: "3.5em 0 6.25em 0",
-        color: "#fff",
+        color: colors.title,
         paddingBottom: {
           md: "14.1875em",
         },
@@ -61,19 +62,6 @@ export default function FirstContentSection() {
             alignItems: "center",
           }}
         >
-          <Box
-            styleSheet={{
-              content: "",
-              display: "block",
-              width: "29.75rem",
-              height: "28.75rem",
-              position: "absolute",
-              background:
-                "url('/assets/image/home-illustration-two-illustration.svg') center / cover",
-              bottom: "-10rem",
-              left: "-17rem",
-            }}
-          />
           <Image
             styleSheet={{
               width: {
@@ -111,13 +99,13 @@ export default function FirstContentSection() {
                 md: "flex-start",
               },
               textTransform: "uppercase",
-              color: "#8992a1",
+              color: colors.textMuted,
               fontWeight: "600",
               fontSize: "0.875rem",
               lineHeight: "180%",
               backgroundColor: {
-                xs: "rgba(0, 0, 0, 0.5)",
-                md: "#080F1B",
+                xs: colors.panel,
+                md: colors.panel,
               },
               width: {
                 xs: "275px",
@@ -156,9 +144,8 @@ export default function FirstContentSection() {
               boxSizing: "inherit",
               margin: "0",
               padding: "0",
-              fontFamily: "'Inter', sans-serif",
               fontSize: "1rem",
-              color: "#8992a1",
+              color: colors.textMuted,
               lineHeight: "1.8",
               marginBottom: "2.5em",
               width: {
@@ -177,9 +164,9 @@ export default function FirstContentSection() {
                 md: "flex-start",
               },
               textDecoration: "none",
-              color: "#FFFFFF",
-              backgroundColor: "#0052FF",
-              border: "1px solid #0052FF",
+              color: colors.title,
+              backgroundColor: colors.action,
+              border: `1px solid ${colors.action}`,
               paddingVertical: "16px",
               paddingHorizontal: "32px",
               fontSize: "16px",
@@ -187,11 +174,11 @@ export default function FirstContentSection() {
               borderRadius: "8px",
               hover: {
                 opacity: 1,
-                backgroundColor: "transparent",
+                backgroundColor: colors.actionHover,
               },
               focus: {
                 opacity: 1,
-                backgroundColor: "transparent",
+                backgroundColor: colors.actionHover,
               },
             }}
           >

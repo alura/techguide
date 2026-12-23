@@ -2,6 +2,7 @@ import React from "react";
 import { Box, Text } from "@src/components";
 import { useI18n } from "@src/infra/i18n";
 import styled from "styled-components";
+import { colors } from "@src/theme/tokens";
 
 const StyledText = styled(Text)<any>`
   position: relative;
@@ -12,8 +13,7 @@ const StyledText = styled(Text)<any>`
     content: "";
     width: 100%;
     height: 100%;
-    background: linear-gradient(145.25deg, #6affff 4.09%, #00aec9 81.45%);
-    box-shadow: 0px 11px 51px #127797;
+    background: ${colors.actionHover};
     border-radius: 14px;
     cursor: pointer;
     position: absolute;
@@ -81,14 +81,14 @@ export function GuidesFilter({ filter, setFilter }: GuidesFilterProps) {
             },
             borderRadius: "10px",
             padding: "14px",
-            border: "1px solid #3D454B",
+            border: `1px solid ${colors.lineStrong}`,
             fontWeight: "600",
-            color: filter === value ? "#07101A" : "#FFFFFF",
-            backgroundColor: filter === value ? "#34D5E3" : "transparent",
+            color: filter === value ? colors.onSelected : colors.title,
+            backgroundColor: filter === value ? colors.selected : "transparent",
             transition: "all 0.2s ease-in-out",
             hover: {
-              color: "#07101A",
-              backgroundColor: "#34D5E3",
+              color: colors.onSelected,
+              backgroundColor: colors.selected,
             },
           }}
           role="tab"

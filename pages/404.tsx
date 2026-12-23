@@ -8,32 +8,24 @@ import enUsLocale from "../_data/locale/en-US";
 import esLocale from "../_data/locale/es";
 import Footer from "@src/patterns/Footer";
 import Menu from "@src/patterns/Menu";
+import { colors } from "@src/theme/tokens";
 
 const copyByLocale = {
   [SiteLocale.PtBr]: {
-    "HEAD.TITLE": ptBRLocale["HEAD.TITLE"],
-    "HEAD.DESCRIPTION": ptBRLocale["HEAD.DESCRIPTION"],
-    "FOOTER.DESCRIPTION": ptBRLocale["FOOTER.DESCRIPTION"],
-    "FOOTER.OPEN_SOURCE_CTA": ptBRLocale["FOOTER.OPEN_SOURCE_CTA"],
+    ...ptBRLocale,
     "404.TITLE": "Ops!",
     "404.DESCRIPTION":
       "Não conseguimos encontrar a página que você estava procurando.",
     "404.CTA": "Voltar para a página inicial",
   },
   [SiteLocale.EnUs]: {
-    "HEAD.TITLE": enUsLocale["HEAD.TITLE"],
-    "HEAD.DESCRIPTION": enUsLocale["HEAD.DESCRIPTION"],
-    "FOOTER.DESCRIPTION": enUsLocale["FOOTER.DESCRIPTION"],
-    "FOOTER.OPEN_SOURCE_CTA": enUsLocale["FOOTER.OPEN_SOURCE_CTA"],
+    ...enUsLocale,
     "404.TITLE": "Ops!",
     "404.DESCRIPTION": "We couldn't find the page you were looking for.",
     "404.CTA": "Back to home page",
   },
   [SiteLocale.Es]: {
-    "HEAD.TITLE": esLocale["HEAD.TITLE"],
-    "HEAD.DESCRIPTION": esLocale["HEAD.DESCRIPTION"],
-    "FOOTER.DESCRIPTION": esLocale["FOOTER.DESCRIPTION"],
-    "FOOTER.OPEN_SOURCE_CTA": esLocale["FOOTER.OPEN_SOURCE_CTA"],
+    ...esLocale,
     "404.TITLE": "Ops!",
     "404.DESCRIPTION": "No pudimos encontrar la página que buscabas.",
     "404.CTA": "Volver a la página de inicio",
@@ -73,7 +65,7 @@ function Screen({ locale }: { locale: SiteLocale }) {
       styleSheet={{
         flex: 1,
         justifyContent: "flex-start",
-        background: "linear-gradient(180deg, #0f1825 0%, #010a11 62.08%)",
+        background: colors.background,
         overflow: "hidden",
         padding: "1rem 10%",
       }}
@@ -88,7 +80,7 @@ function Screen({ locale }: { locale: SiteLocale }) {
       >
         <Text
           styleSheet={{
-            color: "#FFFFFF",
+            color: colors.title,
             marginTop: "0.4em",
             maxWidth: "800px",
             fontWeight: "600",
@@ -104,7 +96,7 @@ function Screen({ locale }: { locale: SiteLocale }) {
         </Text>
         <Text
           styleSheet={{
-            color: "#FFFFFF",
+            color: colors.title,
           }}
         >
           {i18n.content("404.DESCRIPTION")}
@@ -119,23 +111,21 @@ function Screen({ locale }: { locale: SiteLocale }) {
             },
             margin: "32px auto",
             textDecoration: "none",
-            color: "#000000",
-            backgroundColor: "#2cfdbe",
-            border: "1px solid #2cfdbe",
+            color: colors.onAction,
+            backgroundColor: colors.action,
+            border: `1px solid ${colors.action}`,
             paddingVertical: "16px",
             paddingHorizontal: "32px",
             fontSize: "16px",
             transition: ".3s",
             borderRadius: "8px",
             hover: {
-              color: "#2cfdbe",
               opacity: 1,
-              backgroundColor: "transparent",
+              backgroundColor: colors.actionHover,
             },
             focus: {
-              color: "#2cfdbe",
               opacity: 1,
-              backgroundColor: "transparent",
+              backgroundColor: colors.actionHover,
             },
           }}
         >

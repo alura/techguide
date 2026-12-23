@@ -3,7 +3,10 @@ export default {
   "HEAD.TITLE": "Tech Guide: guias do Profissional em T",
   "HEAD.DESCRIPTION": "Encontre o guia perfeito para a sua carreira de tecnologia. Dicas, sugestões, prioridades e links para conteúdo. Tudo isso com a abordagem do profissional em T.",
   "HEAD.SHARE_IMAGE": "https://techguide.sh/assets/image/share-image.jpg",
-  "MENU.LOGO_ALT": "Logo Tech Guide Alura",
+  "MENU.CAREERS": "Carreiras",
+  "MENU.NAV_LABEL": "Principal",
+  "MENU.LANGUAGE_LABEL": "Idioma",
+  "MENU.LOGO_ALT": "Alura Tech Guide",
   "MENU.LOGO_ALURA_ALT": "Logo Alura",
   "MENU.CTA_TEXT": "<Emoji name='fire'/> Monte seu &lt;T&gt;",
   "SCREEN_HERO_CONTAINER.PRE_TITLE": "<Emoji name='star'/> Guie sua carreira!",
@@ -62,7 +65,7 @@ export default {
   "TSHAPE.BUTTON.DOWNLOAD_T_FILE": "Baixar esse guia",
 
   "FOOTER.DESCRIPTION": "Desenvolva sua Carreira em &lt;T&gt; · Versão: ",
-  "FOOTER.OPEN_SOURCE_CTA": "O Techguide.sh é um projeto open source, <Link href='https://github.com/alura/techguide' text='confira nosso README' />",
+  "FOOTER.OPEN_SOURCE_CTA": "O Tech Guide é um projeto open source, <Link href='https://github.com/alura/techguide' text='confira nosso README' />",
   "FOOTER.BRING_BY": "Trazido por",
 
   "FAQ.GLOBAL.TITLE": "Dúvidas e respostas frequentes sobre o TechGuide.sh",

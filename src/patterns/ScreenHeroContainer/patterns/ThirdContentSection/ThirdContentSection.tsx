@@ -1,6 +1,7 @@
 import React from "react";
 import { Box, Image, Link, Text } from "@src/components";
 import { useI18n } from "@src/infra/i18n";
+import { colors } from "@src/theme/tokens";
 
 export function ThirdContentSection() {
   const i18n = useI18n();
@@ -9,8 +10,8 @@ export function ThirdContentSection() {
       id="7days-of-code"
       tag="section"
       styleSheet={{
-        color: "#FFFFFF",
-        backgroundColor: "#060C14",
+        color: colors.title,
+        backgroundColor: colors.panel,
         paddingTop: {
           xs: "56px",
           md: "130px",
@@ -91,11 +92,11 @@ export function ThirdContentSection() {
                   md: "flex-start",
                 },
                 textTransform: "uppercase",
-                color: "#8992a1",
+                color: colors.textMuted,
                 fontWeight: "600",
                 fontSize: "0.875rem",
                 lineHeight: "180%",
-                backgroundColor: "#141C2B",
+                backgroundColor: colors.surface,
                 borderRadius: "1000px",
                 paddingVertical: "9px",
                 paddingHorizontal: "20px",
@@ -103,9 +104,9 @@ export function ThirdContentSection() {
               i18nKey="7DAYSOFCODE.PRE_TITLE"
             />
             <Text
+              tag="h2"
               styleSheet={{
                 marginTop: "24px",
-                fontWeight: "600",
                 fontSize: {
                   xs: "24px",
                   sm: "32px",
@@ -125,7 +126,8 @@ export function ThirdContentSection() {
                   <Text
                     tag="strong"
                     styleSheet={{
-                      color: "#F9FF00",
+                      color: colors.sevenDaysOfCode,
+                      fontWeight: "inherit",
                     }}
                   >
                     {children}
@@ -138,7 +140,7 @@ export function ThirdContentSection() {
                 marginTop: "24px",
                 fontSize: "16px",
                 lineHeight: "180%",
-                color: "#8992A1",
+                color: colors.textMuted,
                 textAlign: {
                   xs: "center",
                   md: "left",
@@ -155,9 +157,9 @@ export function ThirdContentSection() {
                   md: "flex-start",
                 },
                 textDecoration: "none",
-                color: "#07080A",
-                backgroundColor: "#F9FF00",
-                border: "1px solid #F9FF00",
+                color: colors.onSevenDaysOfCode,
+                backgroundColor: colors.sevenDaysOfCode,
+                border: `1px solid ${colors.sevenDaysOfCode}`,
                 paddingVertical: "16px",
                 paddingHorizontal: "32px",
                 fontSize: "16px",
@@ -165,7 +167,7 @@ export function ThirdContentSection() {
                 borderRadius: "8px",
                 hover: {
                   opacity: 1,
-                  color: "#FFFFFF",
+                  color: colors.title,
                   backgroundColor: "transparent",
                 },
                 focus: {

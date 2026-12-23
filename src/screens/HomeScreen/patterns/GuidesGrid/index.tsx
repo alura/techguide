@@ -3,6 +3,7 @@ import { Box, Link, Text } from "@src/components";
 import { HomeGetAllGuidesQuery } from "@src/gql_types";
 import styled from "styled-components";
 import { useI18n } from "@src/infra/i18n";
+import { colors } from "@src/theme/tokens";
 
 const StyledBox = styled.li<any>`
   display: flex;
@@ -16,7 +17,7 @@ const StyledBox = styled.li<any>`
   height: 7.9706rem;
   font-weight: 600;
   border-radius: 14px;
-  box-shadow: inset 0 0 0 1px #ffffff;
+  box-shadow: inset 0 0 0 1px ${colors.lineStrong};
   text-align: center;
   margin-bottom: 0.5em;
   font-size: 0.875rem;
@@ -26,8 +27,7 @@ const StyledBox = styled.li<any>`
     content: "";
     width: 100%;
     height: 100%;
-    background: linear-gradient(145.25deg, #6affff 4.09%, #00aec9 81.45%);
-    box-shadow: 0px 11px 51px #127797;
+    background: ${colors.actionHover};
     border-radius: 14px;
     cursor: pointer;
     position: absolute;
@@ -159,7 +159,7 @@ function ListOfGuides({ children }: { children: React.ReactNode }) {
           xs: "initial",
           md: "16px",
         },
-        color: "#FFFFFF",
+        color: colors.title,
         marginTop: "3.125em",
         marginHorizontal: "auto",
         borderRadius: "0.875rem",
@@ -174,7 +174,7 @@ function ListOfGuides({ children }: { children: React.ReactNode }) {
         },
         width: "100%",
         zIndex: "2",
-        border: "1px solid #6affff",
+        border: `1px solid ${colors.line}`,
       }}
     >
       {children}

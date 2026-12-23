@@ -1,4 +1,5 @@
 import styled from "styled-components";
+import { colors } from "@src/theme/tokens";
 
 export const StyledBox = styled.li<any>`
   display: flex;
@@ -11,7 +12,7 @@ export const StyledBox = styled.li<any>`
   align-items: center;
   font-weight: 600;
   border-radius: 14px;
-  box-shadow: inset 0 0 0 1px #ffffff;
+  box-shadow: inset 0 0 0 1px ${colors.lineStrong};
   text-align: center;
   margin-bottom: 0.5em;
   font-size: 0.875rem;
@@ -21,8 +22,7 @@ export const StyledBox = styled.li<any>`
     content: "";
     width: 100%;
     height: 100%;
-    background: linear-gradient(145.25deg, #6affff 4.09%, #00aec9 81.45%);
-    box-shadow: 0px 11px 51px #127797;
+    background: ${colors.actionHover};
     border-radius: 14px;
     cursor: pointer;
     position: absolute;

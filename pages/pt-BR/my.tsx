@@ -5,6 +5,7 @@ import { Box } from "@src/components";
 import { useI18n } from "@src/infra/i18n";
 import { withLocaleContent } from "@src/infra/i18n/withLocaleContent";
 import { pageHOC } from "@src/wrappers/pageHOC";
+import { colors } from "@src/theme/tokens";
 
 function ToScreen({ locale }: { locale: SiteLocale }) {
   const router = useRouter();
@@ -43,8 +44,8 @@ function ToScreen({ locale }: { locale: SiteLocale }) {
         flex: 1,
         alignItems: "center",
         justifyContent: "center",
-        backgroundColor: "#0f1724",
-        color: "white",
+        backgroundColor: colors.background,
+        color: colors.title,
         fontSize: "30px",
         fontWeight: "bold",
       }}

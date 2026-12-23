@@ -6,6 +6,7 @@ import { useModal } from "@src/components/Modal";
 import ItemContent from "./ItemContent";
 import { OptionalIcon } from "@src/theme/icons/OptionalIcon";
 import { useI18n } from "@src/infra/i18n";
+import { colors } from "@src/theme/tokens";
 
 export function TItemCard({ cards: receivedCards, main, categoryName }: any) {
   const i18n = useI18n();
@@ -188,15 +189,13 @@ function Item({ onClick, categoryName, index, main, card, extra }: any) {
         justifyContent: "center",
         textAlign: "center",
         ...(main && {
-          background:
-            "linear-gradient( 123.51deg, rgba(255, 255, 255, 0.4) -14.11%, rgba(255, 255, 255, 0.4) -14.11%, rgba(255, 255, 255, 0) 86.78% )",
+          background: colors.block,
         }),
         border: 0,
         ...(!main && {
-          borderLeft: "1px solid #f5fbf213",
-          borderRight: "1px solid #f5fbf244",
-          backgroundImage:
-            "linear-gradient(90deg, #f5fbf213, #f5fbf244), linear-gradient(90deg, #f5fbf213, #f5fbf244)",
+          borderLeft: `1px solid ${colors.line}`,
+          borderRight: `1px solid ${colors.line}`,
+          backgroundImage: `linear-gradient(90deg, ${colors.line}, ${colors.line}), linear-gradient(90deg, ${colors.line}, ${colors.line})`,
           backgroundSize: "100% 1px",
           backgroundPosition: "0 0, 0 100%",
           backgroundRepeat: "no-repeat",
@@ -205,11 +204,11 @@ function Item({ onClick, categoryName, index, main, card, extra }: any) {
           ...(!main && {
             border: "1px solid transparent",
           }),
-          color: "#03c2e0",
-          background: "rgba(3, 194, 224, 0.2)",
+          color: colors.accent,
+          background: colors.blockHover,
           backdropFilter: "blur(0.9159rem)",
           cursor: "pointer",
-          boxShadow: "inset 0 0 0 1px #03c2e0",
+          boxShadow: `inset 0 0 0 1px ${colors.accent}`,
         },
       }}
     >
@@ -217,7 +216,7 @@ function Item({ onClick, categoryName, index, main, card, extra }: any) {
         styleSheet={{
           fontWeight: "600",
           maxWidth: "80%",
-          color: "#FFFFFF",
+          color: colors.title,
           margin: {
             xs: "4px",
             sm: "4px",

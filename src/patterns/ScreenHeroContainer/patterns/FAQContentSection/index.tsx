@@ -4,6 +4,7 @@ import Arrows from "./Arrows";
 import { parseContent } from "@src/infra/i18n/parseContent";
 import { useI18n } from "@src/infra/i18n";
 import { slugify } from "@src/infra/slugify";
+import { colors } from "@src/theme/tokens";
 
 interface FAQQuestionProps {
   questions?: {
@@ -21,7 +22,7 @@ export default function FAQContentSection(props: FAQQuestionProps) {
     <Box
       styleSheet={{
         display: questions?.length <= 1 ? "none" : "block",
-        background: "#101926",
+        background: colors.panel,
         justifyContent: "center",
       }}
       tag="section"
@@ -76,13 +77,11 @@ export default function FAQContentSection(props: FAQQuestionProps) {
           tag="header"
         >
           <Text
+            tag="h2"
             styleSheet={{
-              background: "#101926",
-              fontWeight: 600,
               textAlign: { xs: "center", sm: "center", md: "left" },
               fontSize: { xs: "24px", sm: "38px", md: "48px" },
-              letterSpacing: "-0.01em",
-              color: "#F2F0FF",
+              color: colors.title,
               marginBottom: {
                 xs: "0",
                 sm: "0",
@@ -95,20 +94,6 @@ export default function FAQContentSection(props: FAQQuestionProps) {
           <Box styleSheet={{ display: { xs: "none", md: "flex" } }}>
             <Arrows />
           </Box>
-          <Box
-            styleSheet={{
-              content: "",
-              display: { xs: "none", md: "block" },
-              width: "29.75rem",
-              height: "28.75rem",
-              position: "absolute",
-              pointerEvents: "none",
-              background:
-                "url('/assets/image/home-illustration-two-illustration.svg') center / cover",
-              bottom: "-10rem",
-              left: "-17rem",
-            }}
-          />
         </Box>
         <Box
           styleSheet={{
@@ -131,7 +116,7 @@ function FAQQuestion({ title, answer }: any) {
   return (
     <Box
       styleSheet={{
-        borderBottom: "1px solid #1B2431",
+        borderBottom: `1px solid ${colors.line}`,
       }}
     >
       <Box
@@ -139,7 +124,7 @@ function FAQQuestion({ title, answer }: any) {
         styleSheet={{
           cursor: "pointer",
           background: "transparent",
-          color: "#FFFFFF",
+          color: colors.title,
           fontWeight: 600,
           fontSize: {
             xs: "16px",
@@ -185,7 +170,7 @@ function FAQQuestion({ title, answer }: any) {
           >
             <path
               d="M17 10L9 2L1 10"
-              stroke="#03C2E0"
+              stroke={colors.accent}
               strokeWidth="2"
               strokeLinecap="round"
             />
@@ -217,7 +202,7 @@ function FAQQuestion({ title, answer }: any) {
               md: "18px",
             },
             lineHeight: "21px",
-            color: "#8992A1",
+            color: colors.textMuted,
           }}
         >
           {parseContent(answer)}
