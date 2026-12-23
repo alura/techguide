@@ -79,52 +79,60 @@
       line-height: 1.7;
     }
 
-    li > code {
+    li>code {
       color: #002a42;
       background-color: #6dd5ec;
       padding: 2px 4px;
       border-radius: 4px;
       font-size: 0.9em;
     }
-    li > code[data-kind="article"],
-    li > code[data-kind="articulo"],
-    li > code[data-kind="artigo"] {
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
       background-color: #FDB9C6;
       color: #670032;
     }
-    li > code[data-kind="course"],
-    li > code[data-kind="curso"] {
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
       background-color: #BEEC6D;
       color: #043300;
     }
-    li > code[data-kind="youtube"] {
+
+    li>code[data-kind="youtube"] {
       background-color: #FF0000;
       color: #FFFFFF;
     }
-    li > code[data-kind="podcast"] {
+
+    li>code[data-kind="podcast"] {
       background-color: #AB7EE4;
       color: #300031;
     }
-    li > code[data-kind="content"],
-    li > code[data-kind="conteudo"],
-    li > code[data-kind="conteúdo"] {
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="aluraplus"],
-    li > code[data-kind="alura+"] {
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="challenge"],
-    li > code[data-kind="desafio"] {
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
       background-color: #162639;
       color: #FFFFFF;
     }
-    li > code[data-kind="book"],
-    li > code[data-kind="reto"],
-    li > code[data-kind="livro"],
-    li > code[data-kind="libro"] {
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
       background-color: #CADCEA;
       color: #333333;
     }
@@ -223,10 +231,25 @@
         padding: 20px;
       }
 
-      .nivel {
-        break-inside: avoid;
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
       }
 
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
       h1,
       h2,
       h3,
@@ -234,9 +257,11 @@
         break-after: avoid;
       }
 
-      .checkbox-wrapper input[type="checkbox"] {
-        -webkit-print-color-adjust: exact;
-        color-adjust: exact;
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
       }
     }
   </style>
@@ -346,7 +371,7 @@
 <ul><li><code data-kind="curso">Curso</code> UX Research: mapeando a experiência da pessoa usuária (<a href="https://cursos.alura.com.br/course/ux-research-mapeando-experiencia-usuaria">https://cursos.alura.com.br/course/ux-research-mapeando-experiencia-usuaria</a>)</li>
 <li><code data-kind="curso">Curso</code> UX Research: construindo o Benchmarking estratégico (<a href="https://cursos.alura.com.br/course/ux-research-benchmarking-estrategico">https://cursos.alura.com.br/course/ux-research-benchmarking-estrategico</a>)</li>
 </ul>
-<h3>Pesquisas, testes e validações:</h3>
+<h3>Pesquisas, testes e validações - UX Research:</h3>
 <ul><li>A construção de artefatos para fortaceler os dados e informações são de extrema importância no processo de pesquisa como um todo. Vale ressaltar que no momento de desenvolvimento ideias e telas, também realizamos pesquisas, mas dessa vez voltadas para o produto e não apenas para a pessoa usuária. vamos dar um passo em direção a solução e conhecer de forma rápida quais artefatos podem nos ajudar a melhorar a experiência do produto e conhecer técnicas que auxiliam no desenvolvimento de telas como card sorting e Tree Testing.</li>
 <li>Vamos conhecer também as etapas que validam nossas criações, é o momento de colocar o produto na mão da pessoa usuária e fazer os testes de usabilidade, afinal projetamos o produto digital para ela! Aprenderemos a coletar feedbacks e avaliar se a interface criada realmente tem usabilidade ou não.</li>
 </ul>
@@ -357,9 +382,12 @@
 </ul>
 <h4>Conteúdos Alura:</h4>
 <ul><li><code data-kind="artigo">Artigo</code> UX Research: Como fazer testes remotos? (<a href="https://www.alura.com.br/artigos/como-fazer-testes-remotos">https://www.alura.com.br/artigos/como-fazer-testes-remotos</a>)</li>
+<li><code data-kind="podcast">Podcast</code> A acessibilidade (<a href="https://cursos.alura.com.br/extra/layerstech/a-acessibilidade-layers-ponto-tech-82-a1551">https://cursos.alura.com.br/extra/layerstech/a-acessibilidade-layers-ponto-tech-82-a1551</a>)</li>
+<li><code data-kind="podcast">Podcast</code> O teste de usabilidade (<a href="https://cursos.alura.com.br/extra/layerstech/o-teste-de-usabilidade-layers-ponto-tech-105-a1843">https://cursos.alura.com.br/extra/layerstech/o-teste-de-usabilidade-layers-ponto-tech-105-a1843</a>)</li>
 <li><code data-kind="curso">Curso</code> UX Research: imersão em artefatos de pesquisas quantitativas (<a href="https://cursos.alura.com.br/course/ux-research-imersao-artefatos-pesquisas-quantitativas">https://cursos.alura.com.br/course/ux-research-imersao-artefatos-pesquisas-quantitativas</a>)</li>
 <li><code data-kind="curso">Curso</code> UX Research: trazendo a acessibilidade para projetos digitais (<a href="https://cursos.alura.com.br/course/ux-research-trazendo-acessibilidade-projetos-digitais">https://cursos.alura.com.br/course/ux-research-trazendo-acessibilidade-projetos-digitais</a>)</li>
-<li><code data-kind="curso">Curso</code> UX Research: avaliando interfaces com heurísticas (<a href="https://cursos.alura.com.br/course/ux-research-interfaces-heuristicas">https://cursos.alura.com.br/course/ux-research-interfaces-heuristicas</a>)</li>
+<li><code data-kind="curso">Curso</code> kUX Research: avaliando interfaces com heurísticas (<a href="https://cursos.alura.com.br/course/ux-research-interfaces-heuristicas">https://cursos.alura.com.br/course/ux-research-interfaces-heuristicas</a>)</li>
+<li><code data-kind="curso">Curso</code> UI Design: teste de usabilidade (<a href="https://cursos.alura.com.br/course/ui-design-teste-usabilidade">https://cursos.alura.com.br/course/ui-design-teste-usabilidade</a>)</li>
 </ul>
 <h3>Coletando dados de um produto:</h3>
 <ul><li>Para criar experiências mais eficientes e alinhadas às necessidades dos usuários, é importante realizar a análise de dados como base para decisões estratégicas. Ao interpretar métricas de uso, feedbacks e comportamentos, conseguimos identificar padrões, validar hipóteses e aprimorar continuamente o produto, garantindo que ele evolua de forma objetiva e orientada por evidências.</li>

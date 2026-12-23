@@ -1,4 +1,4 @@
-name: Cloud - Gestão de Infrastrutura
+name: Cloud - Gestão de Infraestrutura
 logo: 
 short-description: Gerenciar infraestrutura em nuvem envolve o planejamento, configuração, operação e monitoramento de recursos de computação em ambientes de nuvem. Isso é essencial para otimizar o desempenho, reduzir custos e garantir a segurança.
 key-objectives:
@@ -8,10 +8,28 @@ key-objectives:
   - Implementar práticas de monitoramento e manutenção para garantir a alta disponibilidade.
 aditional-objectives:
 contents:
+  - type: ARTICLE
+    title: "IBM: O que é gerenciamento de nuvem?"
+    link: https://www.ibm.com/br-pt/think/topics/cloud-management
+  - type: ARTICLE
+    title: "Microsoft Learn: O que é o Azure Resource Manager?"
+    link: https://learn.microsoft.com/pt-br/azure/azure-resource-manager/management/overview
+  - type: ARTICLE
+    title: "AWS: O que é infraestrutura como código?"
+    link: https://aws.amazon.com/pt/what-is/iac/
+  - type: ARTICLE
+    title: "AWS: O que é o AWS Systems Manager?"
+    link: https://docs.aws.amazon.com/pt_br/systems-manager/latest/userguide/what-is-systems-manager.html
+  - type: ARTICLE
+    title: "Google Cloud: Pilar de excelência operacional"
+    link: https://docs.cloud.google.com/architecture/framework/operational-excellence?hl=pt-br
 alura-contents:
+  - type: YOUTUBE
+    title: "Alura: Terraform na prática: infraestrutura como código"
+    link: https://www.youtube.com/watch?v=gnh6nAyRylk
   - type: COURSE
-    title: "Formação Infraestrutura como código"
-    link: https://cursos.alura.com.br/formacao-infraestrutura-codigo
+    title: "Terraform: gerenciar infraestrutura como código e modularizar recursos"
+    link: https://www.alura.com.br/curso-online-terraform-provisionando-infraestrutura-na-nuvem
   - type: COURSE
-    title: "Formação SRE"
-    link: https://cursos.alura.com.br/formacao-sre
+    title: "Infraestrutura como código"
+    link: https://www.alura.com.br/formacao-infraestrutura-codigo

@@ -8,30 +8,21 @@ key-objectives:
 aditional-objectives:
 contents:
   - type: SITE
-    title: "React: Documentação - Componentes e Props"
-    link: https://react.dev/learn/passing-props-to-a-component
+    title: "React: Passando Props a um Componente"
+    link: https://pt-br.react.dev/learn/passing-props-to-a-component
   - type: SITE
-    title: "React: Documentação - Render Props"
-    link: https://pt-br.reactjs.org/docs/render-props.html#gatsby-focus-wrapper
-  - type: SITE
-    title: "MDN React Props"
-    link: https://www.w3schools.com/react/react_props.asp
-  - type: SITE
-    title: "MDN Web Docs: Começando com React - Variáveis e props"
-    link: https://developer.mozilla.org/pt-BR/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started#vari%C3%A1veis_e_props
+    title: "React: Mantendo Componentes Puros"
+    link: https://pt-br.react.dev/learn/keeping-components-pure
 alura-contents:
+  - type: COURSE
+    title: "React: construindo componentes com JSX"
+    link: https://www.alura.com.br/curso-online-react-construindo-componentes-jsx
+  - type: COURSE
+    title: "React 19: JSX, componentes, form action e useState"
+    link: https://www.alura.com.br/curso-online-react-19-jsx-componentes-form-action-usestate
   - type: ARTICLE
-    title: "React: o que é, como funciona e um Guia dessa popular ferramenta JS"
-    link: https://www.alura.com.br/artigos/react-js
-  - type: COURSE
-    title: "Curso React: desenvolvendo com JavaScript"
-    link: https://cursos.alura.com.br/course/react-desenvolvendo-javascript
-  - type: COURSE
-    title: "Formação Explore React com JavaScript"
-    link: https://cursos.alura.com.br/formacao-react-javascript
-  - type: COURSE
-    title: "Curso React: escrevendo com Typescript"
-    link: https://www.alura.com.br/curso-online-react-modernizando-escrever-typescript
-  - type: COURSE
-    title: "Imersão React: ALURATUBE"
-    link: https://cursos.alura.com.br/imersoes/aulas/aula-02-entendendo-state-e-fazendo-a-busca-do-aluratube-c94
+    title: "Componentes React com TypeScript"
+    link: https://www.alura.com.br/artigos/componentes-react-typescript
+  - type: ARTICLE
+    title: "Prop Drilling: o que é?"
+    link: https://www.alura.com.br/artigos/prop-drilling-no-react-js
