@@ -79,52 +79,60 @@
       line-height: 1.7;
     }
 
-    li > code {
+    li>code {
       color: #002a42;
       background-color: #6dd5ec;
       padding: 2px 4px;
       border-radius: 4px;
       font-size: 0.9em;
     }
-    li > code[data-kind="article"],
-    li > code[data-kind="articulo"],
-    li > code[data-kind="artigo"] {
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
       background-color: #FDB9C6;
       color: #670032;
     }
-    li > code[data-kind="course"],
-    li > code[data-kind="curso"] {
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
       background-color: #BEEC6D;
       color: #043300;
     }
-    li > code[data-kind="youtube"] {
+
+    li>code[data-kind="youtube"] {
       background-color: #FF0000;
       color: #FFFFFF;
     }
-    li > code[data-kind="podcast"] {
+
+    li>code[data-kind="podcast"] {
       background-color: #AB7EE4;
       color: #300031;
     }
-    li > code[data-kind="content"],
-    li > code[data-kind="conteudo"],
-    li > code[data-kind="conteúdo"] {
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="aluraplus"],
-    li > code[data-kind="alura+"] {
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="challenge"],
-    li > code[data-kind="desafio"] {
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
       background-color: #162639;
       color: #FFFFFF;
     }
-    li > code[data-kind="book"],
-    li > code[data-kind="reto"],
-    li > code[data-kind="livro"],
-    li > code[data-kind="libro"] {
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
       background-color: #CADCEA;
       color: #333333;
     }
@@ -223,10 +231,25 @@
         padding: 20px;
       }
 
-      .nivel {
-        break-inside: avoid;
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
       }
 
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
       h1,
       h2,
       h3,
@@ -234,9 +257,11 @@
         break-after: avoid;
       }
 
-      .checkbox-wrapper input[type="checkbox"] {
-        -webkit-print-color-adjust: exact;
-        color-adjust: exact;
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
       }
     }
   </style>
@@ -421,15 +446,13 @@
 <ul><li>Criar animações</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="site">Site</code> Documentação: Framer Motion (inglês) (<a href="https://www.framer.com/motion/">https://www.framer.com/motion/</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Framer Motion + React (Exemplo de Utilização) (<a href="https://medium.com/@leonardord99/framer-motion-react-514f39a9d03e">https://medium.com/@leonardord99/framer-motion-react-514f39a9d03e</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Galeria De Páginas Deslizantes Animadas Usando Framer-motion E React.js (<a href="https://acervolima.com/galeria-de-paginas-deslizantes-animadas-usando-framer-motion-e-react-js/">https://acervolima.com/galeria-de-paginas-deslizantes-animadas-usando-framer-motion-e-react-js/</a>)</li>
-<li><code data-kind="youtube">YouTube</code> PedroTech: Animations In React - Framer-Motion Tutorial (inglês) (<a href="https://www.youtube.com/watch?v=GOuwOI-WSkE">https://www.youtube.com/watch?v=GOuwOI-WSkE</a>)</li>
+<ul><li><code data-kind="site">Site</code> Motion (antigo Framer Motion): Get started with React (inglês) (<a href="https://motion.dev/docs/react">https://motion.dev/docs/react</a>)</li>
+<li><code data-kind="site">Site</code> Motion: React animation (inglês) (<a href="https://motion.dev/docs/react-animation">https://motion.dev/docs/react-animation</a>)</li>
+<li><code data-kind="site">Site</code> Motion: AnimatePresence (inglês) (<a href="https://motion.dev/docs/react-animate-presence">https://motion.dev/docs/react-animate-presence</a>)</li>
+<li><code data-kind="artigo">Artigo</code> web.dev: Como criar animações CSS de alto desempenho (<a href="https://web.dev/articles/animations-guide?hl=pt-br">https://web.dev/articles/animations-guide?hl=pt-br</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="artigo">Artigo</code> TL Draw: o que é e como escrever códigos com desenhos (<a href="https://www.alura.com.br/artigos/tl-draw">https://www.alura.com.br/artigos/tl-draw</a>)</li>
-<li><code data-kind="curso">Curso</code> Framer: construindo um portal do colaborador com IA (<a href="https://cursos.alura.com.br/course/framer-construindo-portal-colaborador-ia">https://cursos.alura.com.br/course/framer-construindo-portal-colaborador-ia</a>)</li>
-<li><code data-kind="curso">Curso</code> Framer: criando seu e-commerce com IA (<a href="https://cursos.alura.com.br/formacao-framer-criando-e-commerce-ia">https://cursos.alura.com.br/formacao-framer-criando-e-commerce-ia</a>)</li>
+<ul><li><code data-kind="curso">Curso</code> Framer: crie sites interativos e acessíveis (<a href="https://www.alura.com.br/curso-online-framer-crie-sites-interativos-acessiveis">https://www.alura.com.br/curso-online-framer-crie-sites-interativos-acessiveis</a>)</li>
 </ul>
 <h2>Habilidade Auxiliar: Digital Marketing</h2>
 <h3>Explorando conceitos de Marketing Digital:</h3>

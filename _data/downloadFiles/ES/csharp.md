@@ -26,7 +26,7 @@
 - `Web` C# | El lenguaje de programación moderno, innovador y de código abierto para crear todas sus aplicaciones (https://dotnet.microsoft.com/es-es/languages/csharp)
 - `Web` Creación de una aplicación de Windows Forms en Visual Studio con C# (https://learn.microsoft.com/es-es/visualstudio/ide/create-csharp-winform-visual-studio?view=vs-2022)
 - `Artículo` Variables y Tipos en C# (https://desarrolloweb.com/articulos/variables-tipos-csharp)
-- `YouTube` ¿QUÉ ES .NET?💥[Lo más BÁSICO y lo más SENCILLO] (https://www.youtube.com/watch?v=AU2WmblU2J0)
+- `YouTube` ¿QUÉ ES .NET? [Lo más BÁSICO y lo más SENCILLO] (https://www.youtube.com/watch?v=AU2WmblU2J0)
 - `YouTube` List y ArrayList C# (https://www.youtube.com/watch?v=k431eUiMRXA)
 - `YouTube` Tipos de datos primitivos y Variables (https://www.youtube.com/watch?v=Hhe6EtOsG5o&t=655s)
 - `YouTube` Consumir un API con C# 9.0 y Pegar JSON Como Clases Visual Studio 2019 (https://www.youtube.com/watch?v=yPgfLYaqMn8)
@@ -61,7 +61,7 @@
 - `Artículo` Programación Orientada a Objetos (https://ellibrodepython.com/programacion-orientada-a-objetos-python)
 - `YouTube` 4 Principios de la Programación Orientada a Objetos (https://www.youtube.com/watch?v=Uk1C1NARZjU)
 - `YouTube` Mini Curso: POO con PHP (básico) (https://youtu.be/Ben_VC2rm10)
-- `YouTube` 🟡¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (https://www.youtube.com/watch?v=KwT1F7uL5rA)
+- `YouTube` ¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (https://www.youtube.com/watch?v=KwT1F7uL5rA)
 #### Contenidos Alura:
 - `YouTube` Alura Latam: ¿Qué es la Programación Orientada a Objetos? (https://www.youtube.com/watch?v=Oigen2sjagk)
 - `Artículo` POO: ¿Qué es la programación orientada a objetos? (https://www.aluracursos.com/blog/poo-que-es-la-programacion-orientada-a-objetos)
@@ -275,7 +275,7 @@
 - `Web` Serialización XML con servicios Web XML (https://learn.microsoft.com/es-es/dotnet/standard/serialization/xml-serialization-with-xml-web-services)
 - `Artículo` Serializar/deserializar con Json.Serialization (ejemplo para C#) (https://www.elguillemola.com/serializar-deserializar-con-json-serialization-ejemplo-para-c/)
 - `Artículo` #HowTo Serializar un objeto en {} con C# y Newtonsoft. (https://happydevops.com/2022/03/10/howto-serializar-un-objeto-en-con-c-y-newtonsoft/)
-- `YouTube` 🔶APRENDE🔶 que es la 💎SERIALIZACIÓN💎 y CÓMO aplicarla en C# (https://www.youtube.com/watch?v=hGPUc49TrC8)
+- `YouTube` APRENDE que es la SERIALIZACIÓN y CÓMO aplicarla en C# (https://www.youtube.com/watch?v=hGPUc49TrC8)
 - `YouTube` Tutorial C# nivel intermedio 17 --- Serialización binaria (https://www.youtube.com/watch?v=xq70GMoC_1c)
 - `YouTube` Tutorial C# nivel intermedio 19 --- Serialización con composición (https://www.youtube.com/watch?v=7XMj9d2m-F8)
 - `YouTube` Derek Banas: C# Serialization (inglés) (https://www.youtube.com/watch?v=jbwjbbc5PjI)
@@ -333,7 +333,7 @@
 - `Artículo` Inyección de Dependencias(DI) en ASP.NET Core, mejores prácticas para escribir código reutilizable, escalable y desacoplado (https://dev.to/ebarrioscode/inyeccion-de-dependencias-di-en-asp-net-core-mejores-practicas-para-escribir-codigo-reutilizable-escalable-y-desacoplado-kho)
 - `Artículo` Inyección de Dependencias en ASP.NET Core - III (https://geeks.ms/jorge/2019/02/09/inyeccion-de-dependencias-en-asp-net-core-iii/)
 - `Artículo` Entity Core 2.0— Inyección de dependencias y Control de inversión (https://devsebastianvz.medium.com/entity-core-2-0-inyecci%C3%B3n-de-dependencias-y-control-de-inversi%C3%B3nc-61b59cc390e9)
-- `YouTube` INYECCIÓN DE DEPENDENCIAS 💉 - scoped vs transient vs singleton (https://www.youtube.com/watch?v=1FojQ_ZjqOI)
+- `YouTube` INYECCIÓN DE DEPENDENCIAS - scoped vs transient vs singleton (https://www.youtube.com/watch?v=1FojQ_ZjqOI)
 - `YouTube` Tipos de Inyección de dependencias en ASP .Net | Transient vs Scoped vs Singleton (https://www.youtube.com/watch?v=srPGwwMwAoA)
 - `YouTube` Inyección de dependencias en ASP.NET Core (https://www.youtube.com/watch?v=U2TvawZ0Ym4)
 
@@ -366,7 +366,7 @@
 - `Web` Control y generación de eventos (https://learn.microsoft.com/es-es/dotnet/standard/events/)
 - `Artículo` Eventos en C# (https://thatcsharpguy.com/post/events-en-c)
 - `YouTube` EVENTOS en C# - Tutorial y Explicación con ejemplos (https://www.youtube.com/watch?v=wnr5eY1yUjI)
-- `YouTube` Delegados en C# | ¿Cómo funcionan?🤯💻 (https://www.youtube.com/watch?v=TWbFGoT-7Rc)
+- `YouTube` Delegados en C# | ¿Cómo funcionan? (https://www.youtube.com/watch?v=TWbFGoT-7Rc)
 - `YouTube` C# desde Cero - Episodio 06 Enums, Delegados y Eventos (https://www.youtube.com/watch?v=jbeyA84ZlzE)
 
 ### C# - Métodos anónimos y lambda expressions:
@@ -404,7 +404,7 @@
 - `YouTube` ¿Que es un contenedor? (https://www.youtube.com/watch?v=x5zGoICZLnU)
 - `YouTube` ¿Qué es Docker y los contenedores? (https://www.youtube.com/watch?v=kkfZs0vJFyU)
 - `YouTube` Volúmenes y redes en Docker (https://www.youtube.com/watch?v=DIDel70dFlI&ab_channel=Programaci%C3%B3nenespa%C3%B1ol)
-- `YouTube` ¿Qué es KUBERNETES? ✅ Relación con DOCKER y CONTENEDORES ▶️ (https://www.youtube.com/watch?v=V86eTbswdQo)
+- `YouTube` ¿Qué es KUBERNETES? Relación con DOCKER y CONTENEDORES (https://www.youtube.com/watch?v=V86eTbswdQo)
 #### Contenidos Alura:
 - `Artículo` Empezando con Docker (https://www.aluracursos.com/blog/empezando-con-docker)
 - `Artículo` Creando volúmenes con Docker (https://www.aluracursos.com/blog/creando-volumenes-con-docker)
@@ -512,7 +512,7 @@
 - `Web` HTTP Dogs (https://http.dog/)
 - `YouTube` Peticiones, Métodos Http y Códigos de estado. (https://www.youtube.com/watch?v=gBK-Mfa0lw8)
 - `YouTube` SSL, TLS, HTTPS, HTTP - Explicado Fácilmente (https://www.youtube.com/watch?v=6HJAWFenYx8&ab_channel=ProfeSang)
-- `YouTube` ⭐Protocolo HTTP 🖥️ Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web 🌎 (https://www.youtube.com/watch?v=l2MihYAj0Iw)
+- `YouTube` Protocolo HTTP Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web (https://www.youtube.com/watch?v=l2MihYAj0Iw)
 - `YouTube` REST y los Verbos de HTTP (https://www.youtube.com/watch?v=OHBHeAPoZ8E)
 #### Contenidos Alura:
 - `Artículo` HTTP: Desmitificando el protocolo Web (https://www.aluracursos.com/blog/http-desmitificando-el-protocolo)
@@ -531,7 +531,7 @@
 - `Web` MDN Web Docs: JSON (https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/JSON)
 - `Web` MDN Web Docs: Trabajando con JSON (https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/JSON)
 - `YouTube` ¿Que és JSON y cómo funciona? (https://www.youtube.com/watch?v=z8qk7T_2sWg&ab_channel=SoyDalto)
-- `YouTube` ⭐¿Qué es JSON? ¿Cuál es su SINTAXIS? 🖥️¿Cómo crear un archivo JSON? | DESARROLLO WEB 🌎 (https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode)
+- `YouTube` ¿Qué es JSON? ¿Cuál es su SINTAXIS? ¿Cómo crear un archivo JSON? | DESARROLLO WEB (https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode)
 #### Contenidos Alura:
 - `Artículo` ¿Que es Json? (https://www.aluracursos.com/blog/que-es-json)
 - `Artículo` ¿JSON y Objeto JavaScript son lo mismo? (https://www.aluracursos.com/blog/json-y-objeto-javascript-son-lo-mismo)
@@ -547,7 +547,7 @@
 - `Web` Uso de argumentos de la línea de comandos para Terminal Windows (https://learn.microsoft.com/es-es/windows/terminal/command-line-arguments?tabs=windows)
 - `Artículo` Interfaz de línea de comandos o CLI (https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI)
 - `Artículo` El Manual de Comandos de Linux (https://www.freecodecamp.org/espanol/news/comandos-de-linux/)
-- `YouTube` Consola vs Terminal vs Shell vs CLI 💻 ¿Qué es la terminal? (https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX)
+- `YouTube` Consola vs Terminal vs Shell vs CLI ¿Qué es la terminal? (https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX)
 - `YouTube` Aprende la linea de comandos en un mac - bash scripting (https://www.youtube.com/watch?v=vfwA3pUnVOg&ab_channel=Datademia)
 - `YouTube` freeCodeCamp.org: Command Line Crash Course (https://www.youtube.com/watch?v=yz7nYlnXLfE)
 - `YouTube` Traversy Media: Command Line Crash Course For Beginners - Terminal Commands (https://www.youtube.com/watch?v=uwAqEzhyjtw)
@@ -576,7 +576,7 @@
 - `Artículo` Cloud Computing para principiantes (https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/)
 - `Artículo` ¿Qué es Google Cloud y para qué sirve? (https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform)
 - `YouTube` ¿Qué es computación en la nube? | ¿Qué es cloud computing? | Explicado en 4 minutos (https://youtu.be/MCKdahh2lSo)
-- `YouTube` 📌CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (https://youtu.be/VR8aXePkQ5M)
+- `YouTube` CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (https://youtu.be/VR8aXePkQ5M)
 - `YouTube` ¿Qué es AWS? (https://www.youtube.com/watch?v=x2vrg7HuM6g)
 - `YouTube` ¿ Cómo empiezo con Google Cloud? (Hablemos en Cloud) (https://www.youtube.com/watch?v=OiDWqu0oQfo)
 - `YouTube` Introducción a la infraestructura de Google Cloud (https://www.youtube.com/watch?v=209DGQCism4)
@@ -640,7 +640,7 @@
 - `Web` Design Patterns: conoce los diferentes tipos que existen y sus beneficios (https://www.hostgator.mx/blog/design-patterns-que-debes-saber/)
 - `Podcast` Patrones Diseño, ventajas y desventajas (https://open.spotify.com/episode/3VjQHnPvusU6zz5PylMVFu?si=a613cb4c157e4055)
 - `Podcast` Patrones Diseño (https://open.spotify.com/episode/6QO1HYdAgzrMGLVpz2kn0C?si=c95296f387c4490a)
-- `YouTube` 🔹 Patrones de diseño software: Repaso completo en 10 minutos (https://www.youtube.com/watch?v=6BHOeDL8vls)
+- `YouTube` Patrones de diseño software: Repaso completo en 10 minutos (https://www.youtube.com/watch?v=6BHOeDL8vls)
 #### Contenidos Alura:
 - `Artículo` Design Patterns: Breve introducción a los patrones de diseño (https://www.aluracursos.com/blog/design-patterns-introduccion-a-los-patrones-de-diseno)
 

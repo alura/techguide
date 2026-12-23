@@ -12,12 +12,13 @@
 - Usar funções, passando parâmetros e argumentos
 #### Conteúdos
 - `Artigo` Lógica de programação: o que é e para que serve? (https://www.locaweb.com.br/blog/temas/codigo-aberto/logica-de-programacao-o-que-e/)
-- `Artigo` Lógica de programação: guia completo para iniciantes (https://www.hostgator.com.br/blog/logica-de-programacao/)
-- `Site` Livro - Lógica de Programação (https://www.casadocodigo.com.br/products/livro-programacao)
 - `YouTube` O MÍNIMO QUE VOCÊ PRECISA SABER ANTES DE PROGRAMAR! (https://www.youtube.com/watch?v=BTENKdRVS2U)
+- `Artigo` Lógica de programação: guia completo para iniciantes (https://www.hostgator.com.br/blog/logica-de-programacao/)
 - `Podcast` Se você não aprender lógica de programação, você NÃO VAI CONSEGUIR VAGA (https://open.spotify.com/episode/2XxEhO0cPflGp3oGRgGJLX?si=FtgYSOvaSZGo-B31ex5ANQ)
+- `Site` Livro - Lógica de Programação (https://www.casadocodigo.com.br/products/livro-programacao)
 #### Conteúdos Alura:
-- `Curso` Formação A partir do zero: iniciante em programação (https://cursos.alura.com.br/formacao-programacao)
+- `Artigo` O que são algoritmos e lógica de programação? Guia para iniciantes (https://www.alura.com.br/artigos/algoritmos-e-logica-de-programacao?srsltid=AY6E961LlV6xKRHCMlzuNGyQH5mqqpGBPpzL7Z3LDXTo-VHBLYDbq3oi)
+- `Curso` Pensamento computacional: fundamentos da computação e lógica de programação (https://www.alura.com.br/curso-online-computacao-fundamentos-computacao-pensamento-computacional)
 
 ### Python - Fundamentos:
 - Python é uma linguagem de programação de alto nível, de uso geral, amplamente utilizada em aplicações web, desenvolvimento de software, ciência de dados e Machine Learning. Sua filosofia de projeto enfatiza a legibilidade do código com o uso de indentação significativa. Python é dinamicamente tipada e tem um garbage collector.
@@ -69,13 +70,12 @@
 #### Conteúdos Alura:
 - `Podcast` Hipsters.tech: TechGuide - Orientação a Objetos – Hipsters Ponto Tech #350 (https://www.hipsters.tech/techguide-orientacao-a-objetos-hipsters-ponto-tech-350/)
 - `Artigo` POO: o que é programação orientada a objetos? (https://www.alura.com.br/artigos/poo-programacao-orientada-a-objetos)
-- `Site` Apostila: Java e Orientação a Objetos (https://www.alura.com.br/apostila-java-orientacao-objetos)
 - `Site` Livro: Orientação a Objetos (https://www.casadocodigo.com.br/products/livro-oo-conceitos)
 - `YouTube` Alura: Orientação a objetos (com Roberta Arcoverde) (https://www.youtube.com/watch?v=jpuJ1qrluoU)
 - `YouTube` Alura: Imersão Java: Orientação a Objetos, APIs e além (e live coding!) (https://www.youtube.com/watch?v=WdT90ffB-0Q)
 - `Curso` Formação Java e Orientação a Objetos (https://cursos.alura.com.br/formacao-java)
 - `Curso` Formação C# e Orientação a Objetos (https://cursos.alura.com.br/formacao-c-sharp-orientacao-objetos)
-- `Curso` Formação Python e orientação a objetos (https://cursos.alura.com.br/formacao-Python-linguagem)
+- `Curso` Trilha Aprenda a programar em Python com Orientação a Objetos (https://cursos.alura.com.br/app/learning-guide/alura/linguagem-python)
 - `Curso` Curso Orientação a Objetos com PHP: Classes, métodos e atributos (https://www.alura.com.br/curso-online-php-oo-classes-metodos-atributos)
 - `Curso` Curso JavaScript: programação orientada a objetos (https://www.alura.com.br/curso-online-javascript-passos-programacao-orientada-objetos)
 
@@ -84,21 +84,12 @@
 - Conhecer as principais estruturas de dados
 - Implementar as principais estruturas de dados
 #### Conteúdos
-- `Artigo` Estrutura de dados (https://medium.com/php-word/estrutura-de-dados-6afb386a6fc1)
-- `Artigo` Estrutura de Dados e Algoritmo - parte 1 (https://medium.com/@PaoloProdossimoLopes/01-estrutura-de-dados-e-algoritmo-9cb6a9b14aa)
-- `Artigo` Estrutura de Dados e Algoritmo - parte 2 (https://medium.com/@PaoloProdossimoLopes/02-estrutura-de-dados-e-algoritmo-deba0b384a0f)
-- `YouTube` Mario Souto - Dev Soutinho: Estruturas de dados com JavaScript (https://www.youtube.com/watch?v=MweeZn1rR8s)
-- `YouTube` Fabio Akita: Árvores (https://www.youtube.com/watch?v=9GdesxWtOgs)
-- `YouTube` Loiane Groner: Estrutura de Dados com Java | Lista Encadeada (https://www.youtube.com/watch?v=RW0oD2L_tSg)
-- `YouTube` Loiane Groner: Estrutura de Dados com Java | Filas (https://www.youtube.com/watch?v=RdoLTgJSV_c)
-- `YouTube` Loiane Groner: Estrutura de Dados com Java | Pilhas (https://www.youtube.com/watch?v=ZdU4wMyiTSs)
+- `Artigo` IBM: O que é uma estrutura de dados? (https://www.ibm.com/br-pt/think/topics/data-structure)
+- `Site` IME-USP: Aulas de Estruturas de Dados (https://www.ime.usp.br/~pf/estruturas-de-dados/aulas/index.html)
 #### Conteúdos Alura:
-- `Site` Apostila Python: Estruturas de dados (https://www.alura.com.br/apostila-python-orientacao-a-objetos/estrutura-de-dados)
 - `Artigo` Estruturas de dados: uma introdução (https://www.alura.com.br/artigos/estruturas-de-dados-introducao)
-- `Artigo` Curso Estrutura de Dados: computação na prática com Java (https://www.alura.com.br/artigos/estrutura-dados-computacao-na-pratica-com-java)
-- `Podcast` Hipsters.tech: Algoritmos e estrutura de dados - Hipsters 186 (https://www.alura.com.br/podcast/hipsterstech-algoritmos-e-estrutura-de-dados-hipsters-186-a375)
-- `Curso` Curso PHP: dominando as Collections (https://cursos.alura.com.br/course/php-dominando-collections)
-- `Curso` Curso Python: crie a sua primeira aplicação (https://cursos.alura.com.br/course/python-crie-sua-primeira-aplicacao)
+- `Artigo` Estrutura de Dados: computação na prática com Java (https://www.alura.com.br/artigos/estrutura-dados-computacao-na-pratica-com-java)
+- `Curso` Node.js: dominando filas, pilhas e estruturas de dados (https://www.alura.com.br/curso-online-javascript-nodejs-dominando-filas-pilhas-estrutura-de-dados)
 - `Desafio` 7 Days of Code: Estruturas de Dados (https://7daysofcode.io/matricula/estruturas-de-dados)
 
 ### Python - Coleções:
@@ -111,14 +102,13 @@
 - `Artigo` Entenda o que é, e quais as diferenças entre Listas, Sets, Tuplas e Dicionários no Python (https://medium.com/ensina-ai/entenda-o-que-e-e-quais-as-diferencas-entre-listas-sets-tuplas-e-dicionarios-no-python-aa927ed64796)
 - `YouTube` Refatorando: Collections, Lists e Tuples (https://www.youtube.com/watch?v=5gqpc-nCq7w)
 - `YouTube` Refatorando: Coleções - set e dictionary (https://www.youtube.com/watch?v=7uVwpmuw4Yg)
-- `YouTube` Python 42: Coleções no Python | Listas, tuplas, conjuntos e dicionários (https://www.youtube.com/watch?v=7uVwpmuw4Yg)
 #### Conteúdos Alura:
 - `Artigo` Compreensão de listas no Python (https://www.alura.com.br/artigos/simplicando-o-processamento-com-compreensao-de-lista-do-python)
 - `Artigo` Ordenando listas no Python (https://www.alura.com.br/artigos/ordenando-listas-no-python)
-- `Artigo` Conhecendo as tuplas no Python (https://www.alura.com.br/artigos/conhecendo-as-tuplas-no-python)
-- `Artigo` Python: Trabalhando com dicionários (https://www.alura.com.br/artigos/trabalhando-com-o-dicionario-no-python)
-- `Curso` Curso Python Collections parte 1: listas e tuplas (https://cursos.alura.com.br/course/python-collections-listas-e-tuplas)
-- `Curso` Curso Python Collections parte 2: conjuntos e dicionários (https://cursos.alura.com.br/course/python-collections-conjuntos-e-dicionarios)
+- `Artigo` Tupla no Python: o que é, como criar e manipular e suas diferenças com as Listas (https://www.alura.com.br/artigos/conhecendo-as-tuplas-no-python)
+- `Artigo` Dicionário Python: O que é, como funciona e exemplos (https://www.alura.com.br/artigos/trabalhando-com-o-dicionario-no-python)
+- `Curso` Python Collections parte 1: listas e tuplas (https://www.alura.com.br/curso-online-python-collections-listas-e-tuplas)
+- `Curso` Python Collections parte 2: conjuntos e dicionários (https://www.alura.com.br/curso-online-python-collections-conjuntos-e-dicionarios)
 
 ### Python - Testes:
 - O teste de software é o processo de avaliação e verificação de que um software realmente faz o que deveria fazer. Os benefícios dos testes incluem a prevenção de bugs, a redução dos custos de desenvolvimento e a melhoria do desempenho.
@@ -132,14 +122,14 @@
 - `Artigo` Tutorial: Testes Unitários e Python — Parte I (https://medium.com/mercos-engineering/tutorial-testes-unit%C3%A1rios-e-python-parte-i-bb77182db93f)
 - `Artigo` Testes Unitários e Python — Parte II: Mocks, APIs & Star Wars (https://medium.com/mercos-engineering/testes-unit%C3%A1rios-e-python-parte-ii-mocks-apis-star-wars-ou-como-consumir-uma-api-rest-3a24d153db59)
 - `Artigo` Testes em Python - Parte 1: Introdução (https://dev.to/womakerscode/testes-em-python-parte-1-introducao-43ei)
-- `YouTube` pythonando: Introdução a testes unitários com Python e Django (https://www.youtube.com/watch?v=cEXt8hDyKQw)
+- `YouTube` O que são testes unitários e como executá-los em Python (https://medium.com/itautech/o-que-s%C3%A3o-testes-unit%C3%A1rios-e-como-execut%C3%A1-los-em-python-4d4a1b780fd6)
 - `YouTube` Programando Com Roger: Criando testes automatizados com Python usando unittest (https://www.youtube.com/watch?v=F3qKoXicgIo)
 - `YouTube` Programador Lhama: Python Conceitos Rápidos - Testes Unitários (https://www.youtube.com/watch?v=CwaHM-KLKC8)
 #### Conteúdos Alura:
 - `Artigo` Tipos de testes: quais os principais e por que utilizá-los? (https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los)
 - `Podcast` Hipsters.tech: Testes Automatizados - Hipsters 51 (https://cursos.alura.com.br/extra/hipsterstech/testes-automatizados-hipsters-51-a535)
 - `YouTube` Alura: Pirâmide de Testes (https://www.youtube.com/watch?v=gVJ1Lap-JYA)
-- `Curso` Curso Python e TDD: explorando testes unitários (https://cursos.alura.com.br/course/python-tdd-explorando-testes-unitarios)
+- `Curso` Python e TDD: explorando testes unitários (https://www.alura.com.br/curso-online-python-tdd-explorando-testes-unitarios)
 
 ### Python - Comunicação com APIs:
 - Uma API é uma interface que desenvolvedores de software utilizam para programar a interação com componentes ou recursos de software fora de seu próprio código. Uma definição ainda mais simples é que uma API é a parte de um componente de software que é acessível a outros componentes.
@@ -168,15 +158,16 @@
 - Validar formulários
 #### Conteúdos
 - `Site` Documentação Flask (https://flask-ptbr.readthedocs.io/en/latest/)
-- `Artigo` PythOn Flask — Iniciando ao Framework (https://medium.com/@cfmedeiros/python-flask-iniciando-ao-framework-efd66250addd)
+- `Artigo` Brincando com o Flask (https://medium.com/@habbema/brincando-com-o-flask-e0c1a0562726)
 - `Artigo` Introdução ao desenvolvimento web com Python e Flask (https://medium.com/@urapython.community/introdu%C3%A7%C3%A3o-ao-desenvolvimento-web-com-python-e-flask-636e81b0b884)
-- `YouTube` Eduardo Mendes: Introdução ao Flask (https://www.youtube.com/watch?v=yxUm_QnP4Qo)
+- `YouTube` Playlista Flask (https://youtube.com/playlist?list=PLWhiA_CuQkbBhvPojHOPY81BmDt2eSfgI&si=LBfkdY5HyI46vPfk)
 - `YouTube` Eduardo Mendes: Início da construção da API em Python #1 [venv + Flask + Dev Container] (https://www.youtube.com/watch?v=veYF2g9M6lA)
+- `YouTube` Full Flask Course For Python - From Basics To Deployment (https://www.youtube.com/watch?v=oQ5UfJqW5Jo)
 #### Conteúdos Alura:
 - `Artigo` Flask: Instalação (https://www.alura.com.br/artigos/flask-instalacao)
 - `Artigo` Django ou Flask: Características, semelhanças e diferenças (https://www.alura.com.br/artigos/django-ou-flask)
 - `YouTube` Alura: O que é Flask? (https://www.youtube.com/watch?v=l2SdqHcKmnU)
-- `Curso` Formação Começando com Flask (https://cursos.alura.com.br/formacao-flask)
+- `Curso` Trilha Começando com Flask: framework web de Python (https://www.alura.com.br/formacao-flask)
 
 ### Python - Orientação a Objetos Avançada:
 - Mixin é uma classe que fornece implementações de métodos para reutilização por múltiplas classes filhas relacionadas.
@@ -226,12 +217,12 @@
 - `Artigo` Introduçao ao Django Rest Framework (https://nelziositoe.medium.com/introducao-ao-django-rest-framework-47ecb9ae0e6b)
 - `Artigo` API com Python e Django Rest Framework (https://medium.com/@guilhermegoesgarcia/api-com-python-e-django-rest-framework-f01fcb37aea5)
 - `YouTube` Fernando Rodrigues: Django Rest Framework 01 - Introdução (https://www.youtube.com/watch?v=uly58gcUGv8&list=PLsTx8TSx2fHY01FnuxBdwiBiOdZdPGik7)
-- `YouTube` Gregory Pacheco: Django Rest Framework em 30 minutos (https://www.youtube.com/watch?v=gFsIGJR5R8I)
+- `YouTube` Build a Django REST API with the Django Rest Framework. Complete Tutorial (https://www.youtube.com/watch?v=c708Nf0cHrs)
 #### Conteúdos Alura:
 - `Artigo` Django e Django Rest: Diferenças e aplicações (https://www.alura.com.br/artigos/django-django-rest-diferencas)
 - `Artigo` Django Rest Framework: Versionamento (https://www.alura.com.br/artigos/django-rest-framework-versionamento)
 - `Artigo` Django: Upload de imagens em uma API Rest (https://www.alura.com.br/artigos/django-upload-de-imagens-em-uma-api-rest)
-- `Curso` Formação Django REST Framework: crie APIs com Python (https://www.alura.com.br/formacao-django-rest)
+- `Curso` Trilha Django REST Framework: crie APIs com Python (https://www.alura.com.br/formacao-django-rest)
 
 ### Python - MVC e MTV:
 - MVC e MTV são dois padrões de projeto (design patterns) utilizados para implementar interfaces e aplicações web.
@@ -267,20 +258,13 @@
 - Melhorar a escalabilidade de um sistema
 #### Conteúdos
 - `Artigo` Google Cloud: O que é a arquitetura de microsserviços? (https://cloud.google.com/learn/what-is-microservices-architecture?hl=pt-br)
-- `Artigo` Amazon: O que são microsserviços? (https://aws.amazon.com/pt/microservices/)
-- `YouTube` Otavio Lemos: Microsserviços | O mínimo que você precisa saber (https://www.youtube.com/watch?v=eN8dFfTrEtQ)
-- `YouTube` Douglas Mugnos: O que é arquitetura de microsserviços? Como ela funciona? (https://www.youtube.com/watch?v=_Oyy5PFOIcU)
+- `Artigo` Microsoft Learn: Criar comunicação entre serviços para microsserviços (https://learn.microsoft.com/pt-br/azure/architecture/microservices/design/interservice-communication)
 #### Conteúdos Alura:
 - `Podcast` Hipsters.tech: TechGuide - Microsserviços – Hipsters Ponto Tech #349 (https://www.hipsters.tech/techguide-microsservicos-hipsters-ponto-tech-349/)
-- `YouTube` Alura: O que são Microsserviços? (https://www.youtube.com/watch?v=jSnLOoGjQ80)
-- `Podcast` Hipsters.tech: Microserviços - Hipsters 17 (https://www.alura.com.br/podcast/microservicos-hipsters-17-a569)
-- `Podcast` Hipsters.tech: Microsserviços na Caelum - Hipsters On The Road 6 (https://www.alura.com.br/podcast/microsservicos-na-caelum-hipsters-on-the-road-6-a436)
-- `Podcast` Hipsters.tech: Microsserviços autônomos na Usabilla - Hipsters On The Road 10 (https://www.alura.com.br/podcast/microsservicos-autonomos-na-usabilla-hipsters-on-the-road-10-a424)
-- `Site` Alura+: O que são Microsserviços? (https://cursos.alura.com.br/extra/alura-mais/o-que-sao-microsservicos--c699)
-- `Site` Alura+: Tipos de Microservices (https://cursos.alura.com.br/extra/alura-mais/tipos-de-microservices-c698)
-- `Curso` Curso Microsserviços: padrões de projeto (https://cursos.alura.com.br/course/microsservicos-padroes-projeto)
-- `Curso` Curso Microsserviços: explorando os conceitos (https://cursos.alura.com.br/course/fundamentos-microsservicos-aprofundando-conceitos)
-- `Curso` Curso Microsserviços na prática: entendendo a tomada de decisões (https://cursos.alura.com.br/course/Microsservicos-pratica-tomada-decisoes)
+- `Curso` Microsserviços: explorando os conceitos (https://www.alura.com.br/curso-online-fundamentos-microsservicos-aprofundando-conceitos)
+- `Curso` Microsserviços: padrões de projeto (https://www.alura.com.br/curso-online-microsservicos-padroes-projeto)
+- `Curso` Microsserviços na prática: entendendo a tomada de decisões (https://www.alura.com.br/curso-online-Microsservicos-pratica-tomada-decisoes)
+- `Curso` Padrões arquiteturais de software: escala, resiliência e observabilidade (https://www.alura.com.br/curso-online-padroes-arquiteturais-software)
 
 ### Contêineres:
 - Os contêineres são pacotes de software que contêm todos os elementos necessários para serem executados em qualquer ambiente. Gerenciamento de contêineres é uma área crucial na computação em nuvem e DevOps, que envolve o uso de tecnologias para automatizar o processo de criação, implantação, escalonamento e monitoramento de contêineres. Contêineres são unidades de software padronizadas que permitem aos desenvolvedores empacotar todas as dependências de um aplicativo (código, bibliotecas, configurações, etc.) em um único pacote. Isso permite que o aplicativo seja executado de forma consistente em qualquer ambiente de infraestrutura.
@@ -292,34 +276,19 @@
 - Conhecer a plataforma Docker
 - Conhecer Kubernetes
 #### Conteúdos
-- `Site` IBM: Contêineres (https://www.ibm.com/br-pt/cloud/learn/containers)
-- `Site` HPE: O que são contêineres? (https://www.hpe.com/br/pt/what-is/containers.html)
-- `Site` Google Cloud: O que são contêineres? (https://cloud.google.com/learn/what-are-containers?hl=pt-br)
-- `Site` Azure: O que é um contêiner? (https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-container/)
-- `Artigo` Red Hat: O que é Kubernetes (https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes)
-- `Artigo` Azure: O que é Kubernetes? (https://azure.microsoft.com/pt-br/topic/what-is-kubernetes/)
-- `Artigo` Kubernetes - Guia de Referência Gratuito (https://renatogroffe.medium.com/kubernetes-guia-de-refer%C3%AAncia-gratuito-a2c1be8e7593)
-- `YouTube` Código Fonte TV: Containers // Dicionário do Programador (https://www.youtube.com/watch?v=-pUZBovqRcU)
-- `YouTube` Código Fonte TV: Kubernetes // Dicionário do Programador (https://www.youtube.com/watch?v=mVL0nOM3AGo)
-- `YouTube` Insight Lab: Revisão Docker - Curso de Introdução ao Kubernetes (https://www.youtube.com/watch?v=bcRArpK00OU)
-- `YouTube` Pisani da ArcH: Kubernetes - entenda e comece a arquitetar agora mesmo (https://www.youtube.com/watch?v=XjaqTqm7g58)
+- `Artigo` IBM: O que são contêineres? (https://www.ibm.com/br-pt/think/topics/containers)
+- `Artigo` Google Cloud: O que são contêineres? (https://cloud.google.com/learn/what-are-containers?hl=pt-br)
+- `Artigo` Red Hat: O que é Kubernetes? (https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes)
+- `Artigo` Microsoft Learn: Escolher um serviço de contêiner do Azure (https://learn.microsoft.com/pt-br/azure/architecture/guide/choose-azure-container-service)
 #### Conteúdos Alura:
-- `Artigo` O que é Kubernetes (https://www.alura.com.br/artigos/o-que-e-kubernetes)
-- `Artigo` Criando volumes com Docker (https://www.alura.com.br/artigos/criando-volumes-com-docker)
-- `Artigo` Docker Compose para compor uma aplicação (https://www.alura.com.br/artigos/compondo-uma-aplicacao-com-o-docker-compose)
 - `YouTube` Alura: O que são Containers? (https://www.youtube.com/watch?v=jv4_sLlGOS0)
-- `YouTube` Alura: Containers, Docker e Kubernetes (com Giovanni Bassi) (https://www.youtube.com/watch?v=wxLvvMxzc1Q)
-- `Podcast` Hipsters.tech: Containers e Docker - Hipsters 75 (https://www.alura.com.br/podcast/hipsterstech-containers-e-docker-hipsters-75-a511)
-- `Podcast` Hipsters.tech: Kubernetes - Hipsters 177 (https://www.alura.com.br/podcast/kubernetes-hipsters-177-a389)
-- `Podcast` Hipsters.tech: Microsserviços e Kubernetes na Americanas.com - Hipsters On The Road 56 (https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857)
-- `Curso` Formação Orquestração de containers com Kubernetes (https://www.alura.com.br/formacao-kubernetes)
-- `Curso` Curso Docker: criando e gerenciando containers (https://www.alura.com.br/curso-online-docker-criando-gerenciando-containers)
-- `Curso` Curso Kubernetes: Pods, Services e ConfigMaps (https://www.alura.com.br/curso-online-kubernetes-pods-services-configmap)
-- `Curso` Curso Kubernetes: Deployments, Volumes e Escalabilidade (https://www.alura.com.br/curso-online-kubernetes-deployments-volumes-escalabilidade)
-- `Curso` Curso Google Kubernetes Engine (https://www.alura.com.br/curso-online-google-kubernetes-engine-primeiros-passos)
-- `Curso` Curso Kubernetes na Digital Ocean: gerenciando aplicações conteinerizadas (https://www.alura.com.br/curso-online-kubernetes-digital-ocean)
-- `Curso` Curso Amazon EKS: gerenciando aplicações conteinerizadas com Kubernetes (https://www.alura.com.br/curso-online-amazon-eks-kubernetes)
-- `Curso` Curso Azure: gerencie Kubernetes com AKS e ACR (https://www.alura.com.br/curso-online-azure-gerencie-kubernetes-com-aks-acr)
+- `YouTube` Alura: Docker para iniciantes (https://www.youtube.com/watch?v=TeKygYBK36M)
+- `Curso` Containers e Docker: empacotamento, isolamento e gestão (https://www.alura.com.br/curso-online-containers-na-pratica-com-docker)
+- `Artigo` Criando volumes com Docker (https://www.alura.com.br/artigos/criando-volumes-com-docker)
+- `Artigo` Kubernetes: como usá-lo para gerenciar suas aplicações (https://www.alura.com.br/artigos/kubernetes)
+- `YouTube` Alura: Kubernetes descomplicado: nodes e pods (https://www.youtube.com/watch?v=j-wceypIdw8)
+- `Curso` Orquestração de containers com Kubernetes (https://www.alura.com.br/formacao-kubernetes)
+- `Podcast` Hipsters.tech: Microsserviços e Kubernetes na Americanas.com (https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857)
 
 ### Python - Tipagem estática:
 - Python é uma linguagem dinamicamente tipada, ou seja, não há necessidade de pensar em tipos de dados. Linguagens estaticamente tipadas (tais como C ou Java) realizam verificações de tipo durante a compilação. Pode parecer mais seguro, pois você pode dizer imediatamente o tipo de parâmetro de cada função.
@@ -339,9 +308,8 @@
 - Executar tarefas simultâneas
 - Uso da palavra reservada 'yield'
 #### Conteúdos
-- `Site` Wiki Python Brasil: Utilizando geradores (generators) (https://wiki.python.org.br/UsandoGenerators)
-- `Artigo` Python Generators (http://pythonclub.com.br/python-generators.html)
-- `Artigo` Introdução ao Python Generators (http://blog.dunderlabs.com/introducao-ao-python-generators.html)
+- `Site` Documentação - Generator expressions (https://docs.python.org/pt-br/3/reference/expressions.html#generator-expressions)
+- `Artigo` O que são Generators em Python e como usá-los (de verdade)? (https://medium.com/@bruno.marques.brma/o-que-s%C3%A3o-generators-em-python-e-como-us%C3%A1-los-de-verdade-27e676506884)
 - `YouTube` Otávio Miranda: Geradores, Iteradores e Iteráveis em Python (https://www.youtube.com/watch?v=gHrc6FLBh20)
 - `YouTube` Eduardo Mendes: Iteradores e Geradores (https://www.youtube.com/watch?v=Xj5LlCeW0m0)
 - `YouTube` Eduardo Mendes: Desvendando o yield e as funções geradoras (https://www.youtube.com/watch?v=ZjwZ9nfhsk4)
@@ -359,43 +327,47 @@
 #### Conteúdos
 - `Artigo` Async/await: Introdução à programação assíncrona em Python (https://medium.com/@edytarcio/async-await-introdu%C3%A7%C3%A3o-%C3%A0-programa%C3%A7%C3%A3o-ass%C3%ADncrona-em-python-fa30d077018e)
 - `Artigo` Desvendando programação assíncrona com Python (https://medium.com/@wisner.oliveira/desvendando-programa%C3%A7%C3%A3o-ass%C3%ADncrona-com-python-87f68fb2e482)
-- `Site` Documentação - Corrotinas (https://docs.python.org/pt-br/3.8/library/asyncio-task.html)
-- `Site` Acervo Lima: Corrotina em Python (https://acervolima.com/corrotina-em-python/)
-- `YouTube` JLCP: Programação assíncrona com Python (https://www.youtube.com/watch?v=ihkihhYPl60)
-- `YouTube` OpenLearningB: Função Async com Python (https://www.youtube.com/watch?v=9rWaaiJaWQs)
+- `Site` Documentação - Corrotinas (https://docs.python.org/pt-br/3/library/asyncio-task.html#id2)
+- `Site` Entendendo Corrotinas e Tarefas em Profundidade em Python (https://medium.com/python-features/understanding-coroutines-tasks-in-depth-in-python-af2a4c0e1073)
+- `YouTube` Entendendo async/await em Python com análise de performance (https://www.youtube.com/watch?v=-eIWgi35Q8s)
+- `YouTube` Programação concorrente em Python (https://youtube.com/playlist?list=PLbIBj8vQhvm0YZFsgLK4Fhc0a1kRxj_xx&si=5VOKCcBBAdtJpPPy)
+- `YouTube` Asyncio in Python - Full Tutorial (https://www.youtube.com/watch?v=Qb9s3UiMSTA&t=48s)
 - `YouTube` Eduardo Mendes: Uma introdução histórica à corrotinas (https://www.youtube.com/watch?v=b6LT6O1s3_8)
-- `YouTube` Thiago Silva: AsyncIO - Corrotinas, Tarefas e Loop de Eventos (https://www.youtube.com/watch?v=LKSp0SGWRTk)
 - `YouTube` pythonbrasil: Python Assíncrono - tudo ao mesmo tempo agora (https://www.youtube.com/watch?v=djj20SpxO4s)
-- `YouTube` pythonbrasil: Corrotinas e Concorrência (https://www.youtube.com/watch?v=djj20SpxO4s)
+#### Conteúdos Alura:
+- `Curso` Praticando python: programação assíncrona (https://www.alura.com.br/curso-online-praticando-python-programacao-assincrona)
+- `Curso` Como evitar “callback hell” com async/await (https://www.alura.com.br/artigos/como-evitar-callback-hell-com-async-await)
 
 ### Python - args & kwargs:
 - As variáveis mágicas *args e **kwargs são normalmente usadas na definições de uma função, e são usadas para passar um número desconhecido de argumentos para uma função.
 - Entender a diferença entre *args e **kwargs
 #### Conteúdos
-- `Site` Acervo Lima: args e kwargs em Python (https://acervolima.com/args-e-kwargs-em-python/)
-- `Artigo` Python: entendendo o uso de *args e **kwargs em funções e métodos (https://medium.com/rafaeltardivo/python-entendendo-o-uso-de-args-e-kwargs-em-fun%C3%A7%C3%B5es-e-m%C3%A9todos-c8c2810e9dc8)
-- `YouTube` Otávio Miranda: Funções (def) em Python - args e kwargs (https://www.youtube.com/watch?v=_Rkr8LsH9BA&ab_channel=Ot%C3%A1vioMiranda)
+- `Site` *args and **kwargs in Python (https://www.geeksforgeeks.org/python/args-kwargs-python/)
+- `Artigo` Special parameters (https://docs.python.org/3/tutorial/controlflow.html#special-parameters:~:text=the%20function%20call.-,4.9.3.%20Special%20parameters,-%C2%B6)
+- `YouTube` Python: *args e **kwargs em 5 minutos! (https://www.youtube.com/watch?v=JK3IWD9QRjw)
+- `YouTube` Python *args vs **kwargs - Visually Explained (https://www.youtube.com/watch?v=FFpDsC6B2qw)
 
 ### Python - Métodos especiais (dunder):
 - Métodos especiais, ou métodos mágicos, em Python são métodos predefinidos em todos os objetos, com invocação automática sob circunstâncias especiais. Eles normalmente não são chamados diretamente pelo usuário mas podem ser overloaded (sobrescritos e alterados). Seus nomes começam e terminam com sublinhados duplos chamados de dunder (uma expressão derivada de double underscore).
 - Entender o conceito de métodos especiais (ou mágicos)
 - Conhecer os principais métodos mágicos e como usá-los
 #### Conteúdos
-- `Site` Acervo Lima: Métodos mágicos ou Dunder (https://acervolima.com/personalize-sua-classe-python-com-metodos-magic-ou-dunder/)
-- `YouTube` Eduardo Mendes: Objetos e métodos especiais (dunders) (https://www.youtube.com/watch?v=syctPjStwQU)
+- `Site` Documentação - Nomes de métodos especiais (https://docs.python.org/pt-br/3/reference/datamodel.html#special-method-names)
+- `Artigo` Python's Magic Methods: Leverage Their Power in Your Classes (https://realpython.com/python-magic-methods/)
+- `YouTube` Please Master This MAGIC Python Feature... (https://www.youtube.com/watch?v=qqp6QN20CpE)
 - `YouTube` pythonando: Faça __mágica__ com Python (https://www.youtube.com/watch?v=yxUm_QnP4Qo)
 - `YouTube` pythonando: Orientação a Objetos - Métodos especiais (https://www.youtube.com/watch?v=H1ZNau44xAI)
 #### Conteúdos Alura:
-- `Curso` Curso String em Python: extraindo informações de uma URL (https://cursos.alura.com.br/course/string-python-extraindo-informacoes-url)
-- `Curso` Curso Python: avance na Orientação a Objetos e consuma API (https://cursos.alura.com.br/course/python-avance-orientacao-objetos-consuma-api)
+- `Curso` Curso String em Python: extraindo informações de uma URL (https://alura.com.br/course/string-python-extraindo-informacoes-url)
+- `Curso` Curso Python: avance na Orientação a Objetos e consuma API (https://alura.com.br/course/python-avance-orientacao-objetos-consuma-api)
 
 ### Python - Metaprogramação:
 - Metaprogramação é uma técnica de programação com a qual programas têm a capacidade de tratar outros programas como seus dados. Isso significa que um programa pode ser projetado para ler, gerar, analisar ou transformar outros programas, e até mesmo modificar-se mesmo durante a execução.
 - Escrever um programa que manipula outros programas
 - Usar metaclasses
 #### Conteúdos
-- `Site` Acervo Lima: Metaprogramação com Metaclasses em Python (https://acervolima.com/metaprogramacao-com-metaclasses-em-python/)
 - `Artigo` Introdução à Metaprogramação em Python 3 (https://alcarsil.medium.com/introdu%C3%A7%C3%A3o-%C3%A0-metaprograma%C3%A7%C3%A3o-em-python-3-fa6688b08d67)
+- `Site` Meta Programming in Python (https://medium.com/@a.kago1988/metaprogramming-in-python-writing-code-that-writes-code-36e90daab3a4)
 - `Artigo` Metaprogramação 101 (https://guimorg.github.io/metaprogramming-101-pt/)
 - `YouTube` Victor Vernalha: Introdução à Metaprogramação em Python (https://www.youtube.com/watch?v=S0xdG5Ctluo)
 - `YouTube` pythonbrasil: Atributos, propriedades e descritores - encapsulamento e metaprogramação (https://www.youtube.com/watch?v=tF4Dlra3uNI)
@@ -405,12 +377,10 @@
 - Executar processos em paralelo
 - Conhecer a classe Pool
 #### Conteúdos
-- `Site` Documentação Python - Process Pools (inglês) (https://docs.python.org/pt-br/3/library/multiprocessing.html#module-multiprocessing.pool)
-- `Site` Acervo Lima: Multiprocessamento em Python (https://acervolima.com/multiprocessamento-em-python-conjunto-1-introducao/)
-- `Site` Acervo Lima: Sincronização e pooling de processos em Python (https://acervolima.com/sincronizacao-e-pooling-de-processos-em-python/)
+- `Site` Documentação Python -Multiprocessing (https://docs.python.org/pt-br/3.15/library/multiprocessing.html)
 - `Artigo` Uma pequena introdução a programação paralela e multiprocessamento com Python (https://medium.com/@adson.develop/uma-pequena-introdu%C3%A7%C3%A3o-a-programa%C3%A7%C3%A3o-paralela-e-multiprocessamento-com-python-232bbf72a8f7)
 - `YouTube` Eduardo Mendes: Usando Processos - Multiprocessamento (https://www.youtube.com/watch?v=ANGM6Tjf9zM)
-- `YouTube` Ignorância Zero: Execução Paralela V - Multiprocessing (https://www.youtube.com/watch?v=EGJipyZBjbU)
+- `YouTube` Python Multiprocessing Tutorial: Run Code in Parallel Using the Multiprocessing Module (https://www.youtube.com/watch?v=fKl2JW_qrso)
 
 ### Reflection e atributos:
 - Os objetos de Reflection (reflexão) são usados para obter informações do tipo em tempo de execução. As classes que dão acesso aos metadados de um programa em execução estão no namespace System.Reflection.
@@ -451,10 +421,8 @@
 - `YouTube` CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub (https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A)
 #### Conteúdos Alura:
 - `Artigo` Git e Github: O que são, Como Configurar e Primeiros Passos (https://www.alura.com.br/artigos/o-que-e-git-github)
-- `Artigo` Mais git com o hub: a linha de comando do Github (https://www.alura.com.br/artigos/github-na-linha-de-comando)
 - `Podcast` Hipsters 184: Guia do Iniciante em Github (https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378)
 - `Site` GitHub: diferentes maneiras de compartilhar seu projeto (https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002)
-- `Site` Websérie: Git e Github para Sobrevivência (https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia)
 - `Podcast` Hipsters 109: Git e Github (https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474)
 - `YouTube` Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (https://www.youtube.com/watch?v=BAmvmaKQklQ)
 - `Curso` Curso Git e GitHub: compartilhando e colaborando em projetos (https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos)
@@ -489,13 +457,13 @@
 - Transformar uma string em objeto
 - Manipular um objeto
 #### Conteúdos
-- `Site` MDN Web Docs: JSON (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON)
-- `Site` MDN Web Docs: Trabalhando com JSON (https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/Objects/JSON)
-- `Artigo` Introdução ao JSON (https://juliocarneiro.medium.com/introdu%C3%A7%C3%A3o-ao-json-7825b1a550ff)
-- `YouTube` Marco Bruno: O que é JSON e como criar um objeto (https://www.youtube.com/watch?v=oCY5YEEjlwE)
+- `Site` JSON.org: Introdução ao JSON (https://www.json.org/json-pt.html)
+- `Site` MDN Web Docs: Trabalhando com JSON (https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Scripting/JSON)
+- `Site` MDN Web Docs: JSON.stringify() (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify)
+- `Site` MDN Web Docs: JSON.parse() (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 #### Conteúdos Alura:
 - `Artigo` O que é JSON? (https://www.alura.com.br/artigos/o-que-e-json)
-- `Curso` Curso MySQL e JSON: persistindo JSON de maneira eficiente (https://www.alura.com.br/curso-online-mysql-json-persistencia)
+- `Curso` JavaScript: objetos (https://www.alura.com.br/curso-online-javascript-objetos)
 
 ### Linha de comando - Fundamentos:
 - CLI é um programa de linha de comando que aceita entradas de texto para executar funções do sistema operacional.
@@ -517,35 +485,32 @@
 - Conhecer os maiores provedores de cloud
 - Especializar-se em algum provedor
 #### Conteúdos
-- `Artigo` Computação em nuvem (https://medium.com/sysadminas/computa%C3%A7%C3%A3o-em-nuvem-515930304cf9)
-- `Artigo` O que é cloud? (https://gabriel-faraday.medium.com/o-que-%C3%A9-cloud-991109e708c6)
-- `YouTube` Gabs Ferreira: Por que investir e estudar cloud? (https://www.youtube.com/watch?v=Z45BTNeZ1l0)
-- `YouTube` Andre Iacono: O que é MICROSOFT AZURE? Qual Certificação começar em 2022? (https://www.youtube.com/watch?v=f-oVzkvMwnE)
+- `Artigo` O que é a computação em nuvem? (https://aws.amazon.com/pt/what-is-cloud-computing/)
+- `Artigo` AWS: Comparação entre IaaS, PaaS e SaaS (https://aws.amazon.com/pt/types-of-cloud-computing/)
 - `YouTube` AWS: O que é a AWS? (https://www.youtube.com/watch?v=8JI9wQ8sUdQ)
-- `YouTube` O que é Google Cloud e por que aprender? (https://www.youtube.com/shorts/Lzq3f1DHWcI)
-- `Artigo` AWS vs Google Cloud vs Azure: o que cada um tem de melhor? (https://medium.com/data-hackers/aws-vs-google-cloud-vs-azure-o-que-cada-um-tem-de-melhor-52107174f7b7)
 - `YouTube` Código Fonte TV: Azure (A plataforma Cloud da Microsoft) (https://www.youtube.com/watch?v=YgE-sZaCuJ0)
-- `YouTube` Mundo da Cloud: AWS do Zero ao Expert (https://www.youtube.com/watch?v=HiBCv9DolxI&list=PLtL97Owd1gkQ0dfqGW8OtJ-155Gs67Ecz)
+- `YouTube` Afinal, o que é o Google Cloud? (https://www.youtube.com/watch?v=3_BCvIgpqb0)
+- `Site` Google Cloud: Compare os serviços da AWS e do Azure com o Google Cloud (https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison?hl=pt-br)
 #### Conteúdos Alura:
-- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://www.hipsters.tech/techguide-fundamentos-cloud-hipsters-ponto-tech-348/)
 - `Artigo` Cloud: o que é, História e Guia da computação em nuvem (https://www.alura.com.br/artigos/cloud)
-- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive 005 (https://www.alura.com.br/podcast/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
-- `Podcast` Hipsters.tech: Histórias do Cloud - Hipsters 04 (https://www.alura.com.br/podcast/historias-do-cloud-hipsters-04-a582)
-- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
-- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
-- `Artigo` Terraform: criando máquinas na Azure (https://www.alura.com.br/artigos/terraform-maquinas-na-azure)
 - `YouTube` Alura: O que é cloud? (https://www.YOUTUBE.com/watch?v=wev9fMrg-TU)
+- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://hipsters.network/podcast/extra/hipsterstech/techguide-fundamentos-cloud-hipsters-ponto-tech-348-a1998)
+- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
 - `YouTube` Alura: AWS, Google Cloud e Azure: Por onde começar? | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=z9k6rsdmWc0&t=300s)
+- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
+- `Artigo` Conheça o Microsoft Azure: a ferramenta de nuvem essencial (https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem)
+- `YouTube` CLOUD PARA DEVS: Do Localhost ao Deploy Escalável (https://www.youtube.com/watch?v=EEmt-Jg6Awk)
+- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive #005 (https://hipsters.network/podcast/extra/hipsterstech/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
+- `Podcast` Hipsters.tech: Locaweb: Cloud, hosting e soberania de dados no Brasil – Hipsters Ponto Tech #529 (https://hipsters.network/podcast/extra/hipsterstech/locaweb-cloud-hosting-e-soberania-de-dados-no-brasil-hipsters-ponto-tech-529-a10124)
+- `Curso` Computação em Nuvem: fundamentos, modelos e segurança (https://www.alura.com.br/curso-online-computacao-nuvem-fundamentos-modelos-seguranca)
+- `Curso` Começando em Cloud Computing (https://www.alura.com.br/formacao-cloud-computing)
 - `YouTube` Alura: Certificação em Cloud: Azure, AWS, Google | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=W4K82n_WK5g&t=290s)
-- `Curso` Formação Começando em Cloud Computing (https://cursos.alura.com.br/formacao-cloud-computing)
-- `Curso` Formação Amazon Web Services (https://cursos.alura.com.br/formacao-amazon-web-services)
-- `Curso` Formação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Certificação AWS Certified Cloud Practitioner (https://cursos.alura.com.br/formacao-aws-certified-cloud-practitioner)
-- `Curso` Formação Containers com AWS ECS e EKS (https://cursos.alura.com.br/formacao-containers-aws)
-- `Curso` Formação Google Cloud Platform (https://cursos.alura.com.br/formacao-google-cloud)
-- `Curso` Formação Certificação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Azure (https://cursos.alura.com.br/formacao-conhecendo-azure)
-- `Curso` Formação Certificação AZ-900: Microsoft Azure Fundamentals (https://cursos.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Começando na AWS com Lightsail, EC2, S3, VPC, RDS e DynamoDB (https://www.alura.com.br/formacao-amazon-web-services)
+- `Curso` Certificação AWS Certified Cloud Practitioner (https://www.alura.com.br/formacao-aws-certified-cloud-practitioner)
+- `Curso` Azure (https://www.alura.com.br/formacao-conhecendo-azure)
+- `Curso` Certificação AZ-900: Microsoft Azure Fundamentals (https://www.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Google Cloud Platform (https://www.alura.com.br/formacao-google-cloud)
+- `Curso` Certificação Google Certified Associate Cloud Engineer (https://www.alura.com.br/formacao-google-certified-associate-cloud-engineer)
 
 ### SQL - Fundamentos:
 - SQL (Structured Query Language, traduzindo, Linguagem de Consulta Estruturada) é uma linguagem de programação padronizada que é usada para gerenciar bancos de dados relacionais e realizar várias operações sobre os dados neles contidos.
@@ -559,43 +524,39 @@
 #### Conteúdos
 - `Artigo` SQL — O que é e como funciona na prática? (https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a)
 - `Artigo` SQL: comandos básicos (https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909)
-- `YouTube` CreateSe: Comandos básicos do SQL (https://www.youtube.com/watch?v=_rZxrqn0X-4)
+- `YouTube` Minicurso de SQL (Saia do Zero em 1 Hora) (https://www.youtube.com/watch?v=dpanYy8IrcU)
+- `YouTube` Os 4 comandos SQL que todo iniciante precisa dominar! (https://www.youtube.com/watch?v=yaaAyvE1zZY)
 #### Conteúdos Alura:
-- `Artigo` O que é SQL? (https://www.alura.com.br/artigos/o-que-e-sql)
-- `Artigo` SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (https://www.alura.com.br/artigos/join-em-sql)
+- `Artigo` Saiba tudo sobre SQL - A linguagem padrão para trabalhar com banco de dados relacionais! (https://www.alura.com.br/artigos/o-que-e-sql)
 - `YouTube` Alura: O que é SQL e NoSQL? (https://www.youtube.com/watch?v=aure5d3B88g)
-- `Curso` Formação Conhecendo SQL (https://www.alura.com.br/formacao-conhecendo-sql)
-- `Curso` Curso SQL com MySQL: manipule e consulte dados (https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql)
-- `Curso` Formação SQL com MySQL Server da Oracle (https://cursos.alura.com.br/formacao-oracle-mysql)
 - `Artigo` SQL e NoSQL: trabalhando com bancos relacionais e não relacionais (https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais)
-- `Curso` Microsoft SQL Server 2022: conhecendo SQL (https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql)
-- `Curso` Curso de PostgreSQL (https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos)
-- `Curso` SQL com Oracle Database: manipule e consulte dados (https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados)
+- `YouTube` TUTORIAL SQL: aprenda a dar os PRIMEIROS PASSOS fazendo consultas em um BANCO DE DADOS (https://www.youtube.com/watch?v=dk10ItvnVQY&t=3s)
+- `Artigo` SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (https://www.alura.com.br/artigos/join-em-sql)
+- `Curso` Trilha Conhecendo SQL (https://www.alura.com.br/formacao-conhecendo-sql)
+- `Curso` SQL com Oracle Database: manipule e consulte dados (https://www.alura.com.br/curso-online-introducao-sql-oracle-manipule-consulte-dados)
+- `Curso` Trilha SQL com MySQL Server da Oracle (https://cursos.alura.com.br/formacao-oracle-mysql)
+- `Curso` Trilha Microsoft SQL Server 2022 (https://www.alura.com.br/formacao-microsoft-sql-server-2022)
+- `Curso` Trilha Consultas com MySQL (https://www.alura.com.br/formacao-consultas-mysql)
 - `Podcast` SQL e MySQL (https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270)
 ## Habilidade Auxiliar: Boas práticas e ferramentas 
 
 ### SOLID:
 - O Solid possui cinco princípios considerados como boas práticas no desenvolvimento de software que ajudam os programadores a escrever os códigos mais limpos, separando as responsabilidades, diminuindo acoplamentos, facilitando na refatoração e estimulando o reaproveitamento do código.
 #### Conteúdos
-- `Artigo` Princípios de S.O.L.I.D em C# — Guia prático (https://medium.com/beelabacademy/princ%C3%ADpios-de-s-o-l-i-d-em-c-guia-pr%C3%A1tico-cbb1e6584284)
+- `Artigo` O que é SOLID: O guia completo para você entender os 5 princípios da POO (https://medium.com/desenvolvendo-com-paixao/o-que-%C3%A9-solid-o-guia-completo-para-voc%C3%AA-entender-os-5-princ%C3%ADpios-da-poo-2b937b3fc530)
 - `YouTube` Filipe Deschamps: SOLID fica fácil com Essas Ilustrações (https://www.youtube.com/watch?v=6SfrO3D4dHM)
-- `YouTube` Central dotNET: Princípios de SOLID com C# (https://www.youtube.com/watch?v=iU4BMUcjg8g)
+- `YouTube` SOLID (O básico para você programar melhor) (https://www.youtube.com/watch?v=mkx0CdWiPRA)
 - `YouTube` Felipe Pinheiro - Tech: Princípios SOLID, o que é DIP? (https://www.youtube.com/watch?v=q0BGgQJcp7w)
-- `YouTube` Dev Eficiente: SOLID - Uma reflexão sobre o Princípio da responsabilidade única (https://www.youtube.com/watch?v=GGe0o_v5vjM)
+- `YouTube` CodandoTV(Rods): SOLID e o 'D' do Principio da Inversão de Dependência usando a Injeção de Dependência para ajudar (https://youtu.be/xpcCDCH5k4Y)
 #### Conteúdos Alura:
 - `Artigo` SOLID: o que é e quais os 5 princípios da Programação Orientada a Objetos (POO) (https://www.alura.com.br/artigos/solid)
 - `Podcast` SOLID: Código bom e bonito - Hipsters Ponto Tech 219 (https://www.alura.com.br/podcast/hipsterstech-solid-codigo-bom-e-bonito-hipsters-ponto-tech-219-a649)
 - `YouTube` Alura: Clean Code e Solid (https://www.youtube.com/watch?v=XV9B4LX_re8)
-- `Curso` Curso C#: aplique princípios SOLID (https://cursos.alura.com.br/course/csharp-aplique-principios-solid)
-- `Curso` Curso Boas práticas de programação: melhore o código de uma API Java (https://cursos.alura.com.br/course/boas-praticas-programacao-melhore-codigo-api-java)
-- `Curso` Curso SOLID com PHP: princípios da programação orientada a objetos (https://cursos.alura.com.br/course/solid-php-principios-orientacao-a-objetos)
-- `Curso` Curso iOS: escrevendo código de qualidade com SOLID em Swift (https://www.alura.com.br/curso-online-ios-escrevendo-codigo-qualidade-solid-swift)
+- `Curso` C#: aplique princípios SOLID e padrões de projeto (https://www.alura.com.br/curso-online-csharp-aplique-principios-solid-e-padroes-de-projeto)
+- `Curso` SOLID com PHP: princípios da programação orientada a objetos (https://www.alura.com.br/curso-online-solid-php-principios-orientacao-a-objetos)
+- `Curso` Python: construindo sistemas eficientes com SOLID e Design Patterns (https://www.alura.com.br/curso-online-python-construindo-sistemas-eficientes-solid-design-patterns)
 - `Curso` SOLID com TypeScript: aplicando boas práticas em orientação a objetos (https://www.alura.com.br/curso-online-solid-typescript-boas-praticas-orientacao-objetos)
-- `Curso` Formação Boas práticas em C# (https://cursos.alura.com.br/formacao-boas-praticas-c-sharp)
-- `Curso` Formação Boas práticas em PHP (https://cursos.alura.com.br/formacao-boas-praticas-php)
-- `Curso` Formação Boas práticas em Java (https://cursos.alura.com.br/formacao-boas-praticas-java)
 - `Site` Livro Casa do Código: Desbravando SOLID - Práticas avançadas para códigos de qualidade em Java moderno (https://www.casadocodigo.com.br/products/livro-desbravando-solid)
-- `YouTube` CodandoTV(Rods): SOLID e o 'D' do Principio da Inversão de Dependência usando a Injeção de Dependência para ajudar (https://youtu.be/xpcCDCH5k4Y)
 
 ### Clean Architecture:
 - A Clean Architecture (Arquitetura Limpa) é uma forma de desenvolver software, de tal forma que apenas olhando para o código fonte de um programa, você deve ser capaz de dizer o que o programa faz.
@@ -608,9 +569,8 @@
 - `Site` Clean Architecture (Arquitetura Limpa) - O que é? (https://cursos.alura.com.br/extra/alura-mais/clean-architecture-arquitetura-limpa-o-que-e--c204)
 - `Podcast` Hipsters.tech: Clean Architeture - Hipsters Ponto Tech 254 (https://www.hipsters.tech/clean-architeture-hipsters-ponto-tech-254/)
 - `YouTube` Alura: Arquitetura de sistemas (https://www.youtube.com/watch?v=oedWxgAZc2A)
-- `Site` Primeiras aulas do curso Java e Clean Architecture: descomplicando arquitetura de software (https://www.alura.com.br/conteudo/java-clean-architecture)
 - `Curso` Curso Java e Clean Architecture: descomplicando arquitetura de software (https://www.alura.com.br/curso-online-java-clean-architecture)
-- `Curso` Curso PHP e Clean Architecture: descomplicando arquitetura de software (https://cursos.alura.com.br/course/php-introducao-clean-achitecture)
+- `Curso` Curso PHP e Clean Architecture: descomplicando arquitetura de software (https://www.alura.com.br/curso-online-php-introducao-clean-achitecture)
 
 ### Design Patterns:
 - Na engenharia de software, um "padrão de projeto" (Design Pattern em inglês) é uma solução geral e reutilizável para um problema que ocorre normalmente dentro de um determinado contexto de projeto de software.
@@ -636,12 +596,14 @@
 - O Google Colaboratory permite escrever e executar códigos Python diretamente no navegador, sem nenhuma ou poucas configurações necessárias
 - Essas ferramentas facilitam o compartilhamento de projetos entre o time
 #### Conteúdos
-- `Site` Jupyter Notebook (https://jupyter.org/)
+- `Site` Jupyter Notebook (https://docs.jupyter.org/en/latest/)
 - `Site` Google Colaboratory (https://colab.research.google.com/)
-- `Artigo` Maximize sua eficiência: 10 passos para organizar seu Jupyter Notebook (https://medium.com/data-hackers/maximize-sua-eficiência-10-passos-para-organizar-seu-jupyter-notebook-522b4bdf8261)
+- `Artigo` Jupyter Notebook Python: guia completo do zero (https://somostera.com/blog/jupyter-notebook-python)
 #### Conteúdos Alura:
 - `Artigo` Jupyter Notebook: Exemplos de Códigos e Como Usar (https://www.alura.com.br/artigos/conhecendo-o-jupyter-notebook)
+- `Artigo` Conhecendo o JupyterLab (https://www.alura.com.br/artigos/conhecendo-jupyterlab)
 - `Artigo` Google Colab: o que é, tutorial de como usar e criar códigos (https://www.alura.com.br/artigos/google-colab-o-que-e-e-como-usar)
+- `Artigo` Gerenciando informações sensíveis no Google Colab: um guia completo (https://www.alura.com.br/artigos/google-colab-gerenciamento-informacoes-sensiveis)
 - `YouTube` Trabalhando com arquivos no Google Colab (https://www.youtube.com/watch?v=ojgvdqexJ0Q&t=3s)
 
 ### Extração e Tratamento de Dados:
@@ -653,14 +615,14 @@
 - `Artigo` Tratamento e Transformação de Dados NaN: Uma visão geral e prática (https://medium.com/data-hackers/tratamento-e-transforma%C3%A7%C3%A3o-de-dados-nan-uma-vis%C3%A3o-geral-e-pr%C3%A1tica-54efa9fc7a98)
 - `YouTube` Awari: Importação e Tratamento de Dados em Data Science (https://www.youtube.com/watch?v=i1TK8pWRQas)
 - `YouTube` Celso Cestaro: Iniciando em coleta e tratamento de dados com Python (https://www.youtube.com/watch?v=3DF54MnH9KM)
-- `YouTube` Celso Cestaro: Python para data science - limpando dados (https://www.youtube.com/watch?v=t18Ogc8rNyo)
+- `YouTube` Python para data science - Aula 09 - Pandas: limpando dados (https://www.youtube.com/watch?v=t18Ogc8rNyo)
 - `Artigo` Como fazer uma limpeza de dados completa em Python (https://medium.com/turing-talks/como-fazer-uma-limpeza-de-dados-completa-em-python-7abc9dfc19b8)
 - `YouTube` xavecoding: Manipulação de Dados em Python/Pandas (https://www.youtube.com/watch?v=qKeM93NTKQM)
 - `YouTube` Bix Tecnologia: Tratamento de Dados com Python (Webinar) (https://www.youtube.com/watch?v=slv1f2YpMJE)
 #### Conteúdos Alura:
 - `Artigo` Pandas: o que é, para que serve e como instalar (https://www.alura.com.br/artigos/pandas-o-que-e-para-que-serve-como-instalar)
-- `Curso` Curso Pandas: conhecendo a biblioteca (https://cursos.alura.com.br/course/pandas-conhecendo-biblioteca)
-- `Curso` Curso Pandas I/O: trabalhando com diferentes formatos de arquivos (https://cursos.alura.com.br/course/pandas-io-trabalhando-diferentes-formatos-arquivos)
-- `Curso` Curso Pandas: seleção e agrupamento de dados (https://cursos.alura.com.br/course/pandas-selecao-agrupamento-dados)
-- `Curso` Curso Pandas: transformação e manipulação de dados (https://cursos.alura.com.br/course/pandas-transformacao-manipulacao-dados)
+- `Curso` Curso Pandas: conhecendo a biblioteca (https://www.alura.com.br/curso-online-pandas-conhecendo-biblioteca)
+- `Curso` Curso Pandas I/O: trabalhando com diferentes formatos de arquivos (https://www.alura.com.br/curso-online-pandas-io-trabalhando-diferentes-formatos-arquivos)
+- `Curso` Curso Pandas: seleção e agrupamento de dados (https://www.alura.com.br/curso-online-pandas-selecao-agrupamento-dados)
+- `Curso` Curso Pandas: transformação e manipulação de dados (https://www.alura.com.br/curso-online-pandas-transformacao-manipulacao-dados)
 - `Desafio` 7 Days of Code: Python Pandas (https://7daysofcode.io/matricula/pandas)

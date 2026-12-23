@@ -24,8 +24,7 @@
 - `Alura+` Alura+: Fazendo deploy de um projeto na Vercel (https://cursos.alura.com.br/extra/alura-mais/fazendo-deploy-de-um-projeto-na-vercel-c9239)
 - `Artigo` HTML, CSS e Javascript, quais as diferenças? (https://www.alura.com.br/artigos/html-css-e-js-definicoes)
 - `Curso` Formação HTML e CSS (https://www.alura.com.br/formacao-html-e-css)
-- `Curso` Apostila: Desenvolvimento Web com HTML, CSS e JavaScript (https://www.alura.com.br/apostila-html-css-javascript)
-- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css)
+- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css-netflix)
 
 ### CSS - Fundamentos:
 - Cascading Style Sheets (CSS) é uma linguagem usada para descrever a apresentação de um documento escrito em uma linguagem de marcação como HTML ou XML. CSS pode ser usado para estilos de texto de documentos muito básicos — por exemplo, para alterar a cor e o tamanho de títulos e links. Ele pode ser usado para criar um layout — por exemplo, transformar uma única coluna de texto em um layout com uma área de conteúdo principal e uma barra lateral para informações relacionadas. Pode até ser usado para efeitos como animações.
@@ -55,7 +54,6 @@
 - `YouTube` Rafaella Ballerini: O QUE É CSS? (https://www.youtube.com/watch?v=LWU2OR19ZG4)
 - `YouTube` Rafaella Ballerini: FLEXBOX CSS! Como posicionar elementos na página web - parte 1 (https://www.youtube.com/watch?v=KbjLtEgmZ_E)
 - `YouTube` Rafaella Ballerini: FLEXBOX CSS! Como posicionar elementos na página web - parte 2 (https://www.youtube.com/watch?v=hjz6ezV9_uc)
-- `YouTube` Matheus Castiglioni: Arquitetura CSS - BEM (https://www.youtube.com/watch?v=yKPXW9aSxQI)
 - `YouTube` Matheus Castiglioni: CSS Grid Layout (https://www.youtube.com/watch?v=HBlBNAtFcdw)
 - `YouTube` Mario Souto - Dev Soutinho: Como centralizar no CSS (https://www.youtube.com/watch?v=Cu-HP-gvggg)
 #### Conteúdos Alura:
@@ -63,20 +61,18 @@
 - `Artigo` CSS: o que é, como usar no HTML e um Guia para iniciar (https://www.alura.com.br/artigos/css)
 - `Artigo` HTML, CSS e Javascript, quais as diferenças? (https://www.alura.com.br/artigos/html-css-e-js-definicoes)
 - `Artigo` Guia de unidades no CSS (https://www.alura.com.br/artigos/guia-de-unidades-no-css)
+- `Artigo` Padrão BEM CSS: como criar componentes CSS reutilizáveis usando Block Element Modifier (https://www.alura.com.br/artigos/criando-componentes-css-com-padrao-bem?)
 - `Artigo` CSS: Guia do Flexbox (https://www.alura.com.br/artigos/css-guia-do-flexbox)
 - `Artigo` Como fazer Grids e a Responsividade na Web (https://www.alura.com.br/artigos/como-fazer-grids-e-a-responsividade-na-web)
 - `Artigo` Como criar animações incríveis com CSS (https://www.alura.com.br/artigos/animacoes-com-css)
 - `Artigo` Houdini CSS: um jeito mágico de criar estilos personalizados (https://www.alura.com.br/artigos/houdini-css)
 - `YouTube` Alura: CSS FlexBox: Dicas para começar (https://www.youtube.com/watch?v=326-B1avuYo)
 - `YouTube` Alura: Box Model e Sizing no CSS (https://www.youtube.com/watch?v=qcNUxyOWXIw)
-- `YouTube` Alura: Curso de HTML5 e CSS3 (https://www.youtube.com/watch?v=78AyiuxYceg)
-- `Curso` Apostila: Desenvolvimento Web com HTML, CSS e JavaScript (https://www.alura.com.br/apostila-html-css-javascript)
 - `Curso` Formação HTML e CSS (https://www.alura.com.br/formacao-html-e-css)
 - `Curso` Formação CSS: aprofunde em estilos (https://cursos.alura.com.br/formacao-css-estilos)
 - `Curso` HTML e CSS: responsividade com mobile-first (https://www.alura.com.br/curso-online-html-css-responsividade-mobile-first)
 - `Curso` CSS: cursos para transformar designs com Grid, Flexbox e Sass (https://cursos.alura.com.br/formacao-css-cursos-transformar-designs-grid-flexbox-sass)
-- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css)
-- `Desafio` 7 Days of Code: Responsividade (https://7daysofcode.io/matricula/responsividade)
+- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css-netflix)
 
 ### JavaScript - Fundamentos:
 - JavaScript é a linguagem de programação mais popular do mundo e é uma das principais tecnologias da World Wide Web, juntamente com HTML e CSS. Ela possui tipagem dinâmica, orientação a objetos baseada em protótipos e funções de primeira classe. Ela é multi-paradigma e suporta estilos de programação orientados a eventos, funcionais e imperativos.
@@ -118,9 +114,7 @@
 - `YouTube` Alura: O que é JavaScript? (https://www.youtube.com/watch?v=NaVSbnnV75Q)
 - `YouTube` Alura: Destructuring em JavaScript (https://www.youtube.com/watch?v=f8a-qwKC5yk)
 - `YouTube` Alura: Classes x funções no Javascript (https://www.youtube.com/watch?v=iohhj-k9L6s)
-- `Desafio` 7 Days of Code: JavaScript e DOM (https://7daysofcode.io/matricula/javascript-e-dom)
 - `Desafio` 7 Days of Code: JavaScript e DOM com API (https://7daysofcode.io/matricula/javascript-e-dom-api)
-- `Desafio` 7 Days of Code: JavaScript e DOM - Wordle (https://7daysofcode.io/matricula/javascript-e-dom-wordle)
 
 ### DOM - Fundamentos:
 - O Document Object Model (DOM) é uma interface de programação para documentos web. Ele representa a página para que os programas possam alterar a estrutura, o estilo e o conteúdo do documento. O DOM representa o documento como nós e objetos; dessa forma, linguagens de programação podem interagir com a página.
@@ -223,20 +217,14 @@
 - Usar testes de comportamento (behavior)
 - Usar mocks
 #### Conteúdos
-- `Artigo` Testes Unitários: Fundamentos e Qualidade de Software! (https://dev.to/wnqueiroz/testes-unitarios-fundamentos-e-qualidade-de-software-5af0)
-- `Artigo` Uma visão geral de testes em Javascript (https://medium.com/devzera/uma-vis%C3%A3o-geral-de-testes-em-javascript-em-2018-8484154caf63)
-- `Artigo` Criando testes unitários em javascript (https://ryuogawa.medium.com/criando-testes-unit%C3%A1rios-em-javascript-ce34c3079ab9)
-- `Artigo` O que é teste de software? Iniciando TDD com JavaScript (https://medium.com/@murilo001os/o-que-%C3%A9-teste-de-software-iniciando-tdd-com-javascript-985e9dc7fc09)
-- `YouTube` Roger Melo: JavaScript puro: Introdução ao TDD (https://www.youtube.com/watch?v=hwgy0l7_XRE)
-- `YouTube` Erick Wendel: Como fazer testes automatizados em JavaScript (https://www.youtube.com/watch?v=8hxhZkBzWhk)
-- `YouTube` DevPleno: Como criar teste unitários em Angular (https://www.youtube.com/watch?v=MQs8_KIj_PU)
-- `YouTube` Hype IT Brasil: Testes Unitários com JASMINE (https://www.youtube.com/watch?v=tYe_5ufcka4)
+- `Site` web.dev: Tipos de testes automatizados (https://web.dev/learn/testing/get-started/test-types?hl=pt-br)
+- `Artigo` Anatomia de um teste em JavaScript (https://gabrieluizramos.com.br/anatomia-de-um-teste-em-javascript/)
+- `Artigo` Fundamentando mocks em JavaScript (https://gabrieluizramos.com.br/fundamentando-mocks-em-javascript/)
+- `Site` Cucumber: 10-minute tutorial (inglês) (https://cucumber.io/docs/guides/10-minute-tutorial/)
 #### Conteúdos Alura:
-- `Artigo` Tipos de testes: quais os principais e por que utilizá-los? (https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los)
+- `Artigo` Testes automatizados: como melhorar qualidade e confiabilidade do seu software (https://www.alura.com.br/artigos/testes-automatizados)
 - `Artigo` Dicas para desenvolver testes unitários e de integração no Front-end (https://www.alura.com.br/artigos/dicas-desenvolver-testes-unitarios-integracao-front-end)
-- `YouTube` Pirâmide de Testes (https://www.youtube.com/watch?v=gVJ1Lap-JYA)
-- `Podcast` Testes de Software – Hipsters Ponto Tech #382 (https://www.hipsters.tech/techguide-testes-de-software-hipsters-ponto-tech-382/)
-- `Podcast` Testes Automatizados – Hipsters #51 (https://www.hipsters.tech/testes-automatizados-hipsters-51/)
+- `Curso` React: escrevendo seus primeiros testes com Jest e Testing Library (https://www.alura.com.br/curso-online-react-primeiros-testes-jest-testing-library)
 
 ### JavaScript - Manipulação de Erros:
 - O tratamento de erros refere-se aos procedimentos de resposta e recuperação de condições de erro presentes em um aplicativo de software. Em outras palavras, é o processo composto de antecipação, detecção e resolução de erros de aplicação, de programação ou de comunicação.
@@ -259,14 +247,13 @@
 ### JavaScript - ES6:
 - Conhecer as diferenças dessa versão do JavaScript
 #### Conteúdos
-- `Site` Acervo Lima: Introdução ao ES6 (https://acervolima.com/introducao-ao-es6/)
-- `Artigo` O Guia do ES6: TUDO que você precisa saber (https://medium.com/@matheusml/o-guia-do-es6-tudo-que-voc%C3%AA-precisa-saber-8c287876325f)
-- `Artigo` Sim, outro post sobre ECMAScript 2015 ou ES6 (https://medium.com/tech-grupozap/sim-outro-post-sobre-ecmascript-2015-ou-es6-6d50a7f33bd4)
-- `Artigo` Entendendo módulos ES6 (https://medium.com/trainingcenter/entendendo-m%C3%B3dulos-no-javascript-73bce1d64dbf)
-- `YouTube` CODECASTS: O que é ES6? (https://www.youtube.com/watch?v=yRr8Wo4XfYY)
-- `YouTube` Tiago Matos: Reutilizando funções dinamicamente com javascript ES6 módulos (import/export) (https://www.youtube.com/watch?v=vylVbb2PY0M)
+- `Site` MDN Web Docs: Visão geral das tecnologias JavaScript (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/JavaScript_technologies_overview)
+- `Site` MDN Web Docs: Arrow functions (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
+- `Site` MDN Web Docs: Atribuição via desestruturação (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Operators/Destructuring)
+- `Site` MDN Web Docs: Classes (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Classes)
+- `Site` Babel: Learn ES2015 (inglês) (https://babeljs.io/docs/learn)
 #### Conteúdos Alura:
-- `YouTube` Alura: JavaScript avançado I: ES6, orientação a objetos e padrões de projetos (https://www.youtube.com/watch?v=T-JVRDnykYg)
+- `Artigo` Entenda a diferença entre var, let e const no JavaScript (https://www.alura.com.br/artigos/entenda-diferenca-entre-var-let-e-const-no-javascript)
 - `Curso` JavaScript: evoluindo a sua aplicação com ES6+ (https://www.alura.com.br/curso-online-javascript-evoluindo-sua-aplicacao-es6)
 
 ### JavaScript - Modularização:
@@ -287,14 +274,12 @@
 - Organizar as dependências de um projeto
 #### Conteúdos
 - `Site` Documentação: Versionamento Semântico (https://semver.org/lang/pt-BR/)
-- `Artigo` Versionamento semântico - O que é e como usar (https://imasters.com.br/codigo/versionamento-semantico-o-que-e-e-como-usar)
+- `Site` npm Docs: About semantic versioning (inglês) (https://docs.npmjs.com/about-semantic-versioning/)
 - `Artigo` Criando e automatizando o versionamento semântico de projetos NodeJS (https://dev.to/wnqueiroz/criando-e-automatizando-o-versionamento-semantico-de-projetos-nodejs-3ogj)
-- `YouTube` Mario Souto - Dev Soutinho: Como padronizar commits? Conventional Commits + Semantic Release (https://www.youtube.com/watch?v=1eTofdmfq1g)
-- `YouTube` Filho da nuvem: O que é SEMVER e como entender versões de bibliotecas? (https://www.youtube.com/watch?v=sgheXCK-Rfw)
 #### Conteúdos Alura:
-- `Artigo` Git Flow: entenda o que é, como e quando utilizar (https://www.alura.com.br/artigos/git-flow-o-que-e-como-quando-utilizar)
 - `Artigo` Versionamento Semântico (SemVer): uma breve introdução (https://www.alura.com.br/artigos/versionamento-semantico-breve-introducao)
 - `Artigo` Simplificando o controle de versão com Conventional Commits (https://www.alura.com.br/artigos/simplificando-controle-versao-conventional-commits)
+- `Curso` React: publicando pacotes no npm com versionamento semântico (https://www.alura.com.br/curso-online-react-publicando-pacotes-npm-versionamento-semantico)
 
 ### Jest:
 - Jest é um framework de teste em JavaScript projetado para garantir a correção de qualquer código JavaScript. Ele permite que você escreva testes com uma API acessível, familiar e rica em recursos que lhe dá resultados rapidamente.
@@ -323,21 +308,12 @@
 - Conhecer as principais estruturas de dados
 - Implementar as principais estruturas de dados
 #### Conteúdos
-- `Artigo` Estrutura de dados (https://medium.com/php-word/estrutura-de-dados-6afb386a6fc1)
-- `Artigo` Estrutura de Dados e Algoritmo - parte 1 (https://medium.com/@PaoloProdossimoLopes/01-estrutura-de-dados-e-algoritmo-9cb6a9b14aa)
-- `Artigo` Estrutura de Dados e Algoritmo - parte 2 (https://medium.com/@PaoloProdossimoLopes/02-estrutura-de-dados-e-algoritmo-deba0b384a0f)
-- `YouTube` Mario Souto - Dev Soutinho: Estruturas de dados com JavaScript (https://www.youtube.com/watch?v=MweeZn1rR8s)
-- `YouTube` Fabio Akita: Árvores (https://www.youtube.com/watch?v=9GdesxWtOgs)
-- `YouTube` Loiane Groner: Estrutura de Dados com Java | Lista Encadeada (https://www.youtube.com/watch?v=RW0oD2L_tSg)
-- `YouTube` Loiane Groner: Estrutura de Dados com Java | Filas (https://www.youtube.com/watch?v=RdoLTgJSV_c)
-- `YouTube` Loiane Groner: Estrutura de Dados com Java | Pilhas (https://www.youtube.com/watch?v=ZdU4wMyiTSs)
+- `Artigo` IBM: O que é uma estrutura de dados? (https://www.ibm.com/br-pt/think/topics/data-structure)
+- `Site` IME-USP: Aulas de Estruturas de Dados (https://www.ime.usp.br/~pf/estruturas-de-dados/aulas/index.html)
 #### Conteúdos Alura:
-- `Site` Apostila Python: Estruturas de dados (https://www.alura.com.br/apostila-python-orientacao-a-objetos/estrutura-de-dados)
 - `Artigo` Estruturas de dados: uma introdução (https://www.alura.com.br/artigos/estruturas-de-dados-introducao)
-- `Artigo` Curso Estrutura de Dados: computação na prática com Java (https://www.alura.com.br/artigos/estrutura-dados-computacao-na-pratica-com-java)
-- `Podcast` Hipsters.tech: Algoritmos e estrutura de dados - Hipsters 186 (https://www.alura.com.br/podcast/hipsterstech-algoritmos-e-estrutura-de-dados-hipsters-186-a375)
-- `Curso` Curso PHP: dominando as Collections (https://cursos.alura.com.br/course/php-dominando-collections)
-- `Curso` Curso Python: crie a sua primeira aplicação (https://cursos.alura.com.br/course/python-crie-sua-primeira-aplicacao)
+- `Artigo` Estrutura de Dados: computação na prática com Java (https://www.alura.com.br/artigos/estrutura-dados-computacao-na-pratica-com-java)
+- `Curso` Node.js: dominando filas, pilhas e estruturas de dados (https://www.alura.com.br/curso-online-javascript-nodejs-dominando-filas-pilhas-estrutura-de-dados)
 - `Desafio` 7 Days of Code: Estruturas de Dados (https://7daysofcode.io/matricula/estruturas-de-dados)
 
 ### Conceitos de Orientação a Objetos:
@@ -358,13 +334,12 @@
 #### Conteúdos Alura:
 - `Podcast` Hipsters.tech: TechGuide - Orientação a Objetos – Hipsters Ponto Tech #350 (https://www.hipsters.tech/techguide-orientacao-a-objetos-hipsters-ponto-tech-350/)
 - `Artigo` POO: o que é programação orientada a objetos? (https://www.alura.com.br/artigos/poo-programacao-orientada-a-objetos)
-- `Site` Apostila: Java e Orientação a Objetos (https://www.alura.com.br/apostila-java-orientacao-objetos)
 - `Site` Livro: Orientação a Objetos (https://www.casadocodigo.com.br/products/livro-oo-conceitos)
 - `YouTube` Alura: Orientação a objetos (com Roberta Arcoverde) (https://www.youtube.com/watch?v=jpuJ1qrluoU)
 - `YouTube` Alura: Imersão Java: Orientação a Objetos, APIs e além (e live coding!) (https://www.youtube.com/watch?v=WdT90ffB-0Q)
 - `Curso` Formação Java e Orientação a Objetos (https://cursos.alura.com.br/formacao-java)
 - `Curso` Formação C# e Orientação a Objetos (https://cursos.alura.com.br/formacao-c-sharp-orientacao-objetos)
-- `Curso` Formação Python e orientação a objetos (https://cursos.alura.com.br/formacao-Python-linguagem)
+- `Curso` Trilha Aprenda a programar em Python com Orientação a Objetos (https://cursos.alura.com.br/app/learning-guide/alura/linguagem-python)
 - `Curso` Curso Orientação a Objetos com PHP: Classes, métodos e atributos (https://www.alura.com.br/curso-online-php-oo-classes-metodos-atributos)
 - `Curso` Curso JavaScript: programação orientada a objetos (https://www.alura.com.br/curso-online-javascript-passos-programacao-orientada-objetos)
 
@@ -436,9 +411,6 @@
 - `Artigo` Guia essencial do GraphQL para pessoas que desenvolvem frontend (https://www.alura.com.br/artigos/guia-graphql-pessoas-desenvolvem-frontend)
 - `YouTube` Alura: O que é GraphQL? (https://www.youtube.com/watch?v=trf3ZR_K1nk)
 - `Podcast` Hipsters.tech: Python, GraphQL e Serverless no Zé Delivery (Hipsters On The Road 53) (https://www.alura.com.br/podcast/python-graphql-e-serverless-no-ze-delivery-hipsters-on-the-road-53-a804)
-- `Curso` React: executando consultas dinâmicas com Apollo Client (https://cursos.alura.com.br/course/react-executando-consultas-dinamicas-apollo-client)
-- `Curso` Curso React: combinando Context API e Apollo Client (https://cursos.alura.com.br/course/react-combinando-context-api-apollo-client)
-- `Curso` Curso de React Query: gerenciando HTTP State (https://cursos.alura.com.br/course/react-query-gerenciando-http-state)
 - `Curso` React Query: manipulando interações com mutations (https://www.alura.com.br/curso-online-react-query-manipulando-interacoes-mutations)
 
 ### Apollo Client:
@@ -451,9 +423,9 @@
 - `Artigo` Consumindo API GraphQL usando React e Apollo Client (https://dev.to/mensonones/consumindo-api-graphql-usando-react-e-apollo-client-4blo)
 - `Artigo` Apollo Client + Angular 7 : Configurando Apollo Client com o poderoso ng add (https://medium.com/@gustavo93.lima/apollo-client-angular-7-configurando-apollo-client-com-o-poderoso-ng-add-a7788b63d4b3)
 #### Conteúdos Alura:
-- `Curso` Curso React: executando consultas dinâmicas com Apollo Client (https://cursos.alura.com.br/course/react-executando-consultas-dinamicas-apollo-client)
-- `Curso` Curso React: combinando Context API e Apollo Client (https://cursos.alura.com.br/course/react-combinando-context-api-apollo-client)
-- `Curso` Curso de React Query: gerenciando HTTP State (https://cursos.alura.com.br/course/react-query-gerenciando-http-state)
+- `Curso` React: otimizando performance e caching com Apollo Client (https://www.alura.com.br/curso-online-react-otimizando-performance-caching-apollo-client?c=acatex&srsltid=AY6E963bU3joS8xpigAFvE5PTznMXU5foZFBpFpGYqvic6mnYQHAfYkt)
+- `Curso` Curso React: combinando Context API e Apollo Client (https://www.alura.com.br/curso-online-react-combinando-context-api-apollo-client?c=imersao-front-end&srsltid=AY6E963NDzyjhWnIJgpMiii0iD3k-9GkQcBhKP-1qqF18DWRDHhuUA-3)
+- `Curso` React: executando consultas dinâmicas com Apollo Client (https://www.alura.com.br/curso-online-react-executando-consultas-dinamicas-apollo-client?srsltid=AY6E963E46nCerjdCay7bTg-rouMlGGe-oXaeIeMmqLMAlosneqlfFIU)
 
 ### Micro Frontends:
 - Micro Frontends são uma abordagem arquitetural na qual uma aplicação web é dividida em partes independentes, cada uma representando uma parte específica da interface do usuário.
@@ -462,18 +434,14 @@
 - Permite que equipes trabalhem de forma independente em diferentes partes da aplicação.
 - Integra diferentes tecnologias e frameworks para desenvolver microfrontends, como React, Angular, Vue.js, entre outros.
 #### Conteúdos
-- `Artigo` Micro Frontends (https://medium.com/@lorenamelor/micro-frontends-ac0e5d87582a)
 - `Artigo` O poder dos Micro-Frontends: Uma abordagem moderna para a Arquitetura Frontend (https://aws.amazon.com/pt/blogs/aws-brasil/o-poder-dos-micro-frontends-uma-abordagem-moderna-para-a-arquitetura-frontend/)
-- `YouTube` Implementando micro front-end com Single SPA e React (https://youtu.be/68LaXOWwxZI?si=PM2te6z9l1QymshI)
+- `Site` AWS: Compreendendo e implementando microfront-ends (https://docs.aws.amazon.com/pt_br/prescriptive-guidance/latest/micro-frontends-aws/introduction.html)
+- `Site` single-spa: Getting Started (inglês) (https://single-spa.js.org/docs/getting-started-overview/)
+- `Site` Module Federation: Introduction (inglês) (https://module-federation.io/guide/start/index.html)
 #### Conteúdos Alura:
-- `Podcast` Microfrontends – Hipsters #164 (https://www.hipsters.tech/microfrontends-hipsters-164/)
-- `Podcast` Micro Frontends na Conta Azul – Hipsters On The Road #26 (https://www.hipsters.tech/micro-frontends-no-conta-azul-hipsters-on-the-road-26/)
-- `Site` Plurall e a Evolução da Arquitetura Front-End (https://cursos.alura.com.br/extra/cases/plurall-e-a-evolucao-da-arquitetura-front-end-z1064)
-- `Site` Klarna e a Evolução da Arquitetura Front-End (https://cursos.alura.com.br/extra/cases/klarna-e-a-evolucao-da-arquitetura-front-end-z1283)
-- `Site` Idwall e a Evolução da stack de Javascript (https://cursos.alura.com.br/extra/cases/idwall-e-a-evolucao-da-stack-de-javascript-z1290)
-- `Artigo` Monorepos descomplicados: explorando o NX (https://www.alura.com.br/artigos/monorepos-nx)
+- `Artigo` Micro-frontends e suas arquiteturas: mais escalabilidade e independência (https://www.alura.com.br/artigos/micro-frontends)
+- `Curso` React: aplicando arquiteturas de Micro frontends (https://www.alura.com.br/curso-online-react-arquiteturas-microfrontends)
 - `Curso` Single SPA: roteando micro front-ends de forma avançada (https://www.alura.com.br/curso-online-single-spa-roteando-micro-frontends-forma-avancada)
-- `Curso` Cursos de micro front-ends: implementando a arquitetura com Single SPA (https://cursos.alura.com.br/formacao-cursos-micro-front-ends-implementando-arquitetura-single-spa)
 ## Habilidade Auxiliar: Infraestrutura e Back-end 
 
 ### Git e GitHub - Fundamentos:
@@ -498,10 +466,8 @@
 - `YouTube` CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub (https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A)
 #### Conteúdos Alura:
 - `Artigo` Git e Github: O que são, Como Configurar e Primeiros Passos (https://www.alura.com.br/artigos/o-que-e-git-github)
-- `Artigo` Mais git com o hub: a linha de comando do Github (https://www.alura.com.br/artigos/github-na-linha-de-comando)
 - `Podcast` Hipsters 184: Guia do Iniciante em Github (https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378)
 - `Site` GitHub: diferentes maneiras de compartilhar seu projeto (https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002)
-- `Site` Websérie: Git e Github para Sobrevivência (https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia)
 - `Podcast` Hipsters 109: Git e Github (https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474)
 - `YouTube` Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (https://www.youtube.com/watch?v=BAmvmaKQklQ)
 - `Curso` Curso Git e GitHub: compartilhando e colaborando em projetos (https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos)
@@ -536,13 +502,13 @@
 - Transformar uma string em objeto
 - Manipular um objeto
 #### Conteúdos
-- `Site` MDN Web Docs: JSON (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON)
-- `Site` MDN Web Docs: Trabalhando com JSON (https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/Objects/JSON)
-- `Artigo` Introdução ao JSON (https://juliocarneiro.medium.com/introdu%C3%A7%C3%A3o-ao-json-7825b1a550ff)
-- `YouTube` Marco Bruno: O que é JSON e como criar um objeto (https://www.youtube.com/watch?v=oCY5YEEjlwE)
+- `Site` JSON.org: Introdução ao JSON (https://www.json.org/json-pt.html)
+- `Site` MDN Web Docs: Trabalhando com JSON (https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Scripting/JSON)
+- `Site` MDN Web Docs: JSON.stringify() (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify)
+- `Site` MDN Web Docs: JSON.parse() (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 #### Conteúdos Alura:
 - `Artigo` O que é JSON? (https://www.alura.com.br/artigos/o-que-e-json)
-- `Curso` Curso MySQL e JSON: persistindo JSON de maneira eficiente (https://www.alura.com.br/curso-online-mysql-json-persistencia)
+- `Curso` JavaScript: objetos (https://www.alura.com.br/curso-online-javascript-objetos)
 
 ### Linha de comando - Fundamentos:
 - CLI é um programa de linha de comando que aceita entradas de texto para executar funções do sistema operacional.
@@ -564,35 +530,32 @@
 - Conhecer os maiores provedores de cloud
 - Especializar-se em algum provedor
 #### Conteúdos
-- `Artigo` Computação em nuvem (https://medium.com/sysadminas/computa%C3%A7%C3%A3o-em-nuvem-515930304cf9)
-- `Artigo` O que é cloud? (https://gabriel-faraday.medium.com/o-que-%C3%A9-cloud-991109e708c6)
-- `YouTube` Gabs Ferreira: Por que investir e estudar cloud? (https://www.youtube.com/watch?v=Z45BTNeZ1l0)
-- `YouTube` Andre Iacono: O que é MICROSOFT AZURE? Qual Certificação começar em 2022? (https://www.youtube.com/watch?v=f-oVzkvMwnE)
+- `Artigo` O que é a computação em nuvem? (https://aws.amazon.com/pt/what-is-cloud-computing/)
+- `Artigo` AWS: Comparação entre IaaS, PaaS e SaaS (https://aws.amazon.com/pt/types-of-cloud-computing/)
 - `YouTube` AWS: O que é a AWS? (https://www.youtube.com/watch?v=8JI9wQ8sUdQ)
-- `YouTube` O que é Google Cloud e por que aprender? (https://www.youtube.com/shorts/Lzq3f1DHWcI)
-- `Artigo` AWS vs Google Cloud vs Azure: o que cada um tem de melhor? (https://medium.com/data-hackers/aws-vs-google-cloud-vs-azure-o-que-cada-um-tem-de-melhor-52107174f7b7)
 - `YouTube` Código Fonte TV: Azure (A plataforma Cloud da Microsoft) (https://www.youtube.com/watch?v=YgE-sZaCuJ0)
-- `YouTube` Mundo da Cloud: AWS do Zero ao Expert (https://www.youtube.com/watch?v=HiBCv9DolxI&list=PLtL97Owd1gkQ0dfqGW8OtJ-155Gs67Ecz)
+- `YouTube` Afinal, o que é o Google Cloud? (https://www.youtube.com/watch?v=3_BCvIgpqb0)
+- `Site` Google Cloud: Compare os serviços da AWS e do Azure com o Google Cloud (https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison?hl=pt-br)
 #### Conteúdos Alura:
-- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://www.hipsters.tech/techguide-fundamentos-cloud-hipsters-ponto-tech-348/)
 - `Artigo` Cloud: o que é, História e Guia da computação em nuvem (https://www.alura.com.br/artigos/cloud)
-- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive 005 (https://www.alura.com.br/podcast/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
-- `Podcast` Hipsters.tech: Histórias do Cloud - Hipsters 04 (https://www.alura.com.br/podcast/historias-do-cloud-hipsters-04-a582)
-- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
-- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
-- `Artigo` Terraform: criando máquinas na Azure (https://www.alura.com.br/artigos/terraform-maquinas-na-azure)
 - `YouTube` Alura: O que é cloud? (https://www.YOUTUBE.com/watch?v=wev9fMrg-TU)
+- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://hipsters.network/podcast/extra/hipsterstech/techguide-fundamentos-cloud-hipsters-ponto-tech-348-a1998)
+- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
 - `YouTube` Alura: AWS, Google Cloud e Azure: Por onde começar? | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=z9k6rsdmWc0&t=300s)
+- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
+- `Artigo` Conheça o Microsoft Azure: a ferramenta de nuvem essencial (https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem)
+- `YouTube` CLOUD PARA DEVS: Do Localhost ao Deploy Escalável (https://www.youtube.com/watch?v=EEmt-Jg6Awk)
+- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive #005 (https://hipsters.network/podcast/extra/hipsterstech/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
+- `Podcast` Hipsters.tech: Locaweb: Cloud, hosting e soberania de dados no Brasil – Hipsters Ponto Tech #529 (https://hipsters.network/podcast/extra/hipsterstech/locaweb-cloud-hosting-e-soberania-de-dados-no-brasil-hipsters-ponto-tech-529-a10124)
+- `Curso` Computação em Nuvem: fundamentos, modelos e segurança (https://www.alura.com.br/curso-online-computacao-nuvem-fundamentos-modelos-seguranca)
+- `Curso` Começando em Cloud Computing (https://www.alura.com.br/formacao-cloud-computing)
 - `YouTube` Alura: Certificação em Cloud: Azure, AWS, Google | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=W4K82n_WK5g&t=290s)
-- `Curso` Formação Começando em Cloud Computing (https://cursos.alura.com.br/formacao-cloud-computing)
-- `Curso` Formação Amazon Web Services (https://cursos.alura.com.br/formacao-amazon-web-services)
-- `Curso` Formação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Certificação AWS Certified Cloud Practitioner (https://cursos.alura.com.br/formacao-aws-certified-cloud-practitioner)
-- `Curso` Formação Containers com AWS ECS e EKS (https://cursos.alura.com.br/formacao-containers-aws)
-- `Curso` Formação Google Cloud Platform (https://cursos.alura.com.br/formacao-google-cloud)
-- `Curso` Formação Certificação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Azure (https://cursos.alura.com.br/formacao-conhecendo-azure)
-- `Curso` Formação Certificação AZ-900: Microsoft Azure Fundamentals (https://cursos.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Começando na AWS com Lightsail, EC2, S3, VPC, RDS e DynamoDB (https://www.alura.com.br/formacao-amazon-web-services)
+- `Curso` Certificação AWS Certified Cloud Practitioner (https://www.alura.com.br/formacao-aws-certified-cloud-practitioner)
+- `Curso` Azure (https://www.alura.com.br/formacao-conhecendo-azure)
+- `Curso` Certificação AZ-900: Microsoft Azure Fundamentals (https://www.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Google Cloud Platform (https://www.alura.com.br/formacao-google-cloud)
+- `Curso` Certificação Google Certified Associate Cloud Engineer (https://www.alura.com.br/formacao-google-certified-associate-cloud-engineer)
 
 ### YARN:
 - Yarn é um gerenciador de pacotes para seu código. Ele permite que você use e compartilhe código com outros desenvolvedores. O código é compartilhado por meio de algo chamado pacote (às vezes chamado de módulo). Um pacote contém todo o código que está sendo compartilhado, bem como um arquivo package.json que descreve o pacote.
@@ -602,9 +565,10 @@
 - Comandos
 - Arquivo yarn.lock
 #### Conteúdos
-- `Site` YARN: Documentação (inglês) (https://classic.yarnpkg.com/en/docs)
-- `Artigo` Porque você deveria dar uma chance ao Yarn? (https://rafaell-lycan.com/2017/porque-voce-deveria-dar-uma-chance-yarn/)
-- `YouTube` Lucas Santos: Yarn VS NPM, qual é melhor? (https://www.youtube.com/watch?v=vxES6rbrd-U)
+- `Artigo` Yarn install: Como instalar o gerenciador de pacotes JavaScript (https://www.ionos.com/pt-br/digitalguide/sites-de-internet/desenvolvimento-web/yarn-installation/)
+- `Site` Yarn: Usage (inglês) (https://yarnpkg.com/getting-started/usage)
+- `Site` Yarn: yarn.lock (inglês) (https://classic.yarnpkg.com/en/docs/yarn-lock)
+- `Site` Yarn: Cache strategies (inglês) (https://v4.yarnpkg.com/features/caching)
 #### Conteúdos Alura:
 - `Artigo` NPM vs Yarn (https://www.alura.com.br/artigos/npm-vs-yarn)
 ## Habilidade Auxiliar: UX e Design 
@@ -618,39 +582,24 @@
 - Microinterações
 - Documentação
 #### Conteúdos
-- `Artigo` Design System: o que é e quais os benefícios? (https://medium.com/ipnet-growth-partner/design-system-o-que-e-438773dd811)
-- `Artigo` Afinal, o que é Design System? (https://brasil.uxdesign.cc/afinal-o-que-%C3%A9-design-system-448c257b0021)
-- `Artigo` O que são Design Tokens (https://medium.com/pretux/design-tokens-112b2ee11ddf)
-- `YouTube` Caio Gonzalez: O que é Design System? / Guia para começar o seu próprio Design System (https://www.youtube.com/watch?v=ajqbXpFVaAw)
+- `Site` Padrão Digital de Governo: Sobre o Design System (https://www.gov.br/ds/introducao/sobre)
+- `Site` Material Design 3: Design tokens (em inglês) (https://m3.material.io/foundations/design-tokens/overview)
 #### Conteúdos Alura:
 - `Artigo` O que é Design System? (https://www.alura.com.br/artigos/o-que-e-design-system)
-- `Artigo` Design Systems: exemplos práticos (https://www.alura.com.br/artigos/design-systems-exemplos-praticos)
-- `YouTube` Alura: Design System & Style Guide (https://www.youtube.com/watch?v=rSLvpOqC5wQ)
-- `YouTube` Alura: Design Systems (com Charles Assunção) (https://www.youtube.com/watch?v=MLGFctEtmYQ)
-- `Podcast` Hipsters.tech: Design Systems - Hipsters 170 (https://www.alura.com.br/podcast/hipsterstech-design-systems-hipsters-170-a399)
-- `Podcast` Layers.tech: Design System – Layers ponto tech 36 (https://www.alura.com.br/podcast/layerstech-design-system-layers-ponto-tech-36-a1056)
-- `Curso` Design System: definindo estilos e tokens (https://cursos.alura.com.br/course/design-system-definindo-estilos-tokens)
-- `Curso` Design System: projetando e construindo componentes (https://cursos.alura.com.br/course/design-system-projetando-construindo-componentes)
-- `Curso` Design System: documentando um design system (https://cursos.alura.com.br/course/design-system-documentando-design-system)
-- `Desafio` Experimente o que é ser um(a) profissional de Ux (https://www.alura.com.br/challenges/ux-4)
+- `Artigo` Design tokens: o que são e como contribuem para a acessibilidade (https://www.alura.com.br/artigos/design-tokens)
+- `Artigo` Atomic design no front-end: construa componentes escaláveis e modulares (https://www.alura.com.br/artigos/atomic-design)
+- `Curso` Formação Design System (https://www.alura.com.br/formacao-design-system)
 
 ### Figma - Fundamentos:
 - Figma é uma aplicação web colaborativa para design de interfaces. O conjunto de recursos do Figma se concentra na interface do usuário e no design da experiência do usuário, com ênfase na colaboração em tempo real, utilizando uma variedade de editores de gráficos vetoriais e ferramentas de prototipagem.
 - Criar layouts de páginas e componentes
 #### Conteúdos
-- `Site` Figma Básico - Primeiros passos com Figma (https://www.figma.com/community/file/1190593276621265988)
-- `Artigo` O que é o Figma e por que usar ele? (https://medium.com/nerdzao/o-que-%C3%A9-o-figma-e-por-que-usar-ele-a71fbf1dbdd8)
-- `Artigo` Entenda o que é e como usar o Figma para criar designs (https://blog.b2bstack.com.br/figma/)
-- `YouTube` Marco Bruno: Como usar o Figma! (https://www.youtube.com/watch?v=qoE-2YFeW-Q)
-- `YouTube` 4 Exemplos de Componentes interativos no Figma (https://www.youtube.com/watch?v=mGL3jrY-OBc)
+- `Site` Figma: O que é o Figma? (https://help.figma.com/hc/pt-br/articles/14563969806359)
+- `Site` Figma: Guia do layout automático (https://help.figma.com/hc/pt-br/articles/360040451373)
+- `Site` Figma: Guia de prototipagem (https://help.figma.com/hc/pt-br/articles/360040314193)
 #### Conteúdos Alura:
 - `Artigo` Figma: o que é a ferramenta, Design e uso (https://www.alura.com.br/artigos/figma)
-- `Site` Como Front-End utiliza o Figma - Alura+ (https://cursos.alura.com.br/extra/alura-mais/como-front-end-utiliza-o-figma-c858)
-- `Artigo` Top 5 plugins no Figma para trabalhar com Design System (https://www.alura.com.br/artigos/top-5-plugins-figma-trabalhar-com-design-system)
-- `Artigo` 5 plugins essenciais que você precisa ter no seu Figma (https://www.alura.com.br/artigos/5-plugins-essenciais-do-figma)
-- `Artigo` 10 truques incríveis e pouco conhecidos no Figma (https://www.alura.com.br/artigos/10-truques-incriveis-pouco-conhecidos-figma)
-- `Podcast` Layers.tech: Figma do Design ao Código 03 (https://www.alura.com.br/podcast/layerstech-figma-do-design-ao-codigo-layers-ponto-tech-03-a726)
-- `YouTube` Como fazer estilos locais mais rapidamente no Figma? (https://www.youtube.com/watch?v=fCHd2_lAcQQ)
+- `Artigo` Componentes no Figma: como criar componente e como usar na prática (https://www.alura.com.br/artigos/componentes-figma)
 - `Curso` Formação Figma (https://www.alura.com.br/formacao-figma)
 
 ### Componentes de design:

@@ -79,52 +79,60 @@
       line-height: 1.7;
     }
 
-    li > code {
+    li>code {
       color: #002a42;
       background-color: #6dd5ec;
       padding: 2px 4px;
       border-radius: 4px;
       font-size: 0.9em;
     }
-    li > code[data-kind="article"],
-    li > code[data-kind="articulo"],
-    li > code[data-kind="artigo"] {
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
       background-color: #FDB9C6;
       color: #670032;
     }
-    li > code[data-kind="course"],
-    li > code[data-kind="curso"] {
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
       background-color: #BEEC6D;
       color: #043300;
     }
-    li > code[data-kind="youtube"] {
+
+    li>code[data-kind="youtube"] {
       background-color: #FF0000;
       color: #FFFFFF;
     }
-    li > code[data-kind="podcast"] {
+
+    li>code[data-kind="podcast"] {
       background-color: #AB7EE4;
       color: #300031;
     }
-    li > code[data-kind="content"],
-    li > code[data-kind="conteudo"],
-    li > code[data-kind="conteúdo"] {
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="aluraplus"],
-    li > code[data-kind="alura+"] {
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="challenge"],
-    li > code[data-kind="desafio"] {
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
       background-color: #162639;
       color: #FFFFFF;
     }
-    li > code[data-kind="book"],
-    li > code[data-kind="reto"],
-    li > code[data-kind="livro"],
-    li > code[data-kind="libro"] {
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
       background-color: #CADCEA;
       color: #333333;
     }
@@ -223,10 +231,25 @@
         padding: 20px;
       }
 
-      .nivel {
-        break-inside: avoid;
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
       }
 
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
       h1,
       h2,
       h3,
@@ -234,9 +257,11 @@
         break-after: avoid;
       }
 
-      .checkbox-wrapper input[type="checkbox"] {
-        -webkit-print-color-adjust: exact;
-        color-adjust: exact;
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
       }
     }
   </style>
@@ -276,7 +301,7 @@
 <li><code data-kind="web">Web</code> C# | El lenguaje de programación moderno, innovador y de código abierto para crear todas sus aplicaciones (<a href="https://dotnet.microsoft.com/es-es/languages/csharp">https://dotnet.microsoft.com/es-es/languages/csharp</a>)</li>
 <li><code data-kind="web">Web</code> Creación de una aplicación de Windows Forms en Visual Studio con C# (<a href="https://learn.microsoft.com/es-es/visualstudio/ide/create-csharp-winform-visual-studio?view=vs-2022">https://learn.microsoft.com/es-es/visualstudio/ide/create-csharp-winform-visual-studio?view=vs-2022</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Variables y Tipos en C# (<a href="https://desarrolloweb.com/articulos/variables-tipos-csharp">https://desarrolloweb.com/articulos/variables-tipos-csharp</a>)</li>
-<li><code data-kind="youtube">YouTube</code> ¿QUÉ ES .NET?💥[Lo más BÁSICO y lo más SENCILLO] (<a href="https://www.youtube.com/watch?v=AU2WmblU2J0">https://www.youtube.com/watch?v=AU2WmblU2J0</a>)</li>
+<li><code data-kind="youtube">YouTube</code> ¿QUÉ ES .NET? [Lo más BÁSICO y lo más SENCILLO] (<a href="https://www.youtube.com/watch?v=AU2WmblU2J0">https://www.youtube.com/watch?v=AU2WmblU2J0</a>)</li>
 <li><code data-kind="youtube">YouTube</code> List y ArrayList C# (<a href="https://www.youtube.com/watch?v=k431eUiMRXA">https://www.youtube.com/watch?v=k431eUiMRXA</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Tipos de datos primitivos y Variables (<a href="https://www.youtube.com/watch?v=Hhe6EtOsG5o&t=655s">https://www.youtube.com/watch?v=Hhe6EtOsG5o&amp;t=655s</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Consumir un API con C# 9.0 y Pegar JSON Como Clases Visual Studio 2019 (<a href="https://www.youtube.com/watch?v=yPgfLYaqMn8">https://www.youtube.com/watch?v=yPgfLYaqMn8</a>)</li>
@@ -313,7 +338,7 @@
 <li><code data-kind="artículo">Artículo</code> Programación Orientada a Objetos (<a href="https://ellibrodepython.com/programacion-orientada-a-objetos-python">https://ellibrodepython.com/programacion-orientada-a-objetos-python</a>)</li>
 <li><code data-kind="youtube">YouTube</code> 4 Principios de la Programación Orientada a Objetos (<a href="https://www.youtube.com/watch?v=Uk1C1NARZjU">https://www.youtube.com/watch?v=Uk1C1NARZjU</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Mini Curso: POO con PHP (básico) (<a href="https://youtu.be/Ben_VC2rm10">https://youtu.be/Ben_VC2rm10</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 🟡¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (<a href="https://www.youtube.com/watch?v=KwT1F7uL5rA">https://www.youtube.com/watch?v=KwT1F7uL5rA</a>)</li>
+<li><code data-kind="youtube">YouTube</code> ¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (<a href="https://www.youtube.com/watch?v=KwT1F7uL5rA">https://www.youtube.com/watch?v=KwT1F7uL5rA</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="youtube">YouTube</code> Alura Latam: ¿Qué es la Programación Orientada a Objetos? (<a href="https://www.youtube.com/watch?v=Oigen2sjagk">https://www.youtube.com/watch?v=Oigen2sjagk</a>)</li>
@@ -545,7 +570,7 @@
 <li><code data-kind="web">Web</code> Serialización XML con servicios Web XML (<a href="https://learn.microsoft.com/es-es/dotnet/standard/serialization/xml-serialization-with-xml-web-services">https://learn.microsoft.com/es-es/dotnet/standard/serialization/xml-serialization-with-xml-web-services</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Serializar/deserializar con Json.Serialization (ejemplo para C#) (<a href="https://www.elguillemola.com/serializar-deserializar-con-json-serialization-ejemplo-para-c/">https://www.elguillemola.com/serializar-deserializar-con-json-serialization-ejemplo-para-c/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> #HowTo Serializar un objeto en {} con C# y Newtonsoft. (<a href="https://happydevops.com/2022/03/10/howto-serializar-un-objeto-en-con-c-y-newtonsoft/">https://happydevops.com/2022/03/10/howto-serializar-un-objeto-en-con-c-y-newtonsoft/</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 🔶APRENDE🔶 que es la 💎SERIALIZACIÓN💎 y CÓMO aplicarla en C# (<a href="https://www.youtube.com/watch?v=hGPUc49TrC8">https://www.youtube.com/watch?v=hGPUc49TrC8</a>)</li>
+<li><code data-kind="youtube">YouTube</code> APRENDE que es la SERIALIZACIÓN y CÓMO aplicarla en C# (<a href="https://www.youtube.com/watch?v=hGPUc49TrC8">https://www.youtube.com/watch?v=hGPUc49TrC8</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Tutorial C# nivel intermedio 17 --- Serialización binaria (<a href="https://www.youtube.com/watch?v=xq70GMoC_1c">https://www.youtube.com/watch?v=xq70GMoC_1c</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Tutorial C# nivel intermedio 19 --- Serialización con composición (<a href="https://www.youtube.com/watch?v=7XMj9d2m-F8">https://www.youtube.com/watch?v=7XMj9d2m-F8</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Derek Banas: C# Serialization (inglés) (<a href="https://www.youtube.com/watch?v=jbwjbbc5PjI">https://www.youtube.com/watch?v=jbwjbbc5PjI</a>)</li>
@@ -607,7 +632,7 @@
 <li><code data-kind="artículo">Artículo</code> Inyección de Dependencias(DI) en ASP.NET Core, mejores prácticas para escribir código reutilizable, escalable y desacoplado (<a href="https://dev.to/ebarrioscode/inyeccion-de-dependencias-di-en-asp-net-core-mejores-practicas-para-escribir-codigo-reutilizable-escalable-y-desacoplado-kho">https://dev.to/ebarrioscode/inyeccion-de-dependencias-di-en-asp-net-core-mejores-practicas-para-escribir-codigo-reutilizable-escalable-y-desacoplado-kho</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Inyección de Dependencias en ASP.NET Core - III (<a href="https://geeks.ms/jorge/2019/02/09/inyeccion-de-dependencias-en-asp-net-core-iii/">https://geeks.ms/jorge/2019/02/09/inyeccion-de-dependencias-en-asp-net-core-iii/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Entity Core 2.0— Inyección de dependencias y Control de inversión (<a href="https://devsebastianvz.medium.com/entity-core-2-0-inyecci%C3%B3n-de-dependencias-y-control-de-inversi%C3%B3nc-61b59cc390e9">https://devsebastianvz.medium.com/entity-core-2-0-inyecci%C3%B3n-de-dependencias-y-control-de-inversi%C3%B3nc-61b59cc390e9</a>)</li>
-<li><code data-kind="youtube">YouTube</code> INYECCIÓN DE DEPENDENCIAS 💉 - scoped vs transient vs singleton (<a href="https://www.youtube.com/watch?v=1FojQ_ZjqOI">https://www.youtube.com/watch?v=1FojQ_ZjqOI</a>)</li>
+<li><code data-kind="youtube">YouTube</code> INYECCIÓN DE DEPENDENCIAS - scoped vs transient vs singleton (<a href="https://www.youtube.com/watch?v=1FojQ_ZjqOI">https://www.youtube.com/watch?v=1FojQ_ZjqOI</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Tipos de Inyección de dependencias en ASP .Net | Transient vs Scoped vs Singleton (<a href="https://www.youtube.com/watch?v=srPGwwMwAoA">https://www.youtube.com/watch?v=srPGwwMwAoA</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Inyección de dependencias en ASP.NET Core (<a href="https://www.youtube.com/watch?v=U2TvawZ0Ym4">https://www.youtube.com/watch?v=U2TvawZ0Ym4</a>)</li>
 </ul>
@@ -643,7 +668,7 @@
 <li><code data-kind="web">Web</code> Control y generación de eventos (<a href="https://learn.microsoft.com/es-es/dotnet/standard/events/">https://learn.microsoft.com/es-es/dotnet/standard/events/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Eventos en C# (<a href="https://thatcsharpguy.com/post/events-en-c">https://thatcsharpguy.com/post/events-en-c</a>)</li>
 <li><code data-kind="youtube">YouTube</code> EVENTOS en C# - Tutorial y Explicación con ejemplos (<a href="https://www.youtube.com/watch?v=wnr5eY1yUjI">https://www.youtube.com/watch?v=wnr5eY1yUjI</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Delegados en C# | ¿Cómo funcionan?🤯💻 (<a href="https://www.youtube.com/watch?v=TWbFGoT-7Rc">https://www.youtube.com/watch?v=TWbFGoT-7Rc</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Delegados en C# | ¿Cómo funcionan? (<a href="https://www.youtube.com/watch?v=TWbFGoT-7Rc">https://www.youtube.com/watch?v=TWbFGoT-7Rc</a>)</li>
 <li><code data-kind="youtube">YouTube</code> C# desde Cero - Episodio 06 Enums, Delegados y Eventos (<a href="https://www.youtube.com/watch?v=jbeyA84ZlzE">https://www.youtube.com/watch?v=jbeyA84ZlzE</a>)</li>
 </ul>
 <h3>C# - Métodos anónimos y lambda expressions:</h3>
@@ -684,7 +709,7 @@
 <li><code data-kind="youtube">YouTube</code> ¿Que es un contenedor? (<a href="https://www.youtube.com/watch?v=x5zGoICZLnU">https://www.youtube.com/watch?v=x5zGoICZLnU</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es Docker y los contenedores? (<a href="https://www.youtube.com/watch?v=kkfZs0vJFyU">https://www.youtube.com/watch?v=kkfZs0vJFyU</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Volúmenes y redes en Docker (<a href="https://www.youtube.com/watch?v=DIDel70dFlI&ab_channel=Programaci%C3%B3nenespa%C3%B1ol">https://www.youtube.com/watch?v=DIDel70dFlI&amp;ab_channel=Programaci%C3%B3nenespa%C3%B1ol</a>)</li>
-<li><code data-kind="youtube">YouTube</code> ¿Qué es KUBERNETES? ✅ Relación con DOCKER y CONTENEDORES ▶️ (<a href="https://www.youtube.com/watch?v=V86eTbswdQo">https://www.youtube.com/watch?v=V86eTbswdQo</a>)</li>
+<li><code data-kind="youtube">YouTube</code> ¿Qué es KUBERNETES? Relación con DOCKER y CONTENEDORES (<a href="https://www.youtube.com/watch?v=V86eTbswdQo">https://www.youtube.com/watch?v=V86eTbswdQo</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> Empezando con Docker (<a href="https://www.aluracursos.com/blog/empezando-con-docker">https://www.aluracursos.com/blog/empezando-con-docker</a>)</li>
@@ -799,7 +824,7 @@
 <li><code data-kind="web">Web</code> HTTP Dogs (<a href="https://http.dog/">https://http.dog/</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Peticiones, Métodos Http y Códigos de estado. (<a href="https://www.youtube.com/watch?v=gBK-Mfa0lw8">https://www.youtube.com/watch?v=gBK-Mfa0lw8</a>)</li>
 <li><code data-kind="youtube">YouTube</code> SSL, TLS, HTTPS, HTTP - Explicado Fácilmente (<a href="https://www.youtube.com/watch?v=6HJAWFenYx8&ab_channel=ProfeSang">https://www.youtube.com/watch?v=6HJAWFenYx8&amp;ab_channel=ProfeSang</a>)</li>
-<li><code data-kind="youtube">YouTube</code> ⭐Protocolo HTTP 🖥️ Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web 🌎 (<a href="https://www.youtube.com/watch?v=l2MihYAj0Iw">https://www.youtube.com/watch?v=l2MihYAj0Iw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Protocolo HTTP Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web (<a href="https://www.youtube.com/watch?v=l2MihYAj0Iw">https://www.youtube.com/watch?v=l2MihYAj0Iw</a>)</li>
 <li><code data-kind="youtube">YouTube</code> REST y los Verbos de HTTP (<a href="https://www.youtube.com/watch?v=OHBHeAPoZ8E">https://www.youtube.com/watch?v=OHBHeAPoZ8E</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
@@ -820,7 +845,7 @@
 <ul><li><code data-kind="web">Web</code> MDN Web Docs: JSON (<a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/JSON">https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/JSON</a>)</li>
 <li><code data-kind="web">Web</code> MDN Web Docs: Trabajando con JSON (<a href="https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/JSON">https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/JSON</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Que és JSON y cómo funciona? (<a href="https://www.youtube.com/watch?v=z8qk7T_2sWg&ab_channel=SoyDalto">https://www.youtube.com/watch?v=z8qk7T_2sWg&amp;ab_channel=SoyDalto</a>)</li>
-<li><code data-kind="youtube">YouTube</code> ⭐¿Qué es JSON? ¿Cuál es su SINTAXIS? 🖥️¿Cómo crear un archivo JSON? | DESARROLLO WEB 🌎 (<a href="https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode">https://www.youtube.com/watch?v=RhxOTqFbI5Q&amp;ab_channel=TodoCode</a>)</li>
+<li><code data-kind="youtube">YouTube</code> ¿Qué es JSON? ¿Cuál es su SINTAXIS? ¿Cómo crear un archivo JSON? | DESARROLLO WEB (<a href="https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode">https://www.youtube.com/watch?v=RhxOTqFbI5Q&amp;ab_channel=TodoCode</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> ¿Que es Json? (<a href="https://www.aluracursos.com/blog/que-es-json">https://www.aluracursos.com/blog/que-es-json</a>)</li>
@@ -838,7 +863,7 @@
 <li><code data-kind="web">Web</code> Uso de argumentos de la línea de comandos para Terminal Windows (<a href="https://learn.microsoft.com/es-es/windows/terminal/command-line-arguments?tabs=windows">https://learn.microsoft.com/es-es/windows/terminal/command-line-arguments?tabs=windows</a>)</li>
 <li><code data-kind="artículo">Artículo</code> Interfaz de línea de comandos o CLI (<a href="https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI">https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI</a>)</li>
 <li><code data-kind="artículo">Artículo</code> El Manual de Comandos de Linux (<a href="https://www.freecodecamp.org/espanol/news/comandos-de-linux/">https://www.freecodecamp.org/espanol/news/comandos-de-linux/</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Consola vs Terminal vs Shell vs CLI 💻 ¿Qué es la terminal? (<a href="https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX">https://www.youtube.com/watch?v=1YxHXBsVNGQ&amp;ab_channel=ProgramadorX</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Consola vs Terminal vs Shell vs CLI ¿Qué es la terminal? (<a href="https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX">https://www.youtube.com/watch?v=1YxHXBsVNGQ&amp;ab_channel=ProgramadorX</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Aprende la linea de comandos en un mac - bash scripting (<a href="https://www.youtube.com/watch?v=vfwA3pUnVOg&ab_channel=Datademia">https://www.youtube.com/watch?v=vfwA3pUnVOg&amp;ab_channel=Datademia</a>)</li>
 <li><code data-kind="youtube">YouTube</code> freeCodeCamp.org: Command Line Crash Course (<a href="https://www.youtube.com/watch?v=yz7nYlnXLfE">https://www.youtube.com/watch?v=yz7nYlnXLfE</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Traversy Media: Command Line Crash Course For Beginners - Terminal Commands (<a href="https://www.youtube.com/watch?v=uwAqEzhyjtw">https://www.youtube.com/watch?v=uwAqEzhyjtw</a>)</li>
@@ -869,7 +894,7 @@
 <li><code data-kind="artículo">Artículo</code> Cloud Computing para principiantes (<a href="https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/">https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/</a>)</li>
 <li><code data-kind="artículo">Artículo</code> ¿Qué es Google Cloud y para qué sirve? (<a href="https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform">https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es computación en la nube? | ¿Qué es cloud computing? | Explicado en 4 minutos (<a href="https://youtu.be/MCKdahh2lSo">https://youtu.be/MCKdahh2lSo</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 📌CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (<a href="https://youtu.be/VR8aXePkQ5M">https://youtu.be/VR8aXePkQ5M</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (<a href="https://youtu.be/VR8aXePkQ5M">https://youtu.be/VR8aXePkQ5M</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿Qué es AWS? (<a href="https://www.youtube.com/watch?v=x2vrg7HuM6g">https://www.youtube.com/watch?v=x2vrg7HuM6g</a>)</li>
 <li><code data-kind="youtube">YouTube</code> ¿ Cómo empiezo con Google Cloud? (Hablemos en Cloud) (<a href="https://www.youtube.com/watch?v=OiDWqu0oQfo">https://www.youtube.com/watch?v=OiDWqu0oQfo</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Introducción a la infraestructura de Google Cloud (<a href="https://www.youtube.com/watch?v=209DGQCism4">https://www.youtube.com/watch?v=209DGQCism4</a>)</li>
@@ -938,7 +963,7 @@
 <li><code data-kind="web">Web</code> Design Patterns: conoce los diferentes tipos que existen y sus beneficios (<a href="https://www.hostgator.mx/blog/design-patterns-que-debes-saber/">https://www.hostgator.mx/blog/design-patterns-que-debes-saber/</a>)</li>
 <li><code data-kind="podcast">Podcast</code> Patrones Diseño, ventajas y desventajas (<a href="https://open.spotify.com/episode/3VjQHnPvusU6zz5PylMVFu?si=a613cb4c157e4055">https://open.spotify.com/episode/3VjQHnPvusU6zz5PylMVFu?si=a613cb4c157e4055</a>)</li>
 <li><code data-kind="podcast">Podcast</code> Patrones Diseño (<a href="https://open.spotify.com/episode/6QO1HYdAgzrMGLVpz2kn0C?si=c95296f387c4490a">https://open.spotify.com/episode/6QO1HYdAgzrMGLVpz2kn0C?si=c95296f387c4490a</a>)</li>
-<li><code data-kind="youtube">YouTube</code> 🔹 Patrones de diseño software: Repaso completo en 10 minutos (<a href="https://www.youtube.com/watch?v=6BHOeDL8vls">https://www.youtube.com/watch?v=6BHOeDL8vls</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Patrones de diseño software: Repaso completo en 10 minutos (<a href="https://www.youtube.com/watch?v=6BHOeDL8vls">https://www.youtube.com/watch?v=6BHOeDL8vls</a>)</li>
 </ul>
 <h4>Contenidos Alura:</h4>
 <ul><li><code data-kind="artículo">Artículo</code> Design Patterns: Breve introducción a los patrones de diseño (<a href="https://www.aluracursos.com/blog/design-patterns-introduccion-a-los-patrones-de-diseno">https://www.aluracursos.com/blog/design-patterns-introduccion-a-los-patrones-de-diseno</a>)</li>

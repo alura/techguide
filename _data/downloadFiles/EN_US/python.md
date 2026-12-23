@@ -458,6 +458,16 @@
 - `YouTube` Fireship: 10 Design Patterns Explained in 10 Minutes (https://www.youtube.com/watch?v=tv-_1er1mWI)
 - `YouTube` Traversy Media: 5 Design Patterns Every Engineer Should Know (https://www.YOUTUBE.com/watch?v=AWOf6Wo6gtg)
 
+### Jupyter & Colab notebooks:
+- Jupyter Notebook and Google Colaboratory are Notebooks that allow the creation of text blocks and code blocks
+- Notebooks make it easy to write Data Science projects, because you can see the result of the execution right after the code snippet
+- Google Colaboratory allows you to write and execute Python code directly in the browser, with little to no configuration required
+- These tools make it easy to share projects among the team
+#### Contents
+- `WebSite` Jupyter Notebook (https://jupyter.org/)
+- `WebSite` Google Colaboratory (https://colab.research.google.com/)
+- `YouTube` Corey Schafer: Jupyter Notebook Tutorial - Introduction, Setup, and Walkthrough (https://www.youtube.com/watch?v=HW29067qVWk)
+- `YouTube` TensorFlow: Get started with Google Colaboratory (https://www.youtube.com/watch?v=inN8seMm7UI)
 
 ### Data Extraction and Processing:
 - Data extraction is the process of collecting or retrieving disparate types of data from a variety of sources, many of which may be poorly organized or completely unstructured.

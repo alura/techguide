@@ -175,19 +175,12 @@
 - Figma é uma aplicação web colaborativa para design de interfaces. O conjunto de recursos do Figma se concentra na interface do usuário e no design da experiência do usuário, com ênfase na colaboração em tempo real, utilizando uma variedade de editores de gráficos vetoriais e ferramentas de prototipagem.
 - Criar layouts de páginas e componentes
 #### Conteúdos
-- `Site` Figma Básico - Primeiros passos com Figma (https://www.figma.com/community/file/1190593276621265988)
-- `Artigo` O que é o Figma e por que usar ele? (https://medium.com/nerdzao/o-que-%C3%A9-o-figma-e-por-que-usar-ele-a71fbf1dbdd8)
-- `Artigo` Entenda o que é e como usar o Figma para criar designs (https://blog.b2bstack.com.br/figma/)
-- `YouTube` Marco Bruno: Como usar o Figma! (https://www.youtube.com/watch?v=qoE-2YFeW-Q)
-- `YouTube` 4 Exemplos de Componentes interativos no Figma (https://www.youtube.com/watch?v=mGL3jrY-OBc)
+- `Site` Figma: O que é o Figma? (https://help.figma.com/hc/pt-br/articles/14563969806359)
+- `Site` Figma: Guia do layout automático (https://help.figma.com/hc/pt-br/articles/360040451373)
+- `Site` Figma: Guia de prototipagem (https://help.figma.com/hc/pt-br/articles/360040314193)
 #### Conteúdos Alura:
 - `Artigo` Figma: o que é a ferramenta, Design e uso (https://www.alura.com.br/artigos/figma)
-- `Site` Como Front-End utiliza o Figma - Alura+ (https://cursos.alura.com.br/extra/alura-mais/como-front-end-utiliza-o-figma-c858)
-- `Artigo` Top 5 plugins no Figma para trabalhar com Design System (https://www.alura.com.br/artigos/top-5-plugins-figma-trabalhar-com-design-system)
-- `Artigo` 5 plugins essenciais que você precisa ter no seu Figma (https://www.alura.com.br/artigos/5-plugins-essenciais-do-figma)
-- `Artigo` 10 truques incríveis e pouco conhecidos no Figma (https://www.alura.com.br/artigos/10-truques-incriveis-pouco-conhecidos-figma)
-- `Podcast` Layers.tech: Figma do Design ao Código 03 (https://www.alura.com.br/podcast/layerstech-figma-do-design-ao-codigo-layers-ponto-tech-03-a726)
-- `YouTube` Como fazer estilos locais mais rapidamente no Figma? (https://www.youtube.com/watch?v=fCHd2_lAcQQ)
+- `Artigo` Componentes no Figma: como criar componente e como usar na prática (https://www.alura.com.br/artigos/componentes-figma)
 - `Curso` Formação Figma (https://www.alura.com.br/formacao-figma)
 
 ### Design System:
@@ -199,21 +192,13 @@
 - Microinterações
 - Documentação
 #### Conteúdos
-- `Artigo` Design System: o que é e quais os benefícios? (https://medium.com/ipnet-growth-partner/design-system-o-que-e-438773dd811)
-- `Artigo` Afinal, o que é Design System? (https://brasil.uxdesign.cc/afinal-o-que-%C3%A9-design-system-448c257b0021)
-- `Artigo` O que são Design Tokens (https://medium.com/pretux/design-tokens-112b2ee11ddf)
-- `YouTube` Caio Gonzalez: O que é Design System? / Guia para começar o seu próprio Design System (https://www.youtube.com/watch?v=ajqbXpFVaAw)
+- `Site` Padrão Digital de Governo: Sobre o Design System (https://www.gov.br/ds/introducao/sobre)
+- `Site` Material Design 3: Design tokens (em inglês) (https://m3.material.io/foundations/design-tokens/overview)
 #### Conteúdos Alura:
 - `Artigo` O que é Design System? (https://www.alura.com.br/artigos/o-que-e-design-system)
-- `Artigo` Design Systems: exemplos práticos (https://www.alura.com.br/artigos/design-systems-exemplos-praticos)
-- `YouTube` Alura: Design System & Style Guide (https://www.youtube.com/watch?v=rSLvpOqC5wQ)
-- `YouTube` Alura: Design Systems (com Charles Assunção) (https://www.youtube.com/watch?v=MLGFctEtmYQ)
-- `Podcast` Hipsters.tech: Design Systems - Hipsters 170 (https://www.alura.com.br/podcast/hipsterstech-design-systems-hipsters-170-a399)
-- `Podcast` Layers.tech: Design System – Layers ponto tech 36 (https://www.alura.com.br/podcast/layerstech-design-system-layers-ponto-tech-36-a1056)
-- `Curso` Design System: definindo estilos e tokens (https://cursos.alura.com.br/course/design-system-definindo-estilos-tokens)
-- `Curso` Design System: projetando e construindo componentes (https://cursos.alura.com.br/course/design-system-projetando-construindo-componentes)
-- `Curso` Design System: documentando um design system (https://cursos.alura.com.br/course/design-system-documentando-design-system)
-- `Desafio` Experimente o que é ser um(a) profissional de Ux (https://www.alura.com.br/challenges/ux-4)
+- `Artigo` Design tokens: o que são e como contribuem para a acessibilidade (https://www.alura.com.br/artigos/design-tokens)
+- `Artigo` Atomic design no front-end: construa componentes escaláveis e modulares (https://www.alura.com.br/artigos/atomic-design)
+- `Curso` Formação Design System (https://www.alura.com.br/formacao-design-system)
 
 ### UX Writing:
 - A experiência de uma pessoa com um produto ou serviço envolve muitos aspectos diferentes e cada um precisa ser estudado detalhadamente. Um dos aspectos mais importantes é a escrita, pois é através dos textos e palavras que conseguimos nos comunicar, nos conectar, ajudar e orientar as pessoas usuárias através de sua vivência com um produto ou serviço.
@@ -286,10 +271,8 @@
 - `YouTube` CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub (https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A)
 #### Conteúdos Alura:
 - `Artigo` Git e Github: O que são, Como Configurar e Primeiros Passos (https://www.alura.com.br/artigos/o-que-e-git-github)
-- `Artigo` Mais git com o hub: a linha de comando do Github (https://www.alura.com.br/artigos/github-na-linha-de-comando)
 - `Podcast` Hipsters 184: Guia do Iniciante em Github (https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378)
 - `Site` GitHub: diferentes maneiras de compartilhar seu projeto (https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002)
-- `Site` Websérie: Git e Github para Sobrevivência (https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia)
 - `Podcast` Hipsters 109: Git e Github (https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474)
 - `YouTube` Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (https://www.youtube.com/watch?v=BAmvmaKQklQ)
 - `Curso` Curso Git e GitHub: compartilhando e colaborando em projetos (https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos)
@@ -355,18 +338,19 @@
 #### Conteúdos
 - `Artigo` SQL — O que é e como funciona na prática? (https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a)
 - `Artigo` SQL: comandos básicos (https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909)
-- `YouTube` CreateSe: Comandos básicos do SQL (https://www.youtube.com/watch?v=_rZxrqn0X-4)
+- `YouTube` Minicurso de SQL (Saia do Zero em 1 Hora) (https://www.youtube.com/watch?v=dpanYy8IrcU)
+- `YouTube` Os 4 comandos SQL que todo iniciante precisa dominar! (https://www.youtube.com/watch?v=yaaAyvE1zZY)
 #### Conteúdos Alura:
-- `Artigo` O que é SQL? (https://www.alura.com.br/artigos/o-que-e-sql)
-- `Artigo` SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (https://www.alura.com.br/artigos/join-em-sql)
+- `Artigo` Saiba tudo sobre SQL - A linguagem padrão para trabalhar com banco de dados relacionais! (https://www.alura.com.br/artigos/o-que-e-sql)
 - `YouTube` Alura: O que é SQL e NoSQL? (https://www.youtube.com/watch?v=aure5d3B88g)
-- `Curso` Formação Conhecendo SQL (https://www.alura.com.br/formacao-conhecendo-sql)
-- `Curso` Curso SQL com MySQL: manipule e consulte dados (https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql)
-- `Curso` Formação SQL com MySQL Server da Oracle (https://cursos.alura.com.br/formacao-oracle-mysql)
 - `Artigo` SQL e NoSQL: trabalhando com bancos relacionais e não relacionais (https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais)
-- `Curso` Microsoft SQL Server 2022: conhecendo SQL (https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql)
-- `Curso` Curso de PostgreSQL (https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos)
-- `Curso` SQL com Oracle Database: manipule e consulte dados (https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados)
+- `YouTube` TUTORIAL SQL: aprenda a dar os PRIMEIROS PASSOS fazendo consultas em um BANCO DE DADOS (https://www.youtube.com/watch?v=dk10ItvnVQY&t=3s)
+- `Artigo` SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (https://www.alura.com.br/artigos/join-em-sql)
+- `Curso` Trilha Conhecendo SQL (https://www.alura.com.br/formacao-conhecendo-sql)
+- `Curso` SQL com Oracle Database: manipule e consulte dados (https://www.alura.com.br/curso-online-introducao-sql-oracle-manipule-consulte-dados)
+- `Curso` Trilha SQL com MySQL Server da Oracle (https://cursos.alura.com.br/formacao-oracle-mysql)
+- `Curso` Trilha Microsoft SQL Server 2022 (https://www.alura.com.br/formacao-microsoft-sql-server-2022)
+- `Curso` Trilha Consultas com MySQL (https://www.alura.com.br/formacao-consultas-mysql)
 - `Podcast` SQL e MySQL (https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270)
 
 ### OKRs:

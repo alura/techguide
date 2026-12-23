@@ -255,8 +255,7 @@
 - `Alura+` Alura+: Fazendo deploy de um projeto na Vercel (https://cursos.alura.com.br/extra/alura-mais/fazendo-deploy-de-um-projeto-na-vercel-c9239)
 - `Artigo` HTML, CSS e Javascript, quais as diferenças? (https://www.alura.com.br/artigos/html-css-e-js-definicoes)
 - `Curso` Formação HTML e CSS (https://www.alura.com.br/formacao-html-e-css)
-- `Curso` Apostila: Desenvolvimento Web com HTML, CSS e JavaScript (https://www.alura.com.br/apostila-html-css-javascript)
-- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css)
+- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css-netflix)
 
 ### CSS - Fundamentos:
 - Cascading Style Sheets (CSS) é uma linguagem usada para descrever a apresentação de um documento escrito em uma linguagem de marcação como HTML ou XML. CSS pode ser usado para estilos de texto de documentos muito básicos — por exemplo, para alterar a cor e o tamanho de títulos e links. Ele pode ser usado para criar um layout — por exemplo, transformar uma única coluna de texto em um layout com uma área de conteúdo principal e uma barra lateral para informações relacionadas. Pode até ser usado para efeitos como animações.
@@ -286,7 +285,6 @@
 - `YouTube` Rafaella Ballerini: O QUE É CSS? (https://www.youtube.com/watch?v=LWU2OR19ZG4)
 - `YouTube` Rafaella Ballerini: FLEXBOX CSS! Como posicionar elementos na página web - parte 1 (https://www.youtube.com/watch?v=KbjLtEgmZ_E)
 - `YouTube` Rafaella Ballerini: FLEXBOX CSS! Como posicionar elementos na página web - parte 2 (https://www.youtube.com/watch?v=hjz6ezV9_uc)
-- `YouTube` Matheus Castiglioni: Arquitetura CSS - BEM (https://www.youtube.com/watch?v=yKPXW9aSxQI)
 - `YouTube` Matheus Castiglioni: CSS Grid Layout (https://www.youtube.com/watch?v=HBlBNAtFcdw)
 - `YouTube` Mario Souto - Dev Soutinho: Como centralizar no CSS (https://www.youtube.com/watch?v=Cu-HP-gvggg)
 #### Conteúdos Alura:
@@ -294,20 +292,18 @@
 - `Artigo` CSS: o que é, como usar no HTML e um Guia para iniciar (https://www.alura.com.br/artigos/css)
 - `Artigo` HTML, CSS e Javascript, quais as diferenças? (https://www.alura.com.br/artigos/html-css-e-js-definicoes)
 - `Artigo` Guia de unidades no CSS (https://www.alura.com.br/artigos/guia-de-unidades-no-css)
+- `Artigo` Padrão BEM CSS: como criar componentes CSS reutilizáveis usando Block Element Modifier (https://www.alura.com.br/artigos/criando-componentes-css-com-padrao-bem?)
 - `Artigo` CSS: Guia do Flexbox (https://www.alura.com.br/artigos/css-guia-do-flexbox)
 - `Artigo` Como fazer Grids e a Responsividade na Web (https://www.alura.com.br/artigos/como-fazer-grids-e-a-responsividade-na-web)
 - `Artigo` Como criar animações incríveis com CSS (https://www.alura.com.br/artigos/animacoes-com-css)
 - `Artigo` Houdini CSS: um jeito mágico de criar estilos personalizados (https://www.alura.com.br/artigos/houdini-css)
 - `YouTube` Alura: CSS FlexBox: Dicas para começar (https://www.youtube.com/watch?v=326-B1avuYo)
 - `YouTube` Alura: Box Model e Sizing no CSS (https://www.youtube.com/watch?v=qcNUxyOWXIw)
-- `YouTube` Alura: Curso de HTML5 e CSS3 (https://www.youtube.com/watch?v=78AyiuxYceg)
-- `Curso` Apostila: Desenvolvimento Web com HTML, CSS e JavaScript (https://www.alura.com.br/apostila-html-css-javascript)
 - `Curso` Formação HTML e CSS (https://www.alura.com.br/formacao-html-e-css)
 - `Curso` Formação CSS: aprofunde em estilos (https://cursos.alura.com.br/formacao-css-estilos)
 - `Curso` HTML e CSS: responsividade com mobile-first (https://www.alura.com.br/curso-online-html-css-responsividade-mobile-first)
 - `Curso` CSS: cursos para transformar designs com Grid, Flexbox e Sass (https://cursos.alura.com.br/formacao-css-cursos-transformar-designs-grid-flexbox-sass)
-- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css)
-- `Desafio` 7 Days of Code: Responsividade (https://7daysofcode.io/matricula/responsividade)
+- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css-netflix)
 
 ### Design Responsivo:
 - Ajustar suas páginas para o tamanho da tela do usuário
@@ -365,9 +361,7 @@
 - `YouTube` Alura: O que é JavaScript? (https://www.youtube.com/watch?v=NaVSbnnV75Q)
 - `YouTube` Alura: Destructuring em JavaScript (https://www.youtube.com/watch?v=f8a-qwKC5yk)
 - `YouTube` Alura: Classes x funções no Javascript (https://www.youtube.com/watch?v=iohhj-k9L6s)
-- `Desafio` 7 Days of Code: JavaScript e DOM (https://7daysofcode.io/matricula/javascript-e-dom)
 - `Desafio` 7 Days of Code: JavaScript e DOM com API (https://7daysofcode.io/matricula/javascript-e-dom-api)
-- `Desafio` 7 Days of Code: JavaScript e DOM - Wordle (https://7daysofcode.io/matricula/javascript-e-dom-wordle)
 
 ### Git e GitHub - Fundamentos:
 - Git é um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes com velocidade e eficiência.
@@ -391,10 +385,8 @@
 - `YouTube` CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub (https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A)
 #### Conteúdos Alura:
 - `Artigo` Git e Github: O que são, Como Configurar e Primeiros Passos (https://www.alura.com.br/artigos/o-que-e-git-github)
-- `Artigo` Mais git com o hub: a linha de comando do Github (https://www.alura.com.br/artigos/github-na-linha-de-comando)
 - `Podcast` Hipsters 184: Guia do Iniciante em Github (https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378)
 - `Site` GitHub: diferentes maneiras de compartilhar seu projeto (https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002)
-- `Site` Websérie: Git e Github para Sobrevivência (https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia)
 - `Podcast` Hipsters 109: Git e Github (https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474)
 - `YouTube` Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (https://www.youtube.com/watch?v=BAmvmaKQklQ)
 - `Curso` Curso Git e GitHub: compartilhando e colaborando em projetos (https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos)
@@ -497,10 +489,11 @@
 - `YouTube` Aprendendo na Prática: [Storytelling com dados] Transforme a Forma Como Você Mostra Seus Dados (https://www.youtube.com/watch?v=8iZk1f8KA8s)
 - `Livro` Storytelling com dados: um guia sobre visualização de dados para profissionais de negócios (https://altabooks.com.br/produto/storytelling-com-dados/)
 #### Conteúdos Alura:
+- `Artigo` Storytelling com dados: transforme seus dados em narrativas envolventes (https://www.alura.com.br/artigos/storytelling-com-dados)
 - `Artigo` Destaque-se com storytelling (https://www.alura.com.br/artigos/destaque-se-com-storytelling)
 - `Artigo` Storytelling: técnicas para uma comunicação eficaz e envolvente (https://www.alura.com.br/artigos/storytelling-para-comunicacao)
-- `Curso` Curso Storytelling: visão de negócios e desenvolvimento pessoal (https://cursos.alura.com.br/course/storytelling-negocios-desenvolvimento-pessoal)
 - `Artigo` Soft Skills mais importantes para a área de dados (https://www.alura.com.br/artigos/soft-skills-mais-importantes-area-dados)
+- `Curso` Data Storytelling: transformando dados em histórias impactantes (https://cursos.alura.com.br/app/course/storytelling-com-dados-e-comunicacao-para-alta-gestao)
 
 ### Business Model Canvas:
 - Estruturar ideias de negócios de forma clara e prática, utilizando o Business Model Canvas para transformar conceitos em modelos tangíveis, organizando componentes essenciais como segmentos de clientes, propostas de valor e canais de distribuição.

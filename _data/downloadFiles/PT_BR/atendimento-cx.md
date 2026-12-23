@@ -92,3 +92,14 @@
 #### Conteúdos Alura:
 - `Curso` Design Thinking em vendas: conhecendo seu cliente (https://alura.com.br/curso-online-design-thinking-em-vendas)
 
+### Atendimento e IA:
+- Criar interfaces conversacionais eficazes para melhorar a experiência do usuário.
+- Implementar chatbots para automatizar interações e resolver dúvidas rapidamente.
+- Melhorar a clareza e a persuasão das mensagens através de uma comunicação orientada para o cliente.
+#### Conteúdos
+- `Artigo` IA em CX: como a tecnologia melhora o atendimento ao cliente? (https://www.zendesk.com.br/blog/ia-em-cx/)
+- `Podcast` #82 Magos do CX com Marcelo Araujo: Dados, inteligência artificial e a essência da mente humana (https://www.youtube.com/watch?v=u_fXsaon-YU)
+#### Conteúdos Alura:
+- `Curso` UX Writing: projetando um chatbot (https://cursos.alura.com.br/course/ux-writing-projetando-chatbot)
+- `Curso` Mobile Marketing: como engajar seu cliente (https://www.alura.com.br/curso-online-mobile-marketing-engajar-cliente)
+- `Curso` Design Thinking em vendas: conhecendo seu cliente (https://www.alura.com.br/curso-online-design-thinking-em-vendas)

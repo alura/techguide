@@ -13,20 +13,19 @@
 #### Conteúdos
 - `Artigo` Comandos linux (https://pllara.medium.com/comandos-linux-4db7307c17b7)
 - `Artigo` Comandos básicos no Linux (https://medium.com/linkapi-solutions/comandos-b%C3%A1sicos-no-linux-95079363ab0e)
+- `Artigo` Guia Linux: Sumário de comandos (https://guialinux.uniriotec.br/)
 - `YouTube` Ninja do Linux: Comandos básicos da linha de comando do Linux (https://www.youtube.com/watch?v=rs_yshFGu8E)
-- `Curso` MIT - The Missing Semester of Your CS Education (inglês) (https://missing.csail.mit.edu/)
 #### Conteúdos Alura:
 - `Artigo` Linux: download, instalação, distribuições e principais comandos (https://www.alura.com.br/artigos/linux-download-instalacao-distribuicoes-e-principais-comandos)
-- `Artigo` Procurando arquivos no Linux (https://www.alura.com.br/artigos/procurando-arquivos-no-linux)
+- `Artigo` Como procurar e localizar arquivos no Linux: guia completo usando terminal (https://www.alura.com.br/artigos/procurando-arquivos-no-linux)
 - `Artigo` Criando comandos no Linux com Bash (https://www.alura.com.br/artigos/criando-comandos-no-linux-com-bash)
-- `Artigo` Linux - Visualizando tamanhos de Diretórios (https://www.alura.com.br/artigos/como-visualizar-o-tamanho-de-diretorios-no-linux)
-- `Artigo` Entendendo as permissões no Linux (https://www.alura.com.br/artigos/entendendo-as-permissoes-no-linux)
-- `Artigo` Linux: compactando e descompactando arquivos com o tar (https://www.alura.com.br/artigos/linux-compactando-e-descompactando-arquivos-com-o-tar)
-- `Artigo` SSH: o acesso remoto aos servidores (https://www.alura.com.br/artigos/como-acessar-servidores-remotamente-com-ssh)
-- `Curso` Linux Onboarding: usando a CLI de uma forma rápida e prática (https://cursos.alura.com.br/course/linux-onboarding-utilizar-cli-forma-rapida-pratica)
-- `Curso` Linux Onboarding: localizando arquivos e conteúdos (https://cursos.alura.com.br/course/linux-onboarding-arquivos-conteudos)
-- `Curso` Linux Onboarding: obtendo e tratando informações do sistema (https://cursos.alura.com.br/course/linux-onboarding-informacoes-sistema)
-- `Curso` Linux Onboarding: trabalhe com usuários, permissões e dispositivos (https://cursos.alura.com.br/course/linux-onboarding-usuarios-permissoes-dispositivos)
+- `Artigo` Como ver o tamanho de uma pasta no Linux: comandos para verificar espaço em disco (https://www.alura.com.br/artigos/como-visualizar-o-tamanho-de-diretorios-no-linux)
+- `Artigo` Permissões de arquivos e pastas no Linux: qual a função de cada permissão? (https://www.alura.com.br/artigos/entendendo-as-permissoes-no-linux)
+- `Artigo` Linux: como compactar e descompactar arquivos tar.gz (https://www.alura.com.br/artigos/linux-compactando-e-descompactando-arquivos-com-o-tar)
+- `Artigo` Como acessar servidor via SSH: guia completo de acesso remoto no Linux, Windows e Android (https://www.alura.com.br/artigos/como-acessar-servidores-remotamente-com-ssh)
+- `Curso` Linux Onboarding: localizando arquivos e conteúdos (https://www.alura.com.br/curso-online-linux-onboarding-arquivos-conteudos)
+- `Curso` Linux Onboarding: obtendo e tratando informações do sistema (https://www.alura.com.br/curso-online-linux-onboarding-informacoes-sistema)
+- `Curso` Linux Onboarding: trabalhe com usuários, permissões e dispositivos (https://www.alura.com.br/curso-online-linux-onboarding-usuarios-permissoes-dispositivos)
 - `Curso` DevOps: explorando conceitos, comandos e scripts no Linux CLI (https://www.alura.com.br/curso-online-devops-conceitos-comandos-scripts-linux-cli)
 
 ### Git e GitHub - Fundamentos:
@@ -51,10 +50,8 @@
 - `YouTube` CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub (https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A)
 #### Conteúdos Alura:
 - `Artigo` Git e Github: O que são, Como Configurar e Primeiros Passos (https://www.alura.com.br/artigos/o-que-e-git-github)
-- `Artigo` Mais git com o hub: a linha de comando do Github (https://www.alura.com.br/artigos/github-na-linha-de-comando)
 - `Podcast` Hipsters 184: Guia do Iniciante em Github (https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378)
 - `Site` GitHub: diferentes maneiras de compartilhar seu projeto (https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002)
-- `Site` Websérie: Git e Github para Sobrevivência (https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia)
 - `Podcast` Hipsters 109: Git e Github (https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474)
 - `YouTube` Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (https://www.youtube.com/watch?v=BAmvmaKQklQ)
 - `Curso` Curso Git e GitHub: compartilhando e colaborando em projetos (https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos)
@@ -102,35 +99,32 @@
 - Conhecer os maiores provedores de cloud
 - Especializar-se em algum provedor
 #### Conteúdos
-- `Artigo` Computação em nuvem (https://medium.com/sysadminas/computa%C3%A7%C3%A3o-em-nuvem-515930304cf9)
-- `Artigo` O que é cloud? (https://gabriel-faraday.medium.com/o-que-%C3%A9-cloud-991109e708c6)
-- `YouTube` Gabs Ferreira: Por que investir e estudar cloud? (https://www.youtube.com/watch?v=Z45BTNeZ1l0)
-- `YouTube` Andre Iacono: O que é MICROSOFT AZURE? Qual Certificação começar em 2022? (https://www.youtube.com/watch?v=f-oVzkvMwnE)
+- `Artigo` O que é a computação em nuvem? (https://aws.amazon.com/pt/what-is-cloud-computing/)
+- `Artigo` AWS: Comparação entre IaaS, PaaS e SaaS (https://aws.amazon.com/pt/types-of-cloud-computing/)
 - `YouTube` AWS: O que é a AWS? (https://www.youtube.com/watch?v=8JI9wQ8sUdQ)
-- `YouTube` O que é Google Cloud e por que aprender? (https://www.youtube.com/shorts/Lzq3f1DHWcI)
-- `Artigo` AWS vs Google Cloud vs Azure: o que cada um tem de melhor? (https://medium.com/data-hackers/aws-vs-google-cloud-vs-azure-o-que-cada-um-tem-de-melhor-52107174f7b7)
 - `YouTube` Código Fonte TV: Azure (A plataforma Cloud da Microsoft) (https://www.youtube.com/watch?v=YgE-sZaCuJ0)
-- `YouTube` Mundo da Cloud: AWS do Zero ao Expert (https://www.youtube.com/watch?v=HiBCv9DolxI&list=PLtL97Owd1gkQ0dfqGW8OtJ-155Gs67Ecz)
+- `YouTube` Afinal, o que é o Google Cloud? (https://www.youtube.com/watch?v=3_BCvIgpqb0)
+- `Site` Google Cloud: Compare os serviços da AWS e do Azure com o Google Cloud (https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison?hl=pt-br)
 #### Conteúdos Alura:
-- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://www.hipsters.tech/techguide-fundamentos-cloud-hipsters-ponto-tech-348/)
 - `Artigo` Cloud: o que é, História e Guia da computação em nuvem (https://www.alura.com.br/artigos/cloud)
-- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive 005 (https://www.alura.com.br/podcast/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
-- `Podcast` Hipsters.tech: Histórias do Cloud - Hipsters 04 (https://www.alura.com.br/podcast/historias-do-cloud-hipsters-04-a582)
-- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
-- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
-- `Artigo` Terraform: criando máquinas na Azure (https://www.alura.com.br/artigos/terraform-maquinas-na-azure)
 - `YouTube` Alura: O que é cloud? (https://www.YOUTUBE.com/watch?v=wev9fMrg-TU)
+- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://hipsters.network/podcast/extra/hipsterstech/techguide-fundamentos-cloud-hipsters-ponto-tech-348-a1998)
+- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
 - `YouTube` Alura: AWS, Google Cloud e Azure: Por onde começar? | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=z9k6rsdmWc0&t=300s)
+- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
+- `Artigo` Conheça o Microsoft Azure: a ferramenta de nuvem essencial (https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem)
+- `YouTube` CLOUD PARA DEVS: Do Localhost ao Deploy Escalável (https://www.youtube.com/watch?v=EEmt-Jg6Awk)
+- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive #005 (https://hipsters.network/podcast/extra/hipsterstech/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
+- `Podcast` Hipsters.tech: Locaweb: Cloud, hosting e soberania de dados no Brasil – Hipsters Ponto Tech #529 (https://hipsters.network/podcast/extra/hipsterstech/locaweb-cloud-hosting-e-soberania-de-dados-no-brasil-hipsters-ponto-tech-529-a10124)
+- `Curso` Computação em Nuvem: fundamentos, modelos e segurança (https://www.alura.com.br/curso-online-computacao-nuvem-fundamentos-modelos-seguranca)
+- `Curso` Começando em Cloud Computing (https://www.alura.com.br/formacao-cloud-computing)
 - `YouTube` Alura: Certificação em Cloud: Azure, AWS, Google | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=W4K82n_WK5g&t=290s)
-- `Curso` Formação Começando em Cloud Computing (https://cursos.alura.com.br/formacao-cloud-computing)
-- `Curso` Formação Amazon Web Services (https://cursos.alura.com.br/formacao-amazon-web-services)
-- `Curso` Formação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Certificação AWS Certified Cloud Practitioner (https://cursos.alura.com.br/formacao-aws-certified-cloud-practitioner)
-- `Curso` Formação Containers com AWS ECS e EKS (https://cursos.alura.com.br/formacao-containers-aws)
-- `Curso` Formação Google Cloud Platform (https://cursos.alura.com.br/formacao-google-cloud)
-- `Curso` Formação Certificação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Azure (https://cursos.alura.com.br/formacao-conhecendo-azure)
-- `Curso` Formação Certificação AZ-900: Microsoft Azure Fundamentals (https://cursos.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Começando na AWS com Lightsail, EC2, S3, VPC, RDS e DynamoDB (https://www.alura.com.br/formacao-amazon-web-services)
+- `Curso` Certificação AWS Certified Cloud Practitioner (https://www.alura.com.br/formacao-aws-certified-cloud-practitioner)
+- `Curso` Azure (https://www.alura.com.br/formacao-conhecendo-azure)
+- `Curso` Certificação AZ-900: Microsoft Azure Fundamentals (https://www.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Google Cloud Platform (https://www.alura.com.br/formacao-google-cloud)
+- `Curso` Certificação Google Certified Associate Cloud Engineer (https://www.alura.com.br/formacao-google-certified-associate-cloud-engineer)
 
 ### Shell Scripting:
 - Automatizar tarefas repetitivas utilizando as linguagens disponibilizadas pelo terminal.
@@ -190,34 +184,19 @@
 - Conhecer a plataforma Docker
 - Conhecer Kubernetes
 #### Conteúdos
-- `Site` IBM: Contêineres (https://www.ibm.com/br-pt/cloud/learn/containers)
-- `Site` HPE: O que são contêineres? (https://www.hpe.com/br/pt/what-is/containers.html)
-- `Site` Google Cloud: O que são contêineres? (https://cloud.google.com/learn/what-are-containers?hl=pt-br)
-- `Site` Azure: O que é um contêiner? (https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-container/)
-- `Artigo` Red Hat: O que é Kubernetes (https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes)
-- `Artigo` Azure: O que é Kubernetes? (https://azure.microsoft.com/pt-br/topic/what-is-kubernetes/)
-- `Artigo` Kubernetes - Guia de Referência Gratuito (https://renatogroffe.medium.com/kubernetes-guia-de-refer%C3%AAncia-gratuito-a2c1be8e7593)
-- `YouTube` Código Fonte TV: Containers // Dicionário do Programador (https://www.youtube.com/watch?v=-pUZBovqRcU)
-- `YouTube` Código Fonte TV: Kubernetes // Dicionário do Programador (https://www.youtube.com/watch?v=mVL0nOM3AGo)
-- `YouTube` Insight Lab: Revisão Docker - Curso de Introdução ao Kubernetes (https://www.youtube.com/watch?v=bcRArpK00OU)
-- `YouTube` Pisani da ArcH: Kubernetes - entenda e comece a arquitetar agora mesmo (https://www.youtube.com/watch?v=XjaqTqm7g58)
+- `Artigo` IBM: O que são contêineres? (https://www.ibm.com/br-pt/think/topics/containers)
+- `Artigo` Google Cloud: O que são contêineres? (https://cloud.google.com/learn/what-are-containers?hl=pt-br)
+- `Artigo` Red Hat: O que é Kubernetes? (https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes)
+- `Artigo` Microsoft Learn: Escolher um serviço de contêiner do Azure (https://learn.microsoft.com/pt-br/azure/architecture/guide/choose-azure-container-service)
 #### Conteúdos Alura:
-- `Artigo` O que é Kubernetes (https://www.alura.com.br/artigos/o-que-e-kubernetes)
-- `Artigo` Criando volumes com Docker (https://www.alura.com.br/artigos/criando-volumes-com-docker)
-- `Artigo` Docker Compose para compor uma aplicação (https://www.alura.com.br/artigos/compondo-uma-aplicacao-com-o-docker-compose)
 - `YouTube` Alura: O que são Containers? (https://www.youtube.com/watch?v=jv4_sLlGOS0)
-- `YouTube` Alura: Containers, Docker e Kubernetes (com Giovanni Bassi) (https://www.youtube.com/watch?v=wxLvvMxzc1Q)
-- `Podcast` Hipsters.tech: Containers e Docker - Hipsters 75 (https://www.alura.com.br/podcast/hipsterstech-containers-e-docker-hipsters-75-a511)
-- `Podcast` Hipsters.tech: Kubernetes - Hipsters 177 (https://www.alura.com.br/podcast/kubernetes-hipsters-177-a389)
-- `Podcast` Hipsters.tech: Microsserviços e Kubernetes na Americanas.com - Hipsters On The Road 56 (https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857)
-- `Curso` Formação Orquestração de containers com Kubernetes (https://www.alura.com.br/formacao-kubernetes)
-- `Curso` Curso Docker: criando e gerenciando containers (https://www.alura.com.br/curso-online-docker-criando-gerenciando-containers)
-- `Curso` Curso Kubernetes: Pods, Services e ConfigMaps (https://www.alura.com.br/curso-online-kubernetes-pods-services-configmap)
-- `Curso` Curso Kubernetes: Deployments, Volumes e Escalabilidade (https://www.alura.com.br/curso-online-kubernetes-deployments-volumes-escalabilidade)
-- `Curso` Curso Google Kubernetes Engine (https://www.alura.com.br/curso-online-google-kubernetes-engine-primeiros-passos)
-- `Curso` Curso Kubernetes na Digital Ocean: gerenciando aplicações conteinerizadas (https://www.alura.com.br/curso-online-kubernetes-digital-ocean)
-- `Curso` Curso Amazon EKS: gerenciando aplicações conteinerizadas com Kubernetes (https://www.alura.com.br/curso-online-amazon-eks-kubernetes)
-- `Curso` Curso Azure: gerencie Kubernetes com AKS e ACR (https://www.alura.com.br/curso-online-azure-gerencie-kubernetes-com-aks-acr)
+- `YouTube` Alura: Docker para iniciantes (https://www.youtube.com/watch?v=TeKygYBK36M)
+- `Curso` Containers e Docker: empacotamento, isolamento e gestão (https://www.alura.com.br/curso-online-containers-na-pratica-com-docker)
+- `Artigo` Criando volumes com Docker (https://www.alura.com.br/artigos/criando-volumes-com-docker)
+- `Artigo` Kubernetes: como usá-lo para gerenciar suas aplicações (https://www.alura.com.br/artigos/kubernetes)
+- `YouTube` Alura: Kubernetes descomplicado: nodes e pods (https://www.youtube.com/watch?v=j-wceypIdw8)
+- `Curso` Orquestração de containers com Kubernetes (https://www.alura.com.br/formacao-kubernetes)
+- `Podcast` Hipsters.tech: Microsserviços e Kubernetes na Americanas.com (https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857)
 
 ### Infraestrutura como código (IaC):
 - A infraestrutura como código permite com que seja criada e configurada toda a infraestrutura de uma aplicação de maneira automática.
@@ -252,18 +231,14 @@
 - Realizar a entrega de atualizações de forma automatica e com segurança.
 - Realizar testes de conexão e testes de carga para evitar que a aplicação apresente problemas ao ser atualizada.
 #### Conteúdos
-- `Artigo` O que é CI/CD? (https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
-- `Artigo` Sobre integração contínua (https://docs.github.com/pt/actions/automating-builds-and-tests/about-continuous-integration)
-- `YouTube` Código Fonte TV: Pipeline (CD/CI) | Dicionário do Programador (https://www.youtube.com/watch?v=AZtTd3pFVTY)
+- `Artigo` Red Hat: O que é CI/CD? (https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
+- `Artigo` IBM: O que é pipeline CI/CD? (https://www.ibm.com/br-pt/think/topics/ci-cd-pipeline)
+- `Artigo` GitHub Docs: Integração contínua (https://docs.github.com/pt/actions/get-started/continuous-integration)
 #### Conteúdos Alura:
-- `Artigo` Entrega e integração contínua de aplicações Vue (https://www.alura.com.br/artigos/entrega-e-integracao-continua-de-aplicacoes-vue)
-- `Artigo` GitOps: o que é? (https://www.alura.com.br/artigos/o-que-e-git-ops)
 - `Artigo` Tipos de testes: quais os principais e por que utilizá-los? (https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los)
-- `Podcast` Integração Contínua, Deploy Contínuo e Github Actions (https://cursos.alura.com.br/extra/hipsterstech/integracao-continua-deploy-continuo-e-github-actions-hipsters-213-a335)
-- `Podcast` Testes Automatizados (https://cursos.alura.com.br/extra/hipsterstech/testes-automatizados-hipsters-51-a535)
-- `Curso` Curso Integração Contínua: mais qualidade e menos risco no desenvolvimento (https://cursos.alura.com.br/course/desenvolvimento-software-integracao-continua)
-- `Curso` Curso Entrega Contínua: confiabilidade e qualidade na implantação de software (https://cursos.alura.com.br/course/entrega-continua-confiabilidade-qualidade)
-- `Curso` Formação: Integração Contínua e Entrega Contínua (https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua)
+- `Curso` Integração Contínua: mais qualidade e menos risco no desenvolvimento (https://www.alura.com.br/curso-online-desenvolvimento-software-integracao-continua)
+- `Curso` Entrega Contínua: confiabilidade e qualidade na implantação de software (https://www.alura.com.br/curso-online-entrega-continua-confiabilidade-qualidade)
+- `Curso` Formação Integração Contínua e Entrega Contínua (https://www.alura.com.br/formacao-integracao-continua-entrega-continua)
 
 ### SQL - Fundamentos:
 - SQL (Structured Query Language, traduzindo, Linguagem de Consulta Estruturada) é uma linguagem de programação padronizada que é usada para gerenciar bancos de dados relacionais e realizar várias operações sobre os dados neles contidos.
@@ -277,18 +252,19 @@
 #### Conteúdos
 - `Artigo` SQL — O que é e como funciona na prática? (https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a)
 - `Artigo` SQL: comandos básicos (https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909)
-- `YouTube` CreateSe: Comandos básicos do SQL (https://www.youtube.com/watch?v=_rZxrqn0X-4)
+- `YouTube` Minicurso de SQL (Saia do Zero em 1 Hora) (https://www.youtube.com/watch?v=dpanYy8IrcU)
+- `YouTube` Os 4 comandos SQL que todo iniciante precisa dominar! (https://www.youtube.com/watch?v=yaaAyvE1zZY)
 #### Conteúdos Alura:
-- `Artigo` O que é SQL? (https://www.alura.com.br/artigos/o-que-e-sql)
-- `Artigo` SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (https://www.alura.com.br/artigos/join-em-sql)
+- `Artigo` Saiba tudo sobre SQL - A linguagem padrão para trabalhar com banco de dados relacionais! (https://www.alura.com.br/artigos/o-que-e-sql)
 - `YouTube` Alura: O que é SQL e NoSQL? (https://www.youtube.com/watch?v=aure5d3B88g)
-- `Curso` Formação Conhecendo SQL (https://www.alura.com.br/formacao-conhecendo-sql)
-- `Curso` Curso SQL com MySQL: manipule e consulte dados (https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql)
-- `Curso` Formação SQL com MySQL Server da Oracle (https://cursos.alura.com.br/formacao-oracle-mysql)
 - `Artigo` SQL e NoSQL: trabalhando com bancos relacionais e não relacionais (https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais)
-- `Curso` Microsoft SQL Server 2022: conhecendo SQL (https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql)
-- `Curso` Curso de PostgreSQL (https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos)
-- `Curso` SQL com Oracle Database: manipule e consulte dados (https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados)
+- `YouTube` TUTORIAL SQL: aprenda a dar os PRIMEIROS PASSOS fazendo consultas em um BANCO DE DADOS (https://www.youtube.com/watch?v=dk10ItvnVQY&t=3s)
+- `Artigo` SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (https://www.alura.com.br/artigos/join-em-sql)
+- `Curso` Trilha Conhecendo SQL (https://www.alura.com.br/formacao-conhecendo-sql)
+- `Curso` SQL com Oracle Database: manipule e consulte dados (https://www.alura.com.br/curso-online-introducao-sql-oracle-manipule-consulte-dados)
+- `Curso` Trilha SQL com MySQL Server da Oracle (https://cursos.alura.com.br/formacao-oracle-mysql)
+- `Curso` Trilha Microsoft SQL Server 2022 (https://www.alura.com.br/formacao-microsoft-sql-server-2022)
+- `Curso` Trilha Consultas com MySQL (https://www.alura.com.br/formacao-consultas-mysql)
 - `Podcast` SQL e MySQL (https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270)
 ## Nivel 3
 
@@ -325,20 +301,13 @@
 - Melhorar a escalabilidade de um sistema
 #### Conteúdos
 - `Artigo` Google Cloud: O que é a arquitetura de microsserviços? (https://cloud.google.com/learn/what-is-microservices-architecture?hl=pt-br)
-- `Artigo` Amazon: O que são microsserviços? (https://aws.amazon.com/pt/microservices/)
-- `YouTube` Otavio Lemos: Microsserviços | O mínimo que você precisa saber (https://www.youtube.com/watch?v=eN8dFfTrEtQ)
-- `YouTube` Douglas Mugnos: O que é arquitetura de microsserviços? Como ela funciona? (https://www.youtube.com/watch?v=_Oyy5PFOIcU)
+- `Artigo` Microsoft Learn: Criar comunicação entre serviços para microsserviços (https://learn.microsoft.com/pt-br/azure/architecture/microservices/design/interservice-communication)
 #### Conteúdos Alura:
 - `Podcast` Hipsters.tech: TechGuide - Microsserviços – Hipsters Ponto Tech #349 (https://www.hipsters.tech/techguide-microsservicos-hipsters-ponto-tech-349/)
-- `YouTube` Alura: O que são Microsserviços? (https://www.youtube.com/watch?v=jSnLOoGjQ80)
-- `Podcast` Hipsters.tech: Microserviços - Hipsters 17 (https://www.alura.com.br/podcast/microservicos-hipsters-17-a569)
-- `Podcast` Hipsters.tech: Microsserviços na Caelum - Hipsters On The Road 6 (https://www.alura.com.br/podcast/microsservicos-na-caelum-hipsters-on-the-road-6-a436)
-- `Podcast` Hipsters.tech: Microsserviços autônomos na Usabilla - Hipsters On The Road 10 (https://www.alura.com.br/podcast/microsservicos-autonomos-na-usabilla-hipsters-on-the-road-10-a424)
-- `Site` Alura+: O que são Microsserviços? (https://cursos.alura.com.br/extra/alura-mais/o-que-sao-microsservicos--c699)
-- `Site` Alura+: Tipos de Microservices (https://cursos.alura.com.br/extra/alura-mais/tipos-de-microservices-c698)
-- `Curso` Curso Microsserviços: padrões de projeto (https://cursos.alura.com.br/course/microsservicos-padroes-projeto)
-- `Curso` Curso Microsserviços: explorando os conceitos (https://cursos.alura.com.br/course/fundamentos-microsservicos-aprofundando-conceitos)
-- `Curso` Curso Microsserviços na prática: entendendo a tomada de decisões (https://cursos.alura.com.br/course/Microsservicos-pratica-tomada-decisoes)
+- `Curso` Microsserviços: explorando os conceitos (https://www.alura.com.br/curso-online-fundamentos-microsservicos-aprofundando-conceitos)
+- `Curso` Microsserviços: padrões de projeto (https://www.alura.com.br/curso-online-microsservicos-padroes-projeto)
+- `Curso` Microsserviços na prática: entendendo a tomada de decisões (https://www.alura.com.br/curso-online-Microsservicos-pratica-tomada-decisoes)
+- `Curso` Padrões arquiteturais de software: escala, resiliência e observabilidade (https://www.alura.com.br/curso-online-padroes-arquiteturais-software)
 
 ### Firewalls, IDS e IPS:
 - Definições e diferenças entre dispositivos de segurança de rede, firewalls, sistemas de prevenção de intrusão (IPS) e sistemas de detecção de intrusão (IDS).
@@ -359,22 +328,18 @@
 - Quase todos os objetos agora podem ser conectados à Internet, de máquinas de lavar a componentes sofisticados de motor de avião, a itens orgânicos, como plantações e vacas. A capacidade de conectar coisas e capturar dados úteis está transformando as empresas de todos os setores e abrindo portas para novas especializações de carreira. Descubra a base desse novo campo com atividades práticas para conectar os sensores com segurança aos serviços em nuvem nas redes IP e coletar dados em um sistema de IoT (Internet das Coisas) de ponta a ponta.
 - Como rodar seu primeiro sistema em um Arduino
 #### Conteúdos
-- `Site` Arduino (https://www.arduino.cc)
-- `Site` Raspberry Pi (inglês) (https://www.raspberrypi.com/)
-- `Site` Raspberry Pi Foundation (inglês) (https://www.raspberrypi.org/)
 - `Artigo` Internet das Coisas: entenda o que é e veja exemplos de suas aplicações (https://medium.com/system-it-solutions/internet-das-coisas-o-que-e-exemplos-b82855d1a969)
-- `Artigo` Uso da IoT, big data e inteligência artificial nas capacidades dinâmicas e seus microfundamentos (https://repositorio.ucp.pt/handle/10400.14/25384)
+- `Artigo` Arduino para iniciantes (https://medium.com/@tech.b/arduino-para-iniciantes-4eb989538563)
+- `Site` Arduino (https://docs.arduino.cc/learn/)
+- `Artigo` Quer brincar com a Raspberry? Aprenda os primeiros passos com a Raspberry Pi 3 (https://arthurnassuncao.medium.com/quer-brincar-com-a-raspberry-aprenda-os-primeiros-passos-com-a-raspberry-pi-3-614b5d8956f3)
+- `Site` Raspberry Pi (inglês) (https://www.raspberrypi.com/documentation/computers/getting-started.html)
 - `Artigo` IOTA Development Roadmap (https://medium.com/iotatangle/iota-development-roadmap-74741f37ed01)
-- `Artigo` Arduino for Web Developers (https://medium.com/hackernoon/arduino-for-web-developers-deb7bd1841c1)
+- `Artigo` Uso da IoT, big data e inteligência artificial nas capacidades dinâmicas e seus microfundamentos (https://repositorio.ucp.pt/handle/10400.14/25384)
 - `YouTube` Laboratório da Julia: IoT para iniciantes (https://www.youtube.com/watch?v=-ym9zvsQsOo)
 - `YouTube` Engenharia Detalhada: TUDO sobre a IOT (https://www.youtube.com/watch?v=2TXOZFmhGGo)
 - `YouTube` Código Fonte TV: IoT (Internet das Coisas) (https://www.youtube.com/watch?v=qNHydTYkfcg)
 - `YouTube` Brincando com Ideias: Arduino IOT Cloud - A Internet das Coisas fácil (https://www.youtube.com/watch?v=qZTMrj_w2Hk)
 - `YouTube` Arduino MINÚSCULO com INTELIGÊNCIA ARTIFICIAL? (http://www.youtube.com/watch?v=8GoT_1WF3Ss)
-- `YouTube` MD DIGITAL PODCAST: Internet das Coisas (IOT) - Five14Cast #011 (https://www.youtube.com/watch?v=GRfEdvuMZIU)
-- `Curso` Introduction to IoT (https://www.netacad.com/pt-br/courses/iot/introduction-iot)
-- `Curso` IoT Fundamentals (https://www.netacad.com/pt-br/courses/iot/iot-fundamentals)
-- `Curso` Segurança de IoT (https://www.netacad.com/pt-br/courses/cybersecurity/iot-security)
 #### Conteúdos Alura:
 - `Podcast` Hipsters #140: Automação residencial (https://cursos.alura.com.br/extra/hipsterstech/automacao-residencial-hipsters-140-a441)
 - `Podcast` Hipsters On The Road #51: IoT e débito técnico na Cobli (https://cursos.alura.com.br/extra/hipsterstech/iot-e-debito-tecnico-na-cobli-hipsters-on-the-road-51-a778)
@@ -410,13 +375,12 @@
 #### Conteúdos Alura:
 - `Podcast` Hipsters.tech: TechGuide - Orientação a Objetos – Hipsters Ponto Tech #350 (https://www.hipsters.tech/techguide-orientacao-a-objetos-hipsters-ponto-tech-350/)
 - `Artigo` POO: o que é programação orientada a objetos? (https://www.alura.com.br/artigos/poo-programacao-orientada-a-objetos)
-- `Site` Apostila: Java e Orientação a Objetos (https://www.alura.com.br/apostila-java-orientacao-objetos)
 - `Site` Livro: Orientação a Objetos (https://www.casadocodigo.com.br/products/livro-oo-conceitos)
 - `YouTube` Alura: Orientação a objetos (com Roberta Arcoverde) (https://www.youtube.com/watch?v=jpuJ1qrluoU)
 - `YouTube` Alura: Imersão Java: Orientação a Objetos, APIs e além (e live coding!) (https://www.youtube.com/watch?v=WdT90ffB-0Q)
 - `Curso` Formação Java e Orientação a Objetos (https://cursos.alura.com.br/formacao-java)
 - `Curso` Formação C# e Orientação a Objetos (https://cursos.alura.com.br/formacao-c-sharp-orientacao-objetos)
-- `Curso` Formação Python e orientação a objetos (https://cursos.alura.com.br/formacao-Python-linguagem)
+- `Curso` Trilha Aprenda a programar em Python com Orientação a Objetos (https://cursos.alura.com.br/app/learning-guide/alura/linguagem-python)
 - `Curso` Curso Orientação a Objetos com PHP: Classes, métodos e atributos (https://www.alura.com.br/curso-online-php-oo-classes-metodos-atributos)
 - `Curso` Curso JavaScript: programação orientada a objetos (https://www.alura.com.br/curso-online-javascript-passos-programacao-orientada-objetos)
 
@@ -427,13 +391,13 @@
 - Transformar uma string em objeto
 - Manipular um objeto
 #### Conteúdos
-- `Site` MDN Web Docs: JSON (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON)
-- `Site` MDN Web Docs: Trabalhando com JSON (https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/Objects/JSON)
-- `Artigo` Introdução ao JSON (https://juliocarneiro.medium.com/introdu%C3%A7%C3%A3o-ao-json-7825b1a550ff)
-- `YouTube` Marco Bruno: O que é JSON e como criar um objeto (https://www.youtube.com/watch?v=oCY5YEEjlwE)
+- `Site` JSON.org: Introdução ao JSON (https://www.json.org/json-pt.html)
+- `Site` MDN Web Docs: Trabalhando com JSON (https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Scripting/JSON)
+- `Site` MDN Web Docs: JSON.stringify() (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify)
+- `Site` MDN Web Docs: JSON.parse() (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 #### Conteúdos Alura:
 - `Artigo` O que é JSON? (https://www.alura.com.br/artigos/o-que-e-json)
-- `Curso` Curso MySQL e JSON: persistindo JSON de maneira eficiente (https://www.alura.com.br/curso-online-mysql-json-persistencia)
+- `Curso` JavaScript: objetos (https://www.alura.com.br/curso-online-javascript-objetos)
 
 ### Design Patterns:
 - Na engenharia de software, um "padrão de projeto" (Design Pattern em inglês) é uma solução geral e reutilizável para um problema que ocorre normalmente dentro de um determinado contexto de projeto de software.
@@ -530,13 +494,15 @@
 - Criar construtores
 #### Conteúdos
 - `Site` O que é Java? (https://aws.amazon.com/pt/what-is/java/)
+- `Artigo` O que há de novo no Java 27? (https://medium.com/@victorbertolinidesousa/o-que-h%C3%A1-de-novo-no-java-27-b6d93a45b1fb)
 - `Artigo` Aprenda Comigo: Java — Parte 1 (https://medium.com/clebertech/aprenda-comigo-java-parte-1-42ef8fddd8b6)
 - `YouTube` FernandaDev: Java (Aula 1 - Classes, Objetos, Atributos e Métodos) (https://www.youtube.com/watch?v=ohmHbdUhAGc)
 - `YouTube` Loiane Groner: Primeiro Programa em Java (https://youtu.be/mu2ti43cgwc)
 #### Conteúdos Alura:
 - `Artigo` Java: o que é, linguagem e um Guia para iniciar na tecnologia (https://www.alura.com.br/artigos/java)
-- `Podcast` Hipster 313 - Ecossistema Java revisitado (https://www.hipsters.tech/ecossistema-java-revisitado-hipsters-ponto-tech-313/)
+- `YouTube` Alura: O que é o Java? (https://www.youtube.com/watch?v=90NcVNsKGik)
 - `Artigo` Como começar a desenvolver em Java? (https://www.alura.com.br/artigos/comecando-com-o-desenvolvimento-java)
+- `Podcast` Hipster 313 - Ecossistema Java revisitado (https://www.hipsters.tech/ecossistema-java-revisitado-hipsters-ponto-tech-313/)
 - `Artigo` Meu primeiro programa em Java (https://www.alura.com.br/artigos/meu-primeiro-programa-em-java)
 - `Artigo` Java: Conheça o método main (https://www.alura.com.br/artigos/metodo-main-em-java)
 - `Artigo` Desenvolvendo aplicações Java com o VS Code (https://www.alura.com.br/artigos/desenvolvendo-aplicacoes-java-vs-code)
@@ -544,11 +510,7 @@
 - `Artigo` Como converter String para Date em Java (https://www.alura.com.br/artigos/como-converter-string-para-date-em-java)
 - `Artigo` Iterando uma lista em Java (https://www.alura.com.br/artigos/iterando-uma-lista-em-java)
 - `Artigo` Importando classes no Java (https://www.alura.com.br/artigos/importando-classes-em-java)
-- `Site` Apostila: Java e Orientação a Objetos (https://www.alura.com.br/apostila-java-orientacao-objetos)
-- `Site` Apostila: Java para Desenvolvimento Web (https://www.alura.com.br/apostila-java-web)
-- `YouTube` Alura: O que é o Java? (https://www.youtube.com/watch?v=90NcVNsKGik)
-- `Curso` Formação Java e Orientação a Objetos (https://cursos.alura.com.br/formacao-java)
-- `Desafio` 7 Days of Code: Java (https://7daysofcode.io/matricula/java)
+- `Curso` Aprenda a programar em Java com Orientação a Objetos (https://www.alura.com.br/formacao-java)
 
 ### JavaScript - Fundamentos:
 - JavaScript é a linguagem de programação mais popular do mundo e é uma das principais tecnologias da World Wide Web, juntamente com HTML e CSS. Ela possui tipagem dinâmica, orientação a objetos baseada em protótipos e funções de primeira classe. Ela é multi-paradigma e suporta estilos de programação orientados a eventos, funcionais e imperativos.
@@ -590,9 +552,7 @@
 - `YouTube` Alura: O que é JavaScript? (https://www.youtube.com/watch?v=NaVSbnnV75Q)
 - `YouTube` Alura: Destructuring em JavaScript (https://www.youtube.com/watch?v=f8a-qwKC5yk)
 - `YouTube` Alura: Classes x funções no Javascript (https://www.youtube.com/watch?v=iohhj-k9L6s)
-- `Desafio` 7 Days of Code: JavaScript e DOM (https://7daysofcode.io/matricula/javascript-e-dom)
 - `Desafio` 7 Days of Code: JavaScript e DOM com API (https://7daysofcode.io/matricula/javascript-e-dom-api)
-- `Desafio` 7 Days of Code: JavaScript e DOM - Wordle (https://7daysofcode.io/matricula/javascript-e-dom-wordle)
 
 ### PHP - Fundamentos:
 - PHP é uma linguagem de programação que permite aos desenvolvedores web criar conteúdo dinâmico que interage com bancos de dados. O PHP é basicamente usado para desenvolver aplicações de software baseadas na web.
@@ -679,8 +639,7 @@
 - `Alura+` Alura+: Fazendo deploy de um projeto na Vercel (https://cursos.alura.com.br/extra/alura-mais/fazendo-deploy-de-um-projeto-na-vercel-c9239)
 - `Artigo` HTML, CSS e Javascript, quais as diferenças? (https://www.alura.com.br/artigos/html-css-e-js-definicoes)
 - `Curso` Formação HTML e CSS (https://www.alura.com.br/formacao-html-e-css)
-- `Curso` Apostila: Desenvolvimento Web com HTML, CSS e JavaScript (https://www.alura.com.br/apostila-html-css-javascript)
-- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css)
+- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css-netflix)
 
 ### CSS - Fundamentos:
 - Cascading Style Sheets (CSS) é uma linguagem usada para descrever a apresentação de um documento escrito em uma linguagem de marcação como HTML ou XML. CSS pode ser usado para estilos de texto de documentos muito básicos — por exemplo, para alterar a cor e o tamanho de títulos e links. Ele pode ser usado para criar um layout — por exemplo, transformar uma única coluna de texto em um layout com uma área de conteúdo principal e uma barra lateral para informações relacionadas. Pode até ser usado para efeitos como animações.
@@ -710,7 +669,6 @@
 - `YouTube` Rafaella Ballerini: O QUE É CSS? (https://www.youtube.com/watch?v=LWU2OR19ZG4)
 - `YouTube` Rafaella Ballerini: FLEXBOX CSS! Como posicionar elementos na página web - parte 1 (https://www.youtube.com/watch?v=KbjLtEgmZ_E)
 - `YouTube` Rafaella Ballerini: FLEXBOX CSS! Como posicionar elementos na página web - parte 2 (https://www.youtube.com/watch?v=hjz6ezV9_uc)
-- `YouTube` Matheus Castiglioni: Arquitetura CSS - BEM (https://www.youtube.com/watch?v=yKPXW9aSxQI)
 - `YouTube` Matheus Castiglioni: CSS Grid Layout (https://www.youtube.com/watch?v=HBlBNAtFcdw)
 - `YouTube` Mario Souto - Dev Soutinho: Como centralizar no CSS (https://www.youtube.com/watch?v=Cu-HP-gvggg)
 #### Conteúdos Alura:
@@ -718,20 +676,18 @@
 - `Artigo` CSS: o que é, como usar no HTML e um Guia para iniciar (https://www.alura.com.br/artigos/css)
 - `Artigo` HTML, CSS e Javascript, quais as diferenças? (https://www.alura.com.br/artigos/html-css-e-js-definicoes)
 - `Artigo` Guia de unidades no CSS (https://www.alura.com.br/artigos/guia-de-unidades-no-css)
+- `Artigo` Padrão BEM CSS: como criar componentes CSS reutilizáveis usando Block Element Modifier (https://www.alura.com.br/artigos/criando-componentes-css-com-padrao-bem?)
 - `Artigo` CSS: Guia do Flexbox (https://www.alura.com.br/artigos/css-guia-do-flexbox)
 - `Artigo` Como fazer Grids e a Responsividade na Web (https://www.alura.com.br/artigos/como-fazer-grids-e-a-responsividade-na-web)
 - `Artigo` Como criar animações incríveis com CSS (https://www.alura.com.br/artigos/animacoes-com-css)
 - `Artigo` Houdini CSS: um jeito mágico de criar estilos personalizados (https://www.alura.com.br/artigos/houdini-css)
 - `YouTube` Alura: CSS FlexBox: Dicas para começar (https://www.youtube.com/watch?v=326-B1avuYo)
 - `YouTube` Alura: Box Model e Sizing no CSS (https://www.youtube.com/watch?v=qcNUxyOWXIw)
-- `YouTube` Alura: Curso de HTML5 e CSS3 (https://www.youtube.com/watch?v=78AyiuxYceg)
-- `Curso` Apostila: Desenvolvimento Web com HTML, CSS e JavaScript (https://www.alura.com.br/apostila-html-css-javascript)
 - `Curso` Formação HTML e CSS (https://www.alura.com.br/formacao-html-e-css)
 - `Curso` Formação CSS: aprofunde em estilos (https://cursos.alura.com.br/formacao-css-estilos)
 - `Curso` HTML e CSS: responsividade com mobile-first (https://www.alura.com.br/curso-online-html-css-responsividade-mobile-first)
 - `Curso` CSS: cursos para transformar designs com Grid, Flexbox e Sass (https://cursos.alura.com.br/formacao-css-cursos-transformar-designs-grid-flexbox-sass)
-- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css)
-- `Desafio` 7 Days of Code: Responsividade (https://7daysofcode.io/matricula/responsividade)
+- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css-netflix)
 
 ### DOM - Fundamentos:
 - O Document Object Model (DOM) é uma interface de programação para documentos web. Ele representa a página para que os programas possam alterar a estrutura, o estilo e o conteúdo do documento. O DOM representa o documento como nós e objetos; dessa forma, linguagens de programação podem interagir com a página.

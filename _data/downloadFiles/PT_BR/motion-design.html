@@ -79,52 +79,60 @@
       line-height: 1.7;
     }
 
-    li > code {
+    li>code {
       color: #002a42;
       background-color: #6dd5ec;
       padding: 2px 4px;
       border-radius: 4px;
       font-size: 0.9em;
     }
-    li > code[data-kind="article"],
-    li > code[data-kind="articulo"],
-    li > code[data-kind="artigo"] {
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
       background-color: #FDB9C6;
       color: #670032;
     }
-    li > code[data-kind="course"],
-    li > code[data-kind="curso"] {
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
       background-color: #BEEC6D;
       color: #043300;
     }
-    li > code[data-kind="youtube"] {
+
+    li>code[data-kind="youtube"] {
       background-color: #FF0000;
       color: #FFFFFF;
     }
-    li > code[data-kind="podcast"] {
+
+    li>code[data-kind="podcast"] {
       background-color: #AB7EE4;
       color: #300031;
     }
-    li > code[data-kind="content"],
-    li > code[data-kind="conteudo"],
-    li > code[data-kind="conteúdo"] {
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="aluraplus"],
-    li > code[data-kind="alura+"] {
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="challenge"],
-    li > code[data-kind="desafio"] {
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
       background-color: #162639;
       color: #FFFFFF;
     }
-    li > code[data-kind="book"],
-    li > code[data-kind="reto"],
-    li > code[data-kind="livro"],
-    li > code[data-kind="libro"] {
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
       background-color: #CADCEA;
       color: #333333;
     }
@@ -223,10 +231,25 @@
         padding: 20px;
       }
 
-      .nivel {
-        break-inside: avoid;
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
       }
 
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
       h1,
       h2,
       h3,
@@ -234,9 +257,11 @@
         break-after: avoid;
       }
 
-      .checkbox-wrapper input[type="checkbox"] {
-        -webkit-print-color-adjust: exact;
-        color-adjust: exact;
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
       }
     }
   </style>
@@ -250,7 +275,73 @@
 
   <div class="content">
     <h2>Nivel 1</h2>
+<h3>Princípios do Design:</h3>
+<ul><li>Compreender os princípios fundamentais do design e sua aplicação prática em diferentes contextos.</li>
+<li>Adquirir conhecimento sobre as bases teóricas e os elementos que compõem o design visual.</li>
+<li>Aprender como aplicar os princípios de design em projetos reais.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> 20 princípios e elementos do design (<a href="https://www.canva.com/pt_br/aprenda/20-principios-elementos-do-design/">https://www.canva.com/pt_br/aprenda/20-principios-elementos-do-design/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Como aplicar os princípios de design (<a href="https://clickup.com/pt-BR/blog/192251/principios-de-design">https://clickup.com/pt-BR/blog/192251/principios-de-design</a>)</li>
+<li><code data-kind="artigo">Artigo</code> O que são princípios de design? (<a href="https://www.interaction-design.org/literature/topics/design-principles">https://www.interaction-design.org/literature/topics/design-principles</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Entendendo os princípios do design (<a href="https://www.youtube.com/watch?v=UmHMVU6dceA">https://www.youtube.com/watch?v=UmHMVU6dceA</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Design Gráfico: desenvolvendo identidade visual (<a href="https://cursos.alura.com.br/course/design-grafico-identidade-visual">https://cursos.alura.com.br/course/design-grafico-identidade-visual</a>)</li>
+<li><code data-kind="curso">Curso</code> Design Gráfico: construindo os elementos de uma identidade visual (<a href="https://cursos.alura.com.br/course/design-grafico-elementos-identidade-visual">https://cursos.alura.com.br/course/design-grafico-elementos-identidade-visual</a>)</li>
+</ul>
+<h3>Introdução ao Motion Design:</h3>
+<ul><li>Compreender os princípios fundamentais do motion design e como aplicá-los em diferentes áreas, como audiovisual e tecnologia.</li>
+<li>Explorar as bases teóricas e os elementos que compõem o motion design.</li>
+<li>Desenvolver habilidades práticas em motion design para criar projetos em diferentes vertentes do Design.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="youtube">YouTube</code> Explicando Motion Design! (<a href="https://www.youtube.com/watch?v=v6gHS5lTxWc">https://www.youtube.com/watch?v=v6gHS5lTxWc</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Os 12 princípios da animação (<a href="https://www.alura.com.br/artigos/12-principios-animacao">https://www.alura.com.br/artigos/12-principios-animacao</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Aplicação de vinheta em motion design no audiovisual e tecnologia (<a href="https://www.alura.com.br/artigos/vinheta-motion-design-audiovisual-tecnologia">https://www.alura.com.br/artigos/vinheta-motion-design-audiovisual-tecnologia</a>)</li>
+<li><code data-kind="artigo">Artigo</code> A importância do motion design na experiência do usuário (<a href="https://www.alura.com.br/artigos/importancia-motion-design-experiencia-usuario">https://www.alura.com.br/artigos/importancia-motion-design-experiencia-usuario</a>)</li>
+<li><code data-kind="curso">Curso</code> Design Gráfico: desenvolvendo identidade visual (<a href="https://cursos.alura.com.br/course/design-grafico-identidade-visual">https://cursos.alura.com.br/course/design-grafico-identidade-visual</a>)</li>
+<li><code data-kind="curso">Curso</code> Design Gráfico: construindo os elementos de uma identidade visual (<a href="https://cursos.alura.com.br/course/design-grafico-elementos-identidade-visual">https://cursos.alura.com.br/course/design-grafico-elementos-identidade-visual</a>)</li>
+</ul>
+<h3>After Effects básico:</h3>
+<ul><li>Compreender os conceitos básicos do After Effects e como utilizá-los em diferentes contextos criativos.</li>
+<li>Explorar as funcionalidades principais do After Effects e como aplicá-las para criar animações.</li>
+<li>Desenvolver habilidades para transformar conceitos em animações dinâmicas usando o After Effects.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> After Effects (<a href="https://www.adobe.com/br/products/aftereffects.html">https://www.adobe.com/br/products/aftereffects.html</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Guia do usuário do After Effects (<a href="https://helpx.adobe.com/br/after-effects/user-guide.html">https://helpx.adobe.com/br/after-effects/user-guide.html</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Motion Design: crie animações incríveis no After Effects (<a href="https://www.alura.com.br/curso-online-motion-design-animacoes-incriveis-after-effects">https://www.alura.com.br/curso-online-motion-design-animacoes-incriveis-after-effects</a>)</li>
+<li><code data-kind="curso">Curso</code> After Effects: transformando dados em animações impactantesl (<a href="https://www.alura.com.br/curso-online-after-effects-transformando-dados-animacoes-impactantes">https://www.alura.com.br/curso-online-after-effects-transformando-dados-animacoes-impactantes</a>)</li>
+</ul>
 <h2>Nivel 2</h2>
+<h3>Principais técnicas:</h3>
+<ul><li>Compreender quais são as técnicas mais utilizadas pelos profissionais da área de Motion Design.</li>
+<li>Aprender as técnicas e utilizá-las na criação de animações.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> 12 principais técnicas de Motion Graphics (<a href="https://newprod.co/motion-graphic/12-top-motion-graphics-techniques/">https://newprod.co/motion-graphic/12-top-motion-graphics-techniques/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Guia de Motion Graphics: Técnicas e aplicativos (<a href="https://motioncue.com/motion-graphics-techniques/">https://motioncue.com/motion-graphics-techniques/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> 5 técnicas poderosas para elevar o nível de seu Motion Design&quot; (<a href="https://www.youtube.com/watch?v=xaRzMphWi50">https://www.youtube.com/watch?v=xaRzMphWi50</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Habilidades intermediárias no Adobe After Effects (<a href="https://www.youtube.com/watch?v=isAFI0wpMHI">https://www.youtube.com/watch?v=isAFI0wpMHI</a>)</li>
+</ul>
+<h3>Animação 2D:</h3>
+<ul><li>Entender os conceitos básicos e as principais técnicas envolvidas na criação de animações em duas dimensões.</li>
+<li>Aprender a utilizar ferramentas como o After Effects e o LottieFiles para produzir animações interativas e dinâmicas.</li>
+<li>Desenvolver habilidades para dar vida a personagens e cenários, aplicando boas práticas do design animado.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Guia de animação 2D: Tudo o que você precisa saber (<a href="https://explain.ninja/blog/guide-on-2d-animation-everything-you-need-to-know/">https://explain.ninja/blog/guide-on-2d-animation-everything-you-need-to-know/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Tudo o que você precisa saber sobre animação 2D (<a href="https://www.linearity.io/blog/2d-animation/">https://www.linearity.io/blog/2d-animation/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Animações UI com LottieFiles (<a href="https://www.alura.com.br/artigos/animacoes-ui-lottiefiles">https://www.alura.com.br/artigos/animacoes-ui-lottiefiles</a>)</li>
+<li><code data-kind="curso">Curso</code> After effects: anime personagens com Duik (<a href="https://cursos.alura.com.br/course/after-effects-anime-personagens-duik">https://cursos.alura.com.br/course/after-effects-anime-personagens-duik</a>)</li>
+</ul>
 <h3>Motion branding:</h3>
 <ul><li>Familiarize-se com os princípios básicos do Motion Graphics e sua aplicação no design e branding.</li>
 <li>Aprender a utilizar o After Effects e outras ferramentas essenciais para criar animações profissionais.</li>
@@ -265,19 +356,41 @@
 <li><code data-kind="curso">Curso</code> Mídias sociais: design em movimento com o Canva (<a href="https://www.alura.com.br/curso-online-midias-sociais-design-movimento-canva">https://www.alura.com.br/curso-online-midias-sociais-design-movimento-canva</a>)</li>
 </ul>
 <h2>Nivel 3</h2>
+<h3>Animação 3D:</h3>
+<ul><li>Explorar as bases teóricas e práticas que sustentam a criação de modelos e movimentos tridimensionais.</li>
+<li>Aprender a usar softwares como Blender criar animações.</li>
+<li>Desenvolver habilidades para modelar, riggar e animar personagens.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="podcast">Podcast</code> 3D e Motion Design | Layers ponto tech #128 (<a href="https://cursos.alura.com.br/extra/layerstech/3d-e-motion-design-layers-ponto-tech-128-a2032">https://cursos.alura.com.br/extra/layerstech/3d-e-motion-design-layers-ponto-tech-128-a2032</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Como começar na carreira de 3d e Animação: do mergulho à aterrisagem, passando por algumas acrobacias (<a href="https://www.alura.com.br/artigos/como-comecar-e-persistir-na-carreira-de-3d-e-animacao-do-mergulho-a-aterrisagem-passando-por-algumas-acrobacias">https://www.alura.com.br/artigos/como-comecar-e-persistir-na-carreira-de-3d-e-animacao-do-mergulho-a-aterrisagem-passando-por-algumas-acrobacias</a>)</li>
+<li><code data-kind="curso">Curso</code> Blender: criando um modelo 3D (<a href="https://cursos.alura.com.br/course/blender-criando-primeiro-modelo-3d">https://cursos.alura.com.br/course/blender-criando-primeiro-modelo-3d</a>)</li>
+<li><code data-kind="curso">Curso</code> Blender: riggando e animando seu personagem (<a href="https://cursos.alura.com.br/course/blender-riggando-animando-personagem">https://cursos.alura.com.br/course/blender-riggando-animando-personagem</a>)</li>
+</ul>
+<h3>Visual Effects:</h3>
+<ul><li>Dominar os fundamentos de efeitos visuais.</li>
+<li>Desenvolver proficiência em software profissional como o Adobe Premiere Pro.</li>
+<li>Aprender técnicas de composição visual e pipeline de produção de efeitos especiais.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="youtube">YouTube</code> CGI vs VFX vs SFX - Qual é a diferença? (<a href="https://www.youtube.com/watch?v=Pok6EN3cfA4">https://www.youtube.com/watch?v=Pok6EN3cfA4</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Como uma equipe de 5 pessoas criou os efeitos de um filme vencedor do Oscar (<a href="https://www.youtube.com/watch?v=hFFopPPrGiE">https://www.youtube.com/watch?v=hFFopPPrGiE</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="podcast">Podcast</code> Montando um PC para VFX Layers ponto tech #843D e Motion Design | Layers ponto tech #128 (<a href="https://cursos.alura.com.br/extra/layerstech/montando-um-pc-para-vfx-layers-ponto-tech-84-a1570">https://cursos.alura.com.br/extra/layerstech/montando-um-pc-para-vfx-layers-ponto-tech-84-a1570</a>)</li>
+<li><code data-kind="curso">Curso</code> Premiere Pro:como lidar e criar efeitos de vídeo (<a href="https://www.alura.com.br/curso-online-premiere-pro-lidar-criar-efeitos-video">https://www.alura.com.br/curso-online-premiere-pro-lidar-criar-efeitos-video</a>)</li>
+</ul>
 <h3>Framer Motion:</h3>
 <ul><li>Criar animações</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="site">Site</code> Documentação: Framer Motion (inglês) (<a href="https://www.framer.com/motion/">https://www.framer.com/motion/</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Framer Motion + React (Exemplo de Utilização) (<a href="https://medium.com/@leonardord99/framer-motion-react-514f39a9d03e">https://medium.com/@leonardord99/framer-motion-react-514f39a9d03e</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Galeria De Páginas Deslizantes Animadas Usando Framer-motion E React.js (<a href="https://acervolima.com/galeria-de-paginas-deslizantes-animadas-usando-framer-motion-e-react-js/">https://acervolima.com/galeria-de-paginas-deslizantes-animadas-usando-framer-motion-e-react-js/</a>)</li>
-<li><code data-kind="youtube">YouTube</code> PedroTech: Animations In React - Framer-Motion Tutorial (inglês) (<a href="https://www.youtube.com/watch?v=GOuwOI-WSkE">https://www.youtube.com/watch?v=GOuwOI-WSkE</a>)</li>
+<ul><li><code data-kind="site">Site</code> Motion (antigo Framer Motion): Get started with React (inglês) (<a href="https://motion.dev/docs/react">https://motion.dev/docs/react</a>)</li>
+<li><code data-kind="site">Site</code> Motion: React animation (inglês) (<a href="https://motion.dev/docs/react-animation">https://motion.dev/docs/react-animation</a>)</li>
+<li><code data-kind="site">Site</code> Motion: AnimatePresence (inglês) (<a href="https://motion.dev/docs/react-animate-presence">https://motion.dev/docs/react-animate-presence</a>)</li>
+<li><code data-kind="artigo">Artigo</code> web.dev: Como criar animações CSS de alto desempenho (<a href="https://web.dev/articles/animations-guide?hl=pt-br">https://web.dev/articles/animations-guide?hl=pt-br</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="artigo">Artigo</code> TL Draw: o que é e como escrever códigos com desenhos (<a href="https://www.alura.com.br/artigos/tl-draw">https://www.alura.com.br/artigos/tl-draw</a>)</li>
-<li><code data-kind="curso">Curso</code> Framer: construindo um portal do colaborador com IA (<a href="https://cursos.alura.com.br/course/framer-construindo-portal-colaborador-ia">https://cursos.alura.com.br/course/framer-construindo-portal-colaborador-ia</a>)</li>
-<li><code data-kind="curso">Curso</code> Framer: criando seu e-commerce com IA (<a href="https://cursos.alura.com.br/formacao-framer-criando-e-commerce-ia">https://cursos.alura.com.br/formacao-framer-criando-e-commerce-ia</a>)</li>
+<ul><li><code data-kind="curso">Curso</code> Framer: crie sites interativos e acessíveis (<a href="https://www.alura.com.br/curso-online-framer-crie-sites-interativos-acessiveis">https://www.alura.com.br/curso-online-framer-crie-sites-interativos-acessiveis</a>)</li>
 </ul>
 <h2>Habilidade Auxiliar: Fundamentos Ampliados</h2>
 <h3>Criação e composição:</h3>
@@ -294,6 +407,21 @@
 <li><code data-kind="artigo">Artigo</code> Como justificar um bom design ou identificar erros em uma composição visual (<a href="https://www.alura.com.br/artigos/como-justificar-um-bom-design-ou-identificar-erros-em-uma-composicao-visual">https://www.alura.com.br/artigos/como-justificar-um-bom-design-ou-identificar-erros-em-uma-composicao-visual</a>)</li>
 <li><code data-kind="curso">Curso</code> Design Gráfico com Gestalt: desenvolva um projeto gráfico (<a href="https://cursos.alura.com.br/course/design-grafico-gestalt">https://cursos.alura.com.br/course/design-grafico-gestalt</a>)</li>
 <li><code data-kind="podcast">Podcast</code> Gestalt e Semiótica – Layers ponto tech #97 (<a href="https://www.layerspontotech.com.br/2022/09/12/gestalt-e-semiotica-layers-ponto-tech-97/">https://www.layerspontotech.com.br/2022/09/12/gestalt-e-semiotica-layers-ponto-tech-97/</a>)</li>
+</ul>
+<h3>Design para produtos digitais:</h3>
+<ul><li>Compreender os fundamentos do design de produto digital.</li>
+<li>Aplicar métodos e etapas estruturadas para criação de produtos digitais do zero</li>
+<li>Aprender estratégias para construção de um portfólio profissional de design</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Design de produto: o que é, importância, métodos e etapas (<a href="https://pm3.com.br/blog/design-de-produto/">https://pm3.com.br/blog/design-de-produto/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Como criar um produto digital do zero? (<a href="https://pm3.com.br/blog/como-criar-um-produto-digital/">https://pm3.com.br/blog/como-criar-um-produto-digital/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que são imagens vetoriais e por que utiliza-lás? (<a href="https://www.alura.com.br/artigos/o-que-sao-imagens-vetoriais-e-por-que-utiliza-las">https://www.alura.com.br/artigos/o-que-sao-imagens-vetoriais-e-por-que-utiliza-las</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Como montar um portfólio de Design (<a href="https://www.alura.com.br/artigos/como-montar-um-portfolio-de-design">https://www.alura.com.br/artigos/como-montar-um-portfolio-de-design</a>)</li>
+<li><code data-kind="curso">Curso</code> Adobe Illustrator: criação de ícones e fundos para interfaces digitais (<a href="https://cursos.alura.com.br/course/illustrator-criacao-icones-fundos-interfaces-digitais">https://cursos.alura.com.br/course/illustrator-criacao-icones-fundos-interfaces-digitais</a>)</li>
+<li><code data-kind="curso">Curso</code> Design Visual: estratégias para planejar e construir seu portfólio (<a href="https://cursos.alura.com.br/course/design-visual-estrategias-planejar-construir-portfolio">https://cursos.alura.com.br/course/design-visual-estrategias-planejar-construir-portfolio</a>)</li>
 </ul>
 <h3>Identidade visual:</h3>
 <ul><li>null</li>

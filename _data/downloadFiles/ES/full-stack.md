@@ -231,7 +231,7 @@
 - `Artículo` Programación Orientada a Objetos (https://ellibrodepython.com/programacion-orientada-a-objetos-python)
 - `YouTube` 4 Principios de la Programación Orientada a Objetos (https://www.youtube.com/watch?v=Uk1C1NARZjU)
 - `YouTube` Mini Curso: POO con PHP (básico) (https://youtu.be/Ben_VC2rm10)
-- `YouTube` 🟡¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (https://www.youtube.com/watch?v=KwT1F7uL5rA)
+- `YouTube` ¿Qué es la Programación Orientada a Objetos en PYTHON? - [ Con EJEMPLOS ] | Python desde CERO #13 (https://www.youtube.com/watch?v=KwT1F7uL5rA)
 #### Contenidos Alura:
 - `YouTube` Alura Latam: ¿Qué es la Programación Orientada a Objetos? (https://www.youtube.com/watch?v=Oigen2sjagk)
 - `Artículo` POO: ¿Qué es la programación orientada a objetos? (https://www.aluracursos.com/blog/poo-que-es-la-programacion-orientada-a-objetos)
@@ -331,9 +331,9 @@
 - `Artículo` Variables y tipos de datos básicos en Python (https://soka.gitlab.io/blog/post/2022-07-19-python-vars-intro-numbers/)
 - `Artículo` Sentencia If Else de Python: Explicación de las sentencias condicionales (https://www.freecodecamp.org/espanol/news/sentencia-if-else-de-python-explicacion-de-las-sentencias-condiciones/)
 - `Artículo` Pasos iniciales para utilizar la biblioteca Requests de Python (https://www.digitalocean.com/community/tutorials/how-to-get-started-with-the-requests-library-in-python-es)
-- `YouTube` Manejo de entrada y salida de datos | Curso de Python desde cero 🐍 (https://www.youtube.com/watch?v=Sei1sItfocw)
-- `YouTube` CURSO de PYTHON 2020 🐍 CONSTRUCTORES (https://www.youtube.com/watch?v=ElObT5rOx2M)
-- `YouTube` Curso Python 🐍| Tipos de datos en Python, Enteros, Float, String, Booleanos 🔢🔡 (https://www.youtube.com/watch?v=R3eQs-AsB_w)
+- `YouTube` Manejo de entrada y salida de datos | Curso de Python desde cero (https://www.youtube.com/watch?v=Sei1sItfocw)
+- `YouTube` CURSO de PYTHON 2020 CONSTRUCTORES (https://www.youtube.com/watch?v=ElObT5rOx2M)
+- `YouTube` Curso Python | Tipos de datos en Python, Enteros, Float, String, Booleanos (https://www.youtube.com/watch?v=R3eQs-AsB_w)
 #### Contenidos Alura:
 - `Artículo` Python - Una introducción al Lenguaje (https://www.aluracursos.com/blog/python-una-introduccion-al-lenguaje)
 - `Artículo` ¿Qué es Python? Historia, sintaxis y una guía para iniciarse en el lenguaje (https://www.aluracursos.com/blog/que-es-python-historia-guia-para-iniciar)
@@ -376,9 +376,9 @@
 - `Web` Introducción a la Documentación de Angular (https://docs.angular.lat/docs)
 - `Artículo` Todo sobre Angular, la clave para acelerar tu desarrollo web (https://www.thepowermba.com/es/blog/todo-sobre-angular)
 - `Artículo` Componentes en Angular (https://medium.com/notasdeangular/componentes-en-angular-f25138b00c83)
-- `YouTube` Curso Angular en Español - Tutorial de Angular desde cero ▶️🤯 (https://www.youtube.com/watch?v=i-oYrcNtc2s)
+- `YouTube` Curso Angular en Español - Tutorial de Angular desde cero (https://www.youtube.com/watch?v=i-oYrcNtc2s)
 - `YouTube` Diferencias entre Angular y AngularJs 2020 | Son lo mismo? (https://www.youtube.com/watch?v=fMDiF6cXD28)
-- `YouTube` Programación Reactiva 👀 4 conceptos para empezar (https://www.youtube.com/watch?v=kkqn2Z2tl1k)
+- `YouTube` Programación Reactiva 4 conceptos para empezar (https://www.youtube.com/watch?v=kkqn2Z2tl1k)
 #### Contenidos Alura:
 - `Artículo` Creando aplicaciones Angular con Angular CLI (https://www.aluracursos.com/blog/creando-aplicaciones-con-angular-cli)
 - `YouTube` Frameworks de Front End - Edición especial (https://www.youtube.com/watch?v=UNeKzI2WHgQ&ab_channel=AluraLatam)
@@ -409,9 +409,9 @@
 - `Artículo` Desarollando una REST API usando NodeJS, Express y Typescript (https://medium.com/@ismaelbautista/desarollando-una-rest-api-usando-nodejs-express-y-typescript-37391345b90e)
 - `Artículo` Estructura de una API Rest con NodeJS, Express y MongoDB (https://medium.com/williambastidasblog/estructura-de-una-api-rest-con-nodejs-express-y-mongodb-cdd97637b18b)
 - `YouTube` Introducción a Express.js (https://www.youtube.com/watch?v=VmH4tPbbDsM)
-- `YouTube` Por Qué Usar Express en Node.JS 🤔 Express vs HTTP Module (https://www.youtube.com/watch?v=ccsm8vGFMIA)
+- `YouTube` Por Qué Usar Express en Node.JS Express vs HTTP Module (https://www.youtube.com/watch?v=ccsm8vGFMIA)
 - `YouTube` Desarrollando una API con Express desde cero (https://www.youtube.com/watch?v=YmZE1HXjpd4)
-- `YouTube` Qué es una Ruta en Express 😎 Router y Middleware (https://www.youtube.com/watch?v=j5UBvJhLA-k)
+- `YouTube` Qué es una Ruta en Express Router y Middleware (https://www.youtube.com/watch?v=j5UBvJhLA-k)
 
 ### React - Componentes:
 - React te permite definir componentes como clases o funciones. Los componentes definidos como clases proporcionan más capacidades. Aceptan entradas arbitrarias (llamadas "accesorios") y devuelven elementos React que describen lo que debería aparecer en la pantalla.
@@ -623,9 +623,9 @@
 - `Artículo` Cypress: ¿Qué es? ¿Por qué y cómo lo usamos en Get on Board? (https://medium.com/get-on-board-dev/cypress-qué-es-por-qué-y-cómo-lo-usamos-en-get-on-board-17688b453fdc)
 - `Artículo` Una guía práctica para las pruebas de extremo a extremo con Cypress (https://mx.devoteam.com/expert-view/una-guia-practica-para-las-pruebas-de-extremo-a-extremo-con-cypress/)
 - `Artículo` Explorando Cypress: La guía definitiva basada en su documentación oficial (https://www.acontracorrientech.com/explorando-cypress-la-guia-definitiva-basada-en-la-documentacion-oficial/)
-- `YouTube` Aprende Testing en Cypress como lo hace un Senior en la vida real 🧪 | FullStack Javascript Bootcamp (https://www.youtube.com/watch?v=HDFNjDKKO6A)
+- `YouTube` Aprende Testing en Cypress como lo hace un Senior en la vida real | FullStack Javascript Bootcamp (https://www.youtube.com/watch?v=HDFNjDKKO6A)
 - `YouTube` PRUEBAS de API con CYPRESS IO | Tutorial de CYPRESS | Curso de CYPRESS (https://www.youtube.com/watch?v=IppTzTFY0l8)
-- `YouTube` 🤖🚀 Tutorial de Cypress | Primer Test en Cypress io | Cypress Español (https://www.youtube.com/watch?v=puyyzaZuIKI)
+- `YouTube` Tutorial de Cypress | Primer Test en Cypress io | Cypress Español (https://www.youtube.com/watch?v=puyyzaZuIKI)
 ## Nivel 3
 
 ### Arquitectura de Microservicios:
@@ -686,7 +686,7 @@
 - `YouTube` ¿Que es un contenedor? (https://www.youtube.com/watch?v=x5zGoICZLnU)
 - `YouTube` ¿Qué es Docker y los contenedores? (https://www.youtube.com/watch?v=kkfZs0vJFyU)
 - `YouTube` Volúmenes y redes en Docker (https://www.youtube.com/watch?v=DIDel70dFlI&ab_channel=Programaci%C3%B3nenespa%C3%B1ol)
-- `YouTube` ¿Qué es KUBERNETES? ✅ Relación con DOCKER y CONTENEDORES ▶️ (https://www.youtube.com/watch?v=V86eTbswdQo)
+- `YouTube` ¿Qué es KUBERNETES? Relación con DOCKER y CONTENEDORES (https://www.youtube.com/watch?v=V86eTbswdQo)
 #### Contenidos Alura:
 - `Artículo` Empezando con Docker (https://www.aluracursos.com/blog/empezando-con-docker)
 - `Artículo` Creando volúmenes con Docker (https://www.aluracursos.com/blog/creando-volumenes-con-docker)
@@ -765,10 +765,10 @@
 - `Web` Documentación: Cliente Apollo (https://www.apollographql.com/docs/react/)
 - `Artículo` Apollo, GraphQL, y cómo Redux me arruga la ropa (https://medium.com/@p4bloch/apollo-graphql-y-cómo-redux-me-arruga-la-ropa-12bd071fda9)
 - `Artículo` Apollo Client, ahora con React Hooks (https://www.apollographql.com/blog/announcement/frontend/apollo-client-now-with-react-hooks/)
-- `YouTube` Cómo usar GraphQL en React ⚛️con Apollo Client (https://www.youtube.com/watch?v=sVFocedf-iU)
+- `YouTube` Cómo usar GraphQL en React con Apollo Client (https://www.youtube.com/watch?v=sVFocedf-iU)
 - `YouTube` Creando el frontend con React, React-Router, GraphQl y Apollo Client (https://www.youtube.com/watch?v=xxUfQROMbzc)
 - `YouTube` Crea tu servidor GraphQL con Apollo Server (https://www.youtube.com/watch?v=zDrKmi9ph2Q)
-- `YouTube` APRENDE a usar GRAPHQL en tu APP de REACT con APOLLO CLIENT 🚀 (https://www.youtube.com/watch?v=sVFocedf-iU)
+- `YouTube` APRENDE a usar GRAPHQL en tu APP de REACT con APOLLO CLIENT (https://www.youtube.com/watch?v=sVFocedf-iU)
 
 ### Nest.js - Fundamentos:
 - NestJS es un framework de Node con soporte total para TypeScript que se ejecuta sobre frameworks HTTP como expressJS o Fastify. Utiliza varios elementos de programación orientada a objetos y una serie de funcionalidades de TypeScript.
@@ -865,7 +865,7 @@
 - `Web` HTTP Dogs (https://http.dog/)
 - `YouTube` Peticiones, Métodos Http y Códigos de estado. (https://www.youtube.com/watch?v=gBK-Mfa0lw8)
 - `YouTube` SSL, TLS, HTTPS, HTTP - Explicado Fácilmente (https://www.youtube.com/watch?v=6HJAWFenYx8&ab_channel=ProfeSang)
-- `YouTube` ⭐Protocolo HTTP 🖥️ Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web 🌎 (https://www.youtube.com/watch?v=l2MihYAj0Iw)
+- `YouTube` Protocolo HTTP Requests y Responses con: GET, POST, PUT, PATCH y DELETE | Desarrollo web (https://www.youtube.com/watch?v=l2MihYAj0Iw)
 - `YouTube` REST y los Verbos de HTTP (https://www.youtube.com/watch?v=OHBHeAPoZ8E)
 #### Contenidos Alura:
 - `Artículo` HTTP: Desmitificando el protocolo Web (https://www.aluracursos.com/blog/http-desmitificando-el-protocolo)
@@ -884,7 +884,7 @@
 - `Web` MDN Web Docs: JSON (https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/JSON)
 - `Web` MDN Web Docs: Trabajando con JSON (https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/JSON)
 - `YouTube` ¿Que és JSON y cómo funciona? (https://www.youtube.com/watch?v=z8qk7T_2sWg&ab_channel=SoyDalto)
-- `YouTube` ⭐¿Qué es JSON? ¿Cuál es su SINTAXIS? 🖥️¿Cómo crear un archivo JSON? | DESARROLLO WEB 🌎 (https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode)
+- `YouTube` ¿Qué es JSON? ¿Cuál es su SINTAXIS? ¿Cómo crear un archivo JSON? | DESARROLLO WEB (https://www.youtube.com/watch?v=RhxOTqFbI5Q&ab_channel=TodoCode)
 #### Contenidos Alura:
 - `Artículo` ¿Que es Json? (https://www.aluracursos.com/blog/que-es-json)
 - `Artículo` ¿JSON y Objeto JavaScript son lo mismo? (https://www.aluracursos.com/blog/json-y-objeto-javascript-son-lo-mismo)
@@ -965,7 +965,7 @@
 - `Web` Design Patterns: conoce los diferentes tipos que existen y sus beneficios (https://www.hostgator.mx/blog/design-patterns-que-debes-saber/)
 - `Podcast` Patrones Diseño, ventajas y desventajas (https://open.spotify.com/episode/3VjQHnPvusU6zz5PylMVFu?si=a613cb4c157e4055)
 - `Podcast` Patrones Diseño (https://open.spotify.com/episode/6QO1HYdAgzrMGLVpz2kn0C?si=c95296f387c4490a)
-- `YouTube` 🔹 Patrones de diseño software: Repaso completo en 10 minutos (https://www.youtube.com/watch?v=6BHOeDL8vls)
+- `YouTube` Patrones de diseño software: Repaso completo en 10 minutos (https://www.youtube.com/watch?v=6BHOeDL8vls)
 #### Contenidos Alura:
 - `Artículo` Design Patterns: Breve introducción a los patrones de diseño (https://www.aluracursos.com/blog/design-patterns-introduccion-a-los-patrones-de-diseno)
 
@@ -989,7 +989,7 @@
 - `Web` Uso de argumentos de la línea de comandos para Terminal Windows (https://learn.microsoft.com/es-es/windows/terminal/command-line-arguments?tabs=windows)
 - `Artículo` Interfaz de línea de comandos o CLI (https://www.computerweekly.com/es/definicion/Interfaz-de-linea-de-comandos-o-CLI)
 - `Artículo` El Manual de Comandos de Linux (https://www.freecodecamp.org/espanol/news/comandos-de-linux/)
-- `YouTube` Consola vs Terminal vs Shell vs CLI 💻 ¿Qué es la terminal? (https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX)
+- `YouTube` Consola vs Terminal vs Shell vs CLI ¿Qué es la terminal? (https://www.youtube.com/watch?v=1YxHXBsVNGQ&ab_channel=ProgramadorX)
 - `YouTube` Aprende la linea de comandos en un mac - bash scripting (https://www.youtube.com/watch?v=vfwA3pUnVOg&ab_channel=Datademia)
 - `YouTube` freeCodeCamp.org: Command Line Crash Course (https://www.youtube.com/watch?v=yz7nYlnXLfE)
 - `YouTube` Traversy Media: Command Line Crash Course For Beginners - Terminal Commands (https://www.youtube.com/watch?v=uwAqEzhyjtw)
@@ -1018,7 +1018,7 @@
 - `Artículo` Cloud Computing para principiantes (https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/)
 - `Artículo` ¿Qué es Google Cloud y para qué sirve? (https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform)
 - `YouTube` ¿Qué es computación en la nube? | ¿Qué es cloud computing? | Explicado en 4 minutos (https://youtu.be/MCKdahh2lSo)
-- `YouTube` 📌CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (https://youtu.be/VR8aXePkQ5M)
+- `YouTube` CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (https://youtu.be/VR8aXePkQ5M)
 - `YouTube` ¿Qué es AWS? (https://www.youtube.com/watch?v=x2vrg7HuM6g)
 - `YouTube` ¿ Cómo empiezo con Google Cloud? (Hablemos en Cloud) (https://www.youtube.com/watch?v=OiDWqu0oQfo)
 - `YouTube` Introducción a la infraestructura de Google Cloud (https://www.youtube.com/watch?v=209DGQCism4)

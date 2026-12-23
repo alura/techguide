@@ -24,8 +24,7 @@
 - `Alura+` Alura+: Fazendo deploy de um projeto na Vercel (https://cursos.alura.com.br/extra/alura-mais/fazendo-deploy-de-um-projeto-na-vercel-c9239)
 - `Artigo` HTML, CSS e Javascript, quais as diferenças? (https://www.alura.com.br/artigos/html-css-e-js-definicoes)
 - `Curso` Formação HTML e CSS (https://www.alura.com.br/formacao-html-e-css)
-- `Curso` Apostila: Desenvolvimento Web com HTML, CSS e JavaScript (https://www.alura.com.br/apostila-html-css-javascript)
-- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css)
+- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css-netflix)
 
 ### CSS - Fundamentos:
 - Cascading Style Sheets (CSS) é uma linguagem usada para descrever a apresentação de um documento escrito em uma linguagem de marcação como HTML ou XML. CSS pode ser usado para estilos de texto de documentos muito básicos — por exemplo, para alterar a cor e o tamanho de títulos e links. Ele pode ser usado para criar um layout — por exemplo, transformar uma única coluna de texto em um layout com uma área de conteúdo principal e uma barra lateral para informações relacionadas. Pode até ser usado para efeitos como animações.
@@ -55,7 +54,6 @@
 - `YouTube` Rafaella Ballerini: O QUE É CSS? (https://www.youtube.com/watch?v=LWU2OR19ZG4)
 - `YouTube` Rafaella Ballerini: FLEXBOX CSS! Como posicionar elementos na página web - parte 1 (https://www.youtube.com/watch?v=KbjLtEgmZ_E)
 - `YouTube` Rafaella Ballerini: FLEXBOX CSS! Como posicionar elementos na página web - parte 2 (https://www.youtube.com/watch?v=hjz6ezV9_uc)
-- `YouTube` Matheus Castiglioni: Arquitetura CSS - BEM (https://www.youtube.com/watch?v=yKPXW9aSxQI)
 - `YouTube` Matheus Castiglioni: CSS Grid Layout (https://www.youtube.com/watch?v=HBlBNAtFcdw)
 - `YouTube` Mario Souto - Dev Soutinho: Como centralizar no CSS (https://www.youtube.com/watch?v=Cu-HP-gvggg)
 #### Conteúdos Alura:
@@ -63,20 +61,18 @@
 - `Artigo` CSS: o que é, como usar no HTML e um Guia para iniciar (https://www.alura.com.br/artigos/css)
 - `Artigo` HTML, CSS e Javascript, quais as diferenças? (https://www.alura.com.br/artigos/html-css-e-js-definicoes)
 - `Artigo` Guia de unidades no CSS (https://www.alura.com.br/artigos/guia-de-unidades-no-css)
+- `Artigo` Padrão BEM CSS: como criar componentes CSS reutilizáveis usando Block Element Modifier (https://www.alura.com.br/artigos/criando-componentes-css-com-padrao-bem?)
 - `Artigo` CSS: Guia do Flexbox (https://www.alura.com.br/artigos/css-guia-do-flexbox)
 - `Artigo` Como fazer Grids e a Responsividade na Web (https://www.alura.com.br/artigos/como-fazer-grids-e-a-responsividade-na-web)
 - `Artigo` Como criar animações incríveis com CSS (https://www.alura.com.br/artigos/animacoes-com-css)
 - `Artigo` Houdini CSS: um jeito mágico de criar estilos personalizados (https://www.alura.com.br/artigos/houdini-css)
 - `YouTube` Alura: CSS FlexBox: Dicas para começar (https://www.youtube.com/watch?v=326-B1avuYo)
 - `YouTube` Alura: Box Model e Sizing no CSS (https://www.youtube.com/watch?v=qcNUxyOWXIw)
-- `YouTube` Alura: Curso de HTML5 e CSS3 (https://www.youtube.com/watch?v=78AyiuxYceg)
-- `Curso` Apostila: Desenvolvimento Web com HTML, CSS e JavaScript (https://www.alura.com.br/apostila-html-css-javascript)
 - `Curso` Formação HTML e CSS (https://www.alura.com.br/formacao-html-e-css)
 - `Curso` Formação CSS: aprofunde em estilos (https://cursos.alura.com.br/formacao-css-estilos)
 - `Curso` HTML e CSS: responsividade com mobile-first (https://www.alura.com.br/curso-online-html-css-responsividade-mobile-first)
 - `Curso` CSS: cursos para transformar designs com Grid, Flexbox e Sass (https://cursos.alura.com.br/formacao-css-cursos-transformar-designs-grid-flexbox-sass)
-- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css)
-- `Desafio` 7 Days of Code: Responsividade (https://7daysofcode.io/matricula/responsividade)
+- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css-netflix)
 
 ### JavaScript - Fundamentos:
 - JavaScript é a linguagem de programação mais popular do mundo e é uma das principais tecnologias da World Wide Web, juntamente com HTML e CSS. Ela possui tipagem dinâmica, orientação a objetos baseada em protótipos e funções de primeira classe. Ela é multi-paradigma e suporta estilos de programação orientados a eventos, funcionais e imperativos.
@@ -118,9 +114,7 @@
 - `YouTube` Alura: O que é JavaScript? (https://www.youtube.com/watch?v=NaVSbnnV75Q)
 - `YouTube` Alura: Destructuring em JavaScript (https://www.youtube.com/watch?v=f8a-qwKC5yk)
 - `YouTube` Alura: Classes x funções no Javascript (https://www.youtube.com/watch?v=iohhj-k9L6s)
-- `Desafio` 7 Days of Code: JavaScript e DOM (https://7daysofcode.io/matricula/javascript-e-dom)
 - `Desafio` 7 Days of Code: JavaScript e DOM com API (https://7daysofcode.io/matricula/javascript-e-dom-api)
-- `Desafio` 7 Days of Code: JavaScript e DOM - Wordle (https://7daysofcode.io/matricula/javascript-e-dom-wordle)
 
 ### TypeScript - Fundamentos:
 - TypeScript é uma linguagem de programação fortemente tipada que se baseia em JavaScript.
@@ -158,10 +152,10 @@
 - Manipular requisições criando serviços do tipo Interceptor
 #### Conteúdos
 - `Site` Documentação Angular (inglês) (https://angular.dev/overview)
-- `Artigo` Bê-á-bá do Angular (https://belmirofss.medium.com/b%C3%AA-%C3%A1-b%C3%A1-do-angular-8f23a109b4fc)
-- `Artigo` Angular I — Iniciando um projeto do zero (https://medium.com/@iagomachado/angular-i-iniciando-um-projeto-do-zero-5290da9fa90e)
+- `Artigo` Angular 21: A Nova Era do Framework Mais Amado do Google (https://ghabryel.medium.com/angular-21-a-nova-era-do-framework-mais-amado-do-google-91034bf22fbb)
+- `Site` Crie seu primeiro aplicativo Angular (https://angular.dev/tutorials/first-app)
 - `YouTube` Mario Souto - Dev Soutinho: Como APRENDER um FRAMEWORK Front End? Como eu aprendi Angular? (https://www.youtube.com/watch?v=mMMqMk2buzs)
-- `YouTube` Loiane Groner: Curso Angular 2 (https://www.youtube.com/watch?v=tPOMG0D57S0&list=PLGxZ4Rq3BOBoSRcKWEdQACbUCNWLczg2G)
+- `YouTube`  Angular moderno: do zero ao avançado (https://www.youtube.com/watch?v=cMi3mNWjtyY&list=PLGxZ4Rq3BOBqJfR254ZMuBfFRMeyr162U)
 #### Conteúdos Alura:
 - `Artigo` Angular: o que é, para que serve e um Guia para iniciar no framework JavaScript (https://www.alura.com.br/artigos/angular-js)
 - `Artigo` Como começar com Angular (https://www.alura.com.br/artigos/como-comecar-com-angular)
@@ -190,13 +184,12 @@
 #### Conteúdos Alura:
 - `Podcast` Hipsters.tech: TechGuide - Orientação a Objetos – Hipsters Ponto Tech #350 (https://www.hipsters.tech/techguide-orientacao-a-objetos-hipsters-ponto-tech-350/)
 - `Artigo` POO: o que é programação orientada a objetos? (https://www.alura.com.br/artigos/poo-programacao-orientada-a-objetos)
-- `Site` Apostila: Java e Orientação a Objetos (https://www.alura.com.br/apostila-java-orientacao-objetos)
 - `Site` Livro: Orientação a Objetos (https://www.casadocodigo.com.br/products/livro-oo-conceitos)
 - `YouTube` Alura: Orientação a objetos (com Roberta Arcoverde) (https://www.youtube.com/watch?v=jpuJ1qrluoU)
 - `YouTube` Alura: Imersão Java: Orientação a Objetos, APIs e além (e live coding!) (https://www.youtube.com/watch?v=WdT90ffB-0Q)
 - `Curso` Formação Java e Orientação a Objetos (https://cursos.alura.com.br/formacao-java)
 - `Curso` Formação C# e Orientação a Objetos (https://cursos.alura.com.br/formacao-c-sharp-orientacao-objetos)
-- `Curso` Formação Python e orientação a objetos (https://cursos.alura.com.br/formacao-Python-linguagem)
+- `Curso` Trilha Aprenda a programar em Python com Orientação a Objetos (https://cursos.alura.com.br/app/learning-guide/alura/linguagem-python)
 - `Curso` Curso Orientação a Objetos com PHP: Classes, métodos e atributos (https://www.alura.com.br/curso-online-php-oo-classes-metodos-atributos)
 - `Curso` Curso JavaScript: programação orientada a objetos (https://www.alura.com.br/curso-online-javascript-passos-programacao-orientada-objetos)
 
@@ -208,13 +201,13 @@
 - Entender como usar Observers, Subscription, Subject
 #### Conteúdos
 - `Site` Documentação RxJS (inglês) (https://rxjs.dev/guide/overview)
-- `Artigo` O que é RxJS? (https://blog.flavioflima.com/2018/08/o-que-e-rxjs.html)
+- `Artigo` O que é RxJS? (https://shuji-bonji.github.io/RxJS-with-TypeScript/pt/guide/basics/what-is-rxjs)
 - `Artigo` RxJS – Entendendo o conceito na prática (https://bognarjunior.wordpress.com/2018/10/07/rxjs-entendendo-o-conceito-na-pratica/)
 - `YouTube` Paulo Eduardo Melo: Observable (https://www.youtube.com/watch?v=3n-WCiSxu2k)
 - `YouTube` Paulo Eduardo Melo: Observable a fundo (https://www.youtube.com/watch?v=dm_9xWPxLUg)
 #### Conteúdos Alura:
 - `YouTube` Alura: Programação Reativa - Alura Live 54 (https://www.youtube.com/watch?v=N0ie4xe48Ng)
-- `Site` Primeiras aulas do curso Angular e RxJS: programação reativa (https://www.alura.com.br/conteudo/angular-rxjs-introducao-programacao-reativa)
+- `Site` Primeiras aulas do curso Angular e RxJS: programação reativa (https://www.alura.com.br/conteudo/rxjs-angular-programando-forma-reativa)
 - `Curso` Curso Angular e RxJS: programação reativa (https://www.alura.com.br/curso-online-angular-rxjs-introducao-programacao-reativa)
 
 ### O pattern Observer:
@@ -224,7 +217,7 @@
 - Declarar os Subjects
 - Criar programas baseados em eventos
 #### Conteúdos
-- `Artigo` Padrões em JS: Observer Pattern (https://oieduardorabelo.medium.com/padr%C3%B5es-em-js-observer-pattern-bff0ecc55d01)
+- `Artigo` Pattern Observer (https://refactoring.guru/pt-br/design-patterns/observer)
 - `Artigo` Observer Pattern - Design Patterns com Typescript (https://meneguite.com/2019/06/23/design-patterns-com-typescript-observer/)
 - `Artigo` Entendendo RxJS Observable com Angular (https://medium.com/tableless/entendendo-rxjs-observable-com-angular-6f607a9a6a00)
 - `YouTube` Filipe Deschamps: Observer Pattern (https://www.youtube.com/watch?v=4OLCrClb_So)
@@ -233,7 +226,7 @@
 #### Conteúdos Alura:
 - `YouTube` Alura: Programação Reativa - Alura Live 54 (https://www.youtube.com/watch?v=N0ie4xe48Ng)
 - `Podcast` Design Patterns - Hipsters 206 (https://www.alura.com.br/podcast/design-patterns-hipsters-206-a345)
-- `Site` Primeiras aulas do curso Angular e RxJS: programação reativa (https://www.alura.com.br/conteudo/angular-rxjs-introducao-programacao-reativa)
+- `Site` Primeiras aulas do curso Angular e RxJS: programação reativa (https://www.alura.com.br/conteudo/rxjs-angular-programando-forma-reativa)
 - `Curso` Curso Design Patterns em Java I: boas práticas de programação (https://www.alura.com.br/curso-online-introducao-design-patterns-java)
 - `Curso` Curso Design Patterns em PHP: padrões comportamentais (https://www.alura.com.br/curso-online-php-design-pattern-comportamental)
 - `Curso` Curso Design Patterns C# I: boas práticas de programação (https://www.alura.com.br/curso-online-design-patterns-dotnet)
@@ -242,11 +235,11 @@
 ### Angular - Templates:
 - Em Angular, templates são um modelo para um fragmento de uma interface de usuário (IU). Templates são escritos em HTML, e uma sintaxe especial pode ser usada dentro de um template para construir com base em muitas das características do Angular.
 #### Conteúdos
-- `Artigo` Angular: NgTemplate (https://medium.com/criciumadev/angular-ngtemplate-d59b32d47d01)
-- `Artigo` ngTemplateOutlet: O segredo da personalização (https://andrewrosario.medium.com/ngtemplateoutlet-o-segredo-da-personaliza%C3%A7%C3%A3o-6f3203787a56)
-- `YouTube` Loiane Groner: Introdução aos Templates (https://www.youtube.com/watch?v=bBFScNfW904)
+- `Site` NG template (https://angular.dev/api/core/ng-template)
+- `Site` ngTemplateOutlet (https://angular.dev/api/common/NgTemplateOutlet)
+- `YouTube` Loiane Groner: Component Templates & Interaction (https://www.youtube.com/watch?v=E9Q1yn3h9d0)
 #### Conteúdos Alura:
-- `Site` Primeiras aulas do curso Angular: explorando o framework (https://www.alura.com.br/conteudo/angular-comecando-framework)
+- `Site` Angular: formulários orientados a templates (https://www.alura.com.br/curso-online-angular-formularios-orientados-templates)
 - `Curso` Curso Angular: explorando o framework (https://www.alura.com.br/curso-online-angular-comecando-framework)
 - `Curso` Acessibilidade no Angular: aprimorando formulários, modais e rotas (https://www.alura.com.br/curso-online-acessibilidade-angular-formularios-modais-rotas)
 
@@ -258,11 +251,10 @@
 - `Site` Documentação Angular Server-Side Rendering (inglês) (https://angular.dev/guide/ssr#enable-server-side-rendering)
 - `Artigo` Angular Universal — Renderizando sua aplicação no Servidor (https://medium.com/@arturquirino/angular-universal-renderizando-sua-aplica%C3%A7%C3%A3o-no-servidor-f9ac617237d2)
 - `Artigo` Performance em Angular — Dicas e truques (https://medium.com/codigorefinado/performance-em-angular-dicas-e-truques-deeb6cb3860c)
-- `Artigo` Introdução a Renderização Dinâmica (https://reulison.com.br/renderizacao-dinamica/)
+- `Artigo` Estratégias de renderização no Angular (https://angularbrasil.dev/guide/routing/rendering-strategies)
+- `Artigo` Servidor e renderização híbrida (https://angular.dev/guide/ssr)
 #### Conteúdos Alura:
-- `Artigo` Desbravando o SSR no Angular 17 (https://www.alura.com.br/artigos/ssr-angular-17)
 - `Artigo` CSR, SSR e SSG: entenda as diferenças e aplicações (https://www.alura.com.br/artigos/csr-ssr-ssg)
-- `Site` Primeiras aulas do curso Angular: explorando o framework (https://www.alura.com.br/conteudo/angular-comecando-framework)
 - `Curso` Curso Angular: explorando o framework (https://www.alura.com.br/curso-online-angular-comecando-framework)
 - `Curso` Formação Angular: avance com service workers, signals e SSR (https://cursos.alura.com.br/formacao-angular-avance-service-workers-signals-ssr)
 
@@ -273,10 +265,10 @@
 #### Conteúdos
 - `Artigo` O que é um serviço no Angular e porquê usá-lo? (https://dumildematos.medium.com/o-que-%C3%A9-um-servi%C3%A7o-no-angular-e-por-que-us%C3%A1-lo-2c8b441618cf)
 - `Artigo` Herança de services em Angular (https://vanderloureiro.medium.com/heran%C3%A7a-de-services-em-angular-fca7a97b5f0c)
-- `YouTube` Loiane Groner: Criando um serviço (Service) (https://www.youtube.com/watch?v=8fE1e9j6fJo)
+- `Site` Angular services (https://angular.dev/tutorials/first-app/09-services)
+- `YouTube` Loiane Groner: Criando um Serviço de Carrinho de Compras (https://www.youtube.com/watch?v=Y5Wpn_0antU)
 #### Conteúdos Alura:
 - `Artigo` Services e injeção de dependência no Angular (https://www.alura.com.br/artigos/services-injecao-dependencia-angular-o-que-sao-como-funcionam)
-- `Site` Primeiras aulas do curso Angular: explorando o framework (https://www.alura.com.br/conteudo/angular-comecando-framework)
 - `Curso` Curso Angular: explorando o framework (https://www.alura.com.br/curso-online-angular-comecando-framework)
 
 ### Angular - Roteamento:
@@ -285,13 +277,10 @@
 - Controlar o fluxo de navegação do seu usuário com guarda de rotas
 #### Conteúdos
 - `Site` Angular Routing (inglês) (https://angular.dev/guide/routing)
-- `Artigo` Angular 5: Trabalhando com Rotas (https://medium.com/angularbr/angular-5-trabalhando-com-rotas-8335617fcdbc)
-- `Artigo` Layout, rotas e parâmetros (https://kosmicke.medium.com/aula-01-layout-rotas-e-par%C3%A2metros-80f44dafb43a)
-- `YouTube` Loiane Groner: Rotas - Introdução (https://www.youtube.com/watch?v=wzdKc0AFY6k&list=PLGxZ4Rq3BOBoSRcKWEdQACbUCNWLczg2G&index=51)
-- `YouTube` Loiane Groner: Rotas - Configurando rotas simples (https://www.youtube.com/watch?v=8OHoAZ6j0Rg&list=PLGxZ4Rq3BOBoSRcKWEdQACbUCNWLczg2G&index=52)
+- `Artigo` Angular: TUDO sobre rotas e o que você deveria ou não usar (https://medium.com/@ortegavan/angular-tudo-sobre-rotas-e-o-que-voc%C3%AA-deveria-ou-n%C3%A3o-usar-a2e1c5007d81)
+- `Artigo` Mostrar rotas com pontos de venda (https://angular.dev/guide/routing/show-routes-with-outlets)
 #### Conteúdos Alura:
 - `Artigo` Como usar a Guarda de Rotas Funcional em Angular? (https://www.alura.com.br/artigos/guarda-de-rotas-funcional-angular)
-- `Site` Primeiras aulas do curso Angular: controle o fluxo de navegação (https://www.alura.com.br/conteudo/angular-comecando-framework)
 - `Curso` Curso Angular: controle o fluxo de navegação (https://www.alura.com.br/curso-online-angular-controle-fluxo-navegacao)
 
 ### Angular - CLI (Interface de Linha de Comando):
@@ -301,10 +290,8 @@
 #### Conteúdos
 - `Site` Documentação Angular CLI (inglês) (https://angular.dev/tools/cli/setup-local)
 - `YouTube` Cristian William Dev: Angular CLI - Comandos que você deve saber (https://www.youtube.com/watch?v=lIbBYa07u3Q)
-- `YouTube` Loiane Groner: Angular CLI - Instalação e criação de projetos: ng new e ng serve (https://www.youtube.com/watch?v=RlfOhrhPh_Y)
-- `YouTube` Loiane Groner: Angular CLI - Criando components, services: ng generate (https://www.youtube.com/watch?v=8x-5Q2YzvuE)
-- `YouTube` Loiane Groner: Angular CLI - Estrutura do projeto (https://www.youtube.com/watch?v=ICvq9YeDCh0)
-- `YouTube` Loiane Groner: Angular CLI - Gerando build de produção (https://www.youtube.com/watch?v=U0zHj14mNrI)
+- `YouTube` Loiane Groner: Angular CLI - Configuração do Ambiente de Desenvolvimento (https://www.youtube.com/watch?v=GxTBDSiKNeY)
+- `YouTube` Loiane Groner: Angular CLI - Seu Primeiro Componente Independente (https://www.youtube.com/watch?v=EZXg3ZabHzA)
 #### Conteúdos Alura:
 - `Artigo` Criando aplicações Angular com Angular CLI (https://www.alura.com.br/artigos/criando-aplicacoes-angular-com-angular-cli)
 ## Nivel 3
@@ -320,7 +307,6 @@
 - `Artigo` Como Estruturar o seu Front-End com Angular (https://ricardo-mello.medium.com/como-estruturar-o-seu-front-end-com-angular-7fd0e7ef31a2)
 - `Artigo` Padrões e Boas Práticas em Angular (https://andrewrosario.medium.com/padr%C3%B5es-e-boas-pr%C3%A1ticas-em-angular-que-te-ajudar%C3%A3o-a-escalar-5001e544e7de)
 - `YouTube` GDG Maringá: Gerenciamento de estado no Angular com NgRx e programação reativa (https://www.youtube.com/watch?v=9taz2c-l2Yk)
-- `YouTube` Matheus Castiglioni: Angular - Gerenciando estado com NGRX (https://www.youtube.com/watch?v=BobNwRgz6Uw)
 #### Conteúdos Alura:
 - `Curso` Curso Angular: design de componentes com acessibilidade (https://www.alura.com.br/curso-online-angular-introducao-componentes-acessibilidade)
 
@@ -329,13 +315,10 @@
 - Criar formulários com Template Forms
 - Criar formulários reativos com Reactive Forms
 #### Conteúdos
-- `Artigo` Tutorial — Reactive Forms com Angular (https://medium.com/mobicareofficial/tutorial-reactive-forms-com-angular-d4f6c050a794)
-- `Artigo` Criando formulários com etapas no Angular (https://medium.com/inside-picpay/criando-formul%C3%A1rios-com-etapas-no-angular-135e9fb48d99)
-- `Artigo` Formulários Dinâmicos com Angular (https://medium.com/@paulogabrielvieira/formul%C3%A1rios-din%C3%A2micos-com-angular-d538aee17834)
-- `YouTube` Loiane Groner: Formulários (template vs data / reativo) Introdução (https://www.youtube.com/watch?v=TevqIDM7aY8&list=PLGxZ4Rq3BOBoSRcKWEdQACbUCNWLczg2G&index=74)
-- `YouTube` Loiane Groner: Formulários - Criando o projeto inicial com Bootstrap 3 (https://www.youtube.com/watch?v=j7OZGu3hlQ0&list=PLGxZ4Rq3BOBoSRcKWEdQACbUCNWLczg2G&index=75)
-- `YouTube` Loiane Groner: Formulários reativos (data driven) Introdução (https://www.youtube.com/watch?v=aJz-BhRxN38&list=PLGxZ4Rq3BOBoSRcKWEdQACbUCNWLczg2G&index=90)
-- `YouTube` Loiane Groner: Formulários reativos: Criando um form com código Angular (https://www.youtube.com/watch?v=931fynCdTKw&list=PLGxZ4Rq3BOBoSRcKWEdQACbUCNWLczg2G&index=92)
+- `Site` Reactive forms (https://angular.dev/guide/forms/reactive-forms)
+- `Artigo` Como criar um formulário de várias etapas no Angular e o que pode ser difícil depois disso. (https://kompassify.com/blog/angular-multi-step-form-guide)
+- `Artigo` Criando formulários dinâmicos (https://angular.dev/guide/forms/dynamic-forms)
+- `YouTube` Formulários em Angular (https://www.youtube.com/watch?v=kWbk-dOJaNQ)
 #### Conteúdos Alura:
 - `Curso` Curso Angular: formulários orientados a templates (https://cursos.alura.com.br/course/angular-formularios-orientados-templates)
 - `Curso` Formação Angular: crie aplicações web ágeis (https://cursos.alura.com.br/formacao-angular-crie-aplicacoes-web-ageis)
@@ -350,13 +333,10 @@
 #### Conteúdos
 - `Artigo` Qual a diferença entre Module e Component no Angular? (https://fabiodemiranda.com.br/diferenca-module-component-angular-curtinha-angular/)
 - `Artigo` Angular: Core vs Shared Modules (https://medium.com/lfdev-blog/angular-core-vs-shared-modules-c6efb13fa1f1)
-- `Artigo` Angular - Módulos Lazy Loading (https://medium.com/@iagomachado/angular-cap-ii-angular-lazy-loading-modules-88c175b81503)
-- `YouTube` Loiane Groner: Módulos (ngModule) (https://www.youtube.com/watch?v=36kd3uR-hG8)
-- `YouTube` Loiane Groner: Criando um módulo de funcionalidade (https://www.youtube.com/watch?v=P4GYpzNNEw4)
-- `YouTube` Loiane Groner: Forms (template driven) Módulos e FormsModule (https://www.youtube.com/watch?v=9z47wkaaqmc)
-- `YouTube` Loiane Groner: Formulários reativos: Configuração (Módulo e Componente) (https://www.youtube.com/watch?v=2DoQX5CVvAk)
+- `Artigo` Angular - NgModules (https://angular.dev/guide/ngmodules/overview)
+- `YouTube` Anatomia de um componente (https://angular.dev/guide/components)
 #### Conteúdos Alura:
-- `Curso` Formação: Desenvolva Aplicações Escaláveis com Angular (https://cursos.alura.com.br/formacao-aplicacoes-escalaveis-angular)
+- `Curso` Formação: Desenvolva Aplicações Escaláveis com Angular (https://www.alura.com.br/formacao-aplicacoes-escalaveis-angular)
 
 ### Angular - Injeção de Dependências:
 - A injeção de dependência permite declarar as dependências de suas classes TypeScript sem cuidar de sua instanciação. Em vez disso, o Angular trata da instanciação para você. Este design pattern permite escrever um código mais testável e flexível.
@@ -368,14 +348,13 @@
 #### Conteúdos
 - `Site` Documentação - Dependency injection (inglês) (https://angular.dev/guide/di/dependency-injection)
 - `Site` Injeção de dependência (https://ajuda.gitlab.io/guia-rapido/angular/injecao-de-dependencia/)
-- `Artigo` Fabricando Injeções de Dependência no Angular (https://andrewrosario.medium.com/fabricando-inje%C3%A7%C3%B5es-de-depend%C3%AAncia-no-angular-7b2e2bc98f61)
+- `Artigo` Injeção de dependência no Angular (https://medium.com/@ortegavan/inje%C3%A7%C3%A3o-de-depend%C3%AAncia-no-angular-7a1b4855e4a8)
 - `YouTube` Loiane Groner: Injeção de Dependência (DI) + como usar um serviço em um componente (https://www.youtube.com/watch?v=KqsFxBMlM9s)
 - `YouTube` Loiane Groner: Injetando um serviço em outro serviço (https://www.youtube.com/watch?v=hMhCDO75Aus)
 #### Conteúdos Alura:
 - `Artigo` Services e injeção de dependência no Angular: o que são e como funcionam? (https://www.alura.com.br/artigos/services-injecao-dependencia-angular-o-que-sao-como-funcionam)
-- `Curso` Formação Angular: crie aplicações web ágeis (https://cursos.alura.com.br/formacao-angular-crie-aplicacoes-web-ageis)
+- `Curso` Formação Angular: crie aplicações web ágeis (https://www.alura.com.br/formacao-angular-crie-aplicacoes-web-ageis)
 - `Curso` Curso Angular: explorando o framework (https://www.alura.com.br/curso-online-angular-comecando-framework)
-- `Curso` Formação: Desenvolva Aplicações Escaláveis com Angular (https://cursos.alura.com.br/formacao-aplicacoes-escalaveis-angular)
 
 ### Angular - Testes:
 - O teste de software é o processo de avaliação e verificação de que um software realmente faz o que deveria fazer. Os benefícios dos testes incluem a prevenção de bugs, a redução dos custos de desenvolvimento e a melhoria do desempenho.
@@ -386,18 +365,14 @@
 - Familiarizar-se com Jasmine e/ou Karma
 #### Conteúdos
 - `Artigo` Testes Unitários: Fundamentos e Qualidade de Software! (https://dev.to/wnqueiroz/testes-unitarios-fundamentos-e-qualidade-de-software-5af0)
-- `Artigo` Testes de unidade usando Angular (https://medium.com/totvsdevelopers/testes-de-unidade-usando-angular-b83ea6accf7c)
+- `Artigo` Testes de unitários no Angular (https://angular.dev/guide/testing)
 - `Artigo` Escrevendo testes eficientes de verdade no Angular (https://andrewrosario.medium.com/escrevendo-testes-eficientes-de-verdade-no-angular-263a9d03cecf)
 - `Artigo` Melhore seus testes e2e com Playwright usando o modelo Page Object (https://www.alura.com.br/artigos/page-object-model)
-- `YouTube` Hype IT Brasil: Testes Unitários no Angular (https://www.youtube.com/watch?v=RCi2EEwNZ6M)
-- `YouTube` Hype IT Brasil: Como testar um componente no Angular (https://www.youtube.com/watch?v=RFHDWc-apLQ)
-- `YouTube` Liara Programmer: Como criar teste unitários em Angular (https://www.youtube.com/watch?v=S6M7xWQmirs)
+- `YouTube`  CRIANDO TESTES UNITÁRIOS no FRONTEND  (https://www.youtube.com/watch?v=v4iviEqv9w4)
 #### Conteúdos Alura:
 - `Artigo` Testes automatizados: como melhorar qualidade e confiabilidade do seu software (https://www.alura.com.br/artigos/testes-automatizados)
 - `Curso` Curso Angular: testes automatizados com Jasmine e Karma (https://www.alura.com.br/curso-online-angular-testes-automatizados-jasmin-karma)
 - `Curso` Curso Angular: avançando com testes automatizados (https://www.alura.com.br/curso-online-angular-avancando-testes-automatizados)
-- `Curso` Curso Angular: explorando testes de unidade e integração (https://cursos.alura.com.br/course/angular-explorando-testes-unidade-integracao)
-- `Curso` Curso Angular: escreva testes end-to-end com Playwright (https://cursos.alura.com.br/course/angular-escreva-testes-end-to-end-playwright)
 
 ### GraphQL:
 - GraphQL é uma linguagem de consulta e manipulação de dados de código aberto para APIs. É considerada uma alternativa para arquiteturas REST.
@@ -413,9 +388,6 @@
 - `Artigo` Guia essencial do GraphQL para pessoas que desenvolvem frontend (https://www.alura.com.br/artigos/guia-graphql-pessoas-desenvolvem-frontend)
 - `YouTube` Alura: O que é GraphQL? (https://www.youtube.com/watch?v=trf3ZR_K1nk)
 - `Podcast` Hipsters.tech: Python, GraphQL e Serverless no Zé Delivery (Hipsters On The Road 53) (https://www.alura.com.br/podcast/python-graphql-e-serverless-no-ze-delivery-hipsters-on-the-road-53-a804)
-- `Curso` React: executando consultas dinâmicas com Apollo Client (https://cursos.alura.com.br/course/react-executando-consultas-dinamicas-apollo-client)
-- `Curso` Curso React: combinando Context API e Apollo Client (https://cursos.alura.com.br/course/react-combinando-context-api-apollo-client)
-- `Curso` Curso de React Query: gerenciando HTTP State (https://cursos.alura.com.br/course/react-query-gerenciando-http-state)
 - `Curso` React Query: manipulando interações com mutations (https://www.alura.com.br/curso-online-react-query-manipulando-interacoes-mutations)
 
 ### Apollo Client:
@@ -428,9 +400,9 @@
 - `Artigo` Consumindo API GraphQL usando React e Apollo Client (https://dev.to/mensonones/consumindo-api-graphql-usando-react-e-apollo-client-4blo)
 - `Artigo` Apollo Client + Angular 7 : Configurando Apollo Client com o poderoso ng add (https://medium.com/@gustavo93.lima/apollo-client-angular-7-configurando-apollo-client-com-o-poderoso-ng-add-a7788b63d4b3)
 #### Conteúdos Alura:
-- `Curso` Curso React: executando consultas dinâmicas com Apollo Client (https://cursos.alura.com.br/course/react-executando-consultas-dinamicas-apollo-client)
-- `Curso` Curso React: combinando Context API e Apollo Client (https://cursos.alura.com.br/course/react-combinando-context-api-apollo-client)
-- `Curso` Curso de React Query: gerenciando HTTP State (https://cursos.alura.com.br/course/react-query-gerenciando-http-state)
+- `Curso` React: otimizando performance e caching com Apollo Client (https://www.alura.com.br/curso-online-react-otimizando-performance-caching-apollo-client?c=acatex&srsltid=AY6E963bU3joS8xpigAFvE5PTznMXU5foZFBpFpGYqvic6mnYQHAfYkt)
+- `Curso` Curso React: combinando Context API e Apollo Client (https://www.alura.com.br/curso-online-react-combinando-context-api-apollo-client?c=imersao-front-end&srsltid=AY6E963NDzyjhWnIJgpMiii0iD3k-9GkQcBhKP-1qqF18DWRDHhuUA-3)
+- `Curso` React: executando consultas dinâmicas com Apollo Client (https://www.alura.com.br/curso-online-react-executando-consultas-dinamicas-apollo-client?srsltid=AY6E963E46nCerjdCay7bTg-rouMlGGe-oXaeIeMmqLMAlosneqlfFIU)
 
 ### Angular - Design System:
 - Um Design System é uma coleção organizada de componentes, padrões e diretrizes que ajudam equipes a criar interfaces consistentes e escaláveis. Ele atua como um guia para o design e desenvolvimento de produtos digitais, garantindo uniformidade e eficiência. No Angular, o Design System ganha ainda mais poder quando implementado em um monorepo e documentado com o Storybook.
@@ -445,7 +417,6 @@
 - `YouTube` Monorepo (Por Que Essa Estratégia Funciona em Grandes Empresas?) (https://www.youtube.com/watch?v=BbNIuUy_F0w)
 #### Conteúdos Alura:
 - `YouTube` Design Systems (https://www.youtube.com/watch?v=MLGFctEtmYQ)
-- `Curso` Formação Angular: cursos para construir um Design System com Nx, Monorepo e Storybook (https://cursos.alura.com.br/formacao-angular-cursos-construir-design-system-nx-monorepo-storybook)
 ## Habilidade Auxiliar: Infraestrutura e Back-end 
 
 ### Git e GitHub - Fundamentos:
@@ -470,10 +441,8 @@
 - `YouTube` CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub (https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A)
 #### Conteúdos Alura:
 - `Artigo` Git e Github: O que são, Como Configurar e Primeiros Passos (https://www.alura.com.br/artigos/o-que-e-git-github)
-- `Artigo` Mais git com o hub: a linha de comando do Github (https://www.alura.com.br/artigos/github-na-linha-de-comando)
 - `Podcast` Hipsters 184: Guia do Iniciante em Github (https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378)
 - `Site` GitHub: diferentes maneiras de compartilhar seu projeto (https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002)
-- `Site` Websérie: Git e Github para Sobrevivência (https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia)
 - `Podcast` Hipsters 109: Git e Github (https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474)
 - `YouTube` Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (https://www.youtube.com/watch?v=BAmvmaKQklQ)
 - `Curso` Curso Git e GitHub: compartilhando e colaborando em projetos (https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos)
@@ -508,13 +477,13 @@
 - Transformar uma string em objeto
 - Manipular um objeto
 #### Conteúdos
-- `Site` MDN Web Docs: JSON (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON)
-- `Site` MDN Web Docs: Trabalhando com JSON (https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/Objects/JSON)
-- `Artigo` Introdução ao JSON (https://juliocarneiro.medium.com/introdu%C3%A7%C3%A3o-ao-json-7825b1a550ff)
-- `YouTube` Marco Bruno: O que é JSON e como criar um objeto (https://www.youtube.com/watch?v=oCY5YEEjlwE)
+- `Site` JSON.org: Introdução ao JSON (https://www.json.org/json-pt.html)
+- `Site` MDN Web Docs: Trabalhando com JSON (https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Scripting/JSON)
+- `Site` MDN Web Docs: JSON.stringify() (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify)
+- `Site` MDN Web Docs: JSON.parse() (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 #### Conteúdos Alura:
 - `Artigo` O que é JSON? (https://www.alura.com.br/artigos/o-que-e-json)
-- `Curso` Curso MySQL e JSON: persistindo JSON de maneira eficiente (https://www.alura.com.br/curso-online-mysql-json-persistencia)
+- `Curso` JavaScript: objetos (https://www.alura.com.br/curso-online-javascript-objetos)
 
 ### Cloud - Fundamentos:
 - Cloud, ou computação em nuvem é a distribuição de serviços de computação pela Internet usando um modelo de preço pago conforme o uso. Uma nuvem é composta de vários recursos de computação, que abrangem desde os próprios computadores (ou instâncias, na terminologia de nuvem) até redes, armazenamento, bancos de dados e o que estiver em torno deles. Ou seja, tudo o que normalmente é necessário para montar o equivalente a uma sala de servidores, ou mesmo um data center completo, estará pronto para ser utilizado, configurado e executado.
@@ -522,35 +491,32 @@
 - Conhecer os maiores provedores de cloud
 - Especializar-se em algum provedor
 #### Conteúdos
-- `Artigo` Computação em nuvem (https://medium.com/sysadminas/computa%C3%A7%C3%A3o-em-nuvem-515930304cf9)
-- `Artigo` O que é cloud? (https://gabriel-faraday.medium.com/o-que-%C3%A9-cloud-991109e708c6)
-- `YouTube` Gabs Ferreira: Por que investir e estudar cloud? (https://www.youtube.com/watch?v=Z45BTNeZ1l0)
-- `YouTube` Andre Iacono: O que é MICROSOFT AZURE? Qual Certificação começar em 2022? (https://www.youtube.com/watch?v=f-oVzkvMwnE)
+- `Artigo` O que é a computação em nuvem? (https://aws.amazon.com/pt/what-is-cloud-computing/)
+- `Artigo` AWS: Comparação entre IaaS, PaaS e SaaS (https://aws.amazon.com/pt/types-of-cloud-computing/)
 - `YouTube` AWS: O que é a AWS? (https://www.youtube.com/watch?v=8JI9wQ8sUdQ)
-- `YouTube` O que é Google Cloud e por que aprender? (https://www.youtube.com/shorts/Lzq3f1DHWcI)
-- `Artigo` AWS vs Google Cloud vs Azure: o que cada um tem de melhor? (https://medium.com/data-hackers/aws-vs-google-cloud-vs-azure-o-que-cada-um-tem-de-melhor-52107174f7b7)
 - `YouTube` Código Fonte TV: Azure (A plataforma Cloud da Microsoft) (https://www.youtube.com/watch?v=YgE-sZaCuJ0)
-- `YouTube` Mundo da Cloud: AWS do Zero ao Expert (https://www.youtube.com/watch?v=HiBCv9DolxI&list=PLtL97Owd1gkQ0dfqGW8OtJ-155Gs67Ecz)
+- `YouTube` Afinal, o que é o Google Cloud? (https://www.youtube.com/watch?v=3_BCvIgpqb0)
+- `Site` Google Cloud: Compare os serviços da AWS e do Azure com o Google Cloud (https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison?hl=pt-br)
 #### Conteúdos Alura:
-- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://www.hipsters.tech/techguide-fundamentos-cloud-hipsters-ponto-tech-348/)
 - `Artigo` Cloud: o que é, História e Guia da computação em nuvem (https://www.alura.com.br/artigos/cloud)
-- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive 005 (https://www.alura.com.br/podcast/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
-- `Podcast` Hipsters.tech: Histórias do Cloud - Hipsters 04 (https://www.alura.com.br/podcast/historias-do-cloud-hipsters-04-a582)
-- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
-- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
-- `Artigo` Terraform: criando máquinas na Azure (https://www.alura.com.br/artigos/terraform-maquinas-na-azure)
 - `YouTube` Alura: O que é cloud? (https://www.YOUTUBE.com/watch?v=wev9fMrg-TU)
+- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://hipsters.network/podcast/extra/hipsterstech/techguide-fundamentos-cloud-hipsters-ponto-tech-348-a1998)
+- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
 - `YouTube` Alura: AWS, Google Cloud e Azure: Por onde começar? | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=z9k6rsdmWc0&t=300s)
+- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
+- `Artigo` Conheça o Microsoft Azure: a ferramenta de nuvem essencial (https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem)
+- `YouTube` CLOUD PARA DEVS: Do Localhost ao Deploy Escalável (https://www.youtube.com/watch?v=EEmt-Jg6Awk)
+- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive #005 (https://hipsters.network/podcast/extra/hipsterstech/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
+- `Podcast` Hipsters.tech: Locaweb: Cloud, hosting e soberania de dados no Brasil – Hipsters Ponto Tech #529 (https://hipsters.network/podcast/extra/hipsterstech/locaweb-cloud-hosting-e-soberania-de-dados-no-brasil-hipsters-ponto-tech-529-a10124)
+- `Curso` Computação em Nuvem: fundamentos, modelos e segurança (https://www.alura.com.br/curso-online-computacao-nuvem-fundamentos-modelos-seguranca)
+- `Curso` Começando em Cloud Computing (https://www.alura.com.br/formacao-cloud-computing)
 - `YouTube` Alura: Certificação em Cloud: Azure, AWS, Google | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=W4K82n_WK5g&t=290s)
-- `Curso` Formação Começando em Cloud Computing (https://cursos.alura.com.br/formacao-cloud-computing)
-- `Curso` Formação Amazon Web Services (https://cursos.alura.com.br/formacao-amazon-web-services)
-- `Curso` Formação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Certificação AWS Certified Cloud Practitioner (https://cursos.alura.com.br/formacao-aws-certified-cloud-practitioner)
-- `Curso` Formação Containers com AWS ECS e EKS (https://cursos.alura.com.br/formacao-containers-aws)
-- `Curso` Formação Google Cloud Platform (https://cursos.alura.com.br/formacao-google-cloud)
-- `Curso` Formação Certificação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Azure (https://cursos.alura.com.br/formacao-conhecendo-azure)
-- `Curso` Formação Certificação AZ-900: Microsoft Azure Fundamentals (https://cursos.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Começando na AWS com Lightsail, EC2, S3, VPC, RDS e DynamoDB (https://www.alura.com.br/formacao-amazon-web-services)
+- `Curso` Certificação AWS Certified Cloud Practitioner (https://www.alura.com.br/formacao-aws-certified-cloud-practitioner)
+- `Curso` Azure (https://www.alura.com.br/formacao-conhecendo-azure)
+- `Curso` Certificação AZ-900: Microsoft Azure Fundamentals (https://www.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Google Cloud Platform (https://www.alura.com.br/formacao-google-cloud)
+- `Curso` Certificação Google Certified Associate Cloud Engineer (https://www.alura.com.br/formacao-google-certified-associate-cloud-engineer)
 ## Habilidade Auxiliar: UX e Design 
 
 ### Design System:
@@ -562,39 +528,24 @@
 - Microinterações
 - Documentação
 #### Conteúdos
-- `Artigo` Design System: o que é e quais os benefícios? (https://medium.com/ipnet-growth-partner/design-system-o-que-e-438773dd811)
-- `Artigo` Afinal, o que é Design System? (https://brasil.uxdesign.cc/afinal-o-que-%C3%A9-design-system-448c257b0021)
-- `Artigo` O que são Design Tokens (https://medium.com/pretux/design-tokens-112b2ee11ddf)
-- `YouTube` Caio Gonzalez: O que é Design System? / Guia para começar o seu próprio Design System (https://www.youtube.com/watch?v=ajqbXpFVaAw)
+- `Site` Padrão Digital de Governo: Sobre o Design System (https://www.gov.br/ds/introducao/sobre)
+- `Site` Material Design 3: Design tokens (em inglês) (https://m3.material.io/foundations/design-tokens/overview)
 #### Conteúdos Alura:
 - `Artigo` O que é Design System? (https://www.alura.com.br/artigos/o-que-e-design-system)
-- `Artigo` Design Systems: exemplos práticos (https://www.alura.com.br/artigos/design-systems-exemplos-praticos)
-- `YouTube` Alura: Design System & Style Guide (https://www.youtube.com/watch?v=rSLvpOqC5wQ)
-- `YouTube` Alura: Design Systems (com Charles Assunção) (https://www.youtube.com/watch?v=MLGFctEtmYQ)
-- `Podcast` Hipsters.tech: Design Systems - Hipsters 170 (https://www.alura.com.br/podcast/hipsterstech-design-systems-hipsters-170-a399)
-- `Podcast` Layers.tech: Design System – Layers ponto tech 36 (https://www.alura.com.br/podcast/layerstech-design-system-layers-ponto-tech-36-a1056)
-- `Curso` Design System: definindo estilos e tokens (https://cursos.alura.com.br/course/design-system-definindo-estilos-tokens)
-- `Curso` Design System: projetando e construindo componentes (https://cursos.alura.com.br/course/design-system-projetando-construindo-componentes)
-- `Curso` Design System: documentando um design system (https://cursos.alura.com.br/course/design-system-documentando-design-system)
-- `Desafio` Experimente o que é ser um(a) profissional de Ux (https://www.alura.com.br/challenges/ux-4)
+- `Artigo` Design tokens: o que são e como contribuem para a acessibilidade (https://www.alura.com.br/artigos/design-tokens)
+- `Artigo` Atomic design no front-end: construa componentes escaláveis e modulares (https://www.alura.com.br/artigos/atomic-design)
+- `Curso` Formação Design System (https://www.alura.com.br/formacao-design-system)
 
 ### Figma - Fundamentos:
 - Figma é uma aplicação web colaborativa para design de interfaces. O conjunto de recursos do Figma se concentra na interface do usuário e no design da experiência do usuário, com ênfase na colaboração em tempo real, utilizando uma variedade de editores de gráficos vetoriais e ferramentas de prototipagem.
 - Criar layouts de páginas e componentes
 #### Conteúdos
-- `Site` Figma Básico - Primeiros passos com Figma (https://www.figma.com/community/file/1190593276621265988)
-- `Artigo` O que é o Figma e por que usar ele? (https://medium.com/nerdzao/o-que-%C3%A9-o-figma-e-por-que-usar-ele-a71fbf1dbdd8)
-- `Artigo` Entenda o que é e como usar o Figma para criar designs (https://blog.b2bstack.com.br/figma/)
-- `YouTube` Marco Bruno: Como usar o Figma! (https://www.youtube.com/watch?v=qoE-2YFeW-Q)
-- `YouTube` 4 Exemplos de Componentes interativos no Figma (https://www.youtube.com/watch?v=mGL3jrY-OBc)
+- `Site` Figma: O que é o Figma? (https://help.figma.com/hc/pt-br/articles/14563969806359)
+- `Site` Figma: Guia do layout automático (https://help.figma.com/hc/pt-br/articles/360040451373)
+- `Site` Figma: Guia de prototipagem (https://help.figma.com/hc/pt-br/articles/360040314193)
 #### Conteúdos Alura:
 - `Artigo` Figma: o que é a ferramenta, Design e uso (https://www.alura.com.br/artigos/figma)
-- `Site` Como Front-End utiliza o Figma - Alura+ (https://cursos.alura.com.br/extra/alura-mais/como-front-end-utiliza-o-figma-c858)
-- `Artigo` Top 5 plugins no Figma para trabalhar com Design System (https://www.alura.com.br/artigos/top-5-plugins-figma-trabalhar-com-design-system)
-- `Artigo` 5 plugins essenciais que você precisa ter no seu Figma (https://www.alura.com.br/artigos/5-plugins-essenciais-do-figma)
-- `Artigo` 10 truques incríveis e pouco conhecidos no Figma (https://www.alura.com.br/artigos/10-truques-incriveis-pouco-conhecidos-figma)
-- `Podcast` Layers.tech: Figma do Design ao Código 03 (https://www.alura.com.br/podcast/layerstech-figma-do-design-ao-codigo-layers-ponto-tech-03-a726)
-- `YouTube` Como fazer estilos locais mais rapidamente no Figma? (https://www.youtube.com/watch?v=fCHd2_lAcQQ)
+- `Artigo` Componentes no Figma: como criar componente e como usar na prática (https://www.alura.com.br/artigos/componentes-figma)
 - `Curso` Formação Figma (https://www.alura.com.br/formacao-figma)
 
 ### Componentes de design:

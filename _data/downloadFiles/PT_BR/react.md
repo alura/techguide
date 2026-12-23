@@ -24,8 +24,7 @@
 - `Alura+` Alura+: Fazendo deploy de um projeto na Vercel (https://cursos.alura.com.br/extra/alura-mais/fazendo-deploy-de-um-projeto-na-vercel-c9239)
 - `Artigo` HTML, CSS e Javascript, quais as diferenças? (https://www.alura.com.br/artigos/html-css-e-js-definicoes)
 - `Curso` Formação HTML e CSS (https://www.alura.com.br/formacao-html-e-css)
-- `Curso` Apostila: Desenvolvimento Web com HTML, CSS e JavaScript (https://www.alura.com.br/apostila-html-css-javascript)
-- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css)
+- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css-netflix)
 
 ### CSS - Fundamentos:
 - Cascading Style Sheets (CSS) é uma linguagem usada para descrever a apresentação de um documento escrito em uma linguagem de marcação como HTML ou XML. CSS pode ser usado para estilos de texto de documentos muito básicos — por exemplo, para alterar a cor e o tamanho de títulos e links. Ele pode ser usado para criar um layout — por exemplo, transformar uma única coluna de texto em um layout com uma área de conteúdo principal e uma barra lateral para informações relacionadas. Pode até ser usado para efeitos como animações.
@@ -55,7 +54,6 @@
 - `YouTube` Rafaella Ballerini: O QUE É CSS? (https://www.youtube.com/watch?v=LWU2OR19ZG4)
 - `YouTube` Rafaella Ballerini: FLEXBOX CSS! Como posicionar elementos na página web - parte 1 (https://www.youtube.com/watch?v=KbjLtEgmZ_E)
 - `YouTube` Rafaella Ballerini: FLEXBOX CSS! Como posicionar elementos na página web - parte 2 (https://www.youtube.com/watch?v=hjz6ezV9_uc)
-- `YouTube` Matheus Castiglioni: Arquitetura CSS - BEM (https://www.youtube.com/watch?v=yKPXW9aSxQI)
 - `YouTube` Matheus Castiglioni: CSS Grid Layout (https://www.youtube.com/watch?v=HBlBNAtFcdw)
 - `YouTube` Mario Souto - Dev Soutinho: Como centralizar no CSS (https://www.youtube.com/watch?v=Cu-HP-gvggg)
 #### Conteúdos Alura:
@@ -63,20 +61,18 @@
 - `Artigo` CSS: o que é, como usar no HTML e um Guia para iniciar (https://www.alura.com.br/artigos/css)
 - `Artigo` HTML, CSS e Javascript, quais as diferenças? (https://www.alura.com.br/artigos/html-css-e-js-definicoes)
 - `Artigo` Guia de unidades no CSS (https://www.alura.com.br/artigos/guia-de-unidades-no-css)
+- `Artigo` Padrão BEM CSS: como criar componentes CSS reutilizáveis usando Block Element Modifier (https://www.alura.com.br/artigos/criando-componentes-css-com-padrao-bem?)
 - `Artigo` CSS: Guia do Flexbox (https://www.alura.com.br/artigos/css-guia-do-flexbox)
 - `Artigo` Como fazer Grids e a Responsividade na Web (https://www.alura.com.br/artigos/como-fazer-grids-e-a-responsividade-na-web)
 - `Artigo` Como criar animações incríveis com CSS (https://www.alura.com.br/artigos/animacoes-com-css)
 - `Artigo` Houdini CSS: um jeito mágico de criar estilos personalizados (https://www.alura.com.br/artigos/houdini-css)
 - `YouTube` Alura: CSS FlexBox: Dicas para começar (https://www.youtube.com/watch?v=326-B1avuYo)
 - `YouTube` Alura: Box Model e Sizing no CSS (https://www.youtube.com/watch?v=qcNUxyOWXIw)
-- `YouTube` Alura: Curso de HTML5 e CSS3 (https://www.youtube.com/watch?v=78AyiuxYceg)
-- `Curso` Apostila: Desenvolvimento Web com HTML, CSS e JavaScript (https://www.alura.com.br/apostila-html-css-javascript)
 - `Curso` Formação HTML e CSS (https://www.alura.com.br/formacao-html-e-css)
 - `Curso` Formação CSS: aprofunde em estilos (https://cursos.alura.com.br/formacao-css-estilos)
 - `Curso` HTML e CSS: responsividade com mobile-first (https://www.alura.com.br/curso-online-html-css-responsividade-mobile-first)
 - `Curso` CSS: cursos para transformar designs com Grid, Flexbox e Sass (https://cursos.alura.com.br/formacao-css-cursos-transformar-designs-grid-flexbox-sass)
-- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css)
-- `Desafio` 7 Days of Code: Responsividade (https://7daysofcode.io/matricula/responsividade)
+- `Desafio` 7 Days of Code: HTML e CSS (https://7daysofcode.io/matricula/html-css-netflix)
 
 ### JavaScript - Fundamentos:
 - JavaScript é a linguagem de programação mais popular do mundo e é uma das principais tecnologias da World Wide Web, juntamente com HTML e CSS. Ela possui tipagem dinâmica, orientação a objetos baseada em protótipos e funções de primeira classe. Ela é multi-paradigma e suporta estilos de programação orientados a eventos, funcionais e imperativos.
@@ -118,9 +114,7 @@
 - `YouTube` Alura: O que é JavaScript? (https://www.youtube.com/watch?v=NaVSbnnV75Q)
 - `YouTube` Alura: Destructuring em JavaScript (https://www.youtube.com/watch?v=f8a-qwKC5yk)
 - `YouTube` Alura: Classes x funções no Javascript (https://www.youtube.com/watch?v=iohhj-k9L6s)
-- `Desafio` 7 Days of Code: JavaScript e DOM (https://7daysofcode.io/matricula/javascript-e-dom)
 - `Desafio` 7 Days of Code: JavaScript e DOM com API (https://7daysofcode.io/matricula/javascript-e-dom-api)
-- `Desafio` 7 Days of Code: JavaScript e DOM - Wordle (https://7daysofcode.io/matricula/javascript-e-dom-wordle)
 
 ### DOM - Fundamentos:
 - O Document Object Model (DOM) é uma interface de programação para documentos web. Ele representa a página para que os programas possam alterar a estrutura, o estilo e o conteúdo do documento. O DOM representa o documento como nós e objetos; dessa forma, linguagens de programação podem interagir com a página.
@@ -150,56 +144,41 @@
 - Comunicação com APIs
 #### Conteúdos
 - `Site` Wikipédia: Aplicativo de página única (SPA) (https://pt.wikipedia.org/wiki/Aplicativo_de_p%C3%A1gina_%C3%BAnica)
-- `Site` MDN Web Docs: SPA (Single-page application) (inglês) (https://developer.mozilla.org/en-US/docs/Glossary/SPA)
-- `Artigo` What I wish I had known about SPAs (inglês) (https://stackoverflow.blog/2021/12/28/what-i-wish-i-had-known-about-single-page-applications/)
+- `Site` Microsoft Learn: Escolher entre aplicativos Web tradicionais e SPAs (https://learn.microsoft.com/pt-br/dotnet/architecture/modern-web-apps-azure/choose-between-traditional-web-and-single-page-apps)
+- `Site` MDN Web Docs: Usando Fetch (https://developer.mozilla.org/pt-BR/docs/Web/API/Fetch_API/Using_Fetch)
+- `Site` React Router: Routing (inglês) (https://reactrouter.com/start/declarative/routing)
 #### Conteúdos Alura:
-- `Podcast` Hipsters.tech: Single Page Applications (https://www.hipsters.tech/single-page-applications-hipsters-16/)
-- `YouTube` Alura: O que é uma Single-Page Application? (SPA) (https://www.youtube.com/watch?v=opxYpCKzlLk)
-- `YouTube` Alura: Como configurar o React Router para sua SPA (https://www.youtube.com/watch?v=4Tb8dp5GYqI)
-- `Curso` Imersão React: AluraCord - Aula 02 (https://cursos.alura.com.br/imersoes/aulas/aula-02-state-novas-paginas-e-navegacao-spa-vs-a-tradicional-c69)
-- `Site` Primeiras aulas do curso React Router: navegação em uma SPA (https://www.alura.com.br/conteudo/react-router-navegacao-spa)
-- `Curso` Curso React: desenvolvendo em React Router com JavaScript (https://cursos.alura.com.br/course/React-desenvolvendo-react-router-javaScript)
-- `Curso` Curso React: conhecendo a biblioteca React Router (https://www.alura.com.br/curso-online-react-biblioteca-react-router)
+- `Artigo` CSR, SSR e SSG: entenda as diferenças e aplicações (https://www.alura.com.br/artigos/csr-ssr-ssg)
+- `Curso` React: construindo SPAs com React router (https://www.alura.com.br/curso-online-react-construindo-spas-react-router)
 
 ### React - Componentes:
 - O React permite definir componentes como classes ou funções. Componentes definidos como classes fornecem mais recursos. Eles aceitam entradas arbitrárias (chamadas "props") e retornam elementos React descrevendo o que deve aparecer na tela.
 - Para que servem e como funcionam componentes
 - Conhecer a biblioteca Styled Components
 #### Conteúdos
-- `Artigo` Criando Styled Components Com React (https://blog.matheuscastiglioni.com.br/criando-styled-components-com-react/)
-- `Site` React: Documentação - Componentes e Props (https://pt-br.reactjs.org/docs/components-and-props.html#gatsby-focus-wrapper)
-- `Site` MDN Web Docs: Começando com React - Explorando seu primeiro componente React (https://developer.mozilla.org/pt-BR/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started#explorando_seu_primeiro_componente_react_%E2%80%94_%3Capp%3E)
-- `YouTube` Mario Souto - Dev Soutinho: CSS-in-JS na prática! Criando componentes com React e CSS no NextJS (https://www.youtube.com/watch?v=aDKxJfJiM28)
+- `Site` React: Seu Primeiro Componente (https://pt-br.react.dev/learn/your-first-component)
+- `Site` React: Renderização condicional (https://pt-br.react.dev/learn/conditional-rendering)
+- `Site` React: Renderizando Listas (https://pt-br.react.dev/learn/rendering-lists)
+- `Site` React: Pensando em React (https://pt-br.react.dev/learn/thinking-in-react)
+- `Site` React: Component (componentes de classe) (https://pt-br.react.dev/reference/react/Component)
 #### Conteúdos Alura:
-- `Artigo` React: o que é, como funciona e um Guia dessa popular ferramenta JS (https://www.alura.com.br/artigos/react-js)
-- `Artigo` Utilizando o Vite para criar uma aplicação React com TypeScript (https://www.alura.com.br/artigos/vite-criar-aplicacao-react-typescript)
-- `Artigo` Componentes React com TypeScript (https://www.alura.com.br/artigos/componentes-react-typescript)
+- `Curso` React: aprenda a pensar em componentes (https://www.alura.com.br/curso-online-react-aprenda-pensar-componentes)
+- `Curso` React: como os componentes funcionam (https://www.alura.com.br/curso-online-react-componentes-funcionam)
 - `Artigo` React: estratégias para componentes escaláveis (https://www.alura.com.br/artigos/componentes-do-react)
-- `Site` Ciclo de vida de um componente React (https://cursos.alura.com.br/extra/alura-mais/ciclo-de-vida-de-um-componente-react-c1333)
-- `Curso` Curso React: desenvolvendo com JavaScript (https://cursos.alura.com.br/course/react-desenvolvendo-javascript)
-- `Curso` Curso React: como os componentes funcionam (https://www.alura.com.br/curso-online-react-componentes-funcionam)
-- `Curso` Curso React: React: estilize componentes com Styled Components e manipule arquivos estáticos (https://www.alura.com.br/curso-online-react-estilize-componentes-styled-components-manipule-arquivos-estaticos)
-- `Curso` Formação Explore React com JavaScript (https://cursos.alura.com.br/formacao-react-javascript)
-- `Curso` Imersão React: AluraFlix (https://cursos.alura.com.br/imersoes/aulas/aula-1-react-components-e-aluraflix-c18)
-- `Curso` Imersão React: AluraQuiz (https://cursos.alura.com.br/imersoes/aulas/aula-1-react-styled-components-e-next-js-c33)
-- `Curso` Imersão React: AluraKut (https://cursos.alura.com.br/imersoes/aulas/aula-1-components-com-react-styled-components-e-nextjs-c53)
-- `Curso` Imersão React: AluraCord (https://cursos.alura.com.br/imersoes/aulas/aula-01-criando-o-nosso-projeto-aluracord-c68)
+- `Curso` React: estilize componentes com Styled Components e manipule arquivos estáticos (https://www.alura.com.br/curso-online-react-estilize-componentes-styled-components-manipule-arquivos-estaticos)
 
 ### React - Props:
 - Props são um objeto que é injetado em componentes e fornece alguns dados que podem ser compartilhados entre outros componentes em um fluxo de dados unidirecional, de um elemento pai para um elemento filho. Props são de somente leitura.
 - Como passar props
 - Como manipular props
 #### Conteúdos
-- `Site` React: Documentação - Componentes e Props (https://react.dev/learn/passing-props-to-a-component)
-- `Site` React: Documentação - Render Props (https://pt-br.reactjs.org/docs/render-props.html#gatsby-focus-wrapper)
-- `Site` MDN React Props (https://www.w3schools.com/react/react_props.asp)
-- `Site` MDN Web Docs: Começando com React - Variáveis e props (https://developer.mozilla.org/pt-BR/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started#vari%C3%A1veis_e_props)
+- `Site` React: Passando Props a um Componente (https://pt-br.react.dev/learn/passing-props-to-a-component)
+- `Site` React: Mantendo Componentes Puros (https://pt-br.react.dev/learn/keeping-components-pure)
 #### Conteúdos Alura:
-- `Artigo` React: o que é, como funciona e um Guia dessa popular ferramenta JS (https://www.alura.com.br/artigos/react-js)
-- `Curso` Curso React: desenvolvendo com JavaScript (https://cursos.alura.com.br/course/react-desenvolvendo-javascript)
-- `Curso` Formação Explore React com JavaScript (https://cursos.alura.com.br/formacao-react-javascript)
-- `Curso` Curso React: escrevendo com Typescript (https://www.alura.com.br/curso-online-react-modernizando-escrever-typescript)
-- `Curso` Imersão React: ALURATUBE (https://cursos.alura.com.br/imersoes/aulas/aula-02-entendendo-state-e-fazendo-a-busca-do-aluratube-c94)
+- `Curso` React: construindo componentes com JSX (https://www.alura.com.br/curso-online-react-construindo-componentes-jsx)
+- `Curso` React 19: JSX, componentes, form action e useState (https://www.alura.com.br/curso-online-react-19-jsx-componentes-form-action-usestate)
+- `Artigo` Componentes React com TypeScript (https://www.alura.com.br/artigos/componentes-react-typescript)
+- `Artigo` Prop Drilling: o que é? (https://www.alura.com.br/artigos/prop-drilling-no-react-js)
 
 ### React Hooks - State:
 - O hook React `useState` nos permite rastrear o estado em um componente de função. O hook `useState` pode ser usado para acompanhar strings, números, booleanos, arrays, objetos, etc.
@@ -207,19 +186,16 @@
 - Manipular variáveis
 - Atualizar o valor de elementos
 #### Conteúdos
-- `Site` React: Documentação - Introdução aos Hooks (https://pt-br.react.dev/reference/react)
-- `Artigo` Qual o tipo de um React Hook? (https://www.alura.com.br/artigos/qual-tipo-react-hook)
-- `Site` React: Documentação - Usando o State do Hook (https://react.dev/learn/state-a-components-memory)
-- `Site` MDN Web Docs: React interactivity: Events and state (inglês) (https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_interactivity_events_state#state_and_the_usestate_hook)
-- `Artigo` Primeiros passos com React Hooks — useState (https://medium.com/@devjpnobrega/primeiros-passos-com-react-hooks-usestate-aa4eeeec5f4e)
+- `Site` React: Respondendo a Eventos (https://pt-br.react.dev/learn/responding-to-events)
+- `Site` React: State - A Memória de um Componente (https://pt-br.react.dev/learn/state-a-components-memory)
+- `Artigo` Kinsta: Iniciando Com o Hook useState no React (https://kinsta.com/pt/blog/usestate-react/)
+- `Site` React: Atualizando Objetos no State (https://pt-br.react.dev/learn/updating-objects-in-state)
+- `Site` React: Atualizando Arrays no Estado (https://pt-br.react.dev/learn/updating-arrays-in-state)
+- `Site` React: useState (https://pt-br.react.dev/reference/react/useState)
 #### Conteúdos Alura:
-- `Artigo` React Hooks: o que é e como eles funcionam (https://www.alura.com.br/artigos/react-hooks)
-- `Artigo` React: o que é, como funciona e um Guia dessa popular ferramenta JS (https://www.alura.com.br/artigos/react-js)
 - `YouTube` Alura: useState - aprenda o React Hook neste tutorial (https://www.youtube.com/watch?v=KdQa4Rd6K1A)
-- `Curso` Imersão React: AluraCord - Aula 02 (https://cursos.alura.com.br/imersoes/aulas/aula-02-state-novas-paginas-e-navegacao-spa-vs-a-tradicional-c69)
-- `Curso` Curso React: desenvolvendo com JavaScript (https://cursos.alura.com.br/course/react-desenvolvendo-javascript)
-- `Curso` Formação Explore React com JavaScript (https://cursos.alura.com.br/formacao-react-javascript)
-- `Curso` Curso React: escrevendo com Typescript (https://www.alura.com.br/curso-online-react-modernizando-escrever-typescript)
+- `Curso` React: utilizando hooks para gerenciar estados (https://www.alura.com.br/curso-online-react-utilizando-hooks-gerenciar-estados)
+- `Artigo` Qual o tipo de um React Hook? (https://www.alura.com.br/artigos/qual-tipo-react-hook)
 
 ### Criando uma aplicação React:
 - Estruturar um novo projeto React
@@ -252,19 +228,13 @@
 - Acessar as props de um elemento
 - Fazer chamadas a APIs
 #### Conteúdos
-- `Site` React: Documentação - Introdução aos Hooks (https://pt-br.react.dev/reference/react)
-- `Site` React: Documentação - Usando Effect Hook (Hook de Efeito) (https://react.dev/reference/react/useEffect)
-- `Artigo` Entenda como funciona o useEffect (https://medium.com/reactbrasil/entenda-como-funciona-o-useeffect-e743b86f104)
-- `Artigo` Um guia completo para useEffect (https://overreacted.io/pt-br/a-complete-guide-to-useeffect/)
-- `Artigo` Entenda de vez o hook useEffect e Transforme Seu Código React (https://medium.com/@marcosviniciosneves/entenda-de-vez-o-hook-useeffect-e-transforme-seu-c%C3%B3digo-react-39245296ef7e)
+- `Site` React: Synchronizing with Effects (https://pt-br.react.dev/learn/synchronizing-with-effects)
+- `Artigo` Kinsta: Desmistificando o Hook useEffect do React (https://kinsta.com/pt/blog/react-useeffect/)
+- `Site` React: useEffect (https://pt-br.react.dev/reference/react/useEffect)
+- `Site` React: Talvez você não precise de um Effect (https://pt-br.react.dev/learn/you-might-not-need-an-effect)
 #### Conteúdos Alura:
-- `Artigo` React Hooks: o que é e como eles funcionam (https://www.alura.com.br/artigos/react-hooks)
-- `Artigo` React: o que é, como funciona e um Guia dessa popular ferramenta JS (https://www.alura.com.br/artigos/react-js)
-- `Curso` Imersão React: AluraQuiz - Aula 03 (https://cursos.alura.com.br/imersoes/aulas/aula-3-inputs-e-pagina-de-quiz-c35)
-- `Curso` Imersão React: AluraKut - Aula 02 (https://cursos.alura.com.br/imersoes/aulas/aula-2-react-state-e-o-primeiro-formulario-c54)
-- `Curso` Curso React: desenvolvendo com JavaScript (https://cursos.alura.com.br/course/react-desenvolvendo-javascript)
-- `Curso` Formação Explore React com JavaScript (https://cursos.alura.com.br/formacao-react-javascript)
-- `Curso` Curso React: escrevendo com Typescript (https://www.alura.com.br/curso-online-react-modernizando-escrever-typescript)
+- `Artigo` React Hooks: o que é e como funcionam? (https://www.alura.com.br/artigos/react-hooks)
+- `Curso` React: praticando o consumo de APIs (https://www.alura.com.br/curso-online-react-praticando-consumo-apis)
 ## Nivel 2
 
 ### React Hooks - Memo:
@@ -272,87 +242,71 @@
 - Controlar o estado de variáveis externas
 - Evitar cálculos caros em cada renderização
 #### Conteúdos
-- `Site` React: Documentação - useMemo (https://pt-br.react.dev/reference/react/useMemo)
-- `Artigo` React.useMemo na prática (https://medium.com/reactbrasil/react-usememo-na-pr%C3%A1tica-692110771c01)
+- `Site` React: useMemo (https://pt-br.react.dev/reference/react/useMemo)
 - `Artigo` Diminuindo Processamento com useMemo em React (https://blog.matheuscastiglioni.com.br/diminuindo-processamento-com-use-memo-em-react/)
-- `Site` useHooks.com: useMemo (inglês) (https://usehooks.com/useMemo/)
-- `YouTube` React Floripa: Os mitos sobre useMemo e useCallback (https://www.youtube.com/watch?v=ZntFz_DDakQ)
+- `Site` React: memo (https://pt-br.react.dev/reference/react/memo)
 #### Conteúdos Alura:
 - `YouTube` Alura: useMemo - aplicação React JS com mais performance (https://www.youtube.com/watch?v=CkGh3NM6NuQ)
-- `YouTube` Alura: Hook useCallback x useMemo - performance no React (https://www.youtube.com/watch?v=VVmGrEZoBvM)
-- `Curso` Curso React: otimizando a performance (https://cursos.alura.com.br/course/react-otimizando-performance)
+- `Curso` React: otimizando a performance (https://www.alura.com.br/curso-online-react-otimizando-performance)
 
 ### React Hooks - Callback:
 - O hook React `useCallback` retorna uma função de callback memoizada.
 - Retornar uma versão memoizada do callback caso as entradas tenham sido alteradas
 #### Conteúdos
-- `Site` React: Documentação - useCallback (https://pt-br.react.dev/reference/react/useCallback)
-- `Artigo` Primeiros passos com React Hooks — useMemo e useCallback (https://medium.com/@devjpnobrega/primeiros-passos-com-react-hooks-usememo-e-usecallback-13d54da4f9ba)
-- `YouTube` React Floripa: Os mitos sobre useMemo e useCallback (https://www.youtube.com/watch?v=ZntFz_DDakQ)
-- `Artigo` Your Guide to React.useCallback() (inglês) (https://dmitripavlutin.com/dont-overuse-react-usecallback/)
+- `Site` React: useCallback (https://pt-br.react.dev/reference/react/useCallback)
+- `Artigo` Kinsta: Como Usar o Hook useCallback do React (https://kinsta.com/pt/blog/usecallback-react/)
+- `Artigo` OpenReplay: React Compiler vs Memoização Manual (https://blog.openreplay.com/pt/react-compiler-vs-memoization-manual/)
 #### Conteúdos Alura:
 - `YouTube` Alura: Hook useCallback x useMemo - performance no React (https://www.youtube.com/watch?v=VVmGrEZoBvM)
-- `Curso` Curso React: otimizando a performance (https://cursos.alura.com.br/course/react-otimizando-performance)
+- `Curso` React: lidando com padrões e otimizações para aplicações web robustas (https://www.alura.com.br/curso-online-padroes-otimizacoes-aplicacoes-robustas)
 
 ### React Hooks - Ref:
 - O hook `useRef` permite que você persista valores entre renderizações.
 - Criar objetos mutáveis
 #### Conteúdos
-- `Site` React: Documentação - useRef (https://pt-br.react.dev/reference/react/useRef)
-- `Artigo` Conhecendo o useRef do React (https://medium.com/@guigaoliveira_/conhecendo-o-useref-do-react-9d67e66)
-- `Artigo` Primeiros passos com React Hooks — useMemo e useCallback (https://medium.com/@devjpnobrega/primeiros-passos-com-react-hooks-usememo-e-usecallback-13d54da4f9ba)
-- `Artigo` The Complete Guide to useRef() and Refs in React (inglês) (https://dmitripavlutin.com/react-useref-guide/)
+- `Site` React: Referenciando valores com Refs (https://pt-br.react.dev/learn/referencing-values-with-refs)
+- `Artigo` Kinsta: Entendendo o Hook useRef no React (https://kinsta.com/pt/blog/hook-useref-no-react/)
+- `Site` React: Manipulating the DOM with Refs (https://pt-br.react.dev/learn/manipulating-the-dom-with-refs)
+- `Site` React: useRef (https://pt-br.react.dev/reference/react/useRef)
 #### Conteúdos Alura:
-- `YouTube` useRef: como funciona esse React Hook | #AluraMais (https://youtu.be/BwRxBGsT_f0?si=hxzvPvFoOywZBZ9M)
-- `Curso` Curso React: otimizando a performance (https://cursos.alura.com.br/course/react-otimizando-performance)
+- `YouTube` Alura: useRef - como funciona esse React Hook (https://www.youtube.com/watch?v=BwRxBGsT_f0)
+- `Curso` React com Typescript: aplique Hooks e Context API tipados (https://www.alura.com.br/curso-online-react-typescript-aplique-hooks-context-api-tipados)
 
 ### React - Bibliotecas de Design System:
 - Criar e manter bibliotecas que serão consumidas e usadas como padrão para a construção de um projeto
 #### Conteúdos
-- `Artigo` Criando uma biblioteca de Design System utilizando React (https://medium.com/iclubs/criando-uma-biblioteca-de-design-system-utilizando-react-214f31219a33)
-- `Artigo` Aplicando Design System com Styled Components em ReactJS (https://medium.com/gbtech/aplicando-design-system-com-styled-components-em-reactjs-49e9f40e9bc)
-- `YouTube` Caio Gonzalez: O que é Design System? / Guia para começar o seu próprio design system (https://www.youtube.com/watch?v=ajqbXpFVaAw)
+- `Site` Material UI: Overview (inglês) (https://mui.com/material-ui/getting-started/)
+- `Site` shadcn/ui: Introduction (inglês) (https://ui.shadcn.com/docs)
+- `Site` Storybook: Tutorial do Storybook para o React (https://storybook.js.org/tutorials/intro-to-storybook/react/pt/get-started/)
 #### Conteúdos Alura:
-- `Artigo` O que é Design System? (https://www.alura.com.br/artigos/o-que-e-design-system)
 - `Artigo` Design Systems: exemplos práticos (https://www.alura.com.br/artigos/design-systems-exemplos-praticos)
+- `Curso` React: criando um Design System com TailwindCSS (https://www.alura.com.br/curso-online-react-criando-design-system-tailwind)
+- `Curso` React: desenvolvendo design systems modulares com Turborepo (https://www.alura.com.br/curso-online-react-desenvolvendo-design-systems-modulares-turborepo)
 - `Artigo` Como publicar uma biblioteca de hooks React no npm usando Turborepo (https://www.alura.com.br/artigos/lib-de-hooks-com-turborepo)
-- `Artigo` Atomic design no front-end: construa componentes escaláveis e modulares (https://www.alura.com.br/artigos/atomic-design)
-- `YouTube` Alura: Design System & Style Guide (https://www.youtube.com/watch?v=rSLvpOqC5wQ)
-- `YouTube` Alura: Design Systems (com Charles Assunção) (https://www.youtube.com/watch?v=MLGFctEtmYQ)
-- `YouTube` Alura: O que é Design System? | Hipsters.Talks (https://www.youtube.com/watch?v=LNQ4fZbjqWM)
-- `Podcast` Hipsters.tech: Design Systems - Hipsters 170 (https://www.alura.com.br/podcast/hipsterstech-design-systems-hipsters-170-a399)
-- `Podcast` Layers.tech: Design System – Layers ponto tech 36 (https://www.alura.com.br/podcast/layerstech-design-system-layers-ponto-tech-36-a1056)
-- `Curso` Curso React: criando um Design System com TailwindCSS (https://cursos.alura.com.br/course/react-criando-design-system-tailwind)
-- `Curso` Curso React: desenvolvendo design systems modulares com Turborepo (https://cursos.alura.com.br/course/react-desenvolvendo-design-systems-modulares-turborepo)
-- `Curso` Formação Next.js e Tailwind: construindo um design system (https://cursos.alura.com.br/formacao-next-js-tailwind-design-system)
-- `Curso` Formação Construa um Design System com React, Turborepo e Storybook (https://cursos.alura.com.br/formacao-design-system-react-turborepo-storybook)
 
 ### React Developer Tools:
 - React Developer Tools é usado para inspecionar componentes do React, editar props e estado, e também para identificar problemas de desempenho.
 - Executar o 'debugging' de aplicações
 #### Conteúdos
-- `Site` Extensão React Developer Tools para o Google Chrome (https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
-- `Site` Documentação: Analisando componentes com o DevTools Profiler (https://pt-br.reactjs.org/docs/optimizing-performance.html#profiling-components-with-the-devtools-profiler)
-- `Artigo` O que é React Developer Tool? (https://acervolima.com/o-que-e-react-developer-tool/)
-- `Artigo` Debug React applications with React DevTools (inglês) (https://blog.logrocket.com/debug-react-applications-with-the-new-react-devtools/)
-- `YouTube` Rubens Guimarães: Depuração no React com o React Developer Tools (https://www.youtube.com/watch?v=GHoeoW88Jis)
+- `Site` React: Ferramenta de desenvolvedor do React (https://pt-br.react.dev/learn/react-developer-tools)
+- `Artigo` DebugBear: Getting Started with React DevTools in Chrome (inglês) (https://www.debugbear.com/blog/react-devtools)
+- `Site` React: React Performance tracks (https://pt-br.react.dev/reference/dev-tools/react-performance-tracks)
 #### Conteúdos Alura:
-- `Curso` Curso React: otimizando a performance (https://www.alura.com.br/curso-online-react-otimizando-performance)
-- `Curso` React Vite: monitorando aplicações com New Relic (https://cursos.alura.com.br/course/react-vite-monitorando-aplicacoes-new-relic)
+- `Artigo` Next: um guia de como depurar aplicações web (https://www.alura.com.br/artigos/depurar-aplicacoes-nextjs)
+- `Curso` React: identificando problemas de performance com o Google Lighthouse (https://www.alura.com.br/curso-online-react-identificando-problemas-performance-google-lighthouse)
+- `Curso` React: implementado técnicas modernas de Debugging e Release com Next.js (https://www.alura.com.br/curso-online-react-tecnicas-modernas-debugging-release-nextjs)
 
 ### Versionamento Semântico para Front-end:
 - SemVer (Versionamento Semântico) é um conjunto simples de regras e requisitos que ditam como os números de versão são atribuídos e incrementados.
 - Organizar as dependências de um projeto
 #### Conteúdos
 - `Site` Documentação: Versionamento Semântico (https://semver.org/lang/pt-BR/)
-- `Artigo` Versionamento semântico - O que é e como usar (https://imasters.com.br/codigo/versionamento-semantico-o-que-e-e-como-usar)
+- `Site` npm Docs: About semantic versioning (inglês) (https://docs.npmjs.com/about-semantic-versioning/)
 - `Artigo` Criando e automatizando o versionamento semântico de projetos NodeJS (https://dev.to/wnqueiroz/criando-e-automatizando-o-versionamento-semantico-de-projetos-nodejs-3ogj)
-- `YouTube` Mario Souto - Dev Soutinho: Como padronizar commits? Conventional Commits + Semantic Release (https://www.youtube.com/watch?v=1eTofdmfq1g)
-- `YouTube` Filho da nuvem: O que é SEMVER e como entender versões de bibliotecas? (https://www.youtube.com/watch?v=sgheXCK-Rfw)
 #### Conteúdos Alura:
-- `Artigo` Git Flow: entenda o que é, como e quando utilizar (https://www.alura.com.br/artigos/git-flow-o-que-e-como-quando-utilizar)
 - `Artigo` Versionamento Semântico (SemVer): uma breve introdução (https://www.alura.com.br/artigos/versionamento-semantico-breve-introducao)
 - `Artigo` Simplificando o controle de versão com Conventional Commits (https://www.alura.com.br/artigos/simplificando-controle-versao-conventional-commits)
+- `Curso` React: publicando pacotes no npm com versionamento semântico (https://www.alura.com.br/curso-online-react-publicando-pacotes-npm-versionamento-semantico)
 
 ### CSS-in-JS:
 - CSS-in-JS refere-se a um padrão onde o CSS é composto usando JavaScript em vez de ser definido em arquivos externos.
@@ -360,46 +314,37 @@
 - Utilizar styled-components
 - Conhecer Styled-JSX
 #### Conteúdos
-- `Site` React: Documentação - Estilização e CSS (https://pt-br.reactjs.org/docs/faq-styling.html)
-- `Site` Styled Components Documentation (inglês) (https://styled-components.com/docs/basics#motivation)
-- `Site` Microsoft Docs: Edição de estilo das estruturas CSS-in-JS (https://docs.microsoft.com/pt-br/microsoft-edge/devtools-guide-chromium/css/css-in-js)
-- `Site` Criando Styled Components Com React - Blog do Matheus Castiglioni (https://blog.matheuscastiglioni.com.br/criando-styled-components-com-react/)
-- `Site` Chrome Developers: CSS-in-JS support in DevTools (inglês) (https://developer.chrome.com/blog/css-in-js/)
-- `YouTube` Mario Souto - Dev Soutinho: Os poderes do CSS in JS (https://www.youtube.com/watch?v=QdfjWRc4ySA)
-- `YouTube` Mario Souto - Dev Soutinho: CSS-in-JS na prática! Criando componentes com React e CSS no NextJS (https://www.youtube.com/watch?v=aDKxJfJiM28)
-- `Artigo` A Thorough Analysis of CSS-in-JS (inglês) (https://css-tricks.com/a-thorough-analysis-of-css-in-js/)
+- `Site` Microsoft Learn: Edição de estilo das estruturas CSS-in-JS (https://learn.microsoft.com/pt-br/microsoft-edge/devtools/css/css-in-js)
+- `Site` Styled Components: The Basics (inglês) (https://styled-components.com/docs/basics)
+- `Site` Next.js: How to use CSS-in-JS libraries (inglês) (https://nextjs.org/docs/app/guides/css-in-js)
+- `Artigo` O Estado do CSS-in-JS em 2026 (https://blog.openreplay.com/pt/estado-css-in-js-2026/)
 #### Conteúdos Alura:
 - `Artigo` CSS com NextJS (https://www.alura.com.br/artigos/css-com-next-js)
-- `Curso` Imersão React: AluraCord - Aula 01 (https://cursos.alura.com.br/imersoes/aulas/aula-01-criando-o-nosso-projeto-aluracord-c68)
-- `Curso` Curso React: estilize componentes com Styled Components e manipule arquivos estáticos (https://www.alura.com.br/curso-online-react-estilize-componentes-styled-components-manipule-arquivos-estaticos)
-- `Curso` Curso React: desenvolvendo componentes customizados e acessíveis com Emotion (https://cursos.alura.com.br/course/react-componentes-customizados-acessiveis-emotion)
+- `Curso` React: desenvolvendo componentes customizados e acessíveis com Emotion (https://www.alura.com.br/curso-online-react-componentes-customizados-acessiveis-emotion)
 
 ### Styled Components:
 - Lidar com código CSS em componentes
 #### Conteúdos
 - `Artigo` Criando Styled Components Com React (https://blog.matheuscastiglioni.com.br/criando-styled-components-com-react/)
 - `Site` Documentação - Styled Components (inglês) (https://styled-components.com/docs)
-- `YouTube` Mario Souto - Dev Soutinho: Styled Components, por onde começar? Os poderes do CSS in JS (https://www.youtube.com/watch?v=QdfjWRc4ySA)
-- `YouTube` Mario Souto - Dev Soutinho: Como começar a estruturar um projeto React? com NextJS, Styled Components (https://www.youtube.com/watch?v=mJK5oGixSYo)
-- `YouTube` Marco Bruno: Como usar styled-compoents - Introdução (https://www.youtube.com/watch?v=B9z51O1ctzU)
-- `YouTube` BrasilJS: Efeito Stagger com React e Styled Components (https://www.youtube.com/watch?v=HGrXz6vHngI)
+- `Site` Styled Components: Advanced Usage (inglês) (https://styled-components.com/docs/advanced)
+- `Artigo` Styled Components: Celebrating a Decade (inglês) (https://styled-components.com/blog/celebrating-a-decade-of-styled-components)
 #### Conteúdos Alura:
 - `Artigo` React: componentes com Styled Components (https://www.alura.com.br/artigos/react-componentes-com-styled-components)
-- `Site` Primeiras aulas do curso React: abstraindo seu CSS com Styled Components (https://www.alura.com.br/conteudo/react-styled-components)
-- `Curso` Curso React: abstraindo seu CSS com Styled Components (https://www.alura.com.br/curso-online-react-styled-components)
+- `Curso` React: abstraindo seu CSS com Styled Components (https://www.alura.com.br/curso-online-react-styled-components)
+- `Curso` React: desenvolvendo design tokens com styled-components (https://www.alura.com.br/curso-online-react-desenvolvendo-design-tokens-styled-components)
+- `Curso` React: integrando temas com styled-components (https://www.alura.com.br/curso-online-react-integrando-temas-styled-components)
 
 ### React - Roteamento web:
 - Manipular a navegação entre interfaces e componentes
 #### Conteúdos
-- `Site` Documentação: Divisão de Código Baseada em Rotas (https://pt-br.reactjs.org/docs/code-splitting.html#route-based-code-splitting)
-- `Artigo` Roteamento no React com os poderes do React Router v4 (https://medium.com/collabcode/roteamento-no-react-com-os-poderes-do-react-router-v4-fbc191b9937d)
-- `Artigo` ReactJs: Manipulando rotas com react-router (https://ateliware.com/blog/react-router)
-- `Artigo` Tutorial de React Router (https://www.freecodecamp.org/portuguese/news/tutorial-de-react-router-como-usar-render-redirect-switch-link-e-mais-com-exemplos-de-codigo/)
-- `YouTube` Kevin Beltrão: Rotas com React Router Dom (https://www.youtube.com/watch?v=9pB_lwmLc74)
+- `Site` React Router: Installation (inglês) (https://reactrouter.com/start/declarative/installation)
+- `Site` React Router: Navigating (inglês) (https://reactrouter.com/start/declarative/navigating)
+- `Site` React Router: URL Values (inglês) (https://reactrouter.com/start/declarative/url-values)
+- `Site` React Router: Picking a Mode (inglês) (https://reactrouter.com/start/modes)
 #### Conteúdos Alura:
-- `YouTube` Alura: Como configurar o React Router para sua SPA (https://www.youtube.com/watch?v=4Tb8dp5GYqI)
-- `Curso` Curso React: desenvolvendo em React Router com JavaScript (https://cursos.alura.com.br/course/React-desenvolvendo-react-router-javaScript)
-- `Curso` Curso React: conhecendo a biblioteca React Router (https://www.alura.com.br/curso-online-react-biblioteca-react-router)
+- `Curso` React: desenvolvendo em React Router com JavaScript (https://www.alura.com.br/curso-online-React-desenvolvendo-react-router-javaScript)
+- `Curso` React: modernizando rotas e dados com Remix (https://www.alura.com.br/curso-online-react-modernizando-rotas-dados-remix)
 
 ### React - Gerenciamento de Estados:
 - O gerenciamento de estado em React é a prática de controlar e atualizar os dados de uma aplicação React para garantir que os componentes tenham acesso às informações necessárias. Isso é essencial para criar aplicativos interativos e dinâmicos.
@@ -408,31 +353,17 @@
 - Otimiza a renderização, garantindo que apenas as partes relevantes da interface do usuário sejam atualizadas.
 - Torna o código mais organizado e fácil de entender, especialmente em aplicativos complexos.
 #### Conteúdos
-- `Site` Passando dados profundamente com contexto (inglês) (https://react.dev/learn/passing-data-deeply-with-context)
-- `Artigo` Redux-Saga: Gerenciando efeitos e ações (https://oieduardorabelo.medium.com/redux-saga-gerenciando-efeitos-f518a31c744e)
-- `Artigo` Recoil.js — Gerenciamento de Estado de Alto Desempenho para React Simplificado (inglês) (https://medium.com/weekly-webtips/recoil-js-high-performance-state-management-for-react-simplified-cb520464a667)
-- `YouTube` A Context API é um state management?! A forma CORRETA de utilizar a CONTEXT API do React.js (https://youtu.be/06_575UN55A?si=eMQQ1lz62BYYa5Y-)
-- `YouTube` Redux // Dicionário do Programador - Código Fonte TV (https://youtu.be/kAOzxQp6AKE?si=bpYO9rIG6QbPnwO7)
+- `Site` React: Gerenciando o Estado (https://pt-br.react.dev/learn/managing-state)
+- `Site` React: Passando dados profundamente com contexto (https://pt-br.react.dev/learn/passing-data-deeply-with-context)
+- `Site` Redux Toolkit: Getting Started (inglês) (https://redux.js.org/toolkit/introduction/getting-started)
+- `Site` Zustand: Introduction (inglês) (https://zustand.docs.pmnd.rs/learn/getting-started/introduction)
+- `Site` TanStack Query: Overview (inglês) (https://tanstack.com/query/latest/docs/framework/react/overview)
 #### Conteúdos Alura:
-- `Site` Primeiras aulas do curso de React: gerenciamento de estados globais com ContextAPI (https://www.alura.com.br/conteudo/react-context-estados-globais-contextapi)
-- `Artigo` Context API e TypeScript: como utilizar o superpoder desta dupla (https://www.alura.com.br/artigos/context-api-typescript-utilizar-superpoder-dupla)
-- `Artigo` Estados globais: diferenças entre Redux e Context API (https://www.alura.com.br/artigos/estados-globais-diferencas-redux-context-api)
-- `Artigo` React e Context API: testes de unidade (https://www.alura.com.br/artigos/react-context-api-testes-de-unidade)
 - `Artigo` Guia de bibliotecas para lidar com gerenciamento de estados em projetos React (https://www.alura.com.br/artigos/guia-de-bibliotecas-react)
-- `Artigo` Redux: desvendando a arquitetura com Flux (https://www.alura.com.br/artigos/redux-desvendando-arquitetura-flux)
-- `Artigo` Ainda vale a pena aprender Redux? – vem ver nossa opinião e o motivo dela (https://www.alura.com.br/artigos/vale-a-pena-aprender-redux)
-- `Artigo` Controlando múltiplas instâncias dinâmicas com atomFamily e selectorFamily (https://www.alura.com.br/artigos/atom-selector-family/)
-- `Artigo` Observando os estados de uma aplicação React com a biblioteca MobX (https://www.alura.com.br/artigos/mobx)
-- `Curso` Curso de React: gerenciamento de estados globais com ContextAPI (https://www.alura.com.br/curso-online-react-context-estados-globais-contextapi)
-- `Curso` Curso de React: arquitetando soluções de roteamento e gestão de estado com React Router e Context API (https://www.alura.com.br/curso-online-solucoes-roteamento-gestao-estado-react-router-context-api)
-- `Curso` Curso de React: combinando Context API e Apollo Client (https://www.alura.com.br/curso-online-react-combinando-context-api-apollo-client)
-- `Curso` Curso de React: gerenciando estado com Recoil (https://www.alura.com.br/curso-online-react-gerenciando-estado-recoil)
-- `Curso` Curso de React: gerenciamento de estados globais com Redux (https://www.alura.com.br/curso-online-react-gerenciamento-estados-globais-redux)
-- `Curso` Curso de Redux Toolkit: explorando a arquitetura Flux (https://cursos.alura.com.br/course/redux-toolkit-explorando-arquitetura-flux)
-- `Curso` Formação Gerencie estados em React com Redux (https://www.alura.com.br/formacao-react-gestao-estados)
-- `Curso` Mobx: gerenciando estados em aplicações React (https://cursos.alura.com.br/course/mobx-gerenciando-estados-aplicacoes-react)
-- `Curso` Formação React: domine o gerenciamento de estados (https://cursos.alura.com.br/formacao-react-gerenciamento-estados)
-- `Podcast` Hipsters.tech: Guia do iniciante em React 209 (https://www.alura.com.br/podcast/guia-do-iniciante-em-react-hipsters-209-a341)
+- `Artigo` Estados globais: diferenças entre Redux e Context API (https://www.alura.com.br/artigos/estados-globais-diferencas-redux-context-api)
+- `Curso` React: gerenciando estados com redux e context API (https://www.alura.com.br/curso-online-react-gerenciando-estados-redux-context-api)
+- `Artigo` Ainda vale a pena aprender Redux? (https://www.alura.com.br/artigos/vale-a-pena-aprender-redux)
+- `Curso` React: implementando estratégias avançadas de gerenciamento de estado (https://www.alura.com.br/curso-online-react-estrategias-avancadas-gerenciamento-estado)
 
 ### TypeScript - Fundamentos:
 - TypeScript é uma linguagem de programação fortemente tipada que se baseia em JavaScript.
@@ -463,44 +394,36 @@
 - A React Testing Library se baseia na DOM Testing Library adicionando APIs para trabalhar com componentes React. É um conjunto de auxiliares que permitem testar componentes React sem depender de seus detalhes de implementação.
 - Testar componentes React
 #### Conteúdos
-- `Site` React: Documentação - Visão Geral sobre Testes (https://pt-br.reactjs.org/docs/testing.html#gatsby-focus-wrapper)
-- `YouTube` Washington Developer: React: Teste seus componentes | Jest | Testing Library (https://www.youtube.com/watch?v=pbwXsjVEMqg)
-- `Site` React Testing Library: Documentação (inglês) (https://testing-library.com/docs/react-testing-library/intro/)
-- `Site` Desmistificando testes no Frontend (https://marcosviniciosneves.medium.com/desmistificando-testes-no-frontend-52afaeb6b35a)
+- `Site` React Testing Library: Introdução (inglês) (https://testing-library.com/docs/react-testing-library/intro/)
+- `Artigo` DEV: Testes unitários em React com Jest e Testing Library (https://dev.to/griseduardo/testes-unitarios-em-react-com-jest-e-testing-library-56f3)
+- `Site` Testing Library: About Queries (inglês) (https://testing-library.com/docs/queries/about/)
+- `Site` Testing Library: user-event (inglês) (https://testing-library.com/docs/user-event/intro/)
 #### Conteúdos Alura:
-- `Artigo` Testes automatizados: como melhorar qualidade e confiabilidade do seu software (https://www.alura.com.br/artigos/testes-automatizados)
-- `Curso` Curso React JS: crie testes com Jest e Testing Library e garanta o funcionamento do Front-end (https://cursos.alura.com.br/course/react-js-testes-automatizados-front-end)
-- `Curso` Formação Melhore sua aplicação React com testes automatizados (https://cursos.alura.com.br/formacao-react-testes-automatizados)
-- `Curso` Curso React: testando os seus componentes (https://cursos.alura.com.br/course/react-testando-componentes)
+- `Curso` React JS: crie testes com Jest e Testing Library e garanta o funcionamento do Front-end (https://www.alura.com.br/curso-online-react-js-testes-automatizados-front-end)
+- `Curso` React: testes de integração e mocks no Front-end (https://www.alura.com.br/curso-online-react-testes-integracao-mocks-front-end)
 
 ### React - Jest:
 - Jest é um framework de teste em JavaScript projetado para garantir a correção de qualquer código JavaScript. Ele permite que você escreva testes com uma API acessível, familiar e rica em recursos que lhe dá resultados rapidamente.
 - Testar componentes
 #### Conteúdos
-- `Artigo` Testes Unitários: Fundamentos e Qualidade de Software! (https://dev.to/wnqueiroz/testes-unitarios-fundamentos-e-qualidade-de-software-5af0)
-- `Site` Jest: Documentação (https://jestjs.io/pt-BR/docs/getting-started)
-- `Site` Jest: Testando Apps React (https://jestjs.io/pt-BR/docs/tutorial-react)
-- `YouTube` Washington Developer: React: Teste seus componentes | Jest | Testing Library (https://www.youtube.com/watch?v=pbwXsjVEMqg)
-- `YouTube` Matheus Castiglioni: Jest - Iniciando com testes e TDD (https://www.youtube.com/watch?v=sLx00kXPoTg)
+- `Site` Jest: Getting Started (inglês) (https://jestjs.io/pt-BR/docs/getting-started)
+- `Site` Jest: Using Matchers (inglês) (https://jestjs.io/pt-BR/docs/using-matchers)
+- `Site` Jest: Mock Functions (inglês) (https://jestjs.io/pt-BR/docs/mock-functions)
+- `Site` Jest: Snapshot Testing (inglês) (https://jestjs.io/pt-BR/docs/snapshot-testing)
 #### Conteúdos Alura:
-- `Artigo` Testes automatizados: como melhorar qualidade e confiabilidade do seu software (https://www.alura.com.br/artigos/testes-automatizados)
-- `Curso` Curso React: testando os seus componentes (https://cursos.alura.com.br/course/react-testando-componentes)
-- `Curso` Formação Melhore sua aplicação React com testes automatizados (https://cursos.alura.com.br/formacao-react-testes-automatizados)
+- `Artigo` Escrevendo testes automatizados com React e TypeScript (https://www.alura.com.br/artigos/testes-automatizados-react-typescript)
+- `Curso` React: testando os seus componentes (https://www.alura.com.br/curso-online-react-testando-componentes)
+- `Curso` React: realizando testes avançados com Jest e Testing Library (https://www.alura.com.br/curso-online-react-realizando-testes-jest-testing-library)
 
 ### Cypress:
 - Criar e executar testes
 #### Conteúdos
-- `Site` Cypress: Documentação (inglês) (https://docs.cypress.io/guides/getting-started/installing-cypress)
-- `Artigo` Um Overview sobre Cypress.io — Framework de Automação de Testes end-to-end (https://medium.com/@faelbercam/um-overview-sobre-cypress-io-framework-de-automa%C3%A7%C3%A3o-de-testes-end-to-end-dc438b9ee7a1)
-- `YouTube` Otavio Lemos: Guia Rápido Sobre Cypress (https://www.youtube.com/watch?v=e5SuUUFlDss)
+- `Site` Cypress: Instalação (inglês) (https://docs.cypress.io/app/get-started/install-cypress)
+- `Site` Cypress: Your First Test (inglês) (https://docs.cypress.io/app/end-to-end-testing/writing-your-first-end-to-end-test)
+- `Site` Cypress: React Component Testing (inglês) (https://docs.cypress.io/app/component-testing/react/overview)
 #### Conteúdos Alura:
-- `YouTube` Alura: Testes em Javascript - Alura Live 50 (https://www.youtube.com/watch?v=r1rndQwFLMY)
-- `Curso` Curso React: escreva testes end to end com Cypress (https://cursos.alura.com.br/course/react-escreva-testes-end-to-end-cypress)
-- `Curso` Curso React: avançando em testes e2e com Cypress (https://cursos.alura.com.br/course/react-avancando-testes-e2e-cypress)
-- `Curso` Formação Melhore sua aplicação React com testes automatizados (https://cursos.alura.com.br/formacao-react-testes-automatizados)
-- `Site` Primeiras aulas do curso Cypress: automação de testes E2E (https://www.alura.com.br/conteudo/cypress-automatizando-testes-e2e)
-- `Curso` Curso Cypress: automação de testes E2E (https://www.alura.com.br/curso-online-cypress-automacao-testes-e2e)
-- `Curso` Formação Carreira QA: processos e automação de testes (https://www.alura.com.br/formacao-carreira-tester-qa)
+- `Curso` React: escreva testes end to end com Cypress (https://www.alura.com.br/curso-online-react-escreva-testes-end-to-end-cypress)
+- `Curso` React: avançando em testes e2e com Cypress (https://www.alura.com.br/curso-online-react-avancando-testes-e2e-cypress)
 
 ### JavaScript - Callbacks e Promises:
 - Uma promessa (Promise) é um proxy para um valor não necessariamente conhecido quando a promessa é criada. Isso permite que métodos assíncronos retornem valores como métodos síncronos - em vez de retornar imediatamente o valor final, o método assíncrono retorna uma promessa de fornecer o valor em algum momento no futuro.
@@ -548,37 +471,35 @@
 - Babel é um compilador JavaScript. É uma ferramentas usada principalmente para converter código ECMAScript 2015+ em uma versão compatível com versões anteriores do JavaScript em navegadores ou ambientes atuais e mais antigos.
 - Compreender como Babel converte a sintaxe para JavaScript
 #### Conteúdos
-- `Site` Documentação: What is Babel? (inglês) (https://babeljs.io/docs/en/)
 - `Artigo` O que é babel? (https://coodesh.com/blog/dicionario/o-que-e-babel/)
-- `Artigo` React e Babel — Como melhorar o desempenho de suas aplicações com plugins, presets e benchmark! (https://medium.com/nossa-coletividad/react-e-babel-como-melhorar-o-desempenho-de-suas-aplica%C3%A7%C3%B5es-com-plugins-presets-e-benchmark-fb35700a52e9)
-- `YouTube` Matheus Castiglioni: React, Babel e Webpack, o que é tudo isso? (https://www.youtube.com/watch?v=y5B0MXmt428)
-- `YouTube` web3escola: Introdução ao React - Babel (https://www.youtube.com/watch?v=jSGg2j2UNr4)
+- `Site` Documentação: What is Babel? (inglês) (https://babeljs.io/docs/)
+- `Site` Babel: Try it out (inglês) (https://babeljs.io/repl)
+- `Site` Babel: Usage Guide (inglês) (https://babeljs.io/docs/usage)
 #### Conteúdos Alura:
+- `Artigo` Entendendo Webpack, Vite e Babel: ferramentas essenciais no mundo do front-end (https://www.alura.com.br/artigos/wepback-vite-babel)
 - `Curso` Curso JavaScript: salvando dados localmente com IndexedDB (https://www.alura.com.br/curso-online-javascript-es6-orientacao-a-objetos-parte-3)
 ## Nivel 3
 
 ### Lottie:
 - Lottie é uma biblioteca que processa animações do Adobe After Effects exportadas como json com Bodymovin e as renderiza nativamente em dispositivos mobile e na web.
 #### Conteúdos
-- `Site` Documentação: Lottie (inglês) (https://airbnb.io/lottie/#/README)
-- `Site` Componentes Lottie (inglês) (https://lottiereact.com/components/Lottie)
-- `Artigo` Animações com Lottie no React Native (https://medium.com/@victor96novais/anima%C3%A7%C3%B5es-com-lottie-no-react-native-d6f8ffa749a9)
-- `YouTube` Mario Souto - Dev Soutinho: Lottie: Animações com React (https://www.youtube.com/watch?v=dZH9aDX8T-0)
-- `YouTube` Wendel Dev: Como usar animações Lottie em apenas 3 minutos com ReactJS (https://www.youtube.com/watch?v=bWo_wlqPfQY)
+- `Site` LottieFiles: O que é uma animação Lottie? (https://lottiefiles.com/pt/what-is-lottie)
+- `Site` Lottie: Documentação oficial (inglês) (https://lottie.airbnb.tech/)
+- `Site` lottie-react: Documentação (inglês) (https://lottiereact.com/docs/)
 #### Conteúdos Alura:
+- `Artigo` Animações UI com LottieFiles (https://www.alura.com.br/artigos/animacoes-ui-lottiefiles)
+- `Curso` After Effects: animando uma interface (https://www.alura.com.br/curso-online-after-effects-animando-interface)
 - `Podcast` Layers.tech: WEB Animation LottieFiles (https://www.alura.com.br/podcast/web-animation-lottiefiles-layers-ponto-tech-42-a1107)
 
 ### Framer Motion:
 - Criar animações
 #### Conteúdos
-- `Site` Documentação: Framer Motion (inglês) (https://www.framer.com/motion/)
-- `Artigo` Framer Motion + React (Exemplo de Utilização) (https://medium.com/@leonardord99/framer-motion-react-514f39a9d03e)
-- `Artigo` Galeria De Páginas Deslizantes Animadas Usando Framer-motion E React.js (https://acervolima.com/galeria-de-paginas-deslizantes-animadas-usando-framer-motion-e-react-js/)
-- `YouTube` PedroTech: Animations In React - Framer-Motion Tutorial (inglês) (https://www.youtube.com/watch?v=GOuwOI-WSkE)
+- `Site` Motion (antigo Framer Motion): Get started with React (inglês) (https://motion.dev/docs/react)
+- `Site` Motion: React animation (inglês) (https://motion.dev/docs/react-animation)
+- `Site` Motion: AnimatePresence (inglês) (https://motion.dev/docs/react-animate-presence)
+- `Artigo` web.dev: Como criar animações CSS de alto desempenho (https://web.dev/articles/animations-guide?hl=pt-br)
 #### Conteúdos Alura:
-- `Artigo` TL Draw: o que é e como escrever códigos com desenhos (https://www.alura.com.br/artigos/tl-draw)
-- `Curso` Framer: construindo um portal do colaborador com IA (https://cursos.alura.com.br/course/framer-construindo-portal-colaborador-ia)
-- `Curso` Framer: criando seu e-commerce com IA (https://cursos.alura.com.br/formacao-framer-criando-e-commerce-ia)
+- `Curso` Framer: crie sites interativos e acessíveis (https://www.alura.com.br/curso-online-framer-crie-sites-interativos-acessiveis)
 
 ### Service Workers:
 - Melhorar a performance e trabalhar offline;
@@ -588,18 +509,14 @@
 - Funcionam como um intermediário entre o navegador e a rede/servidor;
 - São assíncronos e não acessam diretamente o DOM, garantindo segurança e eficiência;
 #### Conteúdos
-- `Site` MDN Web Docs: Usando Service Worker (https://developer.mozilla.org/pt-BR/docs/Web/API/Service_Worker_API/Using_Service_Workers)
-- `Artigo` Os primeiros passos para tornar uma aplicação web offline (https://medium.com/aurum-tech/os-primeiros-passos-para-tornar-uma-aplica%C3%A7%C3%A3o-web-offline-8dee5958818b)
-- `Artigo` Como o JavaScript funciona: Service Workers, seu ciclo de vida e casos de uso (https://medium.com/reactbrasil/como-o-javascript-funciona-service-workers-seu-ciclo-de-vida-e-casos-de-uso-8404870ee728)
-- `Artigo` Service Workers in React (inglês) (https://levelup.gitconnected.com/service-workers-in-react-8bcaccfd0356)
-- `YouTube` Matheus da Guia de Campos: Configurando service-worker em sua aplicação Reactjs para cache de páginas estáticas (https://www.youtube.com/watch?v=dBigOB4p1zY)
+- `Site` MDN Web Docs: API do Service Worker (https://developer.mozilla.org/pt-BR/docs/Web/API/Service_Worker_API)
+- `Site` web.dev: Service workers (https://web.dev/learn/pwa/service-workers?hl=pt-br)
+- `Site` web.dev: Armazenamento em cache (https://web.dev/learn/pwa/caching?hl=pt-br)
+- `Artigo` web.dev: Visão geral das notificações push (https://web.dev/articles/push-notifications-overview?hl=pt-br)
+- `Site` Vite PWA: React (inglês) (https://vite-pwa-org.netlify.app/frameworks/react)
 #### Conteúdos Alura:
-- `Artigo` Offline Web (https://www.alura.com.br/artigos/palestra-offline-web-com-service-workers)
 - `Artigo` Desvendando os service workers: ciclo de vida e atualização (https://www.alura.com.br/artigos/service-worker)
 - `Artigo` Quais as boas práticas de segurança para PWAs? (https://www.alura.com.br/artigos/praticas-de-seguranca-pwas)
-- `Artigo` Cuidados com CSRF/XSRF ao utilizar a Push API (https://www.alura.com.br/artigos/cuidados-com-csrf)
-- `Podcast` Hipsters.tech: Progressive Web Apps - Hipsters 03 (https://www.alura.com.br/podcast/progressive-web-apps-hipsters-03-a583)
-- `YouTube` O que é uma Progressive Web App (PWA)? (https://www.youtube.com/watch?v=UeMkXvmk68Q)
 - `Curso` Formação React: construindo PWA’s modernas e eficientes (https://www.alura.com.br/formacao-react-construindo-pwas-modernas-eficientes)
 
 ### React - Validação de formulários:
@@ -608,13 +525,15 @@
 - Conhecer o Yup e o Zod, ambas bibliotecas de validação baseadas em esquema. Permitem a definição de esquemas para validar valores de um objeto.
 - Compreender como as bibliotecas trabalham, facilitando a criação de formulários complexos com validação e gerenciamento de estado.
 #### Conteúdos
-- `Site` React Hook Form: Documentação (inglês) (https://react-hook-form.com/get-started)
-- `Artigo` Dev.to: React Hook Form (https://dev.to/stanley/react-hook-form-1hk)
-- `YouTube` Huriel: Como usar o React Hook Form! (https://www.youtube.com/watch?v=QEdm3EVrhY0)
+- `Site` React Hook Form: Get Started (inglês) (https://react-hook-form.com/get-started)
+- `Site` Formik: Overview (inglês) (https://formik.org/docs/overview)
+- `Site` Zod: Introduction (inglês) (https://zod.dev/)
 #### Conteúdos Alura:
 - `Artigo` React: validação de formulários com React Hook Form (https://www.alura.com.br/artigos/react-hook-form)
+- `Curso` React: gerencie e valide formulários com o React Hook Form (https://www.alura.com.br/curso-online-react-gerencie-valide-formularios-react-hook-form)
 - `Artigo` Criando esquemas de validação com Yup (https://www.alura.com.br/artigos/validacao-yup)
-- `Curso` React: bibliotecas para desenvolver formulários (https://cursos.alura.com.br/formacao-react-bibliotecas-desenvolver-formularios)
+- `Curso` React: criando formulários com Formik e yup (https://www.alura.com.br/curso-online-react-criando-formularios-formik-yup)
+- `Curso` React: eleve o nível de seus formulários com Zod e o React Hook Form (https://www.alura.com.br/curso-online-react-eleve-nivel-formularios-zod-react-hook-form)
 
 ### React - Gerenciamento de Performance:
 - Em React, uma boa performance  garante uma experiência de usuário fluida e responsiva.
@@ -623,26 +542,25 @@
 - Conhecer e saber usar técnicas como Lazy Loading e Code Splitting.
 - Conhecer as demais ferramentas e práticas para otimização de performance no React.
 #### Conteúdos
-- `Site` React: Documentação - Performance Hooks (https://pt-br.react.dev/reference/react/hooks#performance-hooks)
-- `Artigo` Victor Rios: Performance em Aplicações React: Dicas e Técnicas de Otimização (https://dev.to/vitorrios1001/performance-em-aplicacoes-react-dicas-e-tecnicas-de-otimizacao-414i)
-- `Artigo` TabNews: Performance tuning em ReactJS (https://www.tabnews.com.br/gabrielOak/performance-tuning-em-reactjs)
-- `YouTube` Sujeito Programador: Como melhorar a performance do seu projeto com React JS (https://youtu.be/ENcr7ssBaMg?si=haaDbHWg0Qbp9v-s)
+- `Site` React: Renderizar e Confirmar (https://pt-br.react.dev/learn/render-and-commit)
+- `Artigo` web.dev: Web Vitals (https://web.dev/articles/vitals?hl=pt-br)
+- `Artigo` Performance em Aplicações React: Dicas e Técnicas de Otimização (https://dev.to/vitorrios1001/performance-em-aplicacoes-react-dicas-e-tecnicas-de-otimizacao-414i)
+- `Site` React: lazy (https://pt-br.react.dev/reference/react/lazy)
+- `Site` React Compiler: Introdução (https://pt-br.react.dev/learn/react-compiler/introduction)
 #### Conteúdos Alura:
-- `Artigo` Métricas de performance centradas no usuário (https://www.alura.com.br/artigos/metricas-performance-centradas-no-usuario)
-- `Artigo` Como construir aplicações SSR com React, React Router e Vite (https://www.alura.com.br/artigos/vite-ssr-react)
-- `Podcast` Hipsters.tech: Performance na Web 2: SSR, Core Web Vitals e Front-end (https://cursos.alura.com.br/extra/hipsterstech/performance-na-web-2-ssr-core-web-vitals-e-front-end-hipsters-ponto-tech-416-a9348)
-- `Podcast` Hipsters.tech: Observabilidade no Itaú (https://cursos.alura.com.br/extra/hipsterstech/observabilidade-no-itau-hipsters-ponto-tech-334-a1927)
-- `Curso` React: maximizando a performance de Aplicações (https://cursos.alura.com.br/formacao-react-maximizando-performance-aplicacoes)
+- `Curso` React: técnicas avançadas de otimização e desempenho (https://www.alura.com.br/curso-online-react-tecnicas-avancadas-otimizacao-desempenho)
+- `Curso` React: otimização avançada de performance (https://www.alura.com.br/curso-online-react-otimizacao-avancada-performance)
+- `Podcast` Hipsters.tech: Performance na Web 2: SSR, Core Web Vitals e Front-end (https://www.alura.com.br/podcast/performance-na-web-2-ssr-core-web-vitals-e-front-end-hipsters-ponto-tech-416-a9348)
 
 ### Lodash:
 - Lodash é uma biblioteca de utilitários JavaScript moderna que oferece modularidade, desempenho e extras. Os métodos modulares do Lodash são ótimos para iterar arrays, objetos e strings; manipular e testar valores; e criar funções compostas.
 #### Conteúdos
-- `Site` Documentação: Lodash (inglês) (https://lodash.com/)
-- `Artigo` Limpando seu código javascript com Lodash (https://medium.com/codigorefinado/limpando-seu-c%C3%B3digo-javascript-com-lodash-93ca10f3f1fe)
-- `YouTube` Tiago Matos: Conhecendo o Lodash, uma biblioteca javascript (https://www.youtube.com/watch?v=ly7D-YL-rdU)
-- `YouTube` Tiago Matos: 10 funções imperdíveis da biblioteca javascript lodash (https://www.youtube.com/watch?v=2JKGGadhFxU)
+- `Site` Lodash: site oficial (inglês) (https://lodash.com/)
+- `Site` Lodash: Documentação dos métodos (inglês) (https://lodash.com/docs/)
+- `Site` You Might Not Need Lodash (inglês) (https://youmightnotneed.com/lodash)
 #### Conteúdos Alura:
-- `Curso` Livro Casa do Código: Primeiros passos com Node.js (https://www.casadocodigo.com.br/products/livro-primeiros-passos-node)
+- `Curso` JavaScript: métodos de array (https://www.alura.com.br/curso-online-javascript-metodos-array)
+- `Artigo` Como usar bibliotecas de terceiros com TypeScript? (https://www.alura.com.br/artigos/usar-bibliotecas-de-terceiros-typescript)
 
 ### GraphQL:
 - GraphQL é uma linguagem de consulta e manipulação de dados de código aberto para APIs. É considerada uma alternativa para arquiteturas REST.
@@ -658,9 +576,6 @@
 - `Artigo` Guia essencial do GraphQL para pessoas que desenvolvem frontend (https://www.alura.com.br/artigos/guia-graphql-pessoas-desenvolvem-frontend)
 - `YouTube` Alura: O que é GraphQL? (https://www.youtube.com/watch?v=trf3ZR_K1nk)
 - `Podcast` Hipsters.tech: Python, GraphQL e Serverless no Zé Delivery (Hipsters On The Road 53) (https://www.alura.com.br/podcast/python-graphql-e-serverless-no-ze-delivery-hipsters-on-the-road-53-a804)
-- `Curso` React: executando consultas dinâmicas com Apollo Client (https://cursos.alura.com.br/course/react-executando-consultas-dinamicas-apollo-client)
-- `Curso` Curso React: combinando Context API e Apollo Client (https://cursos.alura.com.br/course/react-combinando-context-api-apollo-client)
-- `Curso` Curso de React Query: gerenciando HTTP State (https://cursos.alura.com.br/course/react-query-gerenciando-http-state)
 - `Curso` React Query: manipulando interações com mutations (https://www.alura.com.br/curso-online-react-query-manipulando-interacoes-mutations)
 
 ### Apollo Client:
@@ -673,9 +588,9 @@
 - `Artigo` Consumindo API GraphQL usando React e Apollo Client (https://dev.to/mensonones/consumindo-api-graphql-usando-react-e-apollo-client-4blo)
 - `Artigo` Apollo Client + Angular 7 : Configurando Apollo Client com o poderoso ng add (https://medium.com/@gustavo93.lima/apollo-client-angular-7-configurando-apollo-client-com-o-poderoso-ng-add-a7788b63d4b3)
 #### Conteúdos Alura:
-- `Curso` Curso React: executando consultas dinâmicas com Apollo Client (https://cursos.alura.com.br/course/react-executando-consultas-dinamicas-apollo-client)
-- `Curso` Curso React: combinando Context API e Apollo Client (https://cursos.alura.com.br/course/react-combinando-context-api-apollo-client)
-- `Curso` Curso de React Query: gerenciando HTTP State (https://cursos.alura.com.br/course/react-query-gerenciando-http-state)
+- `Curso` React: otimizando performance e caching com Apollo Client (https://www.alura.com.br/curso-online-react-otimizando-performance-caching-apollo-client?c=acatex&srsltid=AY6E963bU3joS8xpigAFvE5PTznMXU5foZFBpFpGYqvic6mnYQHAfYkt)
+- `Curso` Curso React: combinando Context API e Apollo Client (https://www.alura.com.br/curso-online-react-combinando-context-api-apollo-client?c=imersao-front-end&srsltid=AY6E963NDzyjhWnIJgpMiii0iD3k-9GkQcBhKP-1qqF18DWRDHhuUA-3)
+- `Curso` React: executando consultas dinâmicas com Apollo Client (https://www.alura.com.br/curso-online-react-executando-consultas-dinamicas-apollo-client?srsltid=AY6E963E46nCerjdCay7bTg-rouMlGGe-oXaeIeMmqLMAlosneqlfFIU)
 
 ### React - Arquitetura:
 - Manter a arquitetura do nosso projeto bem estruturada, nos ajuda a organizar o código da melhor maneira possível para facilitar a manutenção e escalabilidade. Combinada aos princípios do SOLID, ela potencializa ainda mais toda essa organização minimizando o acoplamento e aprimorando a coesão dos componentes da nossa aplicação.
@@ -683,33 +598,27 @@
 - Conhecer e aplicar os princípios SOLID para maior reusabilidade e coesão;
 - Isolar responsabilidades com hooks e injeção de dependências.
 #### Conteúdos
-- `Artigo` Arquitetura para aplicações React (https://vinniciusgomes.medium.com/arquitetura-para-aplicacoes-react-d77361bf2d49)
-- `Artigo` O que é SOLID: O guia completo para você entender os 5 princípios da POO (https://medium.com/desenvolvendo-com-paixao/o-que-%C3%A9-solid-o-guia-completo-para-voc%C3%AA-entender-os-5-princ%C3%ADpios-da-poo-2b937b3fc530)
+- `Site` React: Reutilizando lógica com Hooks personalizados (https://pt-br.react.dev/learn/reusing-logic-with-custom-hooks)
+- `Site` Feature-Sliced Design: Overview (inglês) (https://feature-sliced.design/docs/get-started/overview)
 #### Conteúdos Alura:
-- `YouTube` Clean Code e Solid (https://www.youtube.com/watch?v=XV9B4LX_re8)
-- `YouTube` Arquitetura de sistemas (https://www.youtube.com/watch?v=oedWxgAZc2A)
-- `Podcast` SOLID: Código bom e bonito – Hipsters Ponto Tech #219 (https://www.hipsters.tech/solid-codigo-bom-e-bonito-hipsters-ponto-tech-219/)
-- `Podcast` Arquitetura no ecossistema de Front-End – Hipsters Ponto Tech #441 (https://www.hipsters.tech/arquitetura-no-ecossistema-de-front-end-hipsters-ponto-tech-441/)
 - `Artigo` SOLID: o que é e quais os 5 princípios da Programação Orientada a Objetos (POO) (https://www.alura.com.br/artigos/solid)
-- `Curso` Curso de SOLID aplicado ao React: melhorando a modularidade e flexibilidade do código (https://cursos.alura.com.br/course/solid-aplicado-react-melhorando-modularidade-flexibilidade-codigo)
-- `Curso` Curso de React: integração com Supabase e conceitos de arquitetura limpa na prática (https://cursos.alura.com.br/course/react-integracao-supabase-conceitos-arquitetura-limpa-pratica)
-- `Curso` Formação React: da teoria à prática em arquitetura e design de aplicações (https://cursos.alura.com.br/formacao-react-arquitetura-design-aplicacoes)
+- `Artigo` React hooks e sua importância na arquitetura de software Front-end (https://www.alura.com.br/artigos/papel-dos-hooks)
+- `Curso` SOLID aplicado ao React: melhorando a modularidade e flexibilidade do código (https://www.alura.com.br/curso-online-solid-aplicado-react-melhorando-modularidade-flexibilidade-codigo)
+- `Curso` React: integração com Supabase e conceitos de arquitetura limpa na prática (https://www.alura.com.br/curso-online-react-integracao-supabase-conceitos-arquitetura-limpa-pratica)
+- `Podcast` Arquitetura no ecossistema de Front-End – Hipsters Ponto Tech #441 (https://www.hipsters.tech/arquitetura-no-ecossistema-de-front-end-hipsters-ponto-tech-441/)
 
 ### Redux Saga:
 - Redux Saga é uma biblioteca que visa tornar os efeitos colaterais da aplicação (ou seja, coisas assíncronas, como busca de dados e coisas impuras, como acessar o cache do navegador) mais fáceis de gerenciar, mais eficientes de executar, fáceis de testar e melhores no tratamento de falhas.
 - Criar e manter chamadas assíncronas e efeitos
 #### Conteúdos
-- `Site` Documentação: Redux Saga (inglês) (https://redux-saga.js.org/docs/introduction/GettingStarted)
-- `Artigo` Redux-Saga: Gerenciando efeitos e ações (https://oieduardorabelo.medium.com/redux-saga-gerenciando-efeitos-f518a31c744e)
-- `Artigo` Redux Saga: Você no controle das operações assíncronas (https://medium.com/nossa-coletividad/redux-saga-voc%C3%AA-no-controle-das-opera%C3%A7%C3%B5es-ass%C3%ADncronas-71c9e6b3aabc)
-- `YouTube` Kuze: Entendendo o fluxo do Redux Saga - Criando um app (https://www.youtube.com/watch?v=5NFIRaXwrOQ)
-- `YouTube` Programador de Sucesso: O guia definitivo para aprender REDUX e REDUX SAGA (https://www.youtube.com/watch?v=7YoMyQ-jsBk)
+- `Site` MDN Web Docs: function* (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Statements/function*)
+- `Site` Redux: Side Effects Approaches (inglês) (https://redux.js.org/usage/side-effects-approaches)
+- `Site` Redux Saga: Getting Started (inglês) (https://redux-saga.js.org/docs/introduction/GettingStarted/)
+- `Site` Redux Saga: Beginner Tutorial (inglês) (https://redux-saga.js.org/docs/introduction/BeginnerTutorial/)
 #### Conteúdos Alura:
-- `Artigo` Redux: desvendando a arquitetura com Flux (https://www.alura.com.br/artigos/redux-desvendando-arquitetura-flux)
-- `YouTube` Alura: Como funciona o Redux? (https://www.youtube.com/watch?v=DbEpBeZ6yic)
-- `Curso` Curso React: gerenciamento de estados globais com Redux (https://cursos.alura.com.br/course/react-gerenciamento-estados-globais-redux)
-- `Curso` Formação Gerencie estados em React com Redux (https://cursos.alura.com.br/formacao-react-gestao-estados)
-- `Podcast` Hipsters.tech: Guia do iniciante em React 209 (https://www.alura.com.br/podcast/guia-do-iniciante-em-react-hipsters-209-a341)
+- `Curso` React: gerenciamento de estados globais com Redux (https://www.alura.com.br/curso-online-react-gerenciamento-estados-globais-redux)
+- `Curso` React: entendendo Middlewares com Redux Thunk (https://www.alura.com.br/curso-online-react-entendendo-middlewares-redux-thunk)
+- `Curso` React: utilizando a arquitetura Saga com Redux Saga (https://www.alura.com.br/curso-online-react-utilizando-arquitetura-saga-redux-saga)
 
 ### NextJS - Fundamentos:
 - Construir interfaces Web
@@ -768,10 +677,8 @@
 - `YouTube` CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub (https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A)
 #### Conteúdos Alura:
 - `Artigo` Git e Github: O que são, Como Configurar e Primeiros Passos (https://www.alura.com.br/artigos/o-que-e-git-github)
-- `Artigo` Mais git com o hub: a linha de comando do Github (https://www.alura.com.br/artigos/github-na-linha-de-comando)
 - `Podcast` Hipsters 184: Guia do Iniciante em Github (https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378)
 - `Site` GitHub: diferentes maneiras de compartilhar seu projeto (https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002)
-- `Site` Websérie: Git e Github para Sobrevivência (https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia)
 - `Podcast` Hipsters 109: Git e Github (https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474)
 - `YouTube` Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (https://www.youtube.com/watch?v=BAmvmaKQklQ)
 - `Curso` Curso Git e GitHub: compartilhando e colaborando em projetos (https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos)
@@ -806,13 +713,13 @@
 - Transformar uma string em objeto
 - Manipular um objeto
 #### Conteúdos
-- `Site` MDN Web Docs: JSON (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON)
-- `Site` MDN Web Docs: Trabalhando com JSON (https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/Objects/JSON)
-- `Artigo` Introdução ao JSON (https://juliocarneiro.medium.com/introdu%C3%A7%C3%A3o-ao-json-7825b1a550ff)
-- `YouTube` Marco Bruno: O que é JSON e como criar um objeto (https://www.youtube.com/watch?v=oCY5YEEjlwE)
+- `Site` JSON.org: Introdução ao JSON (https://www.json.org/json-pt.html)
+- `Site` MDN Web Docs: Trabalhando com JSON (https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Scripting/JSON)
+- `Site` MDN Web Docs: JSON.stringify() (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify)
+- `Site` MDN Web Docs: JSON.parse() (https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 #### Conteúdos Alura:
 - `Artigo` O que é JSON? (https://www.alura.com.br/artigos/o-que-e-json)
-- `Curso` Curso MySQL e JSON: persistindo JSON de maneira eficiente (https://www.alura.com.br/curso-online-mysql-json-persistencia)
+- `Curso` JavaScript: objetos (https://www.alura.com.br/curso-online-javascript-objetos)
 
 ### Linha de comando - Fundamentos:
 - CLI é um programa de linha de comando que aceita entradas de texto para executar funções do sistema operacional.
@@ -834,35 +741,32 @@
 - Conhecer os maiores provedores de cloud
 - Especializar-se em algum provedor
 #### Conteúdos
-- `Artigo` Computação em nuvem (https://medium.com/sysadminas/computa%C3%A7%C3%A3o-em-nuvem-515930304cf9)
-- `Artigo` O que é cloud? (https://gabriel-faraday.medium.com/o-que-%C3%A9-cloud-991109e708c6)
-- `YouTube` Gabs Ferreira: Por que investir e estudar cloud? (https://www.youtube.com/watch?v=Z45BTNeZ1l0)
-- `YouTube` Andre Iacono: O que é MICROSOFT AZURE? Qual Certificação começar em 2022? (https://www.youtube.com/watch?v=f-oVzkvMwnE)
+- `Artigo` O que é a computação em nuvem? (https://aws.amazon.com/pt/what-is-cloud-computing/)
+- `Artigo` AWS: Comparação entre IaaS, PaaS e SaaS (https://aws.amazon.com/pt/types-of-cloud-computing/)
 - `YouTube` AWS: O que é a AWS? (https://www.youtube.com/watch?v=8JI9wQ8sUdQ)
-- `YouTube` O que é Google Cloud e por que aprender? (https://www.youtube.com/shorts/Lzq3f1DHWcI)
-- `Artigo` AWS vs Google Cloud vs Azure: o que cada um tem de melhor? (https://medium.com/data-hackers/aws-vs-google-cloud-vs-azure-o-que-cada-um-tem-de-melhor-52107174f7b7)
 - `YouTube` Código Fonte TV: Azure (A plataforma Cloud da Microsoft) (https://www.youtube.com/watch?v=YgE-sZaCuJ0)
-- `YouTube` Mundo da Cloud: AWS do Zero ao Expert (https://www.youtube.com/watch?v=HiBCv9DolxI&list=PLtL97Owd1gkQ0dfqGW8OtJ-155Gs67Ecz)
+- `YouTube` Afinal, o que é o Google Cloud? (https://www.youtube.com/watch?v=3_BCvIgpqb0)
+- `Site` Google Cloud: Compare os serviços da AWS e do Azure com o Google Cloud (https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison?hl=pt-br)
 #### Conteúdos Alura:
-- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://www.hipsters.tech/techguide-fundamentos-cloud-hipsters-ponto-tech-348/)
 - `Artigo` Cloud: o que é, História e Guia da computação em nuvem (https://www.alura.com.br/artigos/cloud)
-- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive 005 (https://www.alura.com.br/podcast/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
-- `Podcast` Hipsters.tech: Histórias do Cloud - Hipsters 04 (https://www.alura.com.br/podcast/historias-do-cloud-hipsters-04-a582)
-- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
-- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
-- `Artigo` Terraform: criando máquinas na Azure (https://www.alura.com.br/artigos/terraform-maquinas-na-azure)
 - `YouTube` Alura: O que é cloud? (https://www.YOUTUBE.com/watch?v=wev9fMrg-TU)
+- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://hipsters.network/podcast/extra/hipsterstech/techguide-fundamentos-cloud-hipsters-ponto-tech-348-a1998)
+- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
 - `YouTube` Alura: AWS, Google Cloud e Azure: Por onde começar? | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=z9k6rsdmWc0&t=300s)
+- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
+- `Artigo` Conheça o Microsoft Azure: a ferramenta de nuvem essencial (https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem)
+- `YouTube` CLOUD PARA DEVS: Do Localhost ao Deploy Escalável (https://www.youtube.com/watch?v=EEmt-Jg6Awk)
+- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive #005 (https://hipsters.network/podcast/extra/hipsterstech/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
+- `Podcast` Hipsters.tech: Locaweb: Cloud, hosting e soberania de dados no Brasil – Hipsters Ponto Tech #529 (https://hipsters.network/podcast/extra/hipsterstech/locaweb-cloud-hosting-e-soberania-de-dados-no-brasil-hipsters-ponto-tech-529-a10124)
+- `Curso` Computação em Nuvem: fundamentos, modelos e segurança (https://www.alura.com.br/curso-online-computacao-nuvem-fundamentos-modelos-seguranca)
+- `Curso` Começando em Cloud Computing (https://www.alura.com.br/formacao-cloud-computing)
 - `YouTube` Alura: Certificação em Cloud: Azure, AWS, Google | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=W4K82n_WK5g&t=290s)
-- `Curso` Formação Começando em Cloud Computing (https://cursos.alura.com.br/formacao-cloud-computing)
-- `Curso` Formação Amazon Web Services (https://cursos.alura.com.br/formacao-amazon-web-services)
-- `Curso` Formação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Certificação AWS Certified Cloud Practitioner (https://cursos.alura.com.br/formacao-aws-certified-cloud-practitioner)
-- `Curso` Formação Containers com AWS ECS e EKS (https://cursos.alura.com.br/formacao-containers-aws)
-- `Curso` Formação Google Cloud Platform (https://cursos.alura.com.br/formacao-google-cloud)
-- `Curso` Formação Certificação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Azure (https://cursos.alura.com.br/formacao-conhecendo-azure)
-- `Curso` Formação Certificação AZ-900: Microsoft Azure Fundamentals (https://cursos.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Começando na AWS com Lightsail, EC2, S3, VPC, RDS e DynamoDB (https://www.alura.com.br/formacao-amazon-web-services)
+- `Curso` Certificação AWS Certified Cloud Practitioner (https://www.alura.com.br/formacao-aws-certified-cloud-practitioner)
+- `Curso` Azure (https://www.alura.com.br/formacao-conhecendo-azure)
+- `Curso` Certificação AZ-900: Microsoft Azure Fundamentals (https://www.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Google Cloud Platform (https://www.alura.com.br/formacao-google-cloud)
+- `Curso` Certificação Google Certified Associate Cloud Engineer (https://www.alura.com.br/formacao-google-certified-associate-cloud-engineer)
 
 ### YARN:
 - Yarn é um gerenciador de pacotes para seu código. Ele permite que você use e compartilhe código com outros desenvolvedores. O código é compartilhado por meio de algo chamado pacote (às vezes chamado de módulo). Um pacote contém todo o código que está sendo compartilhado, bem como um arquivo package.json que descreve o pacote.
@@ -872,9 +776,10 @@
 - Comandos
 - Arquivo yarn.lock
 #### Conteúdos
-- `Site` YARN: Documentação (inglês) (https://classic.yarnpkg.com/en/docs)
-- `Artigo` Porque você deveria dar uma chance ao Yarn? (https://rafaell-lycan.com/2017/porque-voce-deveria-dar-uma-chance-yarn/)
-- `YouTube` Lucas Santos: Yarn VS NPM, qual é melhor? (https://www.youtube.com/watch?v=vxES6rbrd-U)
+- `Artigo` Yarn install: Como instalar o gerenciador de pacotes JavaScript (https://www.ionos.com/pt-br/digitalguide/sites-de-internet/desenvolvimento-web/yarn-installation/)
+- `Site` Yarn: Usage (inglês) (https://yarnpkg.com/getting-started/usage)
+- `Site` Yarn: yarn.lock (inglês) (https://classic.yarnpkg.com/en/docs/yarn-lock)
+- `Site` Yarn: Cache strategies (inglês) (https://v4.yarnpkg.com/features/caching)
 #### Conteúdos Alura:
 - `Artigo` NPM vs Yarn (https://www.alura.com.br/artigos/npm-vs-yarn)
 ## Habilidade Auxiliar: UX e Design 
@@ -888,39 +793,24 @@
 - Microinterações
 - Documentação
 #### Conteúdos
-- `Artigo` Design System: o que é e quais os benefícios? (https://medium.com/ipnet-growth-partner/design-system-o-que-e-438773dd811)
-- `Artigo` Afinal, o que é Design System? (https://brasil.uxdesign.cc/afinal-o-que-%C3%A9-design-system-448c257b0021)
-- `Artigo` O que são Design Tokens (https://medium.com/pretux/design-tokens-112b2ee11ddf)
-- `YouTube` Caio Gonzalez: O que é Design System? / Guia para começar o seu próprio Design System (https://www.youtube.com/watch?v=ajqbXpFVaAw)
+- `Site` Padrão Digital de Governo: Sobre o Design System (https://www.gov.br/ds/introducao/sobre)
+- `Site` Material Design 3: Design tokens (em inglês) (https://m3.material.io/foundations/design-tokens/overview)
 #### Conteúdos Alura:
 - `Artigo` O que é Design System? (https://www.alura.com.br/artigos/o-que-e-design-system)
-- `Artigo` Design Systems: exemplos práticos (https://www.alura.com.br/artigos/design-systems-exemplos-praticos)
-- `YouTube` Alura: Design System & Style Guide (https://www.youtube.com/watch?v=rSLvpOqC5wQ)
-- `YouTube` Alura: Design Systems (com Charles Assunção) (https://www.youtube.com/watch?v=MLGFctEtmYQ)
-- `Podcast` Hipsters.tech: Design Systems - Hipsters 170 (https://www.alura.com.br/podcast/hipsterstech-design-systems-hipsters-170-a399)
-- `Podcast` Layers.tech: Design System – Layers ponto tech 36 (https://www.alura.com.br/podcast/layerstech-design-system-layers-ponto-tech-36-a1056)
-- `Curso` Design System: definindo estilos e tokens (https://cursos.alura.com.br/course/design-system-definindo-estilos-tokens)
-- `Curso` Design System: projetando e construindo componentes (https://cursos.alura.com.br/course/design-system-projetando-construindo-componentes)
-- `Curso` Design System: documentando um design system (https://cursos.alura.com.br/course/design-system-documentando-design-system)
-- `Desafio` Experimente o que é ser um(a) profissional de Ux (https://www.alura.com.br/challenges/ux-4)
+- `Artigo` Design tokens: o que são e como contribuem para a acessibilidade (https://www.alura.com.br/artigos/design-tokens)
+- `Artigo` Atomic design no front-end: construa componentes escaláveis e modulares (https://www.alura.com.br/artigos/atomic-design)
+- `Curso` Formação Design System (https://www.alura.com.br/formacao-design-system)
 
 ### Figma - Fundamentos:
 - Figma é uma aplicação web colaborativa para design de interfaces. O conjunto de recursos do Figma se concentra na interface do usuário e no design da experiência do usuário, com ênfase na colaboração em tempo real, utilizando uma variedade de editores de gráficos vetoriais e ferramentas de prototipagem.
 - Criar layouts de páginas e componentes
 #### Conteúdos
-- `Site` Figma Básico - Primeiros passos com Figma (https://www.figma.com/community/file/1190593276621265988)
-- `Artigo` O que é o Figma e por que usar ele? (https://medium.com/nerdzao/o-que-%C3%A9-o-figma-e-por-que-usar-ele-a71fbf1dbdd8)
-- `Artigo` Entenda o que é e como usar o Figma para criar designs (https://blog.b2bstack.com.br/figma/)
-- `YouTube` Marco Bruno: Como usar o Figma! (https://www.youtube.com/watch?v=qoE-2YFeW-Q)
-- `YouTube` 4 Exemplos de Componentes interativos no Figma (https://www.youtube.com/watch?v=mGL3jrY-OBc)
+- `Site` Figma: O que é o Figma? (https://help.figma.com/hc/pt-br/articles/14563969806359)
+- `Site` Figma: Guia do layout automático (https://help.figma.com/hc/pt-br/articles/360040451373)
+- `Site` Figma: Guia de prototipagem (https://help.figma.com/hc/pt-br/articles/360040314193)
 #### Conteúdos Alura:
 - `Artigo` Figma: o que é a ferramenta, Design e uso (https://www.alura.com.br/artigos/figma)
-- `Site` Como Front-End utiliza o Figma - Alura+ (https://cursos.alura.com.br/extra/alura-mais/como-front-end-utiliza-o-figma-c858)
-- `Artigo` Top 5 plugins no Figma para trabalhar com Design System (https://www.alura.com.br/artigos/top-5-plugins-figma-trabalhar-com-design-system)
-- `Artigo` 5 plugins essenciais que você precisa ter no seu Figma (https://www.alura.com.br/artigos/5-plugins-essenciais-do-figma)
-- `Artigo` 10 truques incríveis e pouco conhecidos no Figma (https://www.alura.com.br/artigos/10-truques-incriveis-pouco-conhecidos-figma)
-- `Podcast` Layers.tech: Figma do Design ao Código 03 (https://www.alura.com.br/podcast/layerstech-figma-do-design-ao-codigo-layers-ponto-tech-03-a726)
-- `YouTube` Como fazer estilos locais mais rapidamente no Figma? (https://www.youtube.com/watch?v=fCHd2_lAcQQ)
+- `Artigo` Componentes no Figma: como criar componente e como usar na prática (https://www.alura.com.br/artigos/componentes-figma)
 - `Curso` Formação Figma (https://www.alura.com.br/formacao-figma)
 
 ### Componentes de design:

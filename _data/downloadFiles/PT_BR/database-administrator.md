@@ -5,11 +5,12 @@
 - A Modelagem de Dados é uma área essencial para a compreensão e organização das informações em um sistema ou banco de dados.
 - Nesse conjunto de conteúdos, você aprenderá as técnicas e conceitos fundamentais para modelar dados de forma eficiente e estruturada, visando obter informações relevantes para a tomada de decisões.
 #### Conteúdos
-- `Artigo` O que é modelagem de dados? (https://powerbi.microsoft.com/pt-br/what-is-data-modeling/)
+- `Artigo` O que é modelagem de dados? (https://www.ibm.com/br-pt/think/topics/data-modeling)
 - `Curso` Modelar dados no Power BI (https://learn.microsoft.com/pt-br/training/paths/model-power-bi/?ns-enrollment-type=Collection&ns-enrollment-id=djwu3eywpk4nm)
 - `YouTube` Curso de Modelagem de dados (https://www.youtube.com/playlist?list=PLucm8g_ezqNoNHU8tjVeHmRGBFnjDIlxD)
 #### Conteúdos Alura:
-- `Curso` Formação Modelagem de dados (https://www.alura.com.br/formacao-modelagem-dados)
+- `Artigo` O que é e para que serve a modelagem de dados? (https://www.alura.com.br/artigos/modelagem-de-dados)
+- `Curso` Trilha Modelagem de dados (https://www.alura.com.br/formacao-modelagem-dados)
 - `Artigo` Relacionamento reflexivo na modelagem de banco de dados (https://www.alura.com.br/artigos/relacionamento-reflexivo-modelagem-banco-de-dados)
 - `Artigo` Normalização: o que é, para que serve e como usá-la (https://www.alura.com.br/artigos/normalizacao)
 
@@ -58,9 +59,8 @@
 #### Conteúdos
 - `Site` Oracle: O que é Big Data? (https://www.oracle.com/br/big-data/what-is-big-data/)
 - `YouTube` Código Fonte TV: Big Data (https://www.youtube.com/watch?v=IpfE8B9H9cI)
-- `YouTube` Nerdologia: BIG DATA (https://www.youtube.com/watch?v=hEFFCKxYbKM&pp=ygUIQklHIERBVEE%3D&ab_channel=Nerdologia)
-- `Artigo` A Era do Big Data (https://medium.com/gabriel-luz/a-era-do-big-data-64ebad5859f2)
-- `YouTube` Curso de Big Data (https://www.youtube.com/playlist?list=PLzKHEB8QCel8UIA2JfUTYQaUgvJa6mUog)
+- `YouTube` O Que é Big Data: Como Ele Está Transformando a Tomada de Decisões (https://www.youtube.com/watch?v=LW081QSjJNo)
+- `YouTube` Curso de Big Data (https://youtube.com/playlist?list=PLFJLvHW_AAoCgaQLMu9tgYyOtc0m3-tDV&si=Dc_Z7R5jBGikevi2)
 #### Conteúdos Alura:
 - `Artigo` Big Data: Entenda mais sobre esse conceito (https://www.alura.com.br/artigos/big-data)
 - `Podcast` Big Data e Apache Spark (https://www.hipsters.tech/big-data-e-apache-spark-hipsters-ponto-tech-341/)
@@ -68,7 +68,7 @@
 - `Podcast` Small Data, Big Data, Open Data (https://www.hipsters.tech/small-data-big-data-open-data-hipsters-42/)
 - `YouTube` Alura: Big Data com Apache Spark (https://www.youtube.com/watch?v=3aSfKsBhU5E&ab_channel=Alura)
 - `Artigo` Iniciando um projeto Spark no Google Colab (https://www.alura.com.br/artigos/iniciando-projeto-spark-no-colab)
-- `Curso` Formação Apache Spark com Python (https://cursos.alura.com.br/formacao-apache-spark-python)
+- `Curso` Formação Apache Spark com Python (https://www.alura.com.br/formacao-apache-spark-python)
 
 ### Cloud - Provedores:
 - Conhecer os principais provedores de serviços em nuvem e suas ofertas.
@@ -76,14 +76,12 @@
 - Entender como selecionar o provedor de serviços em nuvem adequado para suas necessidades.
 - Explorar as tendências e inovações no mercado de serviços em nuvem.
 #### Conteúdos
-- `YouTube` O que é Google Cloud e por que aprender? (https://www.youtube.com/shorts/Lzq3f1DHWcI)
-- `YouTube` Gabs Ferreira: Por que investir e estudar cloud? (https://www.youtube.com/watch?v=Z45BTNeZ1l0)
+- `Artigo` Google Cloud: O que é um provedor de serviços em nuvem? (https://cloud.google.com/learn/what-is-a-cloud-service-provider?hl=pt-br)
+- `Artigo` Microsoft Azure: Como escolher um provedor de serviços de nuvem (https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/choosing-a-cloud-service-provider)
+- `Artigo` Microsoft Learn: Azure para profissionais da AWS (https://learn.microsoft.com/pt-br/azure/architecture/aws-professional/)
 #### Conteúdos Alura:
-- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
-- `Artigo` Conheça o Microsoft Azure: ferramenta para criar serviços de nuvem (https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem)
-- `Artigo` Cloud: o que é, História e Guia da computação em nuvem (https://www.alura.com.br/artigos/cloud)
-- `YouTube` AWS, Google Cloud e Azure: Por onde começar? (https://www.youtube.com/watch?v=z9k6rsdmWc0&t=300s)
-- `Curso` Formação Começando em Cloud Computing (https://cursos.alura.com.br/formacao-cloud-computing)
+- `Artigo` Bancos de dados na nuvem: AWS, Azure e GCP em detalhes (https://www.alura.com.br/artigos/bancos-dados-nuvem)
+- `Curso` Oracle Cloud Infrastructure: implantação de uma aplicação na nuvem (https://www.alura.com.br/curso-online-oracle-cloud-infrastructure-aplicacao-nuvem)
 ## Nivel 2
 
 ### Banco de dados Oracle:
@@ -171,19 +169,19 @@
 - Um Data Warehouse é um sistema de armazenamento de dados projetado para análise de negócios, suportando processamento de transações e consultas complexas. Ele permite a consolidação de dados de várias fontes, fornecendo um ambiente unificado para análise de dados. Com recursos de normalização e limpeza de dados, garante a qualidade e a consistência dos dados armazenados. Soluções de Data Warehouse populares incluem Google BigQuery, Amazon Redshift e Snowflake, cada uma com suas próprias características e benefícios únicos.
 - Data Warehouses desempenham um papel crucial na engenharia de dados. Eles fornecem uma infraestrutura que facilita a gestão, o processamento e a análise de grandes volumes de dados. Sua capacidade de armazenar e processar grandes quantidades de dados de várias fontes permite análises avançadas e suporte à tomada de decisões, o que é fundamental no atual cenário empresarial orientado por dados. Os engenheiros de dados projetam, constroem e mantêm data warehouses para garantir que os dados estejam acessíveis, seguros e prontos para análise. Além disso, soluções modernas de data warehouse, como o BigQuery, o Amazon Redshift e o Snowflake, oferecem capacidades de escalabilidade e flexibilidade para lidar com o crescente volume, velocidade e variedade de dados, tornando-se ainda mais valiosos para a engenharia de dados.
 #### Conteúdos
-- `Site` AWS: O que é um data warehouse? (https://aws.amazon.com/pt/data-warehouse/)
-- `Site` Oracle: O que é um data warehouse? (https://www.oracle.com/br/database/what-is-a-data-warehouse/)
-- `Artigo` Aprofundando em Data Warehouse… (https://medium.com/@aasouzaconsult/aprofundando-em-data-warehouse-65ed2bca9a33)
-- `Site` O que é o BigQuery? (https://cloud.google.com/bigquery/docs/introduction?hl=pt-br)
-- `Site` GCP: O que é o BigQuery? (https://cloud.google.com/bigquery/docs/introduction?hl=pt-br)
+- `Site` AWS: O que é um data warehouse? (https://aws.amazon.com/pt/what-is/data-warehouse/)
+- `Site` Google Cloud: O que é o BigQuery? (https://docs.cloud.google.com/bigquery/docs/introduction?hl=pt-br)
 - `Site` AWS: O que é o Amazon Redshift? (https://docs.aws.amazon.com/pt_br/redshift/latest/mgmt/welcome.html)
-- `Site` Snowflake: Conceitos-chave e arquitetura? (https://docs.snowflake.com/pt/user-guide/intro-key-concepts)
-- `YouTube` Tutorial: Construindo seu primeiro Data Warehouse na Nuvem (https://www.youtube.com/watch?v=Aeg8o5xJoN8)
+- `Site` Snowflake: Conceitos-chave e arquitetura (https://docs.snowflake.com/pt/user-guide/intro-key-concepts)
+- `YouTube` Data Warehouse / Data Lake / Data Lakehouse // Dicionário do Programador (https://www.youtube.com/watch?v=V07Pk4de-5M)
 #### Conteúdos Alura:
-- `Curso` Formação BigQuery (https://cursos.alura.com.br/formacao-bigquery)
-- `Curso` Formação BI e Data Warehouse com SQL Server e Power BI (https://cursos.alura.com.br/formacao-business-intelligence-data-warehouse)
-- `Curso` Data Warehouse com Data Marts e Power BI (https://cursos.alura.com.br/formacao-data-warehouse-data-marts-power-bi)
-- `Curso` “Data Warehouse com Data Lake e SQL Server" (https://cursos.alura.com.br/formacao-business-intelligence-data-warehouse-data-lake-sql-server)
+- `Artigo` Data Warehouse: o que é, para quê serve e como funciona (https://www.alura.com.br/artigos/data-warehouse)
+- `Artigo` Data Lake vs Data Warehouse (https://www.alura.com.br/artigos/data-lake-vs-data-warehouse)
+- `Artigo` Redshift, BigQuery ou Snowflake: qual data warehouse escolher? (https://www.alura.com.br/artigos/comparacao-redshift-bigquery-snowflake)
+- `Curso` Formação BigQuery (https://www.alura.com.br/formacao-bigquery)
+- `Curso` Engenharia de Dados: MySQL para Modelagem Multidimensional e Data Warehousing (https://www.alura.com.br/curso-online-engenharia-de-dados-mysql-para-modelagem-multidimensional-e-data-warehousing)
+- `Curso` Trilha Data Warehouse com Data Lake e SQL Server (https://www.alura.com.br/formacao-business-intelligence-data-warehouse-data-lake-sql-server)
+- `Curso` Trilha Data Warehouse com Data Marts e Power BI (https://www.alura.com.br/formacao-data-warehouse-data-marts-power-bi)
 
 ### Data Lakes:
 - Um Data Lake é uma arquitetura de armazenamento de dados que permite o armazenamento de grandes volumes de dados brutos em seu formato original, provenientes de diversas fontes e em vários formatos, como estruturado, semiestruturado e não estruturado. Diferentemente do Data Warehouse, que exige que os dados sejam limpos e estruturados antes de serem armazenados, o Data Lake permite o armazenamento de dados "como estão", proporcionando flexibilidade para transformar e processar os dados conforme necessário para fins de análise.
@@ -210,35 +208,32 @@
 - Conhecer os maiores provedores de cloud
 - Especializar-se em algum provedor
 #### Conteúdos
-- `Artigo` Computação em nuvem (https://medium.com/sysadminas/computa%C3%A7%C3%A3o-em-nuvem-515930304cf9)
-- `Artigo` O que é cloud? (https://gabriel-faraday.medium.com/o-que-%C3%A9-cloud-991109e708c6)
-- `YouTube` Gabs Ferreira: Por que investir e estudar cloud? (https://www.youtube.com/watch?v=Z45BTNeZ1l0)
-- `YouTube` Andre Iacono: O que é MICROSOFT AZURE? Qual Certificação começar em 2022? (https://www.youtube.com/watch?v=f-oVzkvMwnE)
+- `Artigo` O que é a computação em nuvem? (https://aws.amazon.com/pt/what-is-cloud-computing/)
+- `Artigo` AWS: Comparação entre IaaS, PaaS e SaaS (https://aws.amazon.com/pt/types-of-cloud-computing/)
 - `YouTube` AWS: O que é a AWS? (https://www.youtube.com/watch?v=8JI9wQ8sUdQ)
-- `YouTube` O que é Google Cloud e por que aprender? (https://www.youtube.com/shorts/Lzq3f1DHWcI)
-- `Artigo` AWS vs Google Cloud vs Azure: o que cada um tem de melhor? (https://medium.com/data-hackers/aws-vs-google-cloud-vs-azure-o-que-cada-um-tem-de-melhor-52107174f7b7)
 - `YouTube` Código Fonte TV: Azure (A plataforma Cloud da Microsoft) (https://www.youtube.com/watch?v=YgE-sZaCuJ0)
-- `YouTube` Mundo da Cloud: AWS do Zero ao Expert (https://www.youtube.com/watch?v=HiBCv9DolxI&list=PLtL97Owd1gkQ0dfqGW8OtJ-155Gs67Ecz)
+- `YouTube` Afinal, o que é o Google Cloud? (https://www.youtube.com/watch?v=3_BCvIgpqb0)
+- `Site` Google Cloud: Compare os serviços da AWS e do Azure com o Google Cloud (https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison?hl=pt-br)
 #### Conteúdos Alura:
-- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://www.hipsters.tech/techguide-fundamentos-cloud-hipsters-ponto-tech-348/)
 - `Artigo` Cloud: o que é, História e Guia da computação em nuvem (https://www.alura.com.br/artigos/cloud)
-- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive 005 (https://www.alura.com.br/podcast/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
-- `Podcast` Hipsters.tech: Histórias do Cloud - Hipsters 04 (https://www.alura.com.br/podcast/historias-do-cloud-hipsters-04-a582)
-- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
-- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
-- `Artigo` Terraform: criando máquinas na Azure (https://www.alura.com.br/artigos/terraform-maquinas-na-azure)
 - `YouTube` Alura: O que é cloud? (https://www.YOUTUBE.com/watch?v=wev9fMrg-TU)
+- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://hipsters.network/podcast/extra/hipsterstech/techguide-fundamentos-cloud-hipsters-ponto-tech-348-a1998)
+- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
 - `YouTube` Alura: AWS, Google Cloud e Azure: Por onde começar? | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=z9k6rsdmWc0&t=300s)
+- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
+- `Artigo` Conheça o Microsoft Azure: a ferramenta de nuvem essencial (https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem)
+- `YouTube` CLOUD PARA DEVS: Do Localhost ao Deploy Escalável (https://www.youtube.com/watch?v=EEmt-Jg6Awk)
+- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive #005 (https://hipsters.network/podcast/extra/hipsterstech/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
+- `Podcast` Hipsters.tech: Locaweb: Cloud, hosting e soberania de dados no Brasil – Hipsters Ponto Tech #529 (https://hipsters.network/podcast/extra/hipsterstech/locaweb-cloud-hosting-e-soberania-de-dados-no-brasil-hipsters-ponto-tech-529-a10124)
+- `Curso` Computação em Nuvem: fundamentos, modelos e segurança (https://www.alura.com.br/curso-online-computacao-nuvem-fundamentos-modelos-seguranca)
+- `Curso` Começando em Cloud Computing (https://www.alura.com.br/formacao-cloud-computing)
 - `YouTube` Alura: Certificação em Cloud: Azure, AWS, Google | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=W4K82n_WK5g&t=290s)
-- `Curso` Formação Começando em Cloud Computing (https://cursos.alura.com.br/formacao-cloud-computing)
-- `Curso` Formação Amazon Web Services (https://cursos.alura.com.br/formacao-amazon-web-services)
-- `Curso` Formação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Certificação AWS Certified Cloud Practitioner (https://cursos.alura.com.br/formacao-aws-certified-cloud-practitioner)
-- `Curso` Formação Containers com AWS ECS e EKS (https://cursos.alura.com.br/formacao-containers-aws)
-- `Curso` Formação Google Cloud Platform (https://cursos.alura.com.br/formacao-google-cloud)
-- `Curso` Formação Certificação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Azure (https://cursos.alura.com.br/formacao-conhecendo-azure)
-- `Curso` Formação Certificação AZ-900: Microsoft Azure Fundamentals (https://cursos.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Começando na AWS com Lightsail, EC2, S3, VPC, RDS e DynamoDB (https://www.alura.com.br/formacao-amazon-web-services)
+- `Curso` Certificação AWS Certified Cloud Practitioner (https://www.alura.com.br/formacao-aws-certified-cloud-practitioner)
+- `Curso` Azure (https://www.alura.com.br/formacao-conhecendo-azure)
+- `Curso` Certificação AZ-900: Microsoft Azure Fundamentals (https://www.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Google Cloud Platform (https://www.alura.com.br/formacao-google-cloud)
+- `Curso` Certificação Google Certified Associate Cloud Engineer (https://www.alura.com.br/formacao-google-certified-associate-cloud-engineer)
 ## Nivel 3
 
 ### Administração de banco de dados Oracle:
@@ -318,13 +313,14 @@
 - A governança de dados também promove a colaboração entre as equipes, estabelecendo processos de tomada de decisão baseados em dados confiáveis e padronizados. Isso resulta em uma melhor qualidade das análises, uma base sólida para tomada de decisões estratégicas e uma maior confiança nos dados utilizados para impulsionar as iniciativas de engenharia de dados.
 #### Conteúdos
 - `Site` Azure: O que é governança de dados? (https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-data-governance/)
-- `YouTube` Cultura de qualidade e governança de dados no Grupo Boticário (https://www.youtube.com/watch?v=LTxHPUykq6k)
+- `Artigo` Cartilha orienta sobre governança de dados (https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/arquivos/cartilhas/cartilha_de_governanca_de_dados_volume-1_conceitos_iniciais-2026.pdf)
+- `YouTube` 10 conceitos sobre governança de dados (https://www.youtube.com/watch?v=l-QMBmPnoWQ)
 - `YouTube` A política de governança de dados no Brasil (https://www.youtube.com/watch?v=Ac9J19C5x30)
-- `Artigo` Cartilha orienta sobre governança de dados (https://www.gov.br/economia/pt-br/assuntos/noticias/2022/dezembro/cartilha-orienta-sobre-governanca-de-dados)
 #### Conteúdos Alura:
-- `Artigo` O que é Governança de Dados? (https://www.alura.com.br/artigos/o-que-e-governanca-de-dados)
-- `Curso` “LGPD, conhecendo e entendendo seus impactos” (https://cursos.alura.com.br/course/lgpd-visao-impactos)
-- `Curso` “Governança de TI, gestão de demandas de serviços” (https://cursos.alura.com.br/course/governanca-ti-demandas-servicos)
+- `Artigo` Governança de dados: o que é e dicas de como fazer (https://www.alura.com.br/artigos/o-que-e-governanca-de-dados)
+- `Curso` “LGPD, conhecendo e entendendo seus impactos” (https://www.alura.com.br/curso-online-lgpd-conhecendo-legislacao-proteger-dados-pessoais)
+- `Curso` “Governança de TI, gestão de demandas de serviços” (https://www.alura.com.br/curso-online-governanca-ti-gestao-mudancas-organizacionais-ti)
+- `Curso` Governança de Dados na Prática: Mapas e Organogramas, Ciclo de Vida, Políticas, Metadados e Glossários (https://www.alura.com.br/curso-online-governanca-de-dados-na-pratica-mapas-e-organogramas-ciclo-de-vida-politicas-metadados-e-glossarios)
 ## Habilidade Auxiliar: Infraestrutura 
 
 ### Redes de Computadores - Fundamentos:
@@ -365,34 +361,19 @@
 - Conhecer a plataforma Docker
 - Conhecer Kubernetes
 #### Conteúdos
-- `Site` IBM: Contêineres (https://www.ibm.com/br-pt/cloud/learn/containers)
-- `Site` HPE: O que são contêineres? (https://www.hpe.com/br/pt/what-is/containers.html)
-- `Site` Google Cloud: O que são contêineres? (https://cloud.google.com/learn/what-are-containers?hl=pt-br)
-- `Site` Azure: O que é um contêiner? (https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-container/)
-- `Artigo` Red Hat: O que é Kubernetes (https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes)
-- `Artigo` Azure: O que é Kubernetes? (https://azure.microsoft.com/pt-br/topic/what-is-kubernetes/)
-- `Artigo` Kubernetes - Guia de Referência Gratuito (https://renatogroffe.medium.com/kubernetes-guia-de-refer%C3%AAncia-gratuito-a2c1be8e7593)
-- `YouTube` Código Fonte TV: Containers // Dicionário do Programador (https://www.youtube.com/watch?v=-pUZBovqRcU)
-- `YouTube` Código Fonte TV: Kubernetes // Dicionário do Programador (https://www.youtube.com/watch?v=mVL0nOM3AGo)
-- `YouTube` Insight Lab: Revisão Docker - Curso de Introdução ao Kubernetes (https://www.youtube.com/watch?v=bcRArpK00OU)
-- `YouTube` Pisani da ArcH: Kubernetes - entenda e comece a arquitetar agora mesmo (https://www.youtube.com/watch?v=XjaqTqm7g58)
+- `Artigo` IBM: O que são contêineres? (https://www.ibm.com/br-pt/think/topics/containers)
+- `Artigo` Google Cloud: O que são contêineres? (https://cloud.google.com/learn/what-are-containers?hl=pt-br)
+- `Artigo` Red Hat: O que é Kubernetes? (https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes)
+- `Artigo` Microsoft Learn: Escolher um serviço de contêiner do Azure (https://learn.microsoft.com/pt-br/azure/architecture/guide/choose-azure-container-service)
 #### Conteúdos Alura:
-- `Artigo` O que é Kubernetes (https://www.alura.com.br/artigos/o-que-e-kubernetes)
-- `Artigo` Criando volumes com Docker (https://www.alura.com.br/artigos/criando-volumes-com-docker)
-- `Artigo` Docker Compose para compor uma aplicação (https://www.alura.com.br/artigos/compondo-uma-aplicacao-com-o-docker-compose)
 - `YouTube` Alura: O que são Containers? (https://www.youtube.com/watch?v=jv4_sLlGOS0)
-- `YouTube` Alura: Containers, Docker e Kubernetes (com Giovanni Bassi) (https://www.youtube.com/watch?v=wxLvvMxzc1Q)
-- `Podcast` Hipsters.tech: Containers e Docker - Hipsters 75 (https://www.alura.com.br/podcast/hipsterstech-containers-e-docker-hipsters-75-a511)
-- `Podcast` Hipsters.tech: Kubernetes - Hipsters 177 (https://www.alura.com.br/podcast/kubernetes-hipsters-177-a389)
-- `Podcast` Hipsters.tech: Microsserviços e Kubernetes na Americanas.com - Hipsters On The Road 56 (https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857)
-- `Curso` Formação Orquestração de containers com Kubernetes (https://www.alura.com.br/formacao-kubernetes)
-- `Curso` Curso Docker: criando e gerenciando containers (https://www.alura.com.br/curso-online-docker-criando-gerenciando-containers)
-- `Curso` Curso Kubernetes: Pods, Services e ConfigMaps (https://www.alura.com.br/curso-online-kubernetes-pods-services-configmap)
-- `Curso` Curso Kubernetes: Deployments, Volumes e Escalabilidade (https://www.alura.com.br/curso-online-kubernetes-deployments-volumes-escalabilidade)
-- `Curso` Curso Google Kubernetes Engine (https://www.alura.com.br/curso-online-google-kubernetes-engine-primeiros-passos)
-- `Curso` Curso Kubernetes na Digital Ocean: gerenciando aplicações conteinerizadas (https://www.alura.com.br/curso-online-kubernetes-digital-ocean)
-- `Curso` Curso Amazon EKS: gerenciando aplicações conteinerizadas com Kubernetes (https://www.alura.com.br/curso-online-amazon-eks-kubernetes)
-- `Curso` Curso Azure: gerencie Kubernetes com AKS e ACR (https://www.alura.com.br/curso-online-azure-gerencie-kubernetes-com-aks-acr)
+- `YouTube` Alura: Docker para iniciantes (https://www.youtube.com/watch?v=TeKygYBK36M)
+- `Curso` Containers e Docker: empacotamento, isolamento e gestão (https://www.alura.com.br/curso-online-containers-na-pratica-com-docker)
+- `Artigo` Criando volumes com Docker (https://www.alura.com.br/artigos/criando-volumes-com-docker)
+- `Artigo` Kubernetes: como usá-lo para gerenciar suas aplicações (https://www.alura.com.br/artigos/kubernetes)
+- `YouTube` Alura: Kubernetes descomplicado: nodes e pods (https://www.youtube.com/watch?v=j-wceypIdw8)
+- `Curso` Orquestração de containers com Kubernetes (https://www.alura.com.br/formacao-kubernetes)
+- `Podcast` Hipsters.tech: Microsserviços e Kubernetes na Americanas.com (https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857)
 
 ### Git e GitHub - Fundamentos:
 - Git é um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes com velocidade e eficiência.
@@ -416,10 +397,8 @@
 - `YouTube` CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub (https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A)
 #### Conteúdos Alura:
 - `Artigo` Git e Github: O que são, Como Configurar e Primeiros Passos (https://www.alura.com.br/artigos/o-que-e-git-github)
-- `Artigo` Mais git com o hub: a linha de comando do Github (https://www.alura.com.br/artigos/github-na-linha-de-comando)
 - `Podcast` Hipsters 184: Guia do Iniciante em Github (https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378)
 - `Site` GitHub: diferentes maneiras de compartilhar seu projeto (https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002)
-- `Site` Websérie: Git e Github para Sobrevivência (https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia)
 - `Podcast` Hipsters 109: Git e Github (https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474)
 - `YouTube` Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (https://www.youtube.com/watch?v=BAmvmaKQklQ)
 - `Curso` Curso Git e GitHub: compartilhando e colaborando em projetos (https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos)
@@ -462,14 +441,13 @@
 ### Pipelines e ETL:
 - Pipelines e ETL (Extract, Transform, Load) são conceitos essenciais no campo da Engenharia de Dados, desempenhando um papel fundamental na coleta, transformação e integração de dados. Compreender os fundamentos dessas áreas é essencial para aqueles que desejam trabalhar com a gestão e o processamento eficiente de grandes volumes de informações.
 #### Conteúdos
-- `Site` AWS: O que é um pipeline de dados? (https://aws.amazon.com/pt/what-is/data-pipeline/)
-- `Artigo` Glossário de dados: O que é Data Pipeline? (https://medium.com/datalakers-blog/gloss%C3%A1rio-de-dados-o-que-%C3%A9-data-pipeline-628e509e9cb5)
-- `Artigo` Pipeline de Dados (https://www.linkedin.com/pulse/pipeline-de-dados-jose-r-f-junior/?originalSubdomain=pt)
+- `Artigo` O que é Extração, Transformação e Carga (ETL)? (https://www.databricks.com/br/blog/what-is-extract-transform-load)
 - `Artigo` Sete princípios para pipelines de dados confiáveis (https://medium.com/data-hackers/sete-princ%C3%ADpios-para-pipelines-de-dados-confi%C3%A1veis-de59d3c72cfc)
-- `YouTube` Supletivo DH - Apache NiFi (https://www.youtube.com/watch?v=IVRG4ks83s0)
+- `YouTube` ETL Made Simple | What Data Analysts Should Know (https://www.youtube.com/watch?v=rnmoT0P6Oyg)
 #### Conteúdos Alura:
-- `Curso` Curso Apache Beam: Data Pipeline com Python (https://cursos.alura.com.br/course/apache-beam-data-pipeline-python)
-- `Curso` Curso Engenharia de Dados: organizando dados na AWS (https://cursos.alura.com.br/course/engenharia-dados-organizando-dados-aws)
+- `Artigo` O que é um pipeline de dados? (https://www.alura.com.br/artigos/o-que-pipeline-dados)
+- `Curso` Power BI Desktop: realizando ETL no Power Query (https://www.alura.com.br/curso-online-power-bi-desktop-realizando-etl-power-query)
+- `Curso` Trilha Apache Airflow (https://www.alura.com.br/formacao-apache-airflow)
 
 ### Business Intelligence (BI) - Fundamentos:
 - Business Intelligence é um conjunto de teorias, metodologias, processos e tecnologias que possibilitam a transformação dos dados “crus” em informações extremamente relevantes para tomada de decisão de uma empresa.
@@ -478,17 +456,19 @@
 - Criar visualizações que façam sentido
 - Conhecer o PowerBI
 #### Conteúdos
+- `YouTube` [Palestra] O que é Business Intelligence e o Valor da Informação (https://www.youtube.com/watch?v=sq1Mgo6Xk0s&t=63s)
 - `Artigo` Business Intelligence em Bibliotecas com Power BI (https://franciscofoz.medium.com/business-intelligence-em-bibliotecas-com-power-bi-4065df7b232c)
-- `YouTube` Rafael Piton: O que é BI - Business Intelligence (Guia Definitivo) (https://www.youtube.com/watch?v=PoCLfN6sF_8)
-- `Artigo` O que é o Microsoft Power BI? (https://medium.com/data-are-lakes/o-que-%C3%A9-o-microsoft-power-bi-f98476ef5c48)
-- `YouTube` Karine Lago: Introdução ao Power BI (https://www.youtube.com/watch?v=lMfh2c7GaWI)
 #### Conteúdos Alura:
 - `Artigo` Business Intelligence: O que é? (https://www.alura.com.br/artigos/business-intelligence)
+- `Artigo` Power BI: o que é, para que serve, quem utiliza e um Guia para iniciar (https://www.alura.com.br/artigos/power-bi?srsltid=AY6E962CPgkCNTMFMjlcZd8rcLXXyAwuB7lTqgT9aDc7O8P2GOu8g55y)
 - `Artigo` Power BI ou Excel para Business Intelligence? (https://www.alura.com.br/artigos/power-bi-excel-business-intelligence)
-- `Curso` Formação Business Intelligence com Excel (https://www.alura.com.br/formacao-business-intelligence-excel)
-- `Curso` Formação Power BI (https://www.alura.com.br/formacao-power-bi)
-- `Curso` Formação BI e Data Warehouse com SQL Server e Power BI (https://www.alura.com.br/formacao-business-intelligence-data-warehouse)
-- `Curso` Formação Qlik Sense (https://www.alura.com.br/formacao-qlik-sense)
+- `Curso` Trilha Business Intelligence com Excel (https://www.alura.com.br/formacao-business-intelligence-excel)
+- `Curso` Trilha Power BI (https://www.alura.com.br/formacao-power-bi)
+- `Curso` Trilha BI e Data Warehouse com SQL Server e Power BI (https://www.alura.com.br/formacao-business-intelligence-data-warehouse)
+- `Curso` Trilha Qlik Sense (https://www.alura.com.br/formacao-qlik-sense)
+- `Curso` Trilha Google Looker Studio (https://www.alura.com.br/formacao-google-looker-studio)
+- `Curso` Trilha Tableau (https://www.alura.com.br/formacao-tableau)
+- `YouTube` Você precisa de Power BI? com Davi Neves | #HipstersPontoTube (https://www.youtube.com/watch?v=jtiTwFouNeI&t=14s)
 
 ### Extração e Tratamento de Dados:
 - A extração de dados é o processo de coleta ou recuperação de tipos diferentes de dados de uma variedade de fontes, muitos dos quais podem estar mal organizados ou completamente desestruturados.
@@ -499,14 +479,14 @@
 - `Artigo` Tratamento e Transformação de Dados NaN: Uma visão geral e prática (https://medium.com/data-hackers/tratamento-e-transforma%C3%A7%C3%A3o-de-dados-nan-uma-vis%C3%A3o-geral-e-pr%C3%A1tica-54efa9fc7a98)
 - `YouTube` Awari: Importação e Tratamento de Dados em Data Science (https://www.youtube.com/watch?v=i1TK8pWRQas)
 - `YouTube` Celso Cestaro: Iniciando em coleta e tratamento de dados com Python (https://www.youtube.com/watch?v=3DF54MnH9KM)
-- `YouTube` Celso Cestaro: Python para data science - limpando dados (https://www.youtube.com/watch?v=t18Ogc8rNyo)
+- `YouTube` Python para data science - Aula 09 - Pandas: limpando dados (https://www.youtube.com/watch?v=t18Ogc8rNyo)
 - `Artigo` Como fazer uma limpeza de dados completa em Python (https://medium.com/turing-talks/como-fazer-uma-limpeza-de-dados-completa-em-python-7abc9dfc19b8)
 - `YouTube` xavecoding: Manipulação de Dados em Python/Pandas (https://www.youtube.com/watch?v=qKeM93NTKQM)
 - `YouTube` Bix Tecnologia: Tratamento de Dados com Python (Webinar) (https://www.youtube.com/watch?v=slv1f2YpMJE)
 #### Conteúdos Alura:
 - `Artigo` Pandas: o que é, para que serve e como instalar (https://www.alura.com.br/artigos/pandas-o-que-e-para-que-serve-como-instalar)
-- `Curso` Curso Pandas: conhecendo a biblioteca (https://cursos.alura.com.br/course/pandas-conhecendo-biblioteca)
-- `Curso` Curso Pandas I/O: trabalhando com diferentes formatos de arquivos (https://cursos.alura.com.br/course/pandas-io-trabalhando-diferentes-formatos-arquivos)
-- `Curso` Curso Pandas: seleção e agrupamento de dados (https://cursos.alura.com.br/course/pandas-selecao-agrupamento-dados)
-- `Curso` Curso Pandas: transformação e manipulação de dados (https://cursos.alura.com.br/course/pandas-transformacao-manipulacao-dados)
+- `Curso` Curso Pandas: conhecendo a biblioteca (https://www.alura.com.br/curso-online-pandas-conhecendo-biblioteca)
+- `Curso` Curso Pandas I/O: trabalhando com diferentes formatos de arquivos (https://www.alura.com.br/curso-online-pandas-io-trabalhando-diferentes-formatos-arquivos)
+- `Curso` Curso Pandas: seleção e agrupamento de dados (https://www.alura.com.br/curso-online-pandas-selecao-agrupamento-dados)
+- `Curso` Curso Pandas: transformação e manipulação de dados (https://www.alura.com.br/curso-online-pandas-transformacao-manipulacao-dados)
 - `Desafio` 7 Days of Code: Python Pandas (https://7daysofcode.io/matricula/pandas)

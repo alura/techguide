@@ -79,52 +79,60 @@
       line-height: 1.7;
     }
 
-    li > code {
+    li>code {
       color: #002a42;
       background-color: #6dd5ec;
       padding: 2px 4px;
       border-radius: 4px;
       font-size: 0.9em;
     }
-    li > code[data-kind="article"],
-    li > code[data-kind="articulo"],
-    li > code[data-kind="artigo"] {
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
       background-color: #FDB9C6;
       color: #670032;
     }
-    li > code[data-kind="course"],
-    li > code[data-kind="curso"] {
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
       background-color: #BEEC6D;
       color: #043300;
     }
-    li > code[data-kind="youtube"] {
+
+    li>code[data-kind="youtube"] {
       background-color: #FF0000;
       color: #FFFFFF;
     }
-    li > code[data-kind="podcast"] {
+
+    li>code[data-kind="podcast"] {
       background-color: #AB7EE4;
       color: #300031;
     }
-    li > code[data-kind="content"],
-    li > code[data-kind="conteudo"],
-    li > code[data-kind="conteúdo"] {
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="aluraplus"],
-    li > code[data-kind="alura+"] {
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
       background-color: #d4d4d4;
       color: #494848;
     }
-    li > code[data-kind="challenge"],
-    li > code[data-kind="desafio"] {
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
       background-color: #162639;
       color: #FFFFFF;
     }
-    li > code[data-kind="book"],
-    li > code[data-kind="reto"],
-    li > code[data-kind="livro"],
-    li > code[data-kind="libro"] {
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
       background-color: #CADCEA;
       color: #333333;
     }
@@ -223,10 +231,25 @@
         padding: 20px;
       }
 
-      .nivel {
-        break-inside: avoid;
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
       }
 
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
       h1,
       h2,
       h3,
@@ -234,9 +257,11 @@
         break-after: avoid;
       }
 
-      .checkbox-wrapper input[type="checkbox"] {
-        -webkit-print-color-adjust: exact;
-        color-adjust: exact;
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
       }
     }
   </style>
@@ -261,25 +286,27 @@
 <li>Conhecer a biblioteca Pandas</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> Primeiros passos em Data Science utilizando Python para análise de dados (<a href="https://medium.com/data-hackers/primeiros-passos-em-data-science-utilizando-python-para-an%C3%A1lise-de-dados-823436432b28">https://medium.com/data-hackers/primeiros-passos-em-data-science-utilizando-python-para-an%C3%A1lise-de-dados-823436432b28</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Python para Análise de Dados (<a href="https://medium.com/@aasouzaconsult/python-para-an%C3%A1lise-de-dados-24028d7013b3">https://medium.com/@aasouzaconsult/python-para-an%C3%A1lise-de-dados-24028d7013b3</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Filipe Deschamps: Introdução a Ciência de Dados (Primeira aula prática programando em Python) (<a href="https://www.youtube.com/watch?v=F608hzn_ygo">https://www.youtube.com/watch?v=F608hzn_ygo</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Python para Análise de Dados (<a href="https://medium.com/@aasouzaconsult/python-para-an%C3%A1lise-de-dados-24028d7013b3">https://medium.com/@aasouzaconsult/python-para-an%C3%A1lise-de-dados-24028d7013b3</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Python for Data Analytics - Full Course for Beginners (<a href="https://www.youtube.com/watch?v=wUSDVGivd-8">https://www.youtube.com/watch?v=wUSDVGivd-8</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Jerry Strazzeri: Como estudar Python para Ciência de Dados (<a href="https://www.youtube.com/watch?v=kIKdbBc6npU">https://www.youtube.com/watch?v=kIKdbBc6npU</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Prof. Cíntia Pinho: Introdução a Python para Ciências de Dados (<a href="https://www.youtube.com/watch?v=M13p7EHA6Ro">https://www.youtube.com/watch?v=M13p7EHA6Ro</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Filipe Deschamps: Introdução a Ciência de Dados (Primeira aula prática programando em Python) (<a href="https://www.youtube.com/watch?v=F608hzn_ygo">https://www.youtube.com/watch?v=F608hzn_ygo</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Python para Ciência de Dados (<a href="https://youtube.com/playlist?list=PLFE-LjWAAP9Skog9YhRvuNBjWD724c32m&si=xROJEpTPTsNm4ajK">https://youtube.com/playlist?list=PLFE-LjWAAP9Skog9YhRvuNBjWD724c32m&amp;si=xROJEpTPTsNm4ajK</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="artigo">Artigo</code> O que é Python? História, Sintaxe e um Guia para iniciar na Linguagem (<a href="https://www.alura.com.br/artigos/python">https://www.alura.com.br/artigos/python</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> O que é Python: para que serve a linguagem de programação Python? Guia completo para iniciantes (<a href="https://www.alura.com.br/artigos/python">https://www.alura.com.br/artigos/python</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Python para análise de dados: um guia para a habilidade mais valorizada do mercado (<a href="https://www.alura.com.br/artigos/python-para-analise-de-dados">https://www.alura.com.br/artigos/python-para-analise-de-dados</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Python para Análise de Dados (<a href="https://youtube.com/playlist?list=PLh2Y_pKOa4Uc99I9oi6EifeHwYNDYIq2o&si=sCXBy8hUd_qMcMrK">https://youtube.com/playlist?list=PLh2Y_pKOa4Uc99I9oi6EifeHwYNDYIq2o&amp;si=sCXBy8hUd_qMcMrK</a>)</li>
 <li><code data-kind="artigo">Artigo</code> O que é Data Science: conceitos, aplicações práticas e um bate papo sobre carreira (<a href="https://www.alura.com.br/artigos/o-que-e-data-science">https://www.alura.com.br/artigos/o-que-e-data-science</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Pandas Python: o que é, para que serve e como instalar a biblioteca pandas para análise de dados (<a href="https://www.alura.com.br/artigos/pandas-o-que-e-para-que-serve-como-instalar">https://www.alura.com.br/artigos/pandas-o-que-e-para-que-serve-como-instalar</a>)</li>
 <li><code data-kind="artigo">Artigo</code> Numpy: trabalhando computação científica com Python (<a href="https://www.alura.com.br/artigos/numpy-computacao-cientifica-com-python">https://www.alura.com.br/artigos/numpy-computacao-cientifica-com-python</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Pandas Python: o que é, para que serve e como instalar (<a href="https://www.alura.com.br/artigos/pandas-o-que-e-para-que-serve-como-instalar">https://www.alura.com.br/artigos/pandas-o-que-e-para-que-serve-como-instalar</a>)</li>
 <li><code data-kind="artigo">Artigo</code> Dicas de como escolher o tipo de visualização de dados para sua análise (<a href="https://www.alura.com.br/artigos/tipo-de-visualizacao-de-dados">https://www.alura.com.br/artigos/tipo-de-visualizacao-de-dados</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Portfólio em dados: como reunir seus projetos de Data Science (<a href="https://www.alura.com.br/artigos/portfolio-em-dados">https://www.alura.com.br/artigos/portfolio-em-dados</a>)</li>
 <li><code data-kind="podcast">Podcast</code> Hipsters.tech: Primeiros Passos em Data Science: Do Excel e BI ao Python – Hipsters 134 (<a href="https://www.hipsters.tech/primeiros-passos-em-data-science-do-excel-e-bi-ao-python-hipsters-134/">https://www.hipsters.tech/primeiros-passos-em-data-science-do-excel-e-bi-ao-python-hipsters-134/</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Guia de carreira DATA SCIENCE (<a href="https://www.youtube.com/watch?v=7KhaiCC3fJQ">https://www.youtube.com/watch?v=7KhaiCC3fJQ</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Python para Data Science (<a href="https://www.alura.com.br/formacao-data-science-python">https://www.alura.com.br/formacao-data-science-python</a>)</li>
-<li><code data-kind="curso">Curso</code> Avançando em Data Science com Python (<a href="https://www.alura.com.br/formacao-avancando-data-science-python">https://www.alura.com.br/formacao-avancando-data-science-python</a>)</li>
-<li><code data-kind="curso">Curso</code> Data Science (<a href="https://cursos.alura.com.br/formacao-data-science">https://cursos.alura.com.br/formacao-data-science</a>)</li>
+<li><code data-kind="curso">Curso</code> Trilha Python para Data Science (<a href="https://www.alura.com.br/formacao-data-science-python">https://www.alura.com.br/formacao-data-science-python</a>)</li>
+<li><code data-kind="curso">Curso</code> Trilha Avançando em Data Science com Python (<a href="https://www.alura.com.br/formacao-avancando-data-science-python">https://www.alura.com.br/formacao-avancando-data-science-python</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Portfólio em dados: como reunir seus projetos de Data Science (<a href="https://www.alura.com.br/artigos/portfolio-em-dados">https://www.alura.com.br/artigos/portfolio-em-dados</a>)</li>
 <li><code data-kind="desafio">Desafio</code> 7 Days of Code: Python Pandas (<a href="https://7daysofcode.io/matricula/pandas">https://7daysofcode.io/matricula/pandas</a>)</li>
+<li><code data-kind="desafio">Desafio</code> 7 Days of Code: Ciência de Dados (<a href="https://7daysofcode.io/matricula/data-science">https://7daysofcode.io/matricula/data-science</a>)</li>
 </ul>
 <h3>Jupyter &amp; Colab notebooks:</h3>
 <ul><li>Jupyter Notebook e Google Colaboratory são Notebooks que permitem a criação de blocos de texto e blocos de código</li>
@@ -288,13 +315,15 @@
 <li>Essas ferramentas facilitam o compartilhamento de projetos entre o time</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="site">Site</code> Jupyter Notebook (<a href="https://jupyter.org/">https://jupyter.org/</a>)</li>
+<ul><li><code data-kind="site">Site</code> Jupyter Notebook (<a href="https://docs.jupyter.org/en/latest/">https://docs.jupyter.org/en/latest/</a>)</li>
 <li><code data-kind="site">Site</code> Google Colaboratory (<a href="https://colab.research.google.com/">https://colab.research.google.com/</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Maximize sua eficiência: 10 passos para organizar seu Jupyter Notebook (<a href="https://medium.com/data-hackers/maximize-sua-efici%C3%AAncia-10-passos-para-organizar-seu-jupyter-notebook-522b4bdf8261">https://medium.com/data-hackers/maximize-sua-eficiência-10-passos-para-organizar-seu-jupyter-notebook-522b4bdf8261</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Jupyter Notebook Python: guia completo do zero (<a href="https://somostera.com/blog/jupyter-notebook-python">https://somostera.com/blog/jupyter-notebook-python</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
 <ul><li><code data-kind="artigo">Artigo</code> Jupyter Notebook: Exemplos de Códigos e Como Usar (<a href="https://www.alura.com.br/artigos/conhecendo-o-jupyter-notebook">https://www.alura.com.br/artigos/conhecendo-o-jupyter-notebook</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Conhecendo o JupyterLab (<a href="https://www.alura.com.br/artigos/conhecendo-jupyterlab">https://www.alura.com.br/artigos/conhecendo-jupyterlab</a>)</li>
 <li><code data-kind="artigo">Artigo</code> Google Colab: o que é, tutorial de como usar e criar códigos (<a href="https://www.alura.com.br/artigos/google-colab-o-que-e-e-como-usar">https://www.alura.com.br/artigos/google-colab-o-que-e-e-como-usar</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Gerenciando informações sensíveis no Google Colab: um guia completo (<a href="https://www.alura.com.br/artigos/google-colab-gerenciamento-informacoes-sensiveis">https://www.alura.com.br/artigos/google-colab-gerenciamento-informacoes-sensiveis</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Trabalhando com arquivos no Google Colab (<a href="https://www.youtube.com/watch?v=ojgvdqexJ0Q&t=3s">https://www.youtube.com/watch?v=ojgvdqexJ0Q&amp;t=3s</a>)</li>
 </ul>
 <h3>Regressão Linear e Logística:</h3>
@@ -334,14 +363,13 @@
 <li><code data-kind="youtube">YouTube</code> Mario Filho: As 3 Áreas da Matemática Usadas em Data Science (<a href="https://www.youtube.com/watch?v=niF_T21vdZ4">https://www.youtube.com/watch?v=niF_T21vdZ4</a>)</li>
 <li><code data-kind="youtube">YouTube</code> PrograMaria: Estatística básica para Ciência de Dados (<a href="https://www.youtube.com/watch?v=xiZwte8D1Xs">https://www.youtube.com/watch?v=xiZwte8D1Xs</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Data Viking: Estatística básica para ciência de dados (<a href="https://www.youtube.com/watch?v=K_q6uCgV0Mk">https://www.youtube.com/watch?v=K_q6uCgV0Mk</a>)</li>
-<li><code data-kind="youtube">YouTube</code> FC Nuvem: Introdução a Estatística para Ciência de Dados (<a href="https://www.youtube.com/watch?v=NdRKIIFa63c">https://www.youtube.com/watch?v=NdRKIIFa63c</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
 <ul><li><code data-kind="artigo">Artigo</code> Média ou mediana? Entendendo cada uma (<a href="https://www.alura.com.br/artigos/media-ou-mediana-entendendo-cada-uma">https://www.alura.com.br/artigos/media-ou-mediana-entendendo-cada-uma</a>)</li>
 <li><code data-kind="artigo">Artigo</code> Modelos matemáticos utilizados em séries temporais (<a href="https://www.alura.com.br/artigos/modelos-matematicos-utilizados-em-series-temporais">https://www.alura.com.br/artigos/modelos-matematicos-utilizados-em-series-temporais</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Alura: Preciso saber matemática para programar? (<a href="https://www.youtube.com/watch?v=WZo8s-zsfuY">https://www.youtube.com/watch?v=WZo8s-zsfuY</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Estatística com Python (<a href="https://cursos.alura.com.br/formacao-estatistica-python">https://cursos.alura.com.br/formacao-estatistica-python</a>)</li>
-<li><code data-kind="curso">Curso</code> Data Science: testando hipóteses (<a href="https://cursos.alura.com.br/course/data-science-testando-hipoteses">https://cursos.alura.com.br/course/data-science-testando-hipoteses</a>)</li>
+<li><code data-kind="curso">Curso</code> Estatística com Python (<a href="https://www.alura.com.br/formacao-estatistica-python">https://www.alura.com.br/formacao-estatistica-python</a>)</li>
+<li><code data-kind="curso">Curso</code> Data Science: testando hipóteses (<a href="https://www.alura.com.br/curso-online-data-science-testando-hipoteses">https://www.alura.com.br/curso-online-data-science-testando-hipoteses</a>)</li>
 <li><code data-kind="livro">Livro</code> Introdução à Estatística para Ciência de Dados: Da exploração dos dados à experimentação contínua com exemplos de código em Python e R (<a href="https://www.casadocodigo.com.br/products/livro-estatistica-datascience">https://www.casadocodigo.com.br/products/livro-estatistica-datascience</a>)</li>
 </ul>
 <h3>Machine Learning - Fundamentos:</h3>
@@ -388,20 +416,18 @@
 <li>Conhecer técnicas de redução de dimensionalidade</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> Desmistificando aprendizado não supervisionado (<a href="https://kozyrk.medium.com/portuguese-unsupervised-learning-c47d48c8e31">https://kozyrk.medium.com/portuguese-unsupervised-learning-c47d48c8e31</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Análises com algoritmos de Clustering (<a href="https://medium.com/@isnardgurgel/an%C3%A1lises-com-algoritmos-de-clustering-40d52f36f67c">https://medium.com/@isnardgurgel/an%C3%A1lises-com-algoritmos-de-clustering-40d52f36f67c</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Entendendo Clusters e K-Means (<a href="https://medium.com/cwi-software/entendendo-clusters-e-k-means-56b79352b452">https://medium.com/cwi-software/entendendo-clusters-e-k-means-56b79352b452</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Canalytics: O que é Clusterização de Dados? (<a href="https://www.youtube.com/watch?v=1ygrujPfclo&ab_channel=Canalytics">https://www.youtube.com/watch?v=1ygrujPfclo&amp;ab_channel=Canalytics</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Canal Sandeco: K-Means com Python (<a href="https://www.youtube.com/watch?v=piDlrtfz58s">https://www.youtube.com/watch?v=piDlrtfz58s</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Python DS: Machine Learning - Clustering (agrupamento) com DBSCAN (<a href="https://www.youtube.com/watch?v=TmCf9M_NNqQ">https://www.youtube.com/watch?v=TmCf9M_NNqQ</a>)</li>
+<ul><li><code data-kind="site">Site</code> IBM: O que é aprendizado não supervisionado? (<a href="https://www.ibm.com/br-pt/think/topics/unsupervised-learning">https://www.ibm.com/br-pt/think/topics/unsupervised-learning</a>)</li>
+<li><code data-kind="site">Site</code> IBM: O que é análise exploratória de dados? (<a href="https://www.ibm.com/br-pt/think/topics/exploratory-data-analysis">https://www.ibm.com/br-pt/think/topics/exploratory-data-analysis</a>)</li>
+<li><code data-kind="site">Site</code> scikit-learn: Clustering (inglês) (<a href="https://scikit-learn.org/stable/modules/clustering.html">https://scikit-learn.org/stable/modules/clustering.html</a>)</li>
+<li><code data-kind="site">Site</code> scikit-learn: Silhouette analysis on KMeans clustering (inglês) (<a href="https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_silhouette_analysis.html">https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_silhouette_analysis.html</a>)</li>
+<li><code data-kind="site">Site</code> IBM: O que é redução da dimensionalidade? (<a href="https://www.ibm.com/br-pt/think/topics/dimensionality-reduction">https://www.ibm.com/br-pt/think/topics/dimensionality-reduction</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
 <ul><li><code data-kind="artigo">Artigo</code> Quais os algoritmos de clusterização e quando utilizar? (<a href="https://www.alura.com.br/artigos/clusterizacao">https://www.alura.com.br/artigos/clusterizacao</a>)</li>
 <li><code data-kind="artigo">Artigo</code> Métricas de avaliação para clusterização (<a href="https://www.alura.com.br/artigos/metricas-de-avaliacao-para-clusterizacao">https://www.alura.com.br/artigos/metricas-de-avaliacao-para-clusterizacao</a>)</li>
-<li><code data-kind="livro">Livro</code> Inteligência Artificial e ChatGPT: Da revolução dos modelos de IA generativa à Engenharia de Prompt (<a href="https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt">https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Clustering aplicado: recomendando músicas com K-Means (<a href="https://cursos.alura.com.br/course/clustering-aplicado-recomendando-musicas-k-means">https://cursos.alura.com.br/course/clustering-aplicado-recomendando-musicas-k-means</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Clustering: extraindo padrões de dados (<a href="https://cursos.alura.com.br/course/cluster-analysis">https://cursos.alura.com.br/course/cluster-analysis</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Análise de componentes principais: elaboração de rankings com o PCA (<a href="https://cursos.alura.com.br/course/analise-componentes-elaboracao-rankings-pca">https://cursos.alura.com.br/course/analise-componentes-elaboracao-rankings-pca</a>)</li>
+<li><code data-kind="curso">Curso</code> Aprendizado não supervisionado: primeiras técnicas e métodos (<a href="https://www.alura.com.br/curso-online-aprendizado-nao-supervisionado-tecnicas-metodos">https://www.alura.com.br/curso-online-aprendizado-nao-supervisionado-tecnicas-metodos</a>)</li>
+<li><code data-kind="curso">Curso</code> Clustering: extraindo padrões de dados (<a href="https://www.alura.com.br/curso-online-cluster-analysis">https://www.alura.com.br/curso-online-cluster-analysis</a>)</li>
+<li><code data-kind="curso">Curso</code> Clusterização: segmentação de clientes e dashboards interativos (<a href="https://www.alura.com.br/curso-online-clusterizacao-prever-dados-sem-rotulo">https://www.alura.com.br/curso-online-clusterizacao-prever-dados-sem-rotulo</a>)</li>
 </ul>
 <h3>Naive Bayes:</h3>
 <ul><li>Naive Bayes é um algoritmo de aprendizado de máquina comumente utilizado para classificação de texto e análise de sentimentos. Ele é baseado no teorema de Bayes, que descreve a probabilidade condicional de um evento ocorrer, dado que outro evento já ocorreu.</li>
@@ -484,18 +510,17 @@
 <li><code data-kind="youtube">YouTube</code> Curso Deep Learning - UTFPR - português (playlist) (<a href="https://www.youtube.com/playlist?list=PL9At2PVRU0ZqVArhU9QMyI3jSe113_m2-">https://www.youtube.com/playlist?list=PL9At2PVRU0ZqVArhU9QMyI3jSe113_m2-</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="livro">Livro</code> Inteligência Artificial e ChatGPT: Da revolução dos modelos de IA generativa à Engenharia de Prompt (<a href="https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt">https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Deep Learning e Deep Fake (<a href="https://www.alura.com.br/artigos/deep-learning-deep-fake">https://www.alura.com.br/artigos/deep-learning-deep-fake</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Principais frameworks de deep learning em 2021 (<a href="https://www.alura.com.br/artigos/principais-frameworks-de-deep-learning-em-2021">https://www.alura.com.br/artigos/principais-frameworks-de-deep-learning-em-2021</a>)</li>
+<ul><li><code data-kind="youtube">YouTube</code> Alura: O que é Deep Learning? (<a href="https://www.youtube.com/watch?v=kryIBKPVZ7A">https://www.youtube.com/watch?v=kryIBKPVZ7A</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Deep Learning: o que é, e qual a relação com o Deep Fake (<a href="https://www.alura.com.br/artigos/deep-learning-deep-fake">https://www.alura.com.br/artigos/deep-learning-deep-fake</a>)</li>
 <li><code data-kind="podcast">Podcast</code> Hipsters.tech: Tensorflow - Hipsters 201 (<a href="https://www.alura.com.br/podcast/hipsterstech-tensorflow-hipsters-201-a353">https://www.alura.com.br/podcast/hipsterstech-tensorflow-hipsters-201-a353</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Alura: O que é Deep Learning? (<a href="https://www.youtube.com/watch?v=kryIBKPVZ7A">https://www.youtube.com/watch?v=kryIBKPVZ7A</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Alura: Deep Learning com Pytorch (<a href="https://www.youtube.com/watch?v=UGJ-wdrOyzg">https://www.youtube.com/watch?v=UGJ-wdrOyzg</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso de Keras: primeiros passos em redes neurais (<a href="https://www.alura.com.br/curso-online-keras-primeiros-passos-redes-neurais">https://www.alura.com.br/curso-online-keras-primeiros-passos-redes-neurais</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Deep Learning parte 1: Keras (<a href="https://www.alura.com.br/curso-online-deep-learning-introducao-com-keras">https://www.alura.com.br/curso-online-deep-learning-introducao-com-keras</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Deep Learning parte 2: como a rede aprende (<a href="https://www.alura.com.br/curso-online-deep-learning-como-a-rede-aprende">https://www.alura.com.br/curso-online-deep-learning-como-a-rede-aprende</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Deep Learning: previsão com Keras (<a href="https://www.alura.com.br/curso-online-deep-learning-previsao-keras">https://www.alura.com.br/curso-online-deep-learning-previsao-keras</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Deep Learning com Pytorch (<a href="https://www.alura.com.br/formacao-deep-learning-pytorch">https://www.alura.com.br/formacao-deep-learning-pytorch</a>)</li>
-<li><code data-kind="curso">Curso</code> TensorFlow: implementando um perceptron de múltiplas camadas (MLP) (<a href="https://cursos.alura.com.br/course/tensorflow-implementando-perceptron-multiplas-camadas">https://cursos.alura.com.br/course/tensorflow-implementando-perceptron-multiplas-camadas</a>)</li>
+<li><code data-kind="curso">Curso</code> Keras: primeiros passos em redes neurais (<a href="https://www.alura.com.br/curso-online-keras-primeiros-passos-redes-neurais">https://www.alura.com.br/curso-online-keras-primeiros-passos-redes-neurais</a>)</li>
+<li><code data-kind="curso">Curso</code> Deep Learning parte 1: Keras (<a href="https://www.alura.com.br/curso-online-deep-learning-introducao-com-keras">https://www.alura.com.br/curso-online-deep-learning-introducao-com-keras</a>)</li>
+<li><code data-kind="curso">Curso</code> Deep Learning parte 2: como a rede aprende (<a href="https://www.alura.com.br/curso-online-deep-learning-como-a-rede-aprende">https://www.alura.com.br/curso-online-deep-learning-como-a-rede-aprende</a>)</li>
+<li><code data-kind="curso">Curso</code> Deep Learning: previsão com Keras (<a href="https://www.alura.com.br/curso-online-deep-learning-previsao-keras">https://www.alura.com.br/curso-online-deep-learning-previsao-keras</a>)</li>
+<li><code data-kind="curso">Curso</code> Deep Learning com Pytorch (<a href="https://www.alura.com.br/formacao-deep-learning-pytorch">https://www.alura.com.br/formacao-deep-learning-pytorch</a>)</li>
+<li><code data-kind="curso">Curso</code> TensorFlow: implementando um perceptron de múltiplas camadas (MLP) (<a href="https://www.alura.com.br/curso-online-tensorflow-implementando-perceptron-multiplas-camadas">https://www.alura.com.br/curso-online-tensorflow-implementando-perceptron-multiplas-camadas</a>)</li>
+<li><code data-kind="livro">Livro</code> Inteligência Artificial e ChatGPT: Da revolução dos modelos de IA generativa à Engenharia de Prompt (<a href="https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt">https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt</a>)</li>
 </ul>
 <h3>Visão Computacional:</h3>
 <ul><li>Visão Computacional é um campo científico interdisciplinar que lida com a forma como os computadores podem ganhar conhecimentos de alto nível a partir de imagens ou vídeos digitais. Da perspectiva da engenharia, procura compreender e automatizar tarefas que o sistema visual humano pode fazer.</li>
@@ -663,22 +688,16 @@
 <li>Familiarizar-se com as principais arquiteturas de RNNs, como bidirecionais (BRNN), Memória de curto prazo longa (LSTM), Unidades recorrentes fechadas (GRU)</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="site">Site</code> IBM: O que são redes neurais recorrentes? (<a href="https://www.ibm.com/br-pt/topics/recurrent-neural-networks">https://www.ibm.com/br-pt/topics/recurrent-neural-networks</a>)</li>
-<li><code data-kind="site">Site</code> Didática Tech: O que são Redes Neurais Recorrentes? (<a href="https://didatica.tech/como-funcionam-redes-neurais-recorrentes-rnn/">https://didatica.tech/como-funcionam-redes-neurais-recorrentes-rnn/</a>)</li>
-<li><code data-kind="site">Site</code> Deep Learning Book - Redes Neurais Recorrentes (<a href="https://www.deeplearningbook.com.br/redes-neurais-recorrentes/">https://www.deeplearningbook.com.br/redes-neurais-recorrentes/</a>)</li>
+<ul><li><code data-kind="site">Site</code> Dive into Deep Learning: Perceptrons Multicamadas (<a href="https://pt.d2l.ai/chapter_multilayer-perceptrons/mlp.html">https://pt.d2l.ai/chapter_multilayer-perceptrons/mlp.html</a>)</li>
+<li><code data-kind="site">Site</code> Google: Redes neurais: funções de ativação (<a href="https://developers.google.com/machine-learning/crash-course/neural-networks/activation-functions?hl=pt-br">https://developers.google.com/machine-learning/crash-course/neural-networks/activation-functions?hl=pt-br</a>)</li>
+<li><code data-kind="site">Site</code> IBM: O que é uma Rede Neural Recorrente (RNN)? (<a href="https://www.ibm.com/br-pt/think/topics/recurrent-neural-networks">https://www.ibm.com/br-pt/think/topics/recurrent-neural-networks</a>)</li>
+<li><code data-kind="site">Site</code> Dive into Deep Learning: Redes Recorrentes com Portas (<a href="https://pt.d2l.ai/chapter_recurrent-modern/lstm.html">https://pt.d2l.ai/chapter_recurrent-modern/lstm.html</a>)</li>
 <li><code data-kind="site">Site</code> Stanford University: Recurrent Neural Networks cheatsheet (inglês) (<a href="https://stanford.edu/~shervine/teaching/cs-230/cheatsheet-recurrent-neural-networks">https://stanford.edu/~shervine/teaching/cs-230/cheatsheet-recurrent-neural-networks</a>)</li>
-<li><code data-kind="site">Site</code> Deep Learning Book - Arquitetura de Redes Neurais Long Short Term Memory (LSTM) (<a href="https://www.deeplearningbook.com.br/arquitetura-de-redes-neurais-long-short-term-memory/">https://www.deeplearningbook.com.br/arquitetura-de-redes-neurais-long-short-term-memory/</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Redes Neurais Recorrentes — LSTM (<a href="https://medium.com/@web2ajax/redes-neurais-recorrentes-lstm-b90b720dc3f6">https://medium.com/@web2ajax/redes-neurais-recorrentes-lstm-b90b720dc3f6</a>)</li>
-<li><code data-kind="youtube">YouTube</code> IA Expert Academy: Introdução a Redes Neurais Recorrentes (<a href="https://www.youtube.com/watch?v=ZvBJxh5O3H0">https://www.youtube.com/watch?v=ZvBJxh5O3H0</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Aprendiz do Futuro: Modelando Sequências com Redes Neurais Recorrentes (RNNs) (<a href="https://www.youtube.com/watch?v=elyOXSwL8xI">https://www.youtube.com/watch?v=elyOXSwL8xI</a>)</li>
-<li><code data-kind="youtube">YouTube</code> StatQuest with Josh Starmer: Redes neurais recorrentes claramente explicadas (inglês) (<a href="https://www.youtube.com/watch?v=AsNTP8Kwu80&ab_channel=StatQuestwithJoshStarmer">https://www.youtube.com/watch?v=AsNTP8Kwu80&amp;ab_channel=StatQuestwithJoshStarmer</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Rodrigo Guerra: LSTM (<a href="https://www.youtube.com/watch?v=TnAYWl0XPfM&ab_channel=RodrigoGuerra">https://www.youtube.com/watch?v=TnAYWl0XPfM&amp;ab_channel=RodrigoGuerra</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Centro de Excelência em IA &amp; Deep Learning Brasil: LSTM, GRU, Seq2seq e Mecanismos de atenção (<a href="https://www.youtube.com/watch?v=94hG00EJFNo&ab_channel=CentrodeExcel%C3%AAnciaemIA%26DeepLearningBrasil">https://www.youtube.com/watch?v=94hG00EJFNo&amp;ab_channel=CentrodeExcel%C3%AAnciaemIA%26DeepLearningBrasil</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Vida com IA: Algoritmos para NLP e time series - Explicando RNN, GRU e LSTM (<a href="https://open.spotify.com/episode/0GLeUHZfStUAUXlXNJTgtG?si=3yiJw1ISTTawhs-FYIJW_A">https://open.spotify.com/episode/0GLeUHZfStUAUXlXNJTgtG?si=3yiJw1ISTTawhs-FYIJW_A</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="livro">Livro</code> Inteligência Artificial e ChatGPT: Da revolução dos modelos de IA generativa à Engenharia de Prompt (<a href="https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt">https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Redes Neurais Recorrentes: Deep Learning com Pytorch (<a href="https://www.alura.com.br/curso-online-rnn-redes-neurais-recorrentes-deep-learning-pytorch">https://www.alura.com.br/curso-online-rnn-redes-neurais-recorrentes-deep-learning-pytorch</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Arquiteturas de redes neurais: aplicações na IA (<a href="https://www.alura.com.br/artigos/arquiteturas-de-redes-neurais">https://www.alura.com.br/artigos/arquiteturas-de-redes-neurais</a>)</li>
+<li><code data-kind="curso">Curso</code> Redes Neurais Recorrentes: Deep Learning com Pytorch (<a href="https://www.alura.com.br/curso-online-rnn-redes-neurais-recorrentes-deep-learning-pytorch">https://www.alura.com.br/curso-online-rnn-redes-neurais-recorrentes-deep-learning-pytorch</a>)</li>
+<li><code data-kind="curso">Curso</code> TensorFlow Keras: classificando e sugerindo palavras (<a href="https://www.alura.com.br/curso-online-tensorflow-keras-classificando-sugerindo-palavras">https://www.alura.com.br/curso-online-tensorflow-keras-classificando-sugerindo-palavras</a>)</li>
 </ul>
 <h3>Redes Adversárias Generativas (GANs):</h3>
 <ul><li>Redes Adversárias Generativas (em inglês, Generative Adversarial Networks ou GANs) são um tipo de arquitetura de rede neural usada para gerar dados sintéticos, como imagens, música, texto ou outros tipos de dados, que se assemelham aos dados de treinamento.</li>
@@ -699,17 +718,17 @@
 <li>Utilizar o algoritmo Q-learning</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="site">Site</code> Acervo Lima: Aprendizado por Reforço (<a href="https://acervolima.com/aprendizagem-por-reforco/">https://acervolima.com/aprendizagem-por-reforco/</a>)</li>
+<ul><li><code data-kind="site">Site</code> O que é aprendizagem por reforço? (<a href="https://cloud.google.com/discover/what-is-reinforcement-learning?hl=pt-BR">https://cloud.google.com/discover/what-is-reinforcement-learning?hl=pt-BR</a>)</li>
 <li><code data-kind="artigo">Artigo</code> Aprendizado por Reforço — Introdução (<a href="https://medium.com/turing-talks/aprendizado-por-refor%C3%A7o-1-introdu%C3%A7%C3%A3o-7382ebb641ab">https://medium.com/turing-talks/aprendizado-por-refor%C3%A7o-1-introdu%C3%A7%C3%A3o-7382ebb641ab</a>)</li>
 <li><code data-kind="artigo">Artigo</code> Aprendizado por Reforço — Gym (<a href="https://medium.com/turing-talks/aprendizado-por-refor%C3%A7o-4-gym-d18ac1280628">https://medium.com/turing-talks/aprendizado-por-refor%C3%A7o-4-gym-d18ac1280628</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Hemerson Pistori: Aprendizagem por reforço e Q-Learning (<a href="https://www.youtube.com/watch?v=zQUFxZsZODY">https://www.youtube.com/watch?v=zQUFxZsZODY</a>)</li>
-<li><code data-kind="youtube">YouTube</code> PROF. FABIO SANTOS: Aprendizagem por Reforço (<a href="https://www.youtube.com/watch?v=alX2JJoosIM">https://www.youtube.com/watch?v=alX2JJoosIM</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Instituto de Computação - UFF: Aprendizado por Reforço: conceitos, aplicações e desafios (<a href="https://www.youtube.com/watch?v=HZ2CoPuMUB0">https://www.youtube.com/watch?v=HZ2CoPuMUB0</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Aprendizado Profundo - Aprendizado por Reforço (<a href="https://www.youtube.com/watch?v=5TIxUEqWc2A">https://www.youtube.com/watch?v=5TIxUEqWc2A</a>)</li>
+<li><code data-kind="youtube">YouTube</code> [AULA] Aprendizagem por Reforço e o Algoritmo Q-Learning (<a href="https://www.youtube.com/watch?v=tz8phEIqKAM">https://www.youtube.com/watch?v=tz8phEIqKAM</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Talendar: Inteligência Artificial Aprende a Jogar Super Mario Bros (Aprendizado por Reforço) (<a href="https://www.youtube.com/watch?v=9nqwVYCxQls">https://www.youtube.com/watch?v=9nqwVYCxQls</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Galdir Reges: Introdução ao aprendizado por reforço profundo (Deep Reinforcement Learning) (<a href="https://www.youtube.com/watch?v=vBiUSREcde8">https://www.youtube.com/watch?v=vBiUSREcde8</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Reinforcement Learning: Crash Course AI #9 (<a href="https://www.youtube.com/watch?v=nIgIv4IfJ6s">https://www.youtube.com/watch?v=nIgIv4IfJ6s</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="livro">Livro</code> Inteligência Artificial e ChatGPT: Da revolução dos modelos de IA generativa à Engenharia de Prompt (<a href="https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt">https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Quais são os 4 tipos de aprendizagem na IA, algoritmos e usos no dia a dia (<a href="https://www.alura.com.br/artigos/quais-sao-tipos-aprendizagem-ia-inteligencia-artificial">https://www.alura.com.br/artigos/quais-sao-tipos-aprendizagem-ia-inteligencia-artificial</a>)</li>
+<li><code data-kind="livro">Livro</code> Inteligência Artificial e ChatGPT: Da revolução dos modelos de IA generativa à Engenharia de Prompt (<a href="https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt">https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt</a>)</li>
 </ul>
 <h3>Viés Cognitivo e IA Responsável:</h3>
 <ul><li>O conceito de Viés Cognitivo refere-se aos padrões sistemáticos de desvio e distorção na forma como os seres humanos percebem, interpretam e tomam decisões. Esses vieses cognitivos podem levar a distorções na análise de informações, julgamentos e comportamentos de todos os tipos, como de raça, gênero, idade, capacidades físicas, entre outros, influenciando nossas percepções e ações de maneira não racional ou imparcial.</li>
@@ -757,9 +776,8 @@
 <h4>Conteúdos</h4>
 <ul><li><code data-kind="site">Site</code> Oracle: O que é Big Data? (<a href="https://www.oracle.com/br/big-data/what-is-big-data/">https://www.oracle.com/br/big-data/what-is-big-data/</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Código Fonte TV: Big Data (<a href="https://www.youtube.com/watch?v=IpfE8B9H9cI">https://www.youtube.com/watch?v=IpfE8B9H9cI</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Nerdologia: BIG DATA (<a href="https://www.youtube.com/watch?v=hEFFCKxYbKM&pp=ygUIQklHIERBVEE%3D&ab_channel=Nerdologia">https://www.youtube.com/watch?v=hEFFCKxYbKM&amp;pp=ygUIQklHIERBVEE%3D&amp;ab_channel=Nerdologia</a>)</li>
-<li><code data-kind="artigo">Artigo</code> A Era do Big Data (<a href="https://medium.com/gabriel-luz/a-era-do-big-data-64ebad5859f2">https://medium.com/gabriel-luz/a-era-do-big-data-64ebad5859f2</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Curso de Big Data (<a href="https://www.youtube.com/playlist?list=PLzKHEB8QCel8UIA2JfUTYQaUgvJa6mUog">https://www.youtube.com/playlist?list=PLzKHEB8QCel8UIA2JfUTYQaUgvJa6mUog</a>)</li>
+<li><code data-kind="youtube">YouTube</code> O Que é Big Data: Como Ele Está Transformando a Tomada de Decisões (<a href="https://www.youtube.com/watch?v=LW081QSjJNo">https://www.youtube.com/watch?v=LW081QSjJNo</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Curso de Big Data (<a href="https://youtube.com/playlist?list=PLFJLvHW_AAoCgaQLMu9tgYyOtc0m3-tDV&si=Dc_Z7R5jBGikevi2">https://youtube.com/playlist?list=PLFJLvHW_AAoCgaQLMu9tgYyOtc0m3-tDV&amp;si=Dc_Z7R5jBGikevi2</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
 <ul><li><code data-kind="artigo">Artigo</code> Big Data: Entenda mais sobre esse conceito (<a href="https://www.alura.com.br/artigos/big-data">https://www.alura.com.br/artigos/big-data</a>)</li>
@@ -768,7 +786,7 @@
 <li><code data-kind="podcast">Podcast</code> Small Data, Big Data, Open Data (<a href="https://www.hipsters.tech/small-data-big-data-open-data-hipsters-42/">https://www.hipsters.tech/small-data-big-data-open-data-hipsters-42/</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Alura: Big Data com Apache Spark (<a href="https://www.youtube.com/watch?v=3aSfKsBhU5E&ab_channel=Alura">https://www.youtube.com/watch?v=3aSfKsBhU5E&amp;ab_channel=Alura</a>)</li>
 <li><code data-kind="artigo">Artigo</code> Iniciando um projeto Spark no Google Colab (<a href="https://www.alura.com.br/artigos/iniciando-projeto-spark-no-colab">https://www.alura.com.br/artigos/iniciando-projeto-spark-no-colab</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Apache Spark com Python (<a href="https://cursos.alura.com.br/formacao-apache-spark-python">https://cursos.alura.com.br/formacao-apache-spark-python</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Apache Spark com Python (<a href="https://www.alura.com.br/formacao-apache-spark-python">https://www.alura.com.br/formacao-apache-spark-python</a>)</li>
 </ul>
 <h3>Git e GitHub - Fundamentos:</h3>
 <ul><li>Git é um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes com velocidade e eficiência.</li>
@@ -794,10 +812,8 @@
 </ul>
 <h4>Conteúdos Alura:</h4>
 <ul><li><code data-kind="artigo">Artigo</code> Git e Github: O que são, Como Configurar e Primeiros Passos (<a href="https://www.alura.com.br/artigos/o-que-e-git-github">https://www.alura.com.br/artigos/o-que-e-git-github</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Mais git com o hub: a linha de comando do Github (<a href="https://www.alura.com.br/artigos/github-na-linha-de-comando">https://www.alura.com.br/artigos/github-na-linha-de-comando</a>)</li>
 <li><code data-kind="podcast">Podcast</code> Hipsters 184: Guia do Iniciante em Github (<a href="https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378">https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378</a>)</li>
 <li><code data-kind="site">Site</code> GitHub: diferentes maneiras de compartilhar seu projeto (<a href="https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002">https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002</a>)</li>
-<li><code data-kind="site">Site</code> Websérie: Git e Github para Sobrevivência (<a href="https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia">https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia</a>)</li>
 <li><code data-kind="podcast">Podcast</code> Hipsters 109: Git e Github (<a href="https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474">https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (<a href="https://www.youtube.com/watch?v=BAmvmaKQklQ">https://www.youtube.com/watch?v=BAmvmaKQklQ</a>)</li>
 <li><code data-kind="curso">Curso</code> Curso Git e GitHub: compartilhando e colaborando em projetos (<a href="https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos">https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos</a>)</li>
@@ -838,17 +854,17 @@
 </ul>
 <h4>Conteúdos</h4>
 <ul><li><code data-kind="artigo">Artigo</code> O que faz um Engenheiro de Dados? (<a href="https://medium.com/data-hackers/o-que-faz-um-engenheiro-de-dados-fdcb0bca966b">https://medium.com/data-hackers/o-que-faz-um-engenheiro-de-dados-fdcb0bca966b</a>)</li>
-<li><code data-kind="youtube">YouTube</code> O que é Big Data? O que é Data Analytics? (<a href="https://www.youtube.com/watch?v=4CNqiAgmqSc">https://www.youtube.com/watch?v=4CNqiAgmqSc</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Millena Gená: O que faz um Engenheiro de Dados? (<a href="https://www.youtube.com/watch?v=Zsos7iTylqo">https://www.youtube.com/watch?v=Zsos7iTylqo</a>)</li>
 <li><code data-kind="artigo">Artigo</code> Os Tipos e Perfis de Engenheiros de Dados (<a href="https://medium.com/data-hackers/os-tipos-de-engenheiros-de-dados-c3674b4d74d1">https://medium.com/data-hackers/os-tipos-de-engenheiros-de-dados-c3674b4d74d1</a>)</li>
 <li><code data-kind="artigo">Artigo</code> O passado, presente e o futuro da Engenharia de Dados — Data Hackers Podcast (<a href="https://medium.com/data-hackers/o-passado-presente-e-o-futuro-da-engenharia-de-dados-data-hackers-podcast-49-34be714b20f6">https://medium.com/data-hackers/o-passado-presente-e-o-futuro-da-engenharia-de-dados-data-hackers-podcast-49-34be714b20f6</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Millena Gená: O que faz um Engenheiro de Dados? (<a href="https://www.youtube.com/watch?v=Zsos7iTylqo">https://www.youtube.com/watch?v=Zsos7iTylqo</a>)</li>
+<li><code data-kind="site">Site</code> Curso Introdução à engenharia de dados no Azure (<a href="https://learn.microsoft.com/pt-br/training/paths/get-started-data-engineering/">https://learn.microsoft.com/pt-br/training/paths/get-started-data-engineering/</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
 <ul><li><code data-kind="artigo">Artigo</code> Engenharia de Dados: o que é, o que faz e um Guia completo (<a href="https://www.alura.com.br/artigos/engenharia-dados">https://www.alura.com.br/artigos/engenharia-dados</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Alura: O que é Engenharia de Dados? (<a href="https://www.youtube.com/watch?v=_rMb6S6kimM">https://www.youtube.com/watch?v=_rMb6S6kimM</a>)</li>
 <li><code data-kind="artigo">Artigo</code> O que faz uma pessoa Engenheira de Dados? (<a href="https://www.alura.com.br/artigos/o-que-pessoa-engenheira-dados">https://www.alura.com.br/artigos/o-que-pessoa-engenheira-dados</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: O que é Engenharia de Dados? (<a href="https://www.youtube.com/watch?v=_rMb6S6kimM">https://www.youtube.com/watch?v=_rMb6S6kimM</a>)</li>
 <li><code data-kind="podcast">Podcast</code> Hipsters.Tech: Data Engineering no Quinto Andar (<a href="https://www.hipsters.tech/data-engineering-no-quinto-andar-hipsters-on-the-road-60/">https://www.hipsters.tech/data-engineering-no-quinto-andar-hipsters-on-the-road-60/</a>)</li>
-<li><code data-kind="curso">Curso</code> Primeiros passos com Engenharia de Dados (<a href="https://cursos.alura.com.br/formacao-engenharia-dados-primeiros-passos">https://cursos.alura.com.br/formacao-engenharia-dados-primeiros-passos</a>)</li>
+<li><code data-kind="curso">Curso</code> Engenharia de Dados: Introdução à Engenharia de Dados - Construindo sua Carreira (<a href="https://www.alura.com.br/curso-online-engenharia-de-dados-introducao-a-engenharia-de-dados-construindo-sua-carreira">https://www.alura.com.br/curso-online-engenharia-de-dados-introducao-a-engenharia-de-dados-construindo-sua-carreira</a>)</li>
 </ul>
 <h3>SQL - Fundamentos:</h3>
 <ul><li>SQL (Structured Query Language, traduzindo, Linguagem de Consulta Estruturada) é uma linguagem de programação padronizada que é usada para gerenciar bancos de dados relacionais e realizar várias operações sobre os dados neles contidos.</li>
@@ -863,19 +879,20 @@
 <h4>Conteúdos</h4>
 <ul><li><code data-kind="artigo">Artigo</code> SQL — O que é e como funciona na prática? (<a href="https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a">https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a</a>)</li>
 <li><code data-kind="artigo">Artigo</code> SQL: comandos básicos (<a href="https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909">https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909</a>)</li>
-<li><code data-kind="youtube">YouTube</code> CreateSe: Comandos básicos do SQL (<a href="https://www.youtube.com/watch?v=_rZxrqn0X-4">https://www.youtube.com/watch?v=_rZxrqn0X-4</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Minicurso de SQL (Saia do Zero em 1 Hora) (<a href="https://www.youtube.com/watch?v=dpanYy8IrcU">https://www.youtube.com/watch?v=dpanYy8IrcU</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Os 4 comandos SQL que todo iniciante precisa dominar! (<a href="https://www.youtube.com/watch?v=yaaAyvE1zZY">https://www.youtube.com/watch?v=yaaAyvE1zZY</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="artigo">Artigo</code> O que é SQL? (<a href="https://www.alura.com.br/artigos/o-que-e-sql">https://www.alura.com.br/artigos/o-que-e-sql</a>)</li>
-<li><code data-kind="artigo">Artigo</code> SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (<a href="https://www.alura.com.br/artigos/join-em-sql">https://www.alura.com.br/artigos/join-em-sql</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Saiba tudo sobre SQL - A linguagem padrão para trabalhar com banco de dados relacionais! (<a href="https://www.alura.com.br/artigos/o-que-e-sql">https://www.alura.com.br/artigos/o-que-e-sql</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Alura: O que é SQL e NoSQL? (<a href="https://www.youtube.com/watch?v=aure5d3B88g">https://www.youtube.com/watch?v=aure5d3B88g</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Conhecendo SQL (<a href="https://www.alura.com.br/formacao-conhecendo-sql">https://www.alura.com.br/formacao-conhecendo-sql</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso SQL com MySQL: manipule e consulte dados (<a href="https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql">https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação SQL com MySQL Server da Oracle (<a href="https://cursos.alura.com.br/formacao-oracle-mysql">https://cursos.alura.com.br/formacao-oracle-mysql</a>)</li>
 <li><code data-kind="artigo">Artigo</code> SQL e NoSQL: trabalhando com bancos relacionais e não relacionais (<a href="https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais">https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais</a>)</li>
-<li><code data-kind="curso">Curso</code> Microsoft SQL Server 2022: conhecendo SQL (<a href="https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql">https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso de PostgreSQL (<a href="https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos">https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos</a>)</li>
-<li><code data-kind="curso">Curso</code> SQL com Oracle Database: manipule e consulte dados (<a href="https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados">https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados</a>)</li>
+<li><code data-kind="youtube">YouTube</code> TUTORIAL SQL: aprenda a dar os PRIMEIROS PASSOS fazendo consultas em um BANCO DE DADOS (<a href="https://www.youtube.com/watch?v=dk10ItvnVQY&t=3s">https://www.youtube.com/watch?v=dk10ItvnVQY&amp;t=3s</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (<a href="https://www.alura.com.br/artigos/join-em-sql">https://www.alura.com.br/artigos/join-em-sql</a>)</li>
+<li><code data-kind="curso">Curso</code> Trilha Conhecendo SQL (<a href="https://www.alura.com.br/formacao-conhecendo-sql">https://www.alura.com.br/formacao-conhecendo-sql</a>)</li>
+<li><code data-kind="curso">Curso</code> SQL com Oracle Database: manipule e consulte dados (<a href="https://www.alura.com.br/curso-online-introducao-sql-oracle-manipule-consulte-dados">https://www.alura.com.br/curso-online-introducao-sql-oracle-manipule-consulte-dados</a>)</li>
+<li><code data-kind="curso">Curso</code> Trilha SQL com MySQL Server da Oracle (<a href="https://cursos.alura.com.br/formacao-oracle-mysql">https://cursos.alura.com.br/formacao-oracle-mysql</a>)</li>
+<li><code data-kind="curso">Curso</code> Trilha Microsoft SQL Server 2022 (<a href="https://www.alura.com.br/formacao-microsoft-sql-server-2022">https://www.alura.com.br/formacao-microsoft-sql-server-2022</a>)</li>
+<li><code data-kind="curso">Curso</code> Trilha Consultas com MySQL (<a href="https://www.alura.com.br/formacao-consultas-mysql">https://www.alura.com.br/formacao-consultas-mysql</a>)</li>
 <li><code data-kind="podcast">Podcast</code> SQL e MySQL (<a href="https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270">https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270</a>)</li>
 </ul>
 <h3>Cloud - Provedores:</h3>
@@ -885,15 +902,13 @@
 <li>Explorar as tendências e inovações no mercado de serviços em nuvem.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="youtube">YouTube</code> O que é Google Cloud e por que aprender? (<a href="https://www.youtube.com/shorts/Lzq3f1DHWcI">https://www.youtube.com/shorts/Lzq3f1DHWcI</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Gabs Ferreira: Por que investir e estudar cloud? (<a href="https://www.youtube.com/watch?v=Z45BTNeZ1l0">https://www.youtube.com/watch?v=Z45BTNeZ1l0</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Google Cloud: O que é um provedor de serviços em nuvem? (<a href="https://cloud.google.com/learn/what-is-a-cloud-service-provider?hl=pt-br">https://cloud.google.com/learn/what-is-a-cloud-service-provider?hl=pt-br</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Azure: Como escolher um provedor de serviços de nuvem (<a href="https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/choosing-a-cloud-service-provider">https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/choosing-a-cloud-service-provider</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Azure para profissionais da AWS (<a href="https://learn.microsoft.com/pt-br/azure/architecture/aws-professional/">https://learn.microsoft.com/pt-br/azure/architecture/aws-professional/</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="artigo">Artigo</code> AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (<a href="https://www.alura.com.br/artigos/aws">https://www.alura.com.br/artigos/aws</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Conheça o Microsoft Azure: ferramenta para criar serviços de nuvem (<a href="https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem">https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Cloud: o que é, História e Guia da computação em nuvem (<a href="https://www.alura.com.br/artigos/cloud">https://www.alura.com.br/artigos/cloud</a>)</li>
-<li><code data-kind="youtube">YouTube</code> AWS, Google Cloud e Azure: Por onde começar? (<a href="https://www.youtube.com/watch?v=z9k6rsdmWc0&t=300s">https://www.youtube.com/watch?v=z9k6rsdmWc0&amp;t=300s</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Começando em Cloud Computing (<a href="https://cursos.alura.com.br/formacao-cloud-computing">https://cursos.alura.com.br/formacao-cloud-computing</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Bancos de dados na nuvem: AWS, Azure e GCP em detalhes (<a href="https://www.alura.com.br/artigos/bancos-dados-nuvem">https://www.alura.com.br/artigos/bancos-dados-nuvem</a>)</li>
+<li><code data-kind="curso">Curso</code> Oracle Cloud Infrastructure: implantação de uma aplicação na nuvem (<a href="https://www.alura.com.br/curso-online-oracle-cloud-infrastructure-aplicacao-nuvem">https://www.alura.com.br/curso-online-oracle-cloud-infrastructure-aplicacao-nuvem</a>)</li>
 </ul>
 <h3>MLOps:</h3>
 <ul><li>O MLOps permite que os modelos de Machine Learning sejam implantados de maneira rápida e confiável, o que é especialmente importante em empresas que lidam com grandes volumes de dados.</li>
@@ -902,22 +917,14 @@
 <li>Ajuda a garantir a governança e a conformidade dos modelos de Machine Learning com as políticas e regulamentações da empresa.</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="artigo">Artigo</code> ML Ops: Machine Learning como Disciplina de Engenharia (<a href="https://medium.com/@cbreuel/ml-ops-machine-learning-como-disciplina-de-engenharia-a058770b93dc">https://medium.com/@cbreuel/ml-ops-machine-learning-como-disciplina-de-engenharia-a058770b93dc</a>)</li>
-<li><code data-kind="artigo">Artigo</code> MLOps: por onde começar (<a href="https://medium.com/datalab-log/mlops-por-onde-come%C3%A7ar-a7679db9b10e">https://medium.com/datalab-log/mlops-por-onde-começar-a7679db9b10e</a>)</li>
-<li><code data-kind="youtube">YouTube</code> O que é MLOps? (<a href="https://youtu.be/Z42UL_4AQvI">https://youtu.be/Z42UL_4AQvI</a>)</li>
-<li><code data-kind="youtube">YouTube</code> MLOps com Airflow: Pipeline automatizado de aprendizado de máquina (<a href="https://www.youtube.com/live/oO3ToUIo3cg?feature=share">https://www.youtube.com/live/oO3ToUIo3cg?feature=share</a>)</li>
-<li><code data-kind="artigo">Artigo</code> O que é MLOps e como funcionam operações de Machine Learning (<a href="https://blog.somostera.com/data-science/mlops">https://blog.somostera.com/data-science/mlops</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Introdução a MLOps - Conceitos e Prática (<a href="https://www.youtube.com/watch?v=JC__Hxs1Zlk">https://www.youtube.com/watch?v=JC__Hxs1Zlk</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> AWS: O que é MLOps? (<a href="https://aws.amazon.com/pt/what-is/mlops/">https://aws.amazon.com/pt/what-is/mlops/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Google Cloud: MLOps: pipelines de entrega contínua e automação no aprendizado de máquina (<a href="https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning?hl=pt-br">https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning?hl=pt-br</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Gerenciamento de modelo do MLOps com o Azure Machine Learning (<a href="https://learn.microsoft.com/pt-br/azure/machine-learning/concept-model-management-and-deployment">https://learn.microsoft.com/pt-br/azure/machine-learning/concept-model-management-and-deployment</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="artigo">Artigo</code> ML Engineer, o Dev em <T> (<a href="https://www.alura.com.br/artigos/ml-engineer-o-dev-em-t">https://www.alura.com.br/artigos/ml-engineer-o-dev-em-t</a>)</li>
-<li><code data-kind="curso">Curso</code> MLOps: deploy de modelos (<a href="https://cursos.alura.com.br/course/mlops-deploy-modelos">https://cursos.alura.com.br/course/mlops-deploy-modelos</a>)</li>
-<li><code data-kind="curso">Curso</code> MLOps: Machine Learning e APIs (<a href="https://cursos.alura.com.br/course/mlops-machine-learning-e-apis">https://cursos.alura.com.br/course/mlops-machine-learning-e-apis</a>)</li>
-<li><code data-kind="curso">Curso</code> MLflow: gestão do ciclo de vidas de modelos de ML (<a href="https://cursos.alura.com.br/course/mlflow-gestao-ciclo-vidas-modelos-ml">https://cursos.alura.com.br/course/mlflow-gestao-ciclo-vidas-modelos-ml</a>)</li>
-<li><code data-kind="youtube">YouTube</code> O que faz uma pessoa engenheira de Machine Learning? (<a href="https://www.youtube.com/watch?v=BRhz6v-jfMM&t=1s&ab_channel=Alura">https://www.youtube.com/watch?v=BRhz6v-jfMM&amp;t=1s&amp;ab_channel=Alura</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Engenharia de machine learning (<a href="https://www.alura.com.br/podcast/hipsterstech-engenharia-de-machine-learning-hipsters-ponto-tech-248-a853">https://www.alura.com.br/podcast/hipsterstech-engenharia-de-machine-learning-hipsters-ponto-tech-248-a853</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Machine Learning e o MLOps (<a href="https://www.alura.com.br/podcast/hipsterstech-machine-learning-e-o-mlops-hipsters-171-a398">https://www.alura.com.br/podcast/hipsterstech-machine-learning-e-o-mlops-hipsters-171-a398</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Ops em Machine Learning Revisitado (<a href="https://www.alura.com.br/podcast/hipsterstech-ops-em-machine-learning-revisitado-hipsters-ponto-tech-333-a1902">https://www.alura.com.br/podcast/hipsterstech-ops-em-machine-learning-revisitado-hipsters-ponto-tech-333-a1902</a>)</li>
+<ul><li><code data-kind="curso">Curso</code> MLOps: Machine Learning e APIs (<a href="https://www.alura.com.br/curso-online-mlops-machine-learning-e-apis">https://www.alura.com.br/curso-online-mlops-machine-learning-e-apis</a>)</li>
+<li><code data-kind="curso">Curso</code> MLflow: gestão e rastreabilidade do ciclo de vida de modelos (<a href="https://www.alura.com.br/curso-online-mlflow-gestao-rastreabilidade-modelos">https://www.alura.com.br/curso-online-mlflow-gestao-rastreabilidade-modelos</a>)</li>
+<li><code data-kind="curso">Curso</code> MLOps: implantação de modelos com automação e monitoramento (<a href="https://www.alura.com.br/curso-online-deploy-operacionalizacao-modelos">https://www.alura.com.br/curso-online-deploy-operacionalizacao-modelos</a>)</li>
 </ul>
 <h3>Habilidades de comunicação:</h3>
 <ul><li>Um bom nível de comunicação facilita o atingimento de objetivos, resolução de problemas, além de aumentar a produtividade, porque cada profissional saberá exatamente o que se espera dele e transmitir com clareza suas ideias.</li>
@@ -941,35 +948,20 @@
 <li>Conhecer Kubernetes</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="site">Site</code> IBM: Contêineres (<a href="https://www.ibm.com/br-pt/cloud/learn/containers">https://www.ibm.com/br-pt/cloud/learn/containers</a>)</li>
-<li><code data-kind="site">Site</code> HPE: O que são contêineres? (<a href="https://www.hpe.com/br/pt/what-is/containers.html">https://www.hpe.com/br/pt/what-is/containers.html</a>)</li>
-<li><code data-kind="site">Site</code> Google Cloud: O que são contêineres? (<a href="https://cloud.google.com/learn/what-are-containers?hl=pt-br">https://cloud.google.com/learn/what-are-containers?hl=pt-br</a>)</li>
-<li><code data-kind="site">Site</code> Azure: O que é um contêiner? (<a href="https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-container/">https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-container/</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Red Hat: O que é Kubernetes (<a href="https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes">https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Azure: O que é Kubernetes? (<a href="https://azure.microsoft.com/pt-br/topic/what-is-kubernetes/">https://azure.microsoft.com/pt-br/topic/what-is-kubernetes/</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Kubernetes - Guia de Referência Gratuito (<a href="https://renatogroffe.medium.com/kubernetes-guia-de-refer%C3%AAncia-gratuito-a2c1be8e7593">https://renatogroffe.medium.com/kubernetes-guia-de-refer%C3%AAncia-gratuito-a2c1be8e7593</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Código Fonte TV: Containers // Dicionário do Programador (<a href="https://www.youtube.com/watch?v=-pUZBovqRcU">https://www.youtube.com/watch?v=-pUZBovqRcU</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Código Fonte TV: Kubernetes // Dicionário do Programador (<a href="https://www.youtube.com/watch?v=mVL0nOM3AGo">https://www.youtube.com/watch?v=mVL0nOM3AGo</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Insight Lab: Revisão Docker - Curso de Introdução ao Kubernetes (<a href="https://www.youtube.com/watch?v=bcRArpK00OU">https://www.youtube.com/watch?v=bcRArpK00OU</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Pisani da ArcH: Kubernetes - entenda e comece a arquitetar agora mesmo (<a href="https://www.youtube.com/watch?v=XjaqTqm7g58">https://www.youtube.com/watch?v=XjaqTqm7g58</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> IBM: O que são contêineres? (<a href="https://www.ibm.com/br-pt/think/topics/containers">https://www.ibm.com/br-pt/think/topics/containers</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Google Cloud: O que são contêineres? (<a href="https://cloud.google.com/learn/what-are-containers?hl=pt-br">https://cloud.google.com/learn/what-are-containers?hl=pt-br</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Red Hat: O que é Kubernetes? (<a href="https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes">https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Microsoft Learn: Escolher um serviço de contêiner do Azure (<a href="https://learn.microsoft.com/pt-br/azure/architecture/guide/choose-azure-container-service">https://learn.microsoft.com/pt-br/azure/architecture/guide/choose-azure-container-service</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
-<ul><li><code data-kind="artigo">Artigo</code> O que é Kubernetes (<a href="https://www.alura.com.br/artigos/o-que-e-kubernetes">https://www.alura.com.br/artigos/o-que-e-kubernetes</a>)</li>
+<ul><li><code data-kind="youtube">YouTube</code> Alura: O que são Containers? (<a href="https://www.youtube.com/watch?v=jv4_sLlGOS0">https://www.youtube.com/watch?v=jv4_sLlGOS0</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Docker para iniciantes (<a href="https://www.youtube.com/watch?v=TeKygYBK36M">https://www.youtube.com/watch?v=TeKygYBK36M</a>)</li>
+<li><code data-kind="curso">Curso</code> Containers e Docker: empacotamento, isolamento e gestão (<a href="https://www.alura.com.br/curso-online-containers-na-pratica-com-docker">https://www.alura.com.br/curso-online-containers-na-pratica-com-docker</a>)</li>
 <li><code data-kind="artigo">Artigo</code> Criando volumes com Docker (<a href="https://www.alura.com.br/artigos/criando-volumes-com-docker">https://www.alura.com.br/artigos/criando-volumes-com-docker</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Docker Compose para compor uma aplicação (<a href="https://www.alura.com.br/artigos/compondo-uma-aplicacao-com-o-docker-compose">https://www.alura.com.br/artigos/compondo-uma-aplicacao-com-o-docker-compose</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Alura: O que são Containers? (<a href="https://www.youtube.com/watch?v=jv4_sLlGOS0">https://www.youtube.com/watch?v=jv4_sLlGOS0</a>)</li>
-<li><code data-kind="youtube">YouTube</code> Alura: Containers, Docker e Kubernetes (com Giovanni Bassi) (<a href="https://www.youtube.com/watch?v=wxLvvMxzc1Q">https://www.youtube.com/watch?v=wxLvvMxzc1Q</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Containers e Docker - Hipsters 75 (<a href="https://www.alura.com.br/podcast/hipsterstech-containers-e-docker-hipsters-75-a511">https://www.alura.com.br/podcast/hipsterstech-containers-e-docker-hipsters-75-a511</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Kubernetes - Hipsters 177 (<a href="https://www.alura.com.br/podcast/kubernetes-hipsters-177-a389">https://www.alura.com.br/podcast/kubernetes-hipsters-177-a389</a>)</li>
-<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Microsserviços e Kubernetes na Americanas.com - Hipsters On The Road 56 (<a href="https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857">https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857</a>)</li>
-<li><code data-kind="curso">Curso</code> Formação Orquestração de containers com Kubernetes (<a href="https://www.alura.com.br/formacao-kubernetes">https://www.alura.com.br/formacao-kubernetes</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Docker: criando e gerenciando containers (<a href="https://www.alura.com.br/curso-online-docker-criando-gerenciando-containers">https://www.alura.com.br/curso-online-docker-criando-gerenciando-containers</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Kubernetes: Pods, Services e ConfigMaps (<a href="https://www.alura.com.br/curso-online-kubernetes-pods-services-configmap">https://www.alura.com.br/curso-online-kubernetes-pods-services-configmap</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Kubernetes: Deployments, Volumes e Escalabilidade (<a href="https://www.alura.com.br/curso-online-kubernetes-deployments-volumes-escalabilidade">https://www.alura.com.br/curso-online-kubernetes-deployments-volumes-escalabilidade</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Google Kubernetes Engine (<a href="https://www.alura.com.br/curso-online-google-kubernetes-engine-primeiros-passos">https://www.alura.com.br/curso-online-google-kubernetes-engine-primeiros-passos</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Kubernetes na Digital Ocean: gerenciando aplicações conteinerizadas (<a href="https://www.alura.com.br/curso-online-kubernetes-digital-ocean">https://www.alura.com.br/curso-online-kubernetes-digital-ocean</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Amazon EKS: gerenciando aplicações conteinerizadas com Kubernetes (<a href="https://www.alura.com.br/curso-online-amazon-eks-kubernetes">https://www.alura.com.br/curso-online-amazon-eks-kubernetes</a>)</li>
-<li><code data-kind="curso">Curso</code> Curso Azure: gerencie Kubernetes com AKS e ACR (<a href="https://www.alura.com.br/curso-online-azure-gerencie-kubernetes-com-aks-acr">https://www.alura.com.br/curso-online-azure-gerencie-kubernetes-com-aks-acr</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Kubernetes: como usá-lo para gerenciar suas aplicações (<a href="https://www.alura.com.br/artigos/kubernetes">https://www.alura.com.br/artigos/kubernetes</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Kubernetes descomplicado: nodes e pods (<a href="https://www.youtube.com/watch?v=j-wceypIdw8">https://www.youtube.com/watch?v=j-wceypIdw8</a>)</li>
+<li><code data-kind="curso">Curso</code> Orquestração de containers com Kubernetes (<a href="https://www.alura.com.br/formacao-kubernetes">https://www.alura.com.br/formacao-kubernetes</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Microsserviços e Kubernetes na Americanas.com (<a href="https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857">https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857</a>)</li>
 </ul>
 <h2>Habilidade Auxiliar: Hardware e Eletrônica</h2>
 <h3>Robótica na IA - Fundamentos:</h3>
@@ -1024,22 +1016,18 @@
 <li>Como rodar seu primeiro sistema em um Arduino</li>
 </ul>
 <h4>Conteúdos</h4>
-<ul><li><code data-kind="site">Site</code> Arduino (<a href="https://www.arduino.cc">https://www.arduino.cc</a>)</li>
-<li><code data-kind="site">Site</code> Raspberry Pi (inglês) (<a href="https://www.raspberrypi.com/">https://www.raspberrypi.com/</a>)</li>
-<li><code data-kind="site">Site</code> Raspberry Pi Foundation (inglês) (<a href="https://www.raspberrypi.org/">https://www.raspberrypi.org/</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Internet das Coisas: entenda o que é e veja exemplos de suas aplicações (<a href="https://medium.com/system-it-solutions/internet-das-coisas-o-que-e-exemplos-b82855d1a969">https://medium.com/system-it-solutions/internet-das-coisas-o-que-e-exemplos-b82855d1a969</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Uso da IoT, big data e inteligência artificial nas capacidades dinâmicas e seus microfundamentos (<a href="https://repositorio.ucp.pt/handle/10400.14/25384">https://repositorio.ucp.pt/handle/10400.14/25384</a>)</li>
+<ul><li><code data-kind="artigo">Artigo</code> Internet das Coisas: entenda o que é e veja exemplos de suas aplicações (<a href="https://medium.com/system-it-solutions/internet-das-coisas-o-que-e-exemplos-b82855d1a969">https://medium.com/system-it-solutions/internet-das-coisas-o-que-e-exemplos-b82855d1a969</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Arduino para iniciantes (<a href="https://medium.com/@tech.b/arduino-para-iniciantes-4eb989538563">https://medium.com/@tech.b/arduino-para-iniciantes-4eb989538563</a>)</li>
+<li><code data-kind="site">Site</code> Arduino (<a href="https://docs.arduino.cc/learn/">https://docs.arduino.cc/learn/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Quer brincar com a Raspberry? Aprenda os primeiros passos com a Raspberry Pi 3 (<a href="https://arthurnassuncao.medium.com/quer-brincar-com-a-raspberry-aprenda-os-primeiros-passos-com-a-raspberry-pi-3-614b5d8956f3">https://arthurnassuncao.medium.com/quer-brincar-com-a-raspberry-aprenda-os-primeiros-passos-com-a-raspberry-pi-3-614b5d8956f3</a>)</li>
+<li><code data-kind="site">Site</code> Raspberry Pi (inglês) (<a href="https://www.raspberrypi.com/documentation/computers/getting-started.html">https://www.raspberrypi.com/documentation/computers/getting-started.html</a>)</li>
 <li><code data-kind="artigo">Artigo</code> IOTA Development Roadmap (<a href="https://medium.com/iotatangle/iota-development-roadmap-74741f37ed01">https://medium.com/iotatangle/iota-development-roadmap-74741f37ed01</a>)</li>
-<li><code data-kind="artigo">Artigo</code> Arduino for Web Developers (<a href="https://medium.com/hackernoon/arduino-for-web-developers-deb7bd1841c1">https://medium.com/hackernoon/arduino-for-web-developers-deb7bd1841c1</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Uso da IoT, big data e inteligência artificial nas capacidades dinâmicas e seus microfundamentos (<a href="https://repositorio.ucp.pt/handle/10400.14/25384">https://repositorio.ucp.pt/handle/10400.14/25384</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Laboratório da Julia: IoT para iniciantes (<a href="https://www.youtube.com/watch?v=-ym9zvsQsOo">https://www.youtube.com/watch?v=-ym9zvsQsOo</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Engenharia Detalhada: TUDO sobre a IOT (<a href="https://www.youtube.com/watch?v=2TXOZFmhGGo">https://www.youtube.com/watch?v=2TXOZFmhGGo</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Código Fonte TV: IoT (Internet das Coisas) (<a href="https://www.youtube.com/watch?v=qNHydTYkfcg">https://www.youtube.com/watch?v=qNHydTYkfcg</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Brincando com Ideias: Arduino IOT Cloud - A Internet das Coisas fácil (<a href="https://www.youtube.com/watch?v=qZTMrj_w2Hk">https://www.youtube.com/watch?v=qZTMrj_w2Hk</a>)</li>
 <li><code data-kind="youtube">YouTube</code> Arduino MINÚSCULO com INTELIGÊNCIA ARTIFICIAL? (<a href="http://www.youtube.com/watch?v=8GoT_1WF3Ss">http://www.youtube.com/watch?v=8GoT_1WF3Ss</a>)</li>
-<li><code data-kind="youtube">YouTube</code> MD DIGITAL PODCAST: Internet das Coisas (IOT) - Five14Cast #011 (<a href="https://www.youtube.com/watch?v=GRfEdvuMZIU">https://www.youtube.com/watch?v=GRfEdvuMZIU</a>)</li>
-<li><code data-kind="curso">Curso</code> Introduction to IoT (<a href="https://www.netacad.com/pt-br/courses/iot/introduction-iot">https://www.netacad.com/pt-br/courses/iot/introduction-iot</a>)</li>
-<li><code data-kind="curso">Curso</code> IoT Fundamentals (<a href="https://www.netacad.com/pt-br/courses/iot/iot-fundamentals">https://www.netacad.com/pt-br/courses/iot/iot-fundamentals</a>)</li>
-<li><code data-kind="curso">Curso</code> Segurança de IoT (<a href="https://www.netacad.com/pt-br/courses/cybersecurity/iot-security">https://www.netacad.com/pt-br/courses/cybersecurity/iot-security</a>)</li>
 </ul>
 <h4>Conteúdos Alura:</h4>
 <ul><li><code data-kind="podcast">Podcast</code> Hipsters #140: Automação residencial (<a href="https://cursos.alura.com.br/extra/hipsterstech/automacao-residencial-hipsters-140-a441">https://cursos.alura.com.br/extra/hipsterstech/automacao-residencial-hipsters-140-a441</a>)</li>

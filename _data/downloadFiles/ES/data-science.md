@@ -40,7 +40,7 @@
 #### Contenidos
 - `Web` ¿Qué es extracción de datos y cómo funciona? (https://www.klippa.com/es/blog/informativo/extraccion-datos/)
 - `Artículo` Extracción de datos con Destructuring en Javascript (https://medium.com/@artjulius/extracción-de-datos-con-destructuring-en-javascript-8dc46d05af4f)
-- `Artículo` Automatizar mis descargas de datos makes me happy😊 (https://medium.com/tacosdedatos/automatizar-mis-descargas-de-datos-makes-me-happy-62df02b6bcc0)
+- `Artículo` Automatizar mis descargas de datos makes me happy (https://medium.com/tacosdedatos/automatizar-mis-descargas-de-datos-makes-me-happy-62df02b6bcc0)
 - `Artículo` Herramientas para extracción de datos estructurados (https://medium.com/@marianmoldovan/herramientas-para-extracción-de-datos-estructurados-715168f060a4)
 #### Contenidos Alura:
 - `Curso` Python Pandas: Tratamiento y análisis de datos (https://app.aluracursos.com/course/python-pandas-tratamiento-analisis-datos)
@@ -85,8 +85,8 @@
 - `Web` Anaconda (https://www.anaconda.com/)
 - `Web` Te damos la bienvenida a Colaboratory (https://colab.research.google.com/)
 - `YouTube` Google Colab TUTORIAL para Principiantes (https://www.youtube.com/watch?v=U_g5KRiJ5DA)
-- `YouTube` Cómo usar JUPYTER NOTEBOOK 📝 qué es JUPYTERLAB [Curso Python Data Science Español] (https://www.youtube.com/watch?v=CwbMaSkKDZg)
-- `YouTube` Cómo HACER un Análisis de Datos en Python con Jupyter Notebook 🐍 (https://www.youtube.com/watch?v=VkU-9Us6Rpw)
+- `YouTube` Cómo usar JUPYTER NOTEBOOK qué es JUPYTERLAB [Curso Python Data Science Español] (https://www.youtube.com/watch?v=CwbMaSkKDZg)
+- `YouTube` Cómo HACER un Análisis de Datos en Python con Jupyter Notebook (https://www.youtube.com/watch?v=VkU-9Us6Rpw)
 #### Contenidos Alura:
 - `Artículo` Google Colab: ¿qué es y cómo usarlo? (https://www.aluracursos.com/blog/google-colab-que-es-y-como-usarlo)
 
@@ -101,9 +101,9 @@
 - `Web` R para principiantes (https://bookdown.org/jboscomendoza/r-principiantes4/)
 - `Artículo` ¿Qué es la programación en R? (https://talently.tech/blog/programacion-en-r/)
 - `Artículo` Visualización de Datos con ggplot2 (https://rpubs.com/Data4HR/visualizacion-humanos-reales)
-- `Artículo` ¿Tablas en PDF? También hay respuesta en R🙃 (https://medium.com/tacosdedatos/tablas-en-pdf-también-hay-respuesta-en-r-23389d82b63c)
+- `Artículo` ¿Tablas en PDF? También hay respuesta en R (https://medium.com/tacosdedatos/tablas-en-pdf-también-hay-respuesta-en-r-23389d82b63c)
 - `YouTube` ¿Qué es R y para qué nos sirve? | Aprende a utilizar R (https://www.youtube.com/watch?v=3hR2A2nCI4U)
-- `YouTube` 3 diferencias entre 💻 R vs Python 🐍 para DATA SCIENCE (https://www.youtube.com/watch?v=doLXHVBbknw&ab_channel=RafaGonzalezGouveia)
+- `YouTube` 3 diferencias entre R vs Python para DATA SCIENCE (https://www.youtube.com/watch?v=doLXHVBbknw&ab_channel=RafaGonzalezGouveia)
 - `Curso` R. Curso de introducción a R. Aprende desde cero. (https://www.udemy.com/course/curso-de-introduccion-a-r/)
 
 ### Estadísticas y Matemáticas - Fundamentos:
@@ -247,7 +247,7 @@
 - `Artículo` Conseguir datos de la web (https://medium.com/voces-en-español/conseguir-datos-de-la-web-8bf75e97cda5)
 - `YouTube` ¿Qué es el Web Scraping? Y por qué todos deberían aprenderlo | Explicado en 3 Minutos (https://www.youtube.com/watch?v=asmAKBsxI4M)
 - `YouTube` Diferencias entre web scraping y crawling (https://www.youtube.com/watch?v=6DJkVrhB2pI)
-- `YouTube` 🌍 Cómo Hacer WEB SCRAPING con PYTHON | Extraer Datos de una Web 🔎 (https://www.youtube.com/watch?v=98LadkdwJOQ)
+- `YouTube` Cómo Hacer WEB SCRAPING con PYTHON | Extraer Datos de una Web (https://www.youtube.com/watch?v=98LadkdwJOQ)
 - `YouTube` Web Scraping con Python y Selenium - Tutorial en Español desde cero 2022 Facil (https://www.youtube.com/watch?v=o8s9z6icgPY)
 - `YouTube` Como hacer Web Scraping con Python y Beautiful Soup (https://www.youtube.com/watch?v=RjfqdJEwWyU&ab_channel=NicolasMarinTorres)
 #### Contenidos Alura:
@@ -392,7 +392,7 @@
 - `Artículo` Cloud Computing para principiantes (https://medium.com/hackernoon/cloud-computing-for-beginners-85d168959afb/)
 - `Artículo` ¿Qué es Google Cloud y para qué sirve? (https://www.incentro.com/es-ES/blog/que-es-google-cloud-platform)
 - `YouTube` ¿Qué es computación en la nube? | ¿Qué es cloud computing? | Explicado en 4 minutos (https://youtu.be/MCKdahh2lSo)
-- `YouTube` 📌CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (https://youtu.be/VR8aXePkQ5M)
+- `YouTube` CLOUD COMPUTING ¿Qué es IaaS, PaaS y Saas? | Modelos de Servicio Cloud (https://youtu.be/VR8aXePkQ5M)
 - `YouTube` ¿Qué es AWS? (https://www.youtube.com/watch?v=x2vrg7HuM6g)
 - `YouTube` ¿ Cómo empiezo con Google Cloud? (Hablemos en Cloud) (https://www.youtube.com/watch?v=OiDWqu0oQfo)
 - `YouTube` Introducción a la infraestructura de Google Cloud (https://www.youtube.com/watch?v=209DGQCism4)

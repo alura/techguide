@@ -16,6 +16,7 @@
 - `Curso` Gerenciar workspaces e conjuntos de dados no Power BI (https://learn.microsoft.com/pt-br/training/paths/manage-workspaces-datasets-power-bi/?ns-enrollment-type=Collection&ns-enrollment-id=djwu3eywpk4nm)
 #### Conteúdos Alura:
 - `Artigo` O que é um dashboard? (https://www.alura.com.br/artigos/dashboard)
+- `Artigo` Análise de dados: como começar e se preparar para a área (https://www.alura.com.br/artigos/analise-de-dados)
 - `Podcast` Análise de Dados no Brasil (https://cursos.alura.com.br/extra/hipsterstech/analise-de-dados-no-brasil-hipsters-ponto-tech-402-a9261)
 - `Artigo` Qlik: O que é, quais seus Produtos e Licenças? (https://www.alura.com.br/artigos/qlik-o-que-e)
 - `Artigo` O que é Tableau, quais seus produtos e Como Funciona? (https://www.alura.com.br/artigos/o-que-e-tableau)
@@ -26,7 +27,6 @@
 - `Curso` Formação Tableau (https://www.alura.com.br/formacao-tableau)
 - `Curso` Formação Looker Studio (https://www.alura.com.br/formacao-google-looker-studio)
 - `Curso` Formação Qlik Sense (https://www.alura.com.br/formacao-qlik-sense)
-- `Curso` Formação MicroStrategy Workstation (https://cursos.alura.com.br/formacao-microstrategy-workstation)
 
 ### Business Intelligence (BI) - Fundamentos:
 - Business Intelligence é um conjunto de teorias, metodologias, processos e tecnologias que possibilitam a transformação dos dados “crus” em informações extremamente relevantes para tomada de decisão de uma empresa.
@@ -35,17 +35,19 @@
 - Criar visualizações que façam sentido
 - Conhecer o PowerBI
 #### Conteúdos
+- `YouTube` [Palestra] O que é Business Intelligence e o Valor da Informação (https://www.youtube.com/watch?v=sq1Mgo6Xk0s&t=63s)
 - `Artigo` Business Intelligence em Bibliotecas com Power BI (https://franciscofoz.medium.com/business-intelligence-em-bibliotecas-com-power-bi-4065df7b232c)
-- `YouTube` Rafael Piton: O que é BI - Business Intelligence (Guia Definitivo) (https://www.youtube.com/watch?v=PoCLfN6sF_8)
-- `Artigo` O que é o Microsoft Power BI? (https://medium.com/data-are-lakes/o-que-%C3%A9-o-microsoft-power-bi-f98476ef5c48)
-- `YouTube` Karine Lago: Introdução ao Power BI (https://www.youtube.com/watch?v=lMfh2c7GaWI)
 #### Conteúdos Alura:
 - `Artigo` Business Intelligence: O que é? (https://www.alura.com.br/artigos/business-intelligence)
+- `Artigo` Power BI: o que é, para que serve, quem utiliza e um Guia para iniciar (https://www.alura.com.br/artigos/power-bi?srsltid=AY6E962CPgkCNTMFMjlcZd8rcLXXyAwuB7lTqgT9aDc7O8P2GOu8g55y)
 - `Artigo` Power BI ou Excel para Business Intelligence? (https://www.alura.com.br/artigos/power-bi-excel-business-intelligence)
-- `Curso` Formação Business Intelligence com Excel (https://www.alura.com.br/formacao-business-intelligence-excel)
-- `Curso` Formação Power BI (https://www.alura.com.br/formacao-power-bi)
-- `Curso` Formação BI e Data Warehouse com SQL Server e Power BI (https://www.alura.com.br/formacao-business-intelligence-data-warehouse)
-- `Curso` Formação Qlik Sense (https://www.alura.com.br/formacao-qlik-sense)
+- `Curso` Trilha Business Intelligence com Excel (https://www.alura.com.br/formacao-business-intelligence-excel)
+- `Curso` Trilha Power BI (https://www.alura.com.br/formacao-power-bi)
+- `Curso` Trilha BI e Data Warehouse com SQL Server e Power BI (https://www.alura.com.br/formacao-business-intelligence-data-warehouse)
+- `Curso` Trilha Qlik Sense (https://www.alura.com.br/formacao-qlik-sense)
+- `Curso` Trilha Google Looker Studio (https://www.alura.com.br/formacao-google-looker-studio)
+- `Curso` Trilha Tableau (https://www.alura.com.br/formacao-tableau)
+- `YouTube` Você precisa de Power BI? com Davi Neves | #HipstersPontoTube (https://www.youtube.com/watch?v=jtiTwFouNeI&t=14s)
 
 ### Python - Fundamentos:
 - Python é uma linguagem de programação de alto nível, de uso geral, amplamente utilizada em aplicações web, desenvolvimento de software, ciência de dados e Machine Learning. Sua filosofia de projeto enfatiza a legibilidade do código com o uso de indentação significativa. Python é dinamicamente tipada e tem um garbage collector.
@@ -91,34 +93,35 @@
 #### Conteúdos
 - `Artigo` SQL — O que é e como funciona na prática? (https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a)
 - `Artigo` SQL: comandos básicos (https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909)
-- `YouTube` CreateSe: Comandos básicos do SQL (https://www.youtube.com/watch?v=_rZxrqn0X-4)
+- `YouTube` Minicurso de SQL (Saia do Zero em 1 Hora) (https://www.youtube.com/watch?v=dpanYy8IrcU)
+- `YouTube` Os 4 comandos SQL que todo iniciante precisa dominar! (https://www.youtube.com/watch?v=yaaAyvE1zZY)
 #### Conteúdos Alura:
-- `Artigo` O que é SQL? (https://www.alura.com.br/artigos/o-que-e-sql)
-- `Artigo` SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (https://www.alura.com.br/artigos/join-em-sql)
+- `Artigo` Saiba tudo sobre SQL - A linguagem padrão para trabalhar com banco de dados relacionais! (https://www.alura.com.br/artigos/o-que-e-sql)
 - `YouTube` Alura: O que é SQL e NoSQL? (https://www.youtube.com/watch?v=aure5d3B88g)
-- `Curso` Formação Conhecendo SQL (https://www.alura.com.br/formacao-conhecendo-sql)
-- `Curso` Curso SQL com MySQL: manipule e consulte dados (https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql)
-- `Curso` Formação SQL com MySQL Server da Oracle (https://cursos.alura.com.br/formacao-oracle-mysql)
 - `Artigo` SQL e NoSQL: trabalhando com bancos relacionais e não relacionais (https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais)
-- `Curso` Microsoft SQL Server 2022: conhecendo SQL (https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql)
-- `Curso` Curso de PostgreSQL (https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos)
-- `Curso` SQL com Oracle Database: manipule e consulte dados (https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados)
+- `YouTube` TUTORIAL SQL: aprenda a dar os PRIMEIROS PASSOS fazendo consultas em um BANCO DE DADOS (https://www.youtube.com/watch?v=dk10ItvnVQY&t=3s)
+- `Artigo` SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (https://www.alura.com.br/artigos/join-em-sql)
+- `Curso` Trilha Conhecendo SQL (https://www.alura.com.br/formacao-conhecendo-sql)
+- `Curso` SQL com Oracle Database: manipule e consulte dados (https://www.alura.com.br/curso-online-introducao-sql-oracle-manipule-consulte-dados)
+- `Curso` Trilha SQL com MySQL Server da Oracle (https://cursos.alura.com.br/formacao-oracle-mysql)
+- `Curso` Trilha Microsoft SQL Server 2022 (https://www.alura.com.br/formacao-microsoft-sql-server-2022)
+- `Curso` Trilha Consultas com MySQL (https://www.alura.com.br/formacao-consultas-mysql)
 - `Podcast` SQL e MySQL (https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270)
 
 ### Engenharia de Dados - Fundamentos:
 - Uma pessoa Engenheira de Dados desempenha um papel crucial ao projetar, implementar e manter as infraestruturas de dados que permitem que uma organização trabalhe de maneira eficiente com suas informações. A pessoa engenheira de dados cria pipelines de dados para integrar, limpar e transformar dados provenientes de várias fontes e formatos. Isso possibilita a geração de insights valiosos para o negócio e melhora a tomada de decisões estratégicas.
 #### Conteúdos
 - `Artigo` O que faz um Engenheiro de Dados? (https://medium.com/data-hackers/o-que-faz-um-engenheiro-de-dados-fdcb0bca966b)
-- `YouTube` O que é Big Data? O que é Data Analytics? (https://www.youtube.com/watch?v=4CNqiAgmqSc)
-- `YouTube` Millena Gená: O que faz um Engenheiro de Dados? (https://www.youtube.com/watch?v=Zsos7iTylqo)
 - `Artigo` Os Tipos e Perfis de Engenheiros de Dados (https://medium.com/data-hackers/os-tipos-de-engenheiros-de-dados-c3674b4d74d1)
 - `Artigo` O passado, presente e o futuro da Engenharia de Dados — Data Hackers Podcast (https://medium.com/data-hackers/o-passado-presente-e-o-futuro-da-engenharia-de-dados-data-hackers-podcast-49-34be714b20f6)
+- `YouTube` Millena Gená: O que faz um Engenheiro de Dados? (https://www.youtube.com/watch?v=Zsos7iTylqo)
+- `Site` Curso Introdução à engenharia de dados no Azure (https://learn.microsoft.com/pt-br/training/paths/get-started-data-engineering/)
 #### Conteúdos Alura:
 - `Artigo` Engenharia de Dados: o que é, o que faz e um Guia completo (https://www.alura.com.br/artigos/engenharia-dados)
-- `YouTube` Alura: O que é Engenharia de Dados? (https://www.youtube.com/watch?v=_rMb6S6kimM)
 - `Artigo` O que faz uma pessoa Engenheira de Dados? (https://www.alura.com.br/artigos/o-que-pessoa-engenheira-dados)
+- `YouTube` Alura: O que é Engenharia de Dados? (https://www.youtube.com/watch?v=_rMb6S6kimM)
 - `Podcast` Hipsters.Tech: Data Engineering no Quinto Andar (https://www.hipsters.tech/data-engineering-no-quinto-andar-hipsters-on-the-road-60/)
-- `Curso` Primeiros passos com Engenharia de Dados (https://cursos.alura.com.br/formacao-engenharia-dados-primeiros-passos)
+- `Curso` Engenharia de Dados: Introdução à Engenharia de Dados - Construindo sua Carreira (https://www.alura.com.br/curso-online-engenharia-de-dados-introducao-a-engenharia-de-dados-construindo-sua-carreira)
 
 ### Estatística e Matemática - Fundamentos:
 - Equações, funções e limites
@@ -138,24 +141,24 @@
 - `YouTube` Mario Filho: As 3 Áreas da Matemática Usadas em Data Science (https://www.youtube.com/watch?v=niF_T21vdZ4)
 - `YouTube` PrograMaria: Estatística básica para Ciência de Dados (https://www.youtube.com/watch?v=xiZwte8D1Xs)
 - `YouTube` Data Viking: Estatística básica para ciência de dados (https://www.youtube.com/watch?v=K_q6uCgV0Mk)
-- `YouTube` FC Nuvem: Introdução a Estatística para Ciência de Dados (https://www.youtube.com/watch?v=NdRKIIFa63c)
 #### Conteúdos Alura:
 - `Artigo` Média ou mediana? Entendendo cada uma (https://www.alura.com.br/artigos/media-ou-mediana-entendendo-cada-uma)
 - `Artigo` Modelos matemáticos utilizados em séries temporais (https://www.alura.com.br/artigos/modelos-matematicos-utilizados-em-series-temporais)
 - `YouTube` Alura: Preciso saber matemática para programar? (https://www.youtube.com/watch?v=WZo8s-zsfuY)
-- `Curso` Formação Estatística com Python (https://cursos.alura.com.br/formacao-estatistica-python)
-- `Curso` Data Science: testando hipóteses (https://cursos.alura.com.br/course/data-science-testando-hipoteses)
+- `Curso` Estatística com Python (https://www.alura.com.br/formacao-estatistica-python)
+- `Curso` Data Science: testando hipóteses (https://www.alura.com.br/curso-online-data-science-testando-hipoteses)
 - `Livro` Introdução à Estatística para Ciência de Dados: Da exploração dos dados à experimentação contínua com exemplos de código em Python e R (https://www.casadocodigo.com.br/products/livro-estatistica-datascience)
 
 ### Modelagem de dados:
 - A Modelagem de Dados é uma área essencial para a compreensão e organização das informações em um sistema ou banco de dados.
 - Nesse conjunto de conteúdos, você aprenderá as técnicas e conceitos fundamentais para modelar dados de forma eficiente e estruturada, visando obter informações relevantes para a tomada de decisões.
 #### Conteúdos
-- `Artigo` O que é modelagem de dados? (https://powerbi.microsoft.com/pt-br/what-is-data-modeling/)
+- `Artigo` O que é modelagem de dados? (https://www.ibm.com/br-pt/think/topics/data-modeling)
 - `Curso` Modelar dados no Power BI (https://learn.microsoft.com/pt-br/training/paths/model-power-bi/?ns-enrollment-type=Collection&ns-enrollment-id=djwu3eywpk4nm)
 - `YouTube` Curso de Modelagem de dados (https://www.youtube.com/playlist?list=PLucm8g_ezqNoNHU8tjVeHmRGBFnjDIlxD)
 #### Conteúdos Alura:
-- `Curso` Formação Modelagem de dados (https://www.alura.com.br/formacao-modelagem-dados)
+- `Artigo` O que é e para que serve a modelagem de dados? (https://www.alura.com.br/artigos/modelagem-de-dados)
+- `Curso` Trilha Modelagem de dados (https://www.alura.com.br/formacao-modelagem-dados)
 - `Artigo` Relacionamento reflexivo na modelagem de banco de dados (https://www.alura.com.br/artigos/relacionamento-reflexivo-modelagem-banco-de-dados)
 - `Artigo` Normalização: o que é, para que serve e como usá-la (https://www.alura.com.br/artigos/normalizacao)
 
@@ -165,14 +168,12 @@
 - Entender como selecionar o provedor de serviços em nuvem adequado para suas necessidades.
 - Explorar as tendências e inovações no mercado de serviços em nuvem.
 #### Conteúdos
-- `YouTube` O que é Google Cloud e por que aprender? (https://www.youtube.com/shorts/Lzq3f1DHWcI)
-- `YouTube` Gabs Ferreira: Por que investir e estudar cloud? (https://www.youtube.com/watch?v=Z45BTNeZ1l0)
+- `Artigo` Google Cloud: O que é um provedor de serviços em nuvem? (https://cloud.google.com/learn/what-is-a-cloud-service-provider?hl=pt-br)
+- `Artigo` Microsoft Azure: Como escolher um provedor de serviços de nuvem (https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/choosing-a-cloud-service-provider)
+- `Artigo` Microsoft Learn: Azure para profissionais da AWS (https://learn.microsoft.com/pt-br/azure/architecture/aws-professional/)
 #### Conteúdos Alura:
-- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
-- `Artigo` Conheça o Microsoft Azure: ferramenta para criar serviços de nuvem (https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem)
-- `Artigo` Cloud: o que é, História e Guia da computação em nuvem (https://www.alura.com.br/artigos/cloud)
-- `YouTube` AWS, Google Cloud e Azure: Por onde começar? (https://www.youtube.com/watch?v=z9k6rsdmWc0&t=300s)
-- `Curso` Formação Começando em Cloud Computing (https://cursos.alura.com.br/formacao-cloud-computing)
+- `Artigo` Bancos de dados na nuvem: AWS, Azure e GCP em detalhes (https://www.alura.com.br/artigos/bancos-dados-nuvem)
+- `Curso` Oracle Cloud Infrastructure: implantação de uma aplicação na nuvem (https://www.alura.com.br/curso-online-oracle-cloud-infrastructure-aplicacao-nuvem)
 
 ### Bancos de Dados - Fundamentos:
 - Os bancos de dados são sistemas de armazenamento de dados que permitem a organização, a manipulação e o acesso eficiente às informações. Existem dois principais tipos de bancos de dados, sendo eles SQL (Structured Query Language) e NoSQL (Not Only SQL).
@@ -235,24 +236,26 @@
 - Conhecer a biblioteca NumPy
 - Conhecer a biblioteca Pandas
 #### Conteúdos
-- `Artigo` Primeiros passos em Data Science utilizando Python para análise de dados (https://medium.com/data-hackers/primeiros-passos-em-data-science-utilizando-python-para-an%C3%A1lise-de-dados-823436432b28)
 - `Artigo` Python para Análise de Dados (https://medium.com/@aasouzaconsult/python-para-an%C3%A1lise-de-dados-24028d7013b3)
-- `YouTube` Filipe Deschamps: Introdução a Ciência de Dados (Primeira aula prática programando em Python) (https://www.youtube.com/watch?v=F608hzn_ygo)
+- `Artigo` Python for Data Analytics - Full Course for Beginners (https://www.youtube.com/watch?v=wUSDVGivd-8)
 - `YouTube` Jerry Strazzeri: Como estudar Python para Ciência de Dados (https://www.youtube.com/watch?v=kIKdbBc6npU)
-- `YouTube` Prof. Cíntia Pinho: Introdução a Python para Ciências de Dados (https://www.youtube.com/watch?v=M13p7EHA6Ro)
+- `YouTube` Filipe Deschamps: Introdução a Ciência de Dados (Primeira aula prática programando em Python) (https://www.youtube.com/watch?v=F608hzn_ygo)
+- `Artigo` Python para Ciência de Dados (https://youtube.com/playlist?list=PLFE-LjWAAP9Skog9YhRvuNBjWD724c32m&si=xROJEpTPTsNm4ajK)
 #### Conteúdos Alura:
-- `Artigo` O que é Python? História, Sintaxe e um Guia para iniciar na Linguagem (https://www.alura.com.br/artigos/python)
+- `Artigo` O que é Python: para que serve a linguagem de programação Python? Guia completo para iniciantes (https://www.alura.com.br/artigos/python)
+- `Artigo` Python para análise de dados: um guia para a habilidade mais valorizada do mercado (https://www.alura.com.br/artigos/python-para-analise-de-dados)
+- `YouTube` Python para Análise de Dados (https://youtube.com/playlist?list=PLh2Y_pKOa4Uc99I9oi6EifeHwYNDYIq2o&si=sCXBy8hUd_qMcMrK)
 - `Artigo` O que é Data Science: conceitos, aplicações práticas e um bate papo sobre carreira (https://www.alura.com.br/artigos/o-que-e-data-science)
+- `Artigo` Pandas Python: o que é, para que serve e como instalar a biblioteca pandas para análise de dados (https://www.alura.com.br/artigos/pandas-o-que-e-para-que-serve-como-instalar)
 - `Artigo` Numpy: trabalhando computação científica com Python (https://www.alura.com.br/artigos/numpy-computacao-cientifica-com-python)
-- `Artigo` Pandas Python: o que é, para que serve e como instalar (https://www.alura.com.br/artigos/pandas-o-que-e-para-que-serve-como-instalar)
 - `Artigo` Dicas de como escolher o tipo de visualização de dados para sua análise (https://www.alura.com.br/artigos/tipo-de-visualizacao-de-dados)
-- `Artigo` Portfólio em dados: como reunir seus projetos de Data Science (https://www.alura.com.br/artigos/portfolio-em-dados)
 - `Podcast` Hipsters.tech: Primeiros Passos em Data Science: Do Excel e BI ao Python – Hipsters 134 (https://www.hipsters.tech/primeiros-passos-em-data-science-do-excel-e-bi-ao-python-hipsters-134/)
 - `YouTube` Guia de carreira DATA SCIENCE (https://www.youtube.com/watch?v=7KhaiCC3fJQ)
-- `Curso` Formação Python para Data Science (https://www.alura.com.br/formacao-data-science-python)
-- `Curso` Avançando em Data Science com Python (https://www.alura.com.br/formacao-avancando-data-science-python)
-- `Curso` Data Science (https://cursos.alura.com.br/formacao-data-science)
+- `Curso` Trilha Python para Data Science (https://www.alura.com.br/formacao-data-science-python)
+- `Curso` Trilha Avançando em Data Science com Python (https://www.alura.com.br/formacao-avancando-data-science-python)
+- `Artigo` Portfólio em dados: como reunir seus projetos de Data Science (https://www.alura.com.br/artigos/portfolio-em-dados)
 - `Desafio` 7 Days of Code: Python Pandas (https://7daysofcode.io/matricula/pandas)
+- `Desafio` 7 Days of Code: Ciência de Dados (https://7daysofcode.io/matricula/data-science)
 
 ### SQL - Avançado:
 - Conhecer uma variedade abrangente de conteúdos relacionados a bancos de dados e linguagem SQL.
@@ -303,35 +306,32 @@
 - Conhecer os maiores provedores de cloud
 - Especializar-se em algum provedor
 #### Conteúdos
-- `Artigo` Computação em nuvem (https://medium.com/sysadminas/computa%C3%A7%C3%A3o-em-nuvem-515930304cf9)
-- `Artigo` O que é cloud? (https://gabriel-faraday.medium.com/o-que-%C3%A9-cloud-991109e708c6)
-- `YouTube` Gabs Ferreira: Por que investir e estudar cloud? (https://www.youtube.com/watch?v=Z45BTNeZ1l0)
-- `YouTube` Andre Iacono: O que é MICROSOFT AZURE? Qual Certificação começar em 2022? (https://www.youtube.com/watch?v=f-oVzkvMwnE)
+- `Artigo` O que é a computação em nuvem? (https://aws.amazon.com/pt/what-is-cloud-computing/)
+- `Artigo` AWS: Comparação entre IaaS, PaaS e SaaS (https://aws.amazon.com/pt/types-of-cloud-computing/)
 - `YouTube` AWS: O que é a AWS? (https://www.youtube.com/watch?v=8JI9wQ8sUdQ)
-- `YouTube` O que é Google Cloud e por que aprender? (https://www.youtube.com/shorts/Lzq3f1DHWcI)
-- `Artigo` AWS vs Google Cloud vs Azure: o que cada um tem de melhor? (https://medium.com/data-hackers/aws-vs-google-cloud-vs-azure-o-que-cada-um-tem-de-melhor-52107174f7b7)
 - `YouTube` Código Fonte TV: Azure (A plataforma Cloud da Microsoft) (https://www.youtube.com/watch?v=YgE-sZaCuJ0)
-- `YouTube` Mundo da Cloud: AWS do Zero ao Expert (https://www.youtube.com/watch?v=HiBCv9DolxI&list=PLtL97Owd1gkQ0dfqGW8OtJ-155Gs67Ecz)
+- `YouTube` Afinal, o que é o Google Cloud? (https://www.youtube.com/watch?v=3_BCvIgpqb0)
+- `Site` Google Cloud: Compare os serviços da AWS e do Azure com o Google Cloud (https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison?hl=pt-br)
 #### Conteúdos Alura:
-- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://www.hipsters.tech/techguide-fundamentos-cloud-hipsters-ponto-tech-348/)
 - `Artigo` Cloud: o que é, História e Guia da computação em nuvem (https://www.alura.com.br/artigos/cloud)
-- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive 005 (https://www.alura.com.br/podcast/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
-- `Podcast` Hipsters.tech: Histórias do Cloud - Hipsters 04 (https://www.alura.com.br/podcast/historias-do-cloud-hipsters-04-a582)
-- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
-- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
-- `Artigo` Terraform: criando máquinas na Azure (https://www.alura.com.br/artigos/terraform-maquinas-na-azure)
 - `YouTube` Alura: O que é cloud? (https://www.YOUTUBE.com/watch?v=wev9fMrg-TU)
+- `Podcast` Hipsters.tech: TechGuide - Fundamentos Cloud – Hipsters Ponto Tech #348 (https://hipsters.network/podcast/extra/hipsterstech/techguide-fundamentos-cloud-hipsters-ponto-tech-348-a1998)
+- `Artigo` Heroku, Vercel e outras opções de cloud como plataforma (https://www.alura.com.br/artigos/heroku-vercel-outras-opcoes-cloud-plataforma)
 - `YouTube` Alura: AWS, Google Cloud e Azure: Por onde começar? | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=z9k6rsdmWc0&t=300s)
+- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
+- `Artigo` Conheça o Microsoft Azure: a ferramenta de nuvem essencial (https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem)
+- `YouTube` CLOUD PARA DEVS: Do Localhost ao Deploy Escalável (https://www.youtube.com/watch?v=EEmt-Jg6Awk)
+- `Podcast` Hipsters.tech: Uma jornada Para o Cloud - Hipsters Deep Dive #005 (https://hipsters.network/podcast/extra/hipsterstech/uma-jornada-para-o-cloud-hipsters-deep-dive-005-a1100)
+- `Podcast` Hipsters.tech: Locaweb: Cloud, hosting e soberania de dados no Brasil – Hipsters Ponto Tech #529 (https://hipsters.network/podcast/extra/hipsterstech/locaweb-cloud-hosting-e-soberania-de-dados-no-brasil-hipsters-ponto-tech-529-a10124)
+- `Curso` Computação em Nuvem: fundamentos, modelos e segurança (https://www.alura.com.br/curso-online-computacao-nuvem-fundamentos-modelos-seguranca)
+- `Curso` Começando em Cloud Computing (https://www.alura.com.br/formacao-cloud-computing)
 - `YouTube` Alura: Certificação em Cloud: Azure, AWS, Google | Hipsters.Talks (https://www.YOUTUBE.com/watch?v=W4K82n_WK5g&t=290s)
-- `Curso` Formação Começando em Cloud Computing (https://cursos.alura.com.br/formacao-cloud-computing)
-- `Curso` Formação Amazon Web Services (https://cursos.alura.com.br/formacao-amazon-web-services)
-- `Curso` Formação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Certificação AWS Certified Cloud Practitioner (https://cursos.alura.com.br/formacao-aws-certified-cloud-practitioner)
-- `Curso` Formação Containers com AWS ECS e EKS (https://cursos.alura.com.br/formacao-containers-aws)
-- `Curso` Formação Google Cloud Platform (https://cursos.alura.com.br/formacao-google-cloud)
-- `Curso` Formação Certificação Google Certified Associate Cloud Engineer (https://cursos.alura.com.br/formacao-google-certified-associate-cloud-engineer)
-- `Curso` Formação Azure (https://cursos.alura.com.br/formacao-conhecendo-azure)
-- `Curso` Formação Certificação AZ-900: Microsoft Azure Fundamentals (https://cursos.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Começando na AWS com Lightsail, EC2, S3, VPC, RDS e DynamoDB (https://www.alura.com.br/formacao-amazon-web-services)
+- `Curso` Certificação AWS Certified Cloud Practitioner (https://www.alura.com.br/formacao-aws-certified-cloud-practitioner)
+- `Curso` Azure (https://www.alura.com.br/formacao-conhecendo-azure)
+- `Curso` Certificação AZ-900: Microsoft Azure Fundamentals (https://www.alura.com.br/formacao-certificacao-az-900-microsoft-azure-fundamentals)
+- `Curso` Google Cloud Platform (https://www.alura.com.br/formacao-google-cloud)
+- `Curso` Certificação Google Certified Associate Cloud Engineer (https://www.alura.com.br/formacao-google-certified-associate-cloud-engineer)
 
 ### Big Data - Fundamentos:
 - Big Data refere-se a conjuntos de dados extremamente grandes e complexos, que não podem ser facilmente processados ou gerenciados por métodos tradicionais. Esses conjuntos de dados são caracterizados por seu volume massivo, velocidade de geração e variedade de tipos e formatos. Com a explosão da quantidade de dados gerados diariamente, provenientes de diversas fontes como redes sociais, dispositivos IoT e transações comerciais, o Big Data apresenta desafios e oportunidades para extrair insights valiosos e tomar decisões informadas.
@@ -339,9 +339,8 @@
 #### Conteúdos
 - `Site` Oracle: O que é Big Data? (https://www.oracle.com/br/big-data/what-is-big-data/)
 - `YouTube` Código Fonte TV: Big Data (https://www.youtube.com/watch?v=IpfE8B9H9cI)
-- `YouTube` Nerdologia: BIG DATA (https://www.youtube.com/watch?v=hEFFCKxYbKM&pp=ygUIQklHIERBVEE%3D&ab_channel=Nerdologia)
-- `Artigo` A Era do Big Data (https://medium.com/gabriel-luz/a-era-do-big-data-64ebad5859f2)
-- `YouTube` Curso de Big Data (https://www.youtube.com/playlist?list=PLzKHEB8QCel8UIA2JfUTYQaUgvJa6mUog)
+- `YouTube` O Que é Big Data: Como Ele Está Transformando a Tomada de Decisões (https://www.youtube.com/watch?v=LW081QSjJNo)
+- `YouTube` Curso de Big Data (https://youtube.com/playlist?list=PLFJLvHW_AAoCgaQLMu9tgYyOtc0m3-tDV&si=Dc_Z7R5jBGikevi2)
 #### Conteúdos Alura:
 - `Artigo` Big Data: Entenda mais sobre esse conceito (https://www.alura.com.br/artigos/big-data)
 - `Podcast` Big Data e Apache Spark (https://www.hipsters.tech/big-data-e-apache-spark-hipsters-ponto-tech-341/)
@@ -349,7 +348,7 @@
 - `Podcast` Small Data, Big Data, Open Data (https://www.hipsters.tech/small-data-big-data-open-data-hipsters-42/)
 - `YouTube` Alura: Big Data com Apache Spark (https://www.youtube.com/watch?v=3aSfKsBhU5E&ab_channel=Alura)
 - `Artigo` Iniciando um projeto Spark no Google Colab (https://www.alura.com.br/artigos/iniciando-projeto-spark-no-colab)
-- `Curso` Formação Apache Spark com Python (https://cursos.alura.com.br/formacao-apache-spark-python)
+- `Curso` Formação Apache Spark com Python (https://www.alura.com.br/formacao-apache-spark-python)
 ## Nivel 3
 
 ### Deploy de Data Pipelines:
@@ -395,13 +394,14 @@
 - A governança de dados também promove a colaboração entre as equipes, estabelecendo processos de tomada de decisão baseados em dados confiáveis e padronizados. Isso resulta em uma melhor qualidade das análises, uma base sólida para tomada de decisões estratégicas e uma maior confiança nos dados utilizados para impulsionar as iniciativas de engenharia de dados.
 #### Conteúdos
 - `Site` Azure: O que é governança de dados? (https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-data-governance/)
-- `YouTube` Cultura de qualidade e governança de dados no Grupo Boticário (https://www.youtube.com/watch?v=LTxHPUykq6k)
+- `Artigo` Cartilha orienta sobre governança de dados (https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/arquivos/cartilhas/cartilha_de_governanca_de_dados_volume-1_conceitos_iniciais-2026.pdf)
+- `YouTube` 10 conceitos sobre governança de dados (https://www.youtube.com/watch?v=l-QMBmPnoWQ)
 - `YouTube` A política de governança de dados no Brasil (https://www.youtube.com/watch?v=Ac9J19C5x30)
-- `Artigo` Cartilha orienta sobre governança de dados (https://www.gov.br/economia/pt-br/assuntos/noticias/2022/dezembro/cartilha-orienta-sobre-governanca-de-dados)
 #### Conteúdos Alura:
-- `Artigo` O que é Governança de Dados? (https://www.alura.com.br/artigos/o-que-e-governanca-de-dados)
-- `Curso` “LGPD, conhecendo e entendendo seus impactos” (https://cursos.alura.com.br/course/lgpd-visao-impactos)
-- `Curso` “Governança de TI, gestão de demandas de serviços” (https://cursos.alura.com.br/course/governanca-ti-demandas-servicos)
+- `Artigo` Governança de dados: o que é e dicas de como fazer (https://www.alura.com.br/artigos/o-que-e-governanca-de-dados)
+- `Curso` “LGPD, conhecendo e entendendo seus impactos” (https://www.alura.com.br/curso-online-lgpd-conhecendo-legislacao-proteger-dados-pessoais)
+- `Curso` “Governança de TI, gestão de demandas de serviços” (https://www.alura.com.br/curso-online-governanca-ti-gestao-mudancas-organizacionais-ti)
+- `Curso` Governança de Dados na Prática: Mapas e Organogramas, Ciclo de Vida, Políticas, Metadados e Glossários (https://www.alura.com.br/curso-online-governanca-de-dados-na-pratica-mapas-e-organogramas-ciclo-de-vida-politicas-metadados-e-glossarios)
 
 ### Arquiteturas de Dados - Data Lake e Data Warehouse:
 - As arquiteturas de dados, como Data Lakes e Data Warehouses, são fundamentais para a engenharia de dados, permitindo a coleta, armazenamento, processamento e análise de grandes volumes de dados de diversas fontes. Data Lakes são projetados para armazenar dados brutos em seu formato original, enquanto Data Warehouses são otimizados para análises de negócios. Compreender as diferenças e os casos de uso de cada arquitetura é essencial para projetar e implementar soluções de dados eficazes.
@@ -441,10 +441,11 @@
 - `YouTube` Aprendendo na Prática: [Storytelling com dados] Transforme a Forma Como Você Mostra Seus Dados (https://www.youtube.com/watch?v=8iZk1f8KA8s)
 - `Livro` Storytelling com dados: um guia sobre visualização de dados para profissionais de negócios (https://altabooks.com.br/produto/storytelling-com-dados/)
 #### Conteúdos Alura:
+- `Artigo` Storytelling com dados: transforme seus dados em narrativas envolventes (https://www.alura.com.br/artigos/storytelling-com-dados)
 - `Artigo` Destaque-se com storytelling (https://www.alura.com.br/artigos/destaque-se-com-storytelling)
 - `Artigo` Storytelling: técnicas para uma comunicação eficaz e envolvente (https://www.alura.com.br/artigos/storytelling-para-comunicacao)
-- `Curso` Curso Storytelling: visão de negócios e desenvolvimento pessoal (https://cursos.alura.com.br/course/storytelling-negocios-desenvolvimento-pessoal)
 - `Artigo` Soft Skills mais importantes para a área de dados (https://www.alura.com.br/artigos/soft-skills-mais-importantes-area-dados)
+- `Curso` Data Storytelling: transformando dados em histórias impactantes (https://cursos.alura.com.br/app/course/storytelling-com-dados-e-comunicacao-para-alta-gestao)
 ## Habilidade Auxiliar: Comunicação, Negócios e Colaboração 
 
 ### Análise de negócios:
@@ -492,16 +493,22 @@
 - Criar gráficos
 #### Conteúdos
 - `Site` Microsoft: Treinamento em vídeo do Excel (https://support.microsoft.com/pt-br/office/treinamento-em-v%C3%ADdeo-do-excel-9bc05390-e94c-46af-a5b3-d7c22f6990bb)
-- `YouTube` Curso de Excel Online: O guia para Iniciantes no Excel (https://www.youtube.com/watch?v=6Mvh4ILpQZc)
-- `YouTube` Curso de Excel Online: Aprenda PROCV em 5 Exemplos no Excel (https://www.youtube.com/watch?v=vUobVi_uiYE)
-- `YouTube` Excel Online: Como Criar Gráfico Interativo no Excel para Iniciantes (https://www.youtube.com/watch?v=MifgTFzE1JQ&ab_channel=CursodeExcelOnline)
+- `YouTube` Aprenda Excel do Básico ao Avançado de Modo Prático (https://www.youtube.com/watch?v=BFswmJLguCs)
+- `YouTube` PROCV no Excel: Tutorial COMPLETO para Iniciantes (Fácil e Prático) (https://www.youtube.com/watch?v=jRoCGJlDMBU)
+- `YouTube` Gráfico Dinâmico no Excel Passo a Passo (https://www.youtube.com/watch?v=5pUaGtKMKWg)
 #### Conteúdos Alura:
 - `Artigo` Como usar o Excel? — um guia completo para iniciantes (https://www.alura.com.br/artigos/excel)
+- `Artigo` O Excel ainda é relevante para os profissionais modernos? (https://www.alura.com.br/artigos/excel-profissionais-modernos)
+- `Artigo` Excel Online: o que é, para que serve e como usá-lo (https://www.alura.com.br/artigos/excel-online)
+- `Artigo` Como usar o Excel para fazer controle financeiro eficaz (https://www.alura.com.br/artigos/excel-para-controle-financeiro)
+- `Artigo` Google Sheets ou Microsoft Excel: qual ferramenta escolher? (https://www.alura.com.br/artigos/google-sheets-ou-microsoft-excel-qual-ferramenta-escolher)
+- `Artigo` Funções X: ainda existem profissionais que não usam as funções PROCX e CORRESPX? (https://www.alura.com.br/artigos/funcoes-x-profissionais-funcoes-procx-correspx)
 - `YouTube` Alura: Como o Excel pode te ajudar no dia a dia (https://www.youtube.com/watch?v=oIpz1WaRT3E)
-- `YouTube` Alura: Excel Procx (https://www.youtube.com/watch?v=ml16FyTyP_U)
-- `Curso` Formação Excel (https://www.alura.com.br/formacao-excel)
-- `Curso` Formação Business Intelligence com Excel (https://cursos.alura.com.br/formacao-business-intelligence-excel)
-- `Curso` Formação Excel Finanças (https://www.alura.com.br/formacao-excel-financas)
+- `YouTube` Tutorial de 8 MINUTOS: como fazer PROCV e PROCX no EXCEL? (https://www.youtube.com/watch?v=gg_Eelo7gEcps://)
+- `Curso` Trilha Excel (https://www.alura.com.br/formacao-excel)
+- `Curso` Trilha Business Intelligence com Excel (https://www.alura.com.br/formacao-business-intelligence-excel)
+- `Curso` Trilha Excel Finanças (https://www.alura.com.br/formacao-excel-financas)
+- `Curso` Excel para análise de dados: funções, tabelas e gráficos (https://www.alura.com.br/curso-online-excel-analise-dados-funcoes-tabelas-graficos)
 
 ### Criação e manipulação de APIs:
 - Criação e manipulação de APIs envolvem o desenvolvimento e interação com Interfaces de Programação de Aplicativos. APIs são conjuntos de regras que permitem que diferentes sistemas se comuniquem e compartilhem dados. A criação de APIs implica em projetar endpoints que permitem o acesso e interação com recursos específicos, enquanto a manipulação envolve utilizar APIs existentes para realizar tarefas específicas, como autenticação, envio de solicitações e processamento de dados retornados. Essas práticas são cruciais para a integração eficiente de sistemas e aplicativos em diferentes áreas de desenvolvimento.
@@ -526,18 +533,14 @@
 - Realizar a entrega de atualizações de forma automatica e com segurança.
 - Realizar testes de conexão e testes de carga para evitar que a aplicação apresente problemas ao ser atualizada.
 #### Conteúdos
-- `Artigo` O que é CI/CD? (https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
-- `Artigo` Sobre integração contínua (https://docs.github.com/pt/actions/automating-builds-and-tests/about-continuous-integration)
-- `YouTube` Código Fonte TV: Pipeline (CD/CI) | Dicionário do Programador (https://www.youtube.com/watch?v=AZtTd3pFVTY)
+- `Artigo` Red Hat: O que é CI/CD? (https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
+- `Artigo` IBM: O que é pipeline CI/CD? (https://www.ibm.com/br-pt/think/topics/ci-cd-pipeline)
+- `Artigo` GitHub Docs: Integração contínua (https://docs.github.com/pt/actions/get-started/continuous-integration)
 #### Conteúdos Alura:
-- `Artigo` Entrega e integração contínua de aplicações Vue (https://www.alura.com.br/artigos/entrega-e-integracao-continua-de-aplicacoes-vue)
-- `Artigo` GitOps: o que é? (https://www.alura.com.br/artigos/o-que-e-git-ops)
 - `Artigo` Tipos de testes: quais os principais e por que utilizá-los? (https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los)
-- `Podcast` Integração Contínua, Deploy Contínuo e Github Actions (https://cursos.alura.com.br/extra/hipsterstech/integracao-continua-deploy-continuo-e-github-actions-hipsters-213-a335)
-- `Podcast` Testes Automatizados (https://cursos.alura.com.br/extra/hipsterstech/testes-automatizados-hipsters-51-a535)
-- `Curso` Curso Integração Contínua: mais qualidade e menos risco no desenvolvimento (https://cursos.alura.com.br/course/desenvolvimento-software-integracao-continua)
-- `Curso` Curso Entrega Contínua: confiabilidade e qualidade na implantação de software (https://cursos.alura.com.br/course/entrega-continua-confiabilidade-qualidade)
-- `Curso` Formação: Integração Contínua e Entrega Contínua (https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua)
+- `Curso` Integração Contínua: mais qualidade e menos risco no desenvolvimento (https://www.alura.com.br/curso-online-desenvolvimento-software-integracao-continua)
+- `Curso` Entrega Contínua: confiabilidade e qualidade na implantação de software (https://www.alura.com.br/curso-online-entrega-continua-confiabilidade-qualidade)
+- `Curso` Formação Integração Contínua e Entrega Contínua (https://www.alura.com.br/formacao-integracao-continua-entrega-continua)
 
 ### DevOps e Cloud - Conceitos:
 - DevOps desempenha um papel importante na integração contínua e na entrega contínua de projetos, ao garantir a colaboração eficaz entre desenvolvedores, operadores de sistemas e outros stakeholders importantes em um projeto. Essa pessoa também é fundamental na implementação e gerenciamento de soluções de computação em nuvem, facilitando o acesso a recursos e serviços, bem como a escalabilidade e a segurança dos sistemas.
@@ -567,20 +570,19 @@
 #### Conteúdos
 - `Artigo` Comandos linux (https://pllara.medium.com/comandos-linux-4db7307c17b7)
 - `Artigo` Comandos básicos no Linux (https://medium.com/linkapi-solutions/comandos-b%C3%A1sicos-no-linux-95079363ab0e)
+- `Artigo` Guia Linux: Sumário de comandos (https://guialinux.uniriotec.br/)
 - `YouTube` Ninja do Linux: Comandos básicos da linha de comando do Linux (https://www.youtube.com/watch?v=rs_yshFGu8E)
-- `Curso` MIT - The Missing Semester of Your CS Education (inglês) (https://missing.csail.mit.edu/)
 #### Conteúdos Alura:
 - `Artigo` Linux: download, instalação, distribuições e principais comandos (https://www.alura.com.br/artigos/linux-download-instalacao-distribuicoes-e-principais-comandos)
-- `Artigo` Procurando arquivos no Linux (https://www.alura.com.br/artigos/procurando-arquivos-no-linux)
+- `Artigo` Como procurar e localizar arquivos no Linux: guia completo usando terminal (https://www.alura.com.br/artigos/procurando-arquivos-no-linux)
 - `Artigo` Criando comandos no Linux com Bash (https://www.alura.com.br/artigos/criando-comandos-no-linux-com-bash)
-- `Artigo` Linux - Visualizando tamanhos de Diretórios (https://www.alura.com.br/artigos/como-visualizar-o-tamanho-de-diretorios-no-linux)
-- `Artigo` Entendendo as permissões no Linux (https://www.alura.com.br/artigos/entendendo-as-permissoes-no-linux)
-- `Artigo` Linux: compactando e descompactando arquivos com o tar (https://www.alura.com.br/artigos/linux-compactando-e-descompactando-arquivos-com-o-tar)
-- `Artigo` SSH: o acesso remoto aos servidores (https://www.alura.com.br/artigos/como-acessar-servidores-remotamente-com-ssh)
-- `Curso` Linux Onboarding: usando a CLI de uma forma rápida e prática (https://cursos.alura.com.br/course/linux-onboarding-utilizar-cli-forma-rapida-pratica)
-- `Curso` Linux Onboarding: localizando arquivos e conteúdos (https://cursos.alura.com.br/course/linux-onboarding-arquivos-conteudos)
-- `Curso` Linux Onboarding: obtendo e tratando informações do sistema (https://cursos.alura.com.br/course/linux-onboarding-informacoes-sistema)
-- `Curso` Linux Onboarding: trabalhe com usuários, permissões e dispositivos (https://cursos.alura.com.br/course/linux-onboarding-usuarios-permissoes-dispositivos)
+- `Artigo` Como ver o tamanho de uma pasta no Linux: comandos para verificar espaço em disco (https://www.alura.com.br/artigos/como-visualizar-o-tamanho-de-diretorios-no-linux)
+- `Artigo` Permissões de arquivos e pastas no Linux: qual a função de cada permissão? (https://www.alura.com.br/artigos/entendendo-as-permissoes-no-linux)
+- `Artigo` Linux: como compactar e descompactar arquivos tar.gz (https://www.alura.com.br/artigos/linux-compactando-e-descompactando-arquivos-com-o-tar)
+- `Artigo` Como acessar servidor via SSH: guia completo de acesso remoto no Linux, Windows e Android (https://www.alura.com.br/artigos/como-acessar-servidores-remotamente-com-ssh)
+- `Curso` Linux Onboarding: localizando arquivos e conteúdos (https://www.alura.com.br/curso-online-linux-onboarding-arquivos-conteudos)
+- `Curso` Linux Onboarding: obtendo e tratando informações do sistema (https://www.alura.com.br/curso-online-linux-onboarding-informacoes-sistema)
+- `Curso` Linux Onboarding: trabalhe com usuários, permissões e dispositivos (https://www.alura.com.br/curso-online-linux-onboarding-usuarios-permissoes-dispositivos)
 - `Curso` DevOps: explorando conceitos, comandos e scripts no Linux CLI (https://www.alura.com.br/curso-online-devops-conceitos-comandos-scripts-linux-cli)
 
 ### Git e GitHub - Fundamentos:
@@ -605,10 +607,8 @@
 - `YouTube` CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub (https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A)
 #### Conteúdos Alura:
 - `Artigo` Git e Github: O que são, Como Configurar e Primeiros Passos (https://www.alura.com.br/artigos/o-que-e-git-github)
-- `Artigo` Mais git com o hub: a linha de comando do Github (https://www.alura.com.br/artigos/github-na-linha-de-comando)
 - `Podcast` Hipsters 184: Guia do Iniciante em Github (https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378)
 - `Site` GitHub: diferentes maneiras de compartilhar seu projeto (https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002)
-- `Site` Websérie: Git e Github para Sobrevivência (https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia)
 - `Podcast` Hipsters 109: Git e Github (https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474)
 - `YouTube` Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (https://www.youtube.com/watch?v=BAmvmaKQklQ)
 - `Curso` Curso Git e GitHub: compartilhando e colaborando em projetos (https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos)

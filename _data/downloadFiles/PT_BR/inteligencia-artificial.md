@@ -11,24 +11,26 @@
 - Conhecer a biblioteca NumPy
 - Conhecer a biblioteca Pandas
 #### Conteúdos
-- `Artigo` Primeiros passos em Data Science utilizando Python para análise de dados (https://medium.com/data-hackers/primeiros-passos-em-data-science-utilizando-python-para-an%C3%A1lise-de-dados-823436432b28)
 - `Artigo` Python para Análise de Dados (https://medium.com/@aasouzaconsult/python-para-an%C3%A1lise-de-dados-24028d7013b3)
-- `YouTube` Filipe Deschamps: Introdução a Ciência de Dados (Primeira aula prática programando em Python) (https://www.youtube.com/watch?v=F608hzn_ygo)
+- `Artigo` Python for Data Analytics - Full Course for Beginners (https://www.youtube.com/watch?v=wUSDVGivd-8)
 - `YouTube` Jerry Strazzeri: Como estudar Python para Ciência de Dados (https://www.youtube.com/watch?v=kIKdbBc6npU)
-- `YouTube` Prof. Cíntia Pinho: Introdução a Python para Ciências de Dados (https://www.youtube.com/watch?v=M13p7EHA6Ro)
+- `YouTube` Filipe Deschamps: Introdução a Ciência de Dados (Primeira aula prática programando em Python) (https://www.youtube.com/watch?v=F608hzn_ygo)
+- `Artigo` Python para Ciência de Dados (https://youtube.com/playlist?list=PLFE-LjWAAP9Skog9YhRvuNBjWD724c32m&si=xROJEpTPTsNm4ajK)
 #### Conteúdos Alura:
-- `Artigo` O que é Python? História, Sintaxe e um Guia para iniciar na Linguagem (https://www.alura.com.br/artigos/python)
+- `Artigo` O que é Python: para que serve a linguagem de programação Python? Guia completo para iniciantes (https://www.alura.com.br/artigos/python)
+- `Artigo` Python para análise de dados: um guia para a habilidade mais valorizada do mercado (https://www.alura.com.br/artigos/python-para-analise-de-dados)
+- `YouTube` Python para Análise de Dados (https://youtube.com/playlist?list=PLh2Y_pKOa4Uc99I9oi6EifeHwYNDYIq2o&si=sCXBy8hUd_qMcMrK)
 - `Artigo` O que é Data Science: conceitos, aplicações práticas e um bate papo sobre carreira (https://www.alura.com.br/artigos/o-que-e-data-science)
+- `Artigo` Pandas Python: o que é, para que serve e como instalar a biblioteca pandas para análise de dados (https://www.alura.com.br/artigos/pandas-o-que-e-para-que-serve-como-instalar)
 - `Artigo` Numpy: trabalhando computação científica com Python (https://www.alura.com.br/artigos/numpy-computacao-cientifica-com-python)
-- `Artigo` Pandas Python: o que é, para que serve e como instalar (https://www.alura.com.br/artigos/pandas-o-que-e-para-que-serve-como-instalar)
 - `Artigo` Dicas de como escolher o tipo de visualização de dados para sua análise (https://www.alura.com.br/artigos/tipo-de-visualizacao-de-dados)
-- `Artigo` Portfólio em dados: como reunir seus projetos de Data Science (https://www.alura.com.br/artigos/portfolio-em-dados)
 - `Podcast` Hipsters.tech: Primeiros Passos em Data Science: Do Excel e BI ao Python – Hipsters 134 (https://www.hipsters.tech/primeiros-passos-em-data-science-do-excel-e-bi-ao-python-hipsters-134/)
 - `YouTube` Guia de carreira DATA SCIENCE (https://www.youtube.com/watch?v=7KhaiCC3fJQ)
-- `Curso` Formação Python para Data Science (https://www.alura.com.br/formacao-data-science-python)
-- `Curso` Avançando em Data Science com Python (https://www.alura.com.br/formacao-avancando-data-science-python)
-- `Curso` Data Science (https://cursos.alura.com.br/formacao-data-science)
+- `Curso` Trilha Python para Data Science (https://www.alura.com.br/formacao-data-science-python)
+- `Curso` Trilha Avançando em Data Science com Python (https://www.alura.com.br/formacao-avancando-data-science-python)
+- `Artigo` Portfólio em dados: como reunir seus projetos de Data Science (https://www.alura.com.br/artigos/portfolio-em-dados)
 - `Desafio` 7 Days of Code: Python Pandas (https://7daysofcode.io/matricula/pandas)
+- `Desafio` 7 Days of Code: Ciência de Dados (https://7daysofcode.io/matricula/data-science)
 
 ### Jupyter & Colab notebooks:
 - Jupyter Notebook e Google Colaboratory são Notebooks que permitem a criação de blocos de texto e blocos de código
@@ -36,12 +38,14 @@
 - O Google Colaboratory permite escrever e executar códigos Python diretamente no navegador, sem nenhuma ou poucas configurações necessárias
 - Essas ferramentas facilitam o compartilhamento de projetos entre o time
 #### Conteúdos
-- `Site` Jupyter Notebook (https://jupyter.org/)
+- `Site` Jupyter Notebook (https://docs.jupyter.org/en/latest/)
 - `Site` Google Colaboratory (https://colab.research.google.com/)
-- `Artigo` Maximize sua eficiência: 10 passos para organizar seu Jupyter Notebook (https://medium.com/data-hackers/maximize-sua-eficiência-10-passos-para-organizar-seu-jupyter-notebook-522b4bdf8261)
+- `Artigo` Jupyter Notebook Python: guia completo do zero (https://somostera.com/blog/jupyter-notebook-python)
 #### Conteúdos Alura:
 - `Artigo` Jupyter Notebook: Exemplos de Códigos e Como Usar (https://www.alura.com.br/artigos/conhecendo-o-jupyter-notebook)
+- `Artigo` Conhecendo o JupyterLab (https://www.alura.com.br/artigos/conhecendo-jupyterlab)
 - `Artigo` Google Colab: o que é, tutorial de como usar e criar códigos (https://www.alura.com.br/artigos/google-colab-o-que-e-e-como-usar)
+- `Artigo` Gerenciando informações sensíveis no Google Colab: um guia completo (https://www.alura.com.br/artigos/google-colab-gerenciamento-informacoes-sensiveis)
 - `YouTube` Trabalhando com arquivos no Google Colab (https://www.youtube.com/watch?v=ojgvdqexJ0Q&t=3s)
 
 ### Regressão Linear e Logística:
@@ -78,13 +82,12 @@
 - `YouTube` Mario Filho: As 3 Áreas da Matemática Usadas em Data Science (https://www.youtube.com/watch?v=niF_T21vdZ4)
 - `YouTube` PrograMaria: Estatística básica para Ciência de Dados (https://www.youtube.com/watch?v=xiZwte8D1Xs)
 - `YouTube` Data Viking: Estatística básica para ciência de dados (https://www.youtube.com/watch?v=K_q6uCgV0Mk)
-- `YouTube` FC Nuvem: Introdução a Estatística para Ciência de Dados (https://www.youtube.com/watch?v=NdRKIIFa63c)
 #### Conteúdos Alura:
 - `Artigo` Média ou mediana? Entendendo cada uma (https://www.alura.com.br/artigos/media-ou-mediana-entendendo-cada-uma)
 - `Artigo` Modelos matemáticos utilizados em séries temporais (https://www.alura.com.br/artigos/modelos-matematicos-utilizados-em-series-temporais)
 - `YouTube` Alura: Preciso saber matemática para programar? (https://www.youtube.com/watch?v=WZo8s-zsfuY)
-- `Curso` Formação Estatística com Python (https://cursos.alura.com.br/formacao-estatistica-python)
-- `Curso` Data Science: testando hipóteses (https://cursos.alura.com.br/course/data-science-testando-hipoteses)
+- `Curso` Estatística com Python (https://www.alura.com.br/formacao-estatistica-python)
+- `Curso` Data Science: testando hipóteses (https://www.alura.com.br/curso-online-data-science-testando-hipoteses)
 - `Livro` Introdução à Estatística para Ciência de Dados: Da exploração dos dados à experimentação contínua com exemplos de código em Python e R (https://www.casadocodigo.com.br/products/livro-estatistica-datascience)
 
 ### Machine Learning - Fundamentos:
@@ -128,19 +131,17 @@
 - Entender a matemática por trás das métricas de validação Silhouette, Davies Bouldin e Calinski Harabasz
 - Conhecer técnicas de redução de dimensionalidade
 #### Conteúdos
-- `Artigo` Desmistificando aprendizado não supervisionado (https://kozyrk.medium.com/portuguese-unsupervised-learning-c47d48c8e31)
-- `Artigo` Análises com algoritmos de Clustering (https://medium.com/@isnardgurgel/an%C3%A1lises-com-algoritmos-de-clustering-40d52f36f67c)
-- `Artigo` Entendendo Clusters e K-Means (https://medium.com/cwi-software/entendendo-clusters-e-k-means-56b79352b452)
-- `YouTube` Canalytics: O que é Clusterização de Dados? (https://www.youtube.com/watch?v=1ygrujPfclo&ab_channel=Canalytics)
-- `YouTube` Canal Sandeco: K-Means com Python (https://www.youtube.com/watch?v=piDlrtfz58s)
-- `YouTube` Python DS: Machine Learning - Clustering (agrupamento) com DBSCAN (https://www.youtube.com/watch?v=TmCf9M_NNqQ)
+- `Site` IBM: O que é aprendizado não supervisionado? (https://www.ibm.com/br-pt/think/topics/unsupervised-learning)
+- `Site` IBM: O que é análise exploratória de dados? (https://www.ibm.com/br-pt/think/topics/exploratory-data-analysis)
+- `Site` scikit-learn: Clustering (inglês) (https://scikit-learn.org/stable/modules/clustering.html)
+- `Site` scikit-learn: Silhouette analysis on KMeans clustering (inglês) (https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_silhouette_analysis.html)
+- `Site` IBM: O que é redução da dimensionalidade? (https://www.ibm.com/br-pt/think/topics/dimensionality-reduction)
 #### Conteúdos Alura:
 - `Artigo` Quais os algoritmos de clusterização e quando utilizar? (https://www.alura.com.br/artigos/clusterizacao)
 - `Artigo` Métricas de avaliação para clusterização (https://www.alura.com.br/artigos/metricas-de-avaliacao-para-clusterizacao)
-- `Livro` Inteligência Artificial e ChatGPT: Da revolução dos modelos de IA generativa à Engenharia de Prompt (https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt)
-- `Curso` Curso Clustering aplicado: recomendando músicas com K-Means (https://cursos.alura.com.br/course/clustering-aplicado-recomendando-musicas-k-means)
-- `Curso` Curso Clustering: extraindo padrões de dados (https://cursos.alura.com.br/course/cluster-analysis)
-- `Curso` Curso Análise de componentes principais: elaboração de rankings com o PCA (https://cursos.alura.com.br/course/analise-componentes-elaboracao-rankings-pca)
+- `Curso` Aprendizado não supervisionado: primeiras técnicas e métodos (https://www.alura.com.br/curso-online-aprendizado-nao-supervisionado-tecnicas-metodos)
+- `Curso` Clustering: extraindo padrões de dados (https://www.alura.com.br/curso-online-cluster-analysis)
+- `Curso` Clusterização: segmentação de clientes e dashboards interativos (https://www.alura.com.br/curso-online-clusterizacao-prever-dados-sem-rotulo)
 
 ### Naive Bayes:
 - Naive Bayes é um algoritmo de aprendizado de máquina comumente utilizado para classificação de texto e análise de sentimentos. Ele é baseado no teorema de Bayes, que descreve a probabilidade condicional de um evento ocorrer, dado que outro evento já ocorreu.
@@ -214,18 +215,17 @@
 - `YouTube` Código Fonte TV: Reconhecimento de Imagens com Deep Learning usando TensorFlow e Keras (https://www.youtube.com/watch?v=7MItgjXU3_E&ab_channel=C%C3%B3digoFonteTV)
 - `YouTube` Curso Deep Learning - UTFPR - português (playlist) (https://www.youtube.com/playlist?list=PL9At2PVRU0ZqVArhU9QMyI3jSe113_m2-)
 #### Conteúdos Alura:
-- `Livro` Inteligência Artificial e ChatGPT: Da revolução dos modelos de IA generativa à Engenharia de Prompt (https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt)
-- `Artigo` Deep Learning e Deep Fake (https://www.alura.com.br/artigos/deep-learning-deep-fake)
-- `Artigo` Principais frameworks de deep learning em 2021 (https://www.alura.com.br/artigos/principais-frameworks-de-deep-learning-em-2021)
-- `Podcast` Hipsters.tech: Tensorflow - Hipsters 201 (https://www.alura.com.br/podcast/hipsterstech-tensorflow-hipsters-201-a353)
 - `YouTube` Alura: O que é Deep Learning? (https://www.youtube.com/watch?v=kryIBKPVZ7A)
+- `Artigo` Deep Learning: o que é, e qual a relação com o Deep Fake (https://www.alura.com.br/artigos/deep-learning-deep-fake)
+- `Podcast` Hipsters.tech: Tensorflow - Hipsters 201 (https://www.alura.com.br/podcast/hipsterstech-tensorflow-hipsters-201-a353)
 - `YouTube` Alura: Deep Learning com Pytorch (https://www.youtube.com/watch?v=UGJ-wdrOyzg)
-- `Curso` Curso de Keras: primeiros passos em redes neurais (https://www.alura.com.br/curso-online-keras-primeiros-passos-redes-neurais)
-- `Curso` Curso Deep Learning parte 1: Keras (https://www.alura.com.br/curso-online-deep-learning-introducao-com-keras)
-- `Curso` Curso Deep Learning parte 2: como a rede aprende (https://www.alura.com.br/curso-online-deep-learning-como-a-rede-aprende)
-- `Curso` Curso Deep Learning: previsão com Keras (https://www.alura.com.br/curso-online-deep-learning-previsao-keras)
-- `Curso` Formação Deep Learning com Pytorch (https://www.alura.com.br/formacao-deep-learning-pytorch)
-- `Curso` TensorFlow: implementando um perceptron de múltiplas camadas (MLP) (https://cursos.alura.com.br/course/tensorflow-implementando-perceptron-multiplas-camadas)
+- `Curso` Keras: primeiros passos em redes neurais (https://www.alura.com.br/curso-online-keras-primeiros-passos-redes-neurais)
+- `Curso` Deep Learning parte 1: Keras (https://www.alura.com.br/curso-online-deep-learning-introducao-com-keras)
+- `Curso` Deep Learning parte 2: como a rede aprende (https://www.alura.com.br/curso-online-deep-learning-como-a-rede-aprende)
+- `Curso` Deep Learning: previsão com Keras (https://www.alura.com.br/curso-online-deep-learning-previsao-keras)
+- `Curso` Deep Learning com Pytorch (https://www.alura.com.br/formacao-deep-learning-pytorch)
+- `Curso` TensorFlow: implementando um perceptron de múltiplas camadas (MLP) (https://www.alura.com.br/curso-online-tensorflow-implementando-perceptron-multiplas-camadas)
+- `Livro` Inteligência Artificial e ChatGPT: Da revolução dos modelos de IA generativa à Engenharia de Prompt (https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt)
 
 ### Visão Computacional:
 - Visão Computacional é um campo científico interdisciplinar que lida com a forma como os computadores podem ganhar conhecimentos de alto nível a partir de imagens ou vídeos digitais. Da perspectiva da engenharia, procura compreender e automatizar tarefas que o sistema visual humano pode fazer.
@@ -378,21 +378,15 @@
 - Funções de ativação mais comuns
 - Familiarizar-se com as principais arquiteturas de RNNs, como bidirecionais (BRNN), Memória de curto prazo longa (LSTM), Unidades recorrentes fechadas (GRU)
 #### Conteúdos
-- `Site` IBM: O que são redes neurais recorrentes? (https://www.ibm.com/br-pt/topics/recurrent-neural-networks)
-- `Site` Didática Tech: O que são Redes Neurais Recorrentes? (https://didatica.tech/como-funcionam-redes-neurais-recorrentes-rnn/)
-- `Site` Deep Learning Book - Redes Neurais Recorrentes (https://www.deeplearningbook.com.br/redes-neurais-recorrentes/)
+- `Site` Dive into Deep Learning: Perceptrons Multicamadas (https://pt.d2l.ai/chapter_multilayer-perceptrons/mlp.html)
+- `Site` Google: Redes neurais: funções de ativação (https://developers.google.com/machine-learning/crash-course/neural-networks/activation-functions?hl=pt-br)
+- `Site` IBM: O que é uma Rede Neural Recorrente (RNN)? (https://www.ibm.com/br-pt/think/topics/recurrent-neural-networks)
+- `Site` Dive into Deep Learning: Redes Recorrentes com Portas (https://pt.d2l.ai/chapter_recurrent-modern/lstm.html)
 - `Site` Stanford University: Recurrent Neural Networks cheatsheet (inglês) (https://stanford.edu/~shervine/teaching/cs-230/cheatsheet-recurrent-neural-networks)
-- `Site` Deep Learning Book - Arquitetura de Redes Neurais Long Short Term Memory (LSTM) (https://www.deeplearningbook.com.br/arquitetura-de-redes-neurais-long-short-term-memory/)
-- `Artigo` Redes Neurais Recorrentes — LSTM (https://medium.com/@web2ajax/redes-neurais-recorrentes-lstm-b90b720dc3f6)
-- `YouTube` IA Expert Academy: Introdução a Redes Neurais Recorrentes (https://www.youtube.com/watch?v=ZvBJxh5O3H0)
-- `YouTube` Aprendiz do Futuro: Modelando Sequências com Redes Neurais Recorrentes (RNNs) (https://www.youtube.com/watch?v=elyOXSwL8xI)
-- `YouTube` StatQuest with Josh Starmer: Redes neurais recorrentes claramente explicadas (inglês) (https://www.youtube.com/watch?v=AsNTP8Kwu80&ab_channel=StatQuestwithJoshStarmer)
-- `YouTube` Rodrigo Guerra: LSTM (https://www.youtube.com/watch?v=TnAYWl0XPfM&ab_channel=RodrigoGuerra)
-- `YouTube` Centro de Excelência em IA & Deep Learning Brasil: LSTM, GRU, Seq2seq e Mecanismos de atenção (https://www.youtube.com/watch?v=94hG00EJFNo&ab_channel=CentrodeExcel%C3%AAnciaemIA%26DeepLearningBrasil)
-- `Podcast` Vida com IA: Algoritmos para NLP e time series - Explicando RNN, GRU e LSTM (https://open.spotify.com/episode/0GLeUHZfStUAUXlXNJTgtG?si=3yiJw1ISTTawhs-FYIJW_A)
 #### Conteúdos Alura:
-- `Livro` Inteligência Artificial e ChatGPT: Da revolução dos modelos de IA generativa à Engenharia de Prompt (https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt)
-- `Curso` Curso Redes Neurais Recorrentes: Deep Learning com Pytorch (https://www.alura.com.br/curso-online-rnn-redes-neurais-recorrentes-deep-learning-pytorch)
+- `Artigo` Arquiteturas de redes neurais: aplicações na IA (https://www.alura.com.br/artigos/arquiteturas-de-redes-neurais)
+- `Curso` Redes Neurais Recorrentes: Deep Learning com Pytorch (https://www.alura.com.br/curso-online-rnn-redes-neurais-recorrentes-deep-learning-pytorch)
+- `Curso` TensorFlow Keras: classificando e sugerindo palavras (https://www.alura.com.br/curso-online-tensorflow-keras-classificando-sugerindo-palavras)
 
 ### Redes Adversárias Generativas (GANs):
 - Redes Adversárias Generativas (em inglês, Generative Adversarial Networks ou GANs) são um tipo de arquitetura de rede neural usada para gerar dados sintéticos, como imagens, música, texto ou outros tipos de dados, que se assemelham aos dados de treinamento.
@@ -411,15 +405,15 @@
 - Entender o conceito de Retorno
 - Utilizar o algoritmo Q-learning
 #### Conteúdos
-- `Site` Acervo Lima: Aprendizado por Reforço (https://acervolima.com/aprendizagem-por-reforco/)
+- `Site` O que é aprendizagem por reforço? (https://cloud.google.com/discover/what-is-reinforcement-learning?hl=pt-BR)
 - `Artigo` Aprendizado por Reforço — Introdução (https://medium.com/turing-talks/aprendizado-por-refor%C3%A7o-1-introdu%C3%A7%C3%A3o-7382ebb641ab)
 - `Artigo` Aprendizado por Reforço — Gym (https://medium.com/turing-talks/aprendizado-por-refor%C3%A7o-4-gym-d18ac1280628)
-- `YouTube` Hemerson Pistori: Aprendizagem por reforço e Q-Learning (https://www.youtube.com/watch?v=zQUFxZsZODY)
-- `YouTube` PROF. FABIO SANTOS: Aprendizagem por Reforço (https://www.youtube.com/watch?v=alX2JJoosIM)
-- `YouTube` Instituto de Computação - UFF: Aprendizado por Reforço: conceitos, aplicações e desafios (https://www.youtube.com/watch?v=HZ2CoPuMUB0)
+- `YouTube` Aprendizado Profundo - Aprendizado por Reforço (https://www.youtube.com/watch?v=5TIxUEqWc2A)
+- `YouTube` [AULA] Aprendizagem por Reforço e o Algoritmo Q-Learning (https://www.youtube.com/watch?v=tz8phEIqKAM)
 - `YouTube` Talendar: Inteligência Artificial Aprende a Jogar Super Mario Bros (Aprendizado por Reforço) (https://www.youtube.com/watch?v=9nqwVYCxQls)
-- `YouTube` Galdir Reges: Introdução ao aprendizado por reforço profundo (Deep Reinforcement Learning) (https://www.youtube.com/watch?v=vBiUSREcde8)
+- `YouTube` Reinforcement Learning: Crash Course AI #9 (https://www.youtube.com/watch?v=nIgIv4IfJ6s)
 #### Conteúdos Alura:
+- `Artigo` Quais são os 4 tipos de aprendizagem na IA, algoritmos e usos no dia a dia (https://www.alura.com.br/artigos/quais-sao-tipos-aprendizagem-ia-inteligencia-artificial)
 - `Livro` Inteligência Artificial e ChatGPT: Da revolução dos modelos de IA generativa à Engenharia de Prompt (https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt)
 
 ### Viés Cognitivo e IA Responsável:
@@ -463,9 +457,8 @@
 #### Conteúdos
 - `Site` Oracle: O que é Big Data? (https://www.oracle.com/br/big-data/what-is-big-data/)
 - `YouTube` Código Fonte TV: Big Data (https://www.youtube.com/watch?v=IpfE8B9H9cI)
-- `YouTube` Nerdologia: BIG DATA (https://www.youtube.com/watch?v=hEFFCKxYbKM&pp=ygUIQklHIERBVEE%3D&ab_channel=Nerdologia)
-- `Artigo` A Era do Big Data (https://medium.com/gabriel-luz/a-era-do-big-data-64ebad5859f2)
-- `YouTube` Curso de Big Data (https://www.youtube.com/playlist?list=PLzKHEB8QCel8UIA2JfUTYQaUgvJa6mUog)
+- `YouTube` O Que é Big Data: Como Ele Está Transformando a Tomada de Decisões (https://www.youtube.com/watch?v=LW081QSjJNo)
+- `YouTube` Curso de Big Data (https://youtube.com/playlist?list=PLFJLvHW_AAoCgaQLMu9tgYyOtc0m3-tDV&si=Dc_Z7R5jBGikevi2)
 #### Conteúdos Alura:
 - `Artigo` Big Data: Entenda mais sobre esse conceito (https://www.alura.com.br/artigos/big-data)
 - `Podcast` Big Data e Apache Spark (https://www.hipsters.tech/big-data-e-apache-spark-hipsters-ponto-tech-341/)
@@ -473,7 +466,7 @@
 - `Podcast` Small Data, Big Data, Open Data (https://www.hipsters.tech/small-data-big-data-open-data-hipsters-42/)
 - `YouTube` Alura: Big Data com Apache Spark (https://www.youtube.com/watch?v=3aSfKsBhU5E&ab_channel=Alura)
 - `Artigo` Iniciando um projeto Spark no Google Colab (https://www.alura.com.br/artigos/iniciando-projeto-spark-no-colab)
-- `Curso` Formação Apache Spark com Python (https://cursos.alura.com.br/formacao-apache-spark-python)
+- `Curso` Formação Apache Spark com Python (https://www.alura.com.br/formacao-apache-spark-python)
 
 ### Git e GitHub - Fundamentos:
 - Git é um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes com velocidade e eficiência.
@@ -497,10 +490,8 @@
 - `YouTube` CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub (https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A)
 #### Conteúdos Alura:
 - `Artigo` Git e Github: O que são, Como Configurar e Primeiros Passos (https://www.alura.com.br/artigos/o-que-e-git-github)
-- `Artigo` Mais git com o hub: a linha de comando do Github (https://www.alura.com.br/artigos/github-na-linha-de-comando)
 - `Podcast` Hipsters 184: Guia do Iniciante em Github (https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378)
 - `Site` GitHub: diferentes maneiras de compartilhar seu projeto (https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002)
-- `Site` Websérie: Git e Github para Sobrevivência (https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia)
 - `Podcast` Hipsters 109: Git e Github (https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474)
 - `YouTube` Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (https://www.youtube.com/watch?v=BAmvmaKQklQ)
 - `Curso` Curso Git e GitHub: compartilhando e colaborando em projetos (https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos)
@@ -538,16 +529,16 @@
 - Uma pessoa Engenheira de Dados desempenha um papel crucial ao projetar, implementar e manter as infraestruturas de dados que permitem que uma organização trabalhe de maneira eficiente com suas informações. A pessoa engenheira de dados cria pipelines de dados para integrar, limpar e transformar dados provenientes de várias fontes e formatos. Isso possibilita a geração de insights valiosos para o negócio e melhora a tomada de decisões estratégicas.
 #### Conteúdos
 - `Artigo` O que faz um Engenheiro de Dados? (https://medium.com/data-hackers/o-que-faz-um-engenheiro-de-dados-fdcb0bca966b)
-- `YouTube` O que é Big Data? O que é Data Analytics? (https://www.youtube.com/watch?v=4CNqiAgmqSc)
-- `YouTube` Millena Gená: O que faz um Engenheiro de Dados? (https://www.youtube.com/watch?v=Zsos7iTylqo)
 - `Artigo` Os Tipos e Perfis de Engenheiros de Dados (https://medium.com/data-hackers/os-tipos-de-engenheiros-de-dados-c3674b4d74d1)
 - `Artigo` O passado, presente e o futuro da Engenharia de Dados — Data Hackers Podcast (https://medium.com/data-hackers/o-passado-presente-e-o-futuro-da-engenharia-de-dados-data-hackers-podcast-49-34be714b20f6)
+- `YouTube` Millena Gená: O que faz um Engenheiro de Dados? (https://www.youtube.com/watch?v=Zsos7iTylqo)
+- `Site` Curso Introdução à engenharia de dados no Azure (https://learn.microsoft.com/pt-br/training/paths/get-started-data-engineering/)
 #### Conteúdos Alura:
 - `Artigo` Engenharia de Dados: o que é, o que faz e um Guia completo (https://www.alura.com.br/artigos/engenharia-dados)
-- `YouTube` Alura: O que é Engenharia de Dados? (https://www.youtube.com/watch?v=_rMb6S6kimM)
 - `Artigo` O que faz uma pessoa Engenheira de Dados? (https://www.alura.com.br/artigos/o-que-pessoa-engenheira-dados)
+- `YouTube` Alura: O que é Engenharia de Dados? (https://www.youtube.com/watch?v=_rMb6S6kimM)
 - `Podcast` Hipsters.Tech: Data Engineering no Quinto Andar (https://www.hipsters.tech/data-engineering-no-quinto-andar-hipsters-on-the-road-60/)
-- `Curso` Primeiros passos com Engenharia de Dados (https://cursos.alura.com.br/formacao-engenharia-dados-primeiros-passos)
+- `Curso` Engenharia de Dados: Introdução à Engenharia de Dados - Construindo sua Carreira (https://www.alura.com.br/curso-online-engenharia-de-dados-introducao-a-engenharia-de-dados-construindo-sua-carreira)
 
 ### SQL - Fundamentos:
 - SQL (Structured Query Language, traduzindo, Linguagem de Consulta Estruturada) é uma linguagem de programação padronizada que é usada para gerenciar bancos de dados relacionais e realizar várias operações sobre os dados neles contidos.
@@ -561,18 +552,19 @@
 #### Conteúdos
 - `Artigo` SQL — O que é e como funciona na prática? (https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a)
 - `Artigo` SQL: comandos básicos (https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909)
-- `YouTube` CreateSe: Comandos básicos do SQL (https://www.youtube.com/watch?v=_rZxrqn0X-4)
+- `YouTube` Minicurso de SQL (Saia do Zero em 1 Hora) (https://www.youtube.com/watch?v=dpanYy8IrcU)
+- `YouTube` Os 4 comandos SQL que todo iniciante precisa dominar! (https://www.youtube.com/watch?v=yaaAyvE1zZY)
 #### Conteúdos Alura:
-- `Artigo` O que é SQL? (https://www.alura.com.br/artigos/o-que-e-sql)
-- `Artigo` SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (https://www.alura.com.br/artigos/join-em-sql)
+- `Artigo` Saiba tudo sobre SQL - A linguagem padrão para trabalhar com banco de dados relacionais! (https://www.alura.com.br/artigos/o-que-e-sql)
 - `YouTube` Alura: O que é SQL e NoSQL? (https://www.youtube.com/watch?v=aure5d3B88g)
-- `Curso` Formação Conhecendo SQL (https://www.alura.com.br/formacao-conhecendo-sql)
-- `Curso` Curso SQL com MySQL: manipule e consulte dados (https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql)
-- `Curso` Formação SQL com MySQL Server da Oracle (https://cursos.alura.com.br/formacao-oracle-mysql)
 - `Artigo` SQL e NoSQL: trabalhando com bancos relacionais e não relacionais (https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais)
-- `Curso` Microsoft SQL Server 2022: conhecendo SQL (https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql)
-- `Curso` Curso de PostgreSQL (https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos)
-- `Curso` SQL com Oracle Database: manipule e consulte dados (https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados)
+- `YouTube` TUTORIAL SQL: aprenda a dar os PRIMEIROS PASSOS fazendo consultas em um BANCO DE DADOS (https://www.youtube.com/watch?v=dk10ItvnVQY&t=3s)
+- `Artigo` SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (https://www.alura.com.br/artigos/join-em-sql)
+- `Curso` Trilha Conhecendo SQL (https://www.alura.com.br/formacao-conhecendo-sql)
+- `Curso` SQL com Oracle Database: manipule e consulte dados (https://www.alura.com.br/curso-online-introducao-sql-oracle-manipule-consulte-dados)
+- `Curso` Trilha SQL com MySQL Server da Oracle (https://cursos.alura.com.br/formacao-oracle-mysql)
+- `Curso` Trilha Microsoft SQL Server 2022 (https://www.alura.com.br/formacao-microsoft-sql-server-2022)
+- `Curso` Trilha Consultas com MySQL (https://www.alura.com.br/formacao-consultas-mysql)
 - `Podcast` SQL e MySQL (https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270)
 
 ### Cloud - Provedores:
@@ -581,14 +573,12 @@
 - Entender como selecionar o provedor de serviços em nuvem adequado para suas necessidades.
 - Explorar as tendências e inovações no mercado de serviços em nuvem.
 #### Conteúdos
-- `YouTube` O que é Google Cloud e por que aprender? (https://www.youtube.com/shorts/Lzq3f1DHWcI)
-- `YouTube` Gabs Ferreira: Por que investir e estudar cloud? (https://www.youtube.com/watch?v=Z45BTNeZ1l0)
+- `Artigo` Google Cloud: O que é um provedor de serviços em nuvem? (https://cloud.google.com/learn/what-is-a-cloud-service-provider?hl=pt-br)
+- `Artigo` Microsoft Azure: Como escolher um provedor de serviços de nuvem (https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/choosing-a-cloud-service-provider)
+- `Artigo` Microsoft Learn: Azure para profissionais da AWS (https://learn.microsoft.com/pt-br/azure/architecture/aws-professional/)
 #### Conteúdos Alura:
-- `Artigo` AWS: Guia sobre o que é Amazon Web Services, seus Serviços e Certificações (https://www.alura.com.br/artigos/aws)
-- `Artigo` Conheça o Microsoft Azure: ferramenta para criar serviços de nuvem (https://www.alura.com.br/artigos/microsoft-azure-ferramenta-servicos-de-nuvem)
-- `Artigo` Cloud: o que é, História e Guia da computação em nuvem (https://www.alura.com.br/artigos/cloud)
-- `YouTube` AWS, Google Cloud e Azure: Por onde começar? (https://www.youtube.com/watch?v=z9k6rsdmWc0&t=300s)
-- `Curso` Formação Começando em Cloud Computing (https://cursos.alura.com.br/formacao-cloud-computing)
+- `Artigo` Bancos de dados na nuvem: AWS, Azure e GCP em detalhes (https://www.alura.com.br/artigos/bancos-dados-nuvem)
+- `Curso` Oracle Cloud Infrastructure: implantação de uma aplicação na nuvem (https://www.alura.com.br/curso-online-oracle-cloud-infrastructure-aplicacao-nuvem)
 
 ### MLOps:
 - O MLOps permite que os modelos de Machine Learning sejam implantados de maneira rápida e confiável, o que é especialmente importante em empresas que lidam com grandes volumes de dados.
@@ -596,21 +586,13 @@
 - Permite que as pessoas engenheiras de dados trabalhem em conjunto com cientistas de dados e desenvolvedores de software para implementar soluções de Machine Learning em larga escala.
 - Ajuda a garantir a governança e a conformidade dos modelos de Machine Learning com as políticas e regulamentações da empresa.
 #### Conteúdos
-- `Artigo` ML Ops: Machine Learning como Disciplina de Engenharia (https://medium.com/@cbreuel/ml-ops-machine-learning-como-disciplina-de-engenharia-a058770b93dc)
-- `Artigo` MLOps: por onde começar (https://medium.com/datalab-log/mlops-por-onde-começar-a7679db9b10e)
-- `YouTube` O que é MLOps? (https://youtu.be/Z42UL_4AQvI)
-- `YouTube` MLOps com Airflow: Pipeline automatizado de aprendizado de máquina (https://www.youtube.com/live/oO3ToUIo3cg?feature=share)
-- `Artigo` O que é MLOps e como funcionam operações de Machine Learning (https://blog.somostera.com/data-science/mlops)
-- `YouTube` Introdução a MLOps - Conceitos e Prática (https://www.youtube.com/watch?v=JC__Hxs1Zlk)
+- `Artigo` AWS: O que é MLOps? (https://aws.amazon.com/pt/what-is/mlops/)
+- `Artigo` Google Cloud: MLOps: pipelines de entrega contínua e automação no aprendizado de máquina (https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning?hl=pt-br)
+- `Artigo` Microsoft Learn: Gerenciamento de modelo do MLOps com o Azure Machine Learning (https://learn.microsoft.com/pt-br/azure/machine-learning/concept-model-management-and-deployment)
 #### Conteúdos Alura:
-- `Artigo` ML Engineer, o Dev em <T> (https://www.alura.com.br/artigos/ml-engineer-o-dev-em-t)
-- `Curso` MLOps: deploy de modelos (https://cursos.alura.com.br/course/mlops-deploy-modelos)
-- `Curso` MLOps: Machine Learning e APIs (https://cursos.alura.com.br/course/mlops-machine-learning-e-apis)
-- `Curso` MLflow: gestão do ciclo de vidas de modelos de ML (https://cursos.alura.com.br/course/mlflow-gestao-ciclo-vidas-modelos-ml)
-- `YouTube` O que faz uma pessoa engenheira de Machine Learning? (https://www.youtube.com/watch?v=BRhz6v-jfMM&t=1s&ab_channel=Alura)
-- `Podcast` Engenharia de machine learning (https://www.alura.com.br/podcast/hipsterstech-engenharia-de-machine-learning-hipsters-ponto-tech-248-a853)
-- `Podcast` Machine Learning e o MLOps (https://www.alura.com.br/podcast/hipsterstech-machine-learning-e-o-mlops-hipsters-171-a398)
-- `Podcast` Ops em Machine Learning Revisitado (https://www.alura.com.br/podcast/hipsterstech-ops-em-machine-learning-revisitado-hipsters-ponto-tech-333-a1902)
+- `Curso` MLOps: Machine Learning e APIs (https://www.alura.com.br/curso-online-mlops-machine-learning-e-apis)
+- `Curso` MLflow: gestão e rastreabilidade do ciclo de vida de modelos (https://www.alura.com.br/curso-online-mlflow-gestao-rastreabilidade-modelos)
+- `Curso` MLOps: implantação de modelos com automação e monitoramento (https://www.alura.com.br/curso-online-deploy-operacionalizacao-modelos)
 
 ### Habilidades de comunicação:
 - Um bom nível de comunicação facilita o atingimento de objetivos, resolução de problemas, além de aumentar a produtividade, porque cada profissional saberá exatamente o que se espera dele e transmitir com clareza suas ideias.
@@ -631,34 +613,19 @@
 - Conhecer a plataforma Docker
 - Conhecer Kubernetes
 #### Conteúdos
-- `Site` IBM: Contêineres (https://www.ibm.com/br-pt/cloud/learn/containers)
-- `Site` HPE: O que são contêineres? (https://www.hpe.com/br/pt/what-is/containers.html)
-- `Site` Google Cloud: O que são contêineres? (https://cloud.google.com/learn/what-are-containers?hl=pt-br)
-- `Site` Azure: O que é um contêiner? (https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-container/)
-- `Artigo` Red Hat: O que é Kubernetes (https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes)
-- `Artigo` Azure: O que é Kubernetes? (https://azure.microsoft.com/pt-br/topic/what-is-kubernetes/)
-- `Artigo` Kubernetes - Guia de Referência Gratuito (https://renatogroffe.medium.com/kubernetes-guia-de-refer%C3%AAncia-gratuito-a2c1be8e7593)
-- `YouTube` Código Fonte TV: Containers // Dicionário do Programador (https://www.youtube.com/watch?v=-pUZBovqRcU)
-- `YouTube` Código Fonte TV: Kubernetes // Dicionário do Programador (https://www.youtube.com/watch?v=mVL0nOM3AGo)
-- `YouTube` Insight Lab: Revisão Docker - Curso de Introdução ao Kubernetes (https://www.youtube.com/watch?v=bcRArpK00OU)
-- `YouTube` Pisani da ArcH: Kubernetes - entenda e comece a arquitetar agora mesmo (https://www.youtube.com/watch?v=XjaqTqm7g58)
+- `Artigo` IBM: O que são contêineres? (https://www.ibm.com/br-pt/think/topics/containers)
+- `Artigo` Google Cloud: O que são contêineres? (https://cloud.google.com/learn/what-are-containers?hl=pt-br)
+- `Artigo` Red Hat: O que é Kubernetes? (https://www.redhat.com/pt-br/topics/containers/what-is-kubernetes)
+- `Artigo` Microsoft Learn: Escolher um serviço de contêiner do Azure (https://learn.microsoft.com/pt-br/azure/architecture/guide/choose-azure-container-service)
 #### Conteúdos Alura:
-- `Artigo` O que é Kubernetes (https://www.alura.com.br/artigos/o-que-e-kubernetes)
-- `Artigo` Criando volumes com Docker (https://www.alura.com.br/artigos/criando-volumes-com-docker)
-- `Artigo` Docker Compose para compor uma aplicação (https://www.alura.com.br/artigos/compondo-uma-aplicacao-com-o-docker-compose)
 - `YouTube` Alura: O que são Containers? (https://www.youtube.com/watch?v=jv4_sLlGOS0)
-- `YouTube` Alura: Containers, Docker e Kubernetes (com Giovanni Bassi) (https://www.youtube.com/watch?v=wxLvvMxzc1Q)
-- `Podcast` Hipsters.tech: Containers e Docker - Hipsters 75 (https://www.alura.com.br/podcast/hipsterstech-containers-e-docker-hipsters-75-a511)
-- `Podcast` Hipsters.tech: Kubernetes - Hipsters 177 (https://www.alura.com.br/podcast/kubernetes-hipsters-177-a389)
-- `Podcast` Hipsters.tech: Microsserviços e Kubernetes na Americanas.com - Hipsters On The Road 56 (https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857)
-- `Curso` Formação Orquestração de containers com Kubernetes (https://www.alura.com.br/formacao-kubernetes)
-- `Curso` Curso Docker: criando e gerenciando containers (https://www.alura.com.br/curso-online-docker-criando-gerenciando-containers)
-- `Curso` Curso Kubernetes: Pods, Services e ConfigMaps (https://www.alura.com.br/curso-online-kubernetes-pods-services-configmap)
-- `Curso` Curso Kubernetes: Deployments, Volumes e Escalabilidade (https://www.alura.com.br/curso-online-kubernetes-deployments-volumes-escalabilidade)
-- `Curso` Curso Google Kubernetes Engine (https://www.alura.com.br/curso-online-google-kubernetes-engine-primeiros-passos)
-- `Curso` Curso Kubernetes na Digital Ocean: gerenciando aplicações conteinerizadas (https://www.alura.com.br/curso-online-kubernetes-digital-ocean)
-- `Curso` Curso Amazon EKS: gerenciando aplicações conteinerizadas com Kubernetes (https://www.alura.com.br/curso-online-amazon-eks-kubernetes)
-- `Curso` Curso Azure: gerencie Kubernetes com AKS e ACR (https://www.alura.com.br/curso-online-azure-gerencie-kubernetes-com-aks-acr)
+- `YouTube` Alura: Docker para iniciantes (https://www.youtube.com/watch?v=TeKygYBK36M)
+- `Curso` Containers e Docker: empacotamento, isolamento e gestão (https://www.alura.com.br/curso-online-containers-na-pratica-com-docker)
+- `Artigo` Criando volumes com Docker (https://www.alura.com.br/artigos/criando-volumes-com-docker)
+- `Artigo` Kubernetes: como usá-lo para gerenciar suas aplicações (https://www.alura.com.br/artigos/kubernetes)
+- `YouTube` Alura: Kubernetes descomplicado: nodes e pods (https://www.youtube.com/watch?v=j-wceypIdw8)
+- `Curso` Orquestração de containers com Kubernetes (https://www.alura.com.br/formacao-kubernetes)
+- `Podcast` Hipsters.tech: Microsserviços e Kubernetes na Americanas.com (https://www.alura.com.br/podcast/microsservicos-e-kubernetes-na-americanas-com-hipsters-on-the-road-56-a857)
 ## Habilidade Auxiliar: Hardware e Eletrônica 
 
 ### Robótica na IA - Fundamentos:
@@ -708,22 +675,18 @@
 - Quase todos os objetos agora podem ser conectados à Internet, de máquinas de lavar a componentes sofisticados de motor de avião, a itens orgânicos, como plantações e vacas. A capacidade de conectar coisas e capturar dados úteis está transformando as empresas de todos os setores e abrindo portas para novas especializações de carreira. Descubra a base desse novo campo com atividades práticas para conectar os sensores com segurança aos serviços em nuvem nas redes IP e coletar dados em um sistema de IoT (Internet das Coisas) de ponta a ponta.
 - Como rodar seu primeiro sistema em um Arduino
 #### Conteúdos
-- `Site` Arduino (https://www.arduino.cc)
-- `Site` Raspberry Pi (inglês) (https://www.raspberrypi.com/)
-- `Site` Raspberry Pi Foundation (inglês) (https://www.raspberrypi.org/)
 - `Artigo` Internet das Coisas: entenda o que é e veja exemplos de suas aplicações (https://medium.com/system-it-solutions/internet-das-coisas-o-que-e-exemplos-b82855d1a969)
-- `Artigo` Uso da IoT, big data e inteligência artificial nas capacidades dinâmicas e seus microfundamentos (https://repositorio.ucp.pt/handle/10400.14/25384)
+- `Artigo` Arduino para iniciantes (https://medium.com/@tech.b/arduino-para-iniciantes-4eb989538563)
+- `Site` Arduino (https://docs.arduino.cc/learn/)
+- `Artigo` Quer brincar com a Raspberry? Aprenda os primeiros passos com a Raspberry Pi 3 (https://arthurnassuncao.medium.com/quer-brincar-com-a-raspberry-aprenda-os-primeiros-passos-com-a-raspberry-pi-3-614b5d8956f3)
+- `Site` Raspberry Pi (inglês) (https://www.raspberrypi.com/documentation/computers/getting-started.html)
 - `Artigo` IOTA Development Roadmap (https://medium.com/iotatangle/iota-development-roadmap-74741f37ed01)
-- `Artigo` Arduino for Web Developers (https://medium.com/hackernoon/arduino-for-web-developers-deb7bd1841c1)
+- `Artigo` Uso da IoT, big data e inteligência artificial nas capacidades dinâmicas e seus microfundamentos (https://repositorio.ucp.pt/handle/10400.14/25384)
 - `YouTube` Laboratório da Julia: IoT para iniciantes (https://www.youtube.com/watch?v=-ym9zvsQsOo)
 - `YouTube` Engenharia Detalhada: TUDO sobre a IOT (https://www.youtube.com/watch?v=2TXOZFmhGGo)
 - `YouTube` Código Fonte TV: IoT (Internet das Coisas) (https://www.youtube.com/watch?v=qNHydTYkfcg)
 - `YouTube` Brincando com Ideias: Arduino IOT Cloud - A Internet das Coisas fácil (https://www.youtube.com/watch?v=qZTMrj_w2Hk)
 - `YouTube` Arduino MINÚSCULO com INTELIGÊNCIA ARTIFICIAL? (http://www.youtube.com/watch?v=8GoT_1WF3Ss)
-- `YouTube` MD DIGITAL PODCAST: Internet das Coisas (IOT) - Five14Cast #011 (https://www.youtube.com/watch?v=GRfEdvuMZIU)
-- `Curso` Introduction to IoT (https://www.netacad.com/pt-br/courses/iot/introduction-iot)
-- `Curso` IoT Fundamentals (https://www.netacad.com/pt-br/courses/iot/iot-fundamentals)
-- `Curso` Segurança de IoT (https://www.netacad.com/pt-br/courses/cybersecurity/iot-security)
 #### Conteúdos Alura:
 - `Podcast` Hipsters #140: Automação residencial (https://cursos.alura.com.br/extra/hipsterstech/automacao-residencial-hipsters-140-a441)
 - `Podcast` Hipsters On The Road #51: IoT e débito técnico na Cobli (https://cursos.alura.com.br/extra/hipsterstech/iot-e-debito-tecnico-na-cobli-hipsters-on-the-road-51-a778)
