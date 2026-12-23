@@ -6,6 +6,7 @@ import { useI18n, useI18nLocale } from "@src/infra/i18n";
 import { parseContent } from "@src/infra/i18n/parseContent";
 import { OptionalIcon } from "@src/theme/icons/OptionalIcon";
 import { LeadForm } from "./patterns/LeadForm";
+import { useCardFromUrl } from "./useCardFromUrl";
 
 interface TShapeProps {
   guide: PathScreenGetGuideBySlugQuery["guide"];
@@ -14,6 +15,7 @@ interface TShapeProps {
 export default function TShape({ guide, externalGuideCreator }: TShapeProps) {
   const i18n = useI18n();
   const locale = useI18nLocale();
+  useCardFromUrl(guide);
   const leftSide = guide.collaborations[0];
   const rightSide = guide.collaborations[1];
   const expertiseStart = guide.expertises[0];

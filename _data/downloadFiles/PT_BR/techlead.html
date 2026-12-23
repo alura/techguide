@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Template - TechGuide</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #fff;
+      padding: 40px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 3px solid #0066cc;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #0066cc;
+      margin-bottom: 10px;
+    }
+
+    .header .subtitle {
+      font-size: 1.1rem;
+      color: #666;
+      font-weight: 400;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      color: #0066cc;
+      margin: 30px 0 20px 0;
+      padding-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #333;
+      margin: 25px 0 15px 0;
+      padding-left: 10px;
+      border-left: 4px solid #0066cc;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #444;
+      margin: 20px 0 10px 0;
+    }
+
+    ul {
+      margin: 15px 0;
+      padding-left: 25px;
+      list-style-type: disc;
+    }
+
+    li {
+      margin: 8px 0;
+      line-height: 1.7;
+    }
+
+    li>code {
+      color: #002a42;
+      background-color: #6dd5ec;
+      padding: 2px 4px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
+      background-color: #FDB9C6;
+      color: #670032;
+    }
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
+      background-color: #BEEC6D;
+      color: #043300;
+    }
+
+    li>code[data-kind="youtube"] {
+      background-color: #FF0000;
+      color: #FFFFFF;
+    }
+
+    li>code[data-kind="podcast"] {
+      background-color: #AB7EE4;
+      color: #300031;
+    }
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
+      background-color: #d4d4d4;
+      color: #494848;
+    }
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
+      background-color: #d4d4d4;
+      color: #494848;
+    }
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
+      background-color: #162639;
+      color: #FFFFFF;
+    }
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
+      background-color: #CADCEA;
+      color: #333333;
+    }
+
+    .nivel {
+      background: #f8f9fa;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #0066cc;
+    }
+
+    .nivel h2 {
+      border-left: none;
+      padding-left: 0;
+      margin-top: 0;
+    }
+
+    .habilidade-auxiliar {
+      background: #fff3cd;
+      border-left: 5px solid #ffc107;
+    }
+
+    .habilidade-auxiliar h2 {
+      color: #856404;
+    }
+
+    .checkbox-wrapper {
+      display: inline-flex;
+      position: relative;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    .checkbox-wrapper input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      width: 18px;
+      height: 18px;
+      border: 2px solid #0066cc;
+      border-radius: 4px;
+      background: white;
+      cursor: pointer;
+      position: relative;
+      transition: all 0.2s ease;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:checked {
+      background: #0066cc;
+      border-color: #0066cc;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:checked::after {
+      content: '✓';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:hover {
+      border-color: #0052a3;
+      box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.1);
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .description {
+      font-style: italic;
+      color: #666;
+      margin: 10px 0;
+      padding: 10px;
+      background: #f8f9fa;
+      border-radius: 4px;
+      border-left: 3px solid #0066cc;
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 2px solid #e0e0e0;
+      text-align: center;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    @media print {
+      body {
+        padding: 20px;
+      }
+
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
+      }
+
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
+      h1,
+      h2,
+      h3,
+      h4 {
+        break-after: avoid;
+      }
+
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <h1>Tech Lead na Era da IA</h1>
+    <div class="subtitle">TechGuide - Alura, FIAP e PM3</div>
+  </div>
+
+  <div class="content">
+    <h2>Nivel 1</h2>
+<h3>Tech Lead: liderança técnica e alinhamento entre engenharia e negócio:</h3>
+<ul><li>Compreenda o papel e as responsabilidades do techlead no contexto atual do mercado.</li>
+<li>Diferencie autoridade formal de liderança por influência e saiba quando aplicar cada abordagem.</li>
+<li>Alinhe decisões técnicas com prioridades de negócio para reduzir over engineering e aumentar impacto para o cliente.</li>
+<li>Promova segurança psicológica e confiança no time por meio de feedback estruturado e comunicação clara.</li>
+<li>Desenvolva práticas de priorização, delegação e redução de entropia para sustentar sistemas escaláveis.</li>
+<li>Aproveite ferramentas de IA para apoiar a geração de código e automatizações mantendo validações e qualidade.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Tech Lead: liderança técnica e alinhamento entre engenharia e negócio (<a href="https://cursos.alura.com.br/course/techlead-lideranca-tecnica">https://cursos.alura.com.br/course/techlead-lideranca-tecnica</a>)</li>
+</ul>
+<h3>Autoliderança: planejando o desenvolvimento pessoal:</h3>
+<ul><li>Domine os pilares da autoliderança, impulsionando seu desenvolvimento pessoal</li>
+<li>Saiba como fazer uma autoavaliação assertiva para definir objetivos claros, relevantes e alcançáveis</li>
+<li>Aprenda a planejar o seu processo de autodesenvolvimento utilizando estratégias e ferramentas eficazes</li>
+<li>Elabore um plano de desenvolvimento individual (PDI) alinhado com sua rotina e objetivos de vida e carreira</li>
+<li>Utilize a inteligência artificial para aprimorar seu processo de planejamento, alcançando resultados ainda mais significativos</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Autoliderança: planejando o desenvolvimento pessoal (<a href="https://cursos.alura.com.br/course/autolideranca-planejando-desenvolvimento-pessoal">https://cursos.alura.com.br/course/autolideranca-planejando-desenvolvimento-pessoal</a>)</li>
+</ul>
+<h3>Perfis de Liderança: estratégias e autoconhecimento para uma gestão eficaz:</h3>
+<ul><li>Identificar e alinhar motivadores pessoais para uma liderança autêntica.</li>
+<li>Analisar os diferentes modelos de liderança no cenário digital.</li>
+<li>Utilizar ferramentas como DISC, MBTI, CliftonStrengths e Big Five para otimizar perfis.</li>
+<li>Planejar estratégias de desenvolvimento por meio do PDI e ciclos PDCA.</li>
+<li>Aprimorar a capacidade de feedback contínuo e criação de quick wins.</li>
+<li>Adaptar práticas ágeis e digitais para promover a inovação nas equipes.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Perfis de Liderança: estratégias e autoconhecimento para uma gestão eficaz (<a href="https://cursos.alura.com.br/course/perfis-lideranca-estrategias-gestao">https://cursos.alura.com.br/course/perfis-lideranca-estrategias-gestao</a>)</li>
+</ul>
+<h3>Tech Lead e Inteligência Artificial: liderar times na transformação do desenvolvimento:</h3>
+<ul><li>Avalie a maturidade técnica e cultural do time para orientar a adoção segura e responsável da IA.</li>
+<li>Estruture acordos técnicos e políticas internas para regular o uso de ferramentas de IA no fluxo de trabalho.</li>
+<li>Adapte práticas de code review, templates de PR e cerimônias diárias para incluir suporte e controles da IA.</li>
+<li>Preserve o protagonismo humano e planeje ações para reduzir a &#39;dívida técnica humana&#39; na equipe.</li>
+<li>Medie conversas sobre carreira e mudanças de responsabilidade, facilitando transições e decisões difíceis.</li>
+<li>Implemente um framework progressivo para conduzir a integração da IA com segurança, transparência e evolução contínua.</li>
+<li>Equilibre velocidade de entrega com capacitação contínua da equipe, promovendo crescimento técnico e governança.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Tech Lead e Inteligência Artificial: liderar times na transformação do desenvolvimento (<a href="https://cursos.alura.com.br/course/techlead-e-inteligencia-artificial">https://cursos.alura.com.br/course/techlead-e-inteligencia-artificial</a>)</li>
+</ul>
+<h3>Segurança Psicológica: lidere e construa ambientes de confiança e inovação:</h3>
+<ul><li>Compreenda como ser um (a) líder que fomenta ambientes seguros psicologicamente</li>
+<li>Saiba identificar características de ambientes psicologicamente seguros</li>
+<li>Analise a relação entre cultura organizacional e segurança psicológica</li>
+<li>Aprenda explorar o papel da vulnerabilidade na liderança eficaz</li>
+<li>Desenvolva estratégias para reduzir o medo e o silêncio no trabalho</li>
+<li>Promova a inclusão, aprendizagem e inovação nas equipes</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Segurança Psicológica: lidere e construa ambientes de confiança e inovação (<a href="https://cursos.alura.com.br/course/seguranca-psicologica-lidere-construa-ambientes-confianca-inovacao">https://cursos.alura.com.br/course/seguranca-psicologica-lidere-construa-ambientes-confianca-inovacao</a>)</li>
+</ul>
+<h3>Liderança na era da IA: Fundamentos e visão estratégica​:</h3>
+<ul><li>Identifique oportunidades estratégicas para aplicar IA no contexto organizacional.</li>
+<li>Estruture um plano de implantação de IA com objetivos, métricas e indicadores de retorno.</li>
+<li>Implemente práticas de governança e responsabilidade na utilização de modelos de IA.</li>
+<li>Mensure o desempenho e o retorno dos projetos de IA por meio de métricas relevantes.</li>
+<li>Conduza a gestão da mudança e capacitação de equipes para adoção da IA.</li>
+<li>Avalie riscos éticos e mitigue vieses, garantindo supervisão humana nos processos automatizados.</li>
+<li>Adote abordagens no-code e low-code para acelerar protótipos e integrações.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Liderança na era da IA: Fundamentos e visão estratégica​ (<a href="https://cursos.alura.com.br/course/lideranca-na-era-ia">https://cursos.alura.com.br/course/lideranca-na-era-ia</a>)</li>
+</ul>
+<h3>Extreme Programming: metodologia de desenvolvimento ágil de software:</h3>
+<ul><li>Entenda os problemas que o XP resolve</li>
+<li>Conheça os valores, princípios e práticas do XP</li>
+<li>Entenda como o XP ajuda ao planejar um projeto</li>
+<li>Conheça as práticas de codificação de XP</li>
+<li>Veja as vantagens de se preocupar com qualidade</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Extreme Programming: metodologia de desenvolvimento ágil de software (<a href="https://cursos.alura.com.br/course/xp-extreme-programming">https://cursos.alura.com.br/course/xp-extreme-programming</a>)</li>
+</ul>
+<h3>Masterclass de Agilidade: gerenciando projetos com Kanban e Scrum:</h3>
+<ul><li>Compreenda os fundamentos das metodologias ágeis Kanban e Scrum</li>
+<li>Aprenda aplicar práticas de Scrum para otimizar a gestão de projetos</li>
+<li>Conheça o Kanban para visualizar e melhorar fluxos de trabalho</li>
+<li>Avalie o impacto das metodologias ágeis no mercado de trabalho</li>
+<li>Aprimore habilidades complementares para se destacar como profissional ágil</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Masterclass de Agilidade: gerenciando projetos com Kanban e Scrum (<a href="https://cursos.alura.com.br/course/masterclass-agilidade-gerenciando-projetos-kanban-scrum">https://cursos.alura.com.br/course/masterclass-agilidade-gerenciando-projetos-kanban-scrum</a>)</li>
+</ul>
+<h3>Qualidade de código: estratégia de Code Review, métricas e governança:</h3>
+<ul><li>Identifique Code Smells e aplique técnicas de refatoração para reduzir dívida técnica.</li>
+<li>Aplique princípios de Clean Code (DRY, KISS, SRP) para aumentar legibilidade e manutenção do código.</li>
+<li>Conduza Code Reviews estruturados com camadas, checklists e comunicação profissional para melhorar entregas coletivas.</li>
+<li>Implemente análise estática e quality gates no CI com Sonar para monitorar complexidade, cobertura e duplicação.</li>
+<li>Use ferramentas de IA como apoio para gerar boilerplate, propor refatorações e sugerir testes, validando sempre os resultados.</li>
+<li>Defina processos de governança, métricas e responsabilidades do time para gerir dívida técnica e cultura de qualidade.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Qualidade de código: estratégia de Code Review, métricas e governança (<a href="https://cursos.alura.com.br/course/qualidade-codigo-code-review">https://cursos.alura.com.br/course/qualidade-codigo-code-review</a>)</li>
+</ul>
+<h3>Dívida Técnica: gestão estratégica entre velocidade e qualidade:</h3>
+<ul><li>Identifique e classifique dívidas técnicas considerando impacto em arquitetura, código, testes e infraestrutura.</li>
+<li>Meça a dívida técnica usando métricas relevantes, como complexidade ciclomática e cobertura de testes.</li>
+<li>Priorize ações de mitigação com base em custo, risco e valor para o negócio.</li>
+<li>Implemente estratégias de refatoração incremental e fortaleça práticas de code review.</li>
+<li>Estabeleça práticas de CI/CD e testes automatizados para reduzir acúmulo de dívida.</li>
+<li>Comunique e justifique decisões técnicas para stakeholders, alinhando velocidade e sustentabilidade do sistema.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Dívida Técnica: gestão estratégica entre velocidade e qualidade (<a href="https://cursos.alura.com.br/course/divida-tecnica-gestao-estrategica">https://cursos.alura.com.br/course/divida-tecnica-gestao-estrategica</a>)</li>
+</ul>
+<h3>Tech Lead: comunicação estratégica e influência:</h3>
+<ul><li>Diferencie comunicação estratégica e operacional para priorizar o que e como comunicar conforme o público.</li>
+<li>Estruture mensagens com contexto, problema, riscos e recomendações para facilitar a tomada de decisão.</li>
+<li>Use dados e evidências para justificar decisões técnicas e reduzir riscos de retrabalho.</li>
+<li>Influencie sem autoridade formal aplicando técnicas de persuasão e negociação entre áreas.</li>
+<li>Gerencie conflitos técnicos de forma produtiva, transformando desacordos em decisões alinhadas ao produto.</li>
+<li>Implemente rituais de comunicação e feedback (one-on-ones, post-mortems e playbooks) para manter o alinhamento em equipes distribuídas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Tech Lead: comunicação estratégica e influência (<a href="https://cursos.alura.com.br/course/techlead-comunicacao-estrategica-influencia">https://cursos.alura.com.br/course/techlead-comunicacao-estrategica-influencia</a>)</li>
+</ul>
+<h3>Feedback efetivo: utilizando ferramentas para comunicação transformadora:</h3>
+<ul><li>Compreenda a importância e os fundamentos do feedback efetivo</li>
+<li>Utilize ferramentas úteis para oferecer e receber feedback de maneira construtiva e positiva</li>
+<li>Desenvolva a habilidade da escuta ativa por meio de técnicas práticas</li>
+<li>Adote abordagens mais diretas e construtivas ao fornecer feedback, evitando modelos genéricos</li>
+<li>Crie um ambiente propício ao feedback construtivo</li>
+<li>Cultive uma mentalidade de crescimento através de uma ferramenta para manter a visibilidade do seu progresso e como guia para ajustes e melhorias constantes</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Feedback efetivo: utilizando ferramentas para comunicação transformadora (<a href="https://cursos.alura.com.br/course/feedback-efetivo-ferramentas-comunicacao-transformadora">https://cursos.alura.com.br/course/feedback-efetivo-ferramentas-comunicacao-transformadora</a>)</li>
+</ul>
+<h3>Soft skills:</h3>
+<ul><li>Soft skills são habilidades pessoais que líderes desenvolvem para se comunicar, colaborar e liderar eficazmente suas equipes.</li>
+<li>Transmita claramente informações e ideias.</li>
+<li>Compreenda e se conecte com as emoções dos outros.</li>
+<li>Medie e resolva disputas de maneira construtiva.</li>
+<li>Faça escolhas informadas e assertivas.</li>
+<li>Reconheça e gerencie suas próprias emoções e as dos outros.</li>
+<li>Foco no apoio e capacitação da equipe.</li>
+<li>Dê e receba feedback de maneira construtiva e útil.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Liderança e soft skills: desafios no novo mundo do trabalho (<a href="https://vanzolini.org.br/blog/lideranca-soft-skills/">https://vanzolini.org.br/blog/lideranca-soft-skills/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> 10 soft skills de liderança para desenvolver já (<a href="https://blog.psicologiaviva.com.br/desenvolver-soft-skills-de-lideranca/">https://blog.psicologiaviva.com.br/desenvolver-soft-skills-de-lideranca/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Lista de Soft Skills que um bom líder precisa ter (<a href="https://www.oitchau.com.br/blog/lista-de-soft-skills-para-um-bom-lider/">https://www.oitchau.com.br/blog/lista-de-soft-skills-para-um-bom-lider/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Liderança Ágil: aprimoramento de soft skills (<a href="https://cursos.alura.com.br/course/lideranca-agil-aprimoramento-soft-skills">https://cursos.alura.com.br/course/lideranca-agil-aprimoramento-soft-skills</a>)</li>
+<li><code data-kind="curso">Curso</code> Oratória para líderes: como se comunicar profissionalmente (<a href="https://cursos.alura.com.br/course/oratoria-lideres-comunicacao-profissional">https://cursos.alura.com.br/course/oratoria-lideres-comunicacao-profissional</a>)</li>
+<li><code data-kind="curso">Curso</code> Comunicação assertiva: reduzindo conflitos e frustrações (<a href="https://cursos.alura.com.br/course/comunicacao-assertiva-reduzindo-conflitos-e-frustracaoes">https://cursos.alura.com.br/course/comunicacao-assertiva-reduzindo-conflitos-e-frustracaoes</a>)</li>
+<li><code data-kind="curso">Curso</code> Comunicação participativa: liderança eficaz e motivadora (<a href="https://cursos.alura.com.br/course/comunicacao-participativa-lideranca-eficaz-motivadora">https://cursos.alura.com.br/course/comunicacao-participativa-lideranca-eficaz-motivadora</a>)</li>
+<li><code data-kind="curso">Curso</code> Comunicação estratégica na liderança: como engajar e influenciar pessoas (<a href="https://cursos.alura.com.br/course/comunicacao-estrategica-lideranca-engajar-influenciar-pessoas">https://cursos.alura.com.br/course/comunicacao-estrategica-lideranca-engajar-influenciar-pessoas</a>)</li>
+</ul>
+<h2>Nivel 2</h2>
+<h3>Arquitetura de software para Tech Leads: decisões, observabilidade e migração incremental:</h3>
+<ul><li>Diferencie os papéis e responsabilidades do Tech Lead e do Arquiteto.</li>
+<li>Classifique decisões como reversíveis (Tipo 2) ou irreversíveis (Tipo 1) e conduza cada uma com o time</li>
+<li>Distribua ownership usando bounded contexts e Team Topologies</li>
+<li>Registre decisões com ADRs, usando o GitHub Copilot para acelerar sem abrir mão da revisão humana</li>
+<li>Use logs, métricas, traces e SLOs para decidir trade-offs com evidências</li>
+<li>Modernize sistemas legados sem big-bang, com Strangler Fig e Branch by Abstraction</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Arquitetura de software para Tech Leads: decisões, observabilidade e migração incremental (<a href="https://cursos.alura.com.br/course/arquitetura-software-lideranca-tecnica">https://cursos.alura.com.br/course/arquitetura-software-lideranca-tecnica</a>)</li>
+</ul>
+<h3>Custo de Engenharia: conectar decisões técnicas ao impacto financeiro:</h3>
+<ul><li>Mapeie os componentes de custo da squad e identifique pontos cegos imediatos.</li>
+<li>Calcule o custo de engenharia considerando pessoas, plataformas e retrabalho.</li>
+<li>Analise eficiência e capacidade de entrega usando métricas operacionais e DORA.</li>
+<li>Compare estratégias Build, Buy e IA assistida para decisões com critério financeiro.</li>
+<li>Proponha práticas de governança, observabilidade e fallback para soluções de IA.</li>
+<li>Elabore um plano de 90 dias para priorizar iniciativas e otimizar o retorno sobre investimento.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Custo de Engenharia: conectar decisões técnicas ao impacto financeiro (<a href="https://cursos.alura.com.br/course/custo-de-engenharia-conectar-decisoes-tecnicas">https://cursos.alura.com.br/course/custo-de-engenharia-conectar-decisoes-tecnicas</a>)</li>
+</ul>
+<h3>Letramento em IA: competências essenciais e domínio crítico:</h3>
+<ul><li>Entenda as diferenças entre IA tradicional, aprendizagem de máquina, aprendizagem profunda e IA generativa.</li>
+<li>Identifique quais tarefas são adequadas para automação com IA e quando exigir supervisão humana.</li>
+<li>Ajuste parâmetros de modelos de linguagem, como temperatura, para equilibrar criatividade e coerência.</li>
+<li>Estruture e refine prompts para obter respostas mais precisas e reduzir vieses e alucinações.</li>
+<li>Aplique práticas de segurança e conformidade com a LGPD ao usar ferramentas de IA em ambientes corporativos.</li>
+<li>Extraia insights acionáveis de dados não estruturados para apoiar decisões estratégicas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Letramento em IA: competências essenciais e domínio crítico (<a href="https://cursos.alura.com.br/course/letramento-em-ia-competencias-essenciais-dominio-critico">https://cursos.alura.com.br/course/letramento-em-ia-competencias-essenciais-dominio-critico</a>)</li>
+</ul>
+<h3>Context Engineering: otimização da janela de contexto de IAs:</h3>
+<ul><li>Monitore a janela de contexto com o comando /context e veja o que ocupa espaço antes de conversar.</li>
+<li>Organize projetos em pastas com README e roteamento no CLAUDE.md para carregar só o necessário.</li>
+<li>Bloqueie ações de conectores MCP que você não usa para liberar contexto e evitar erros.</li>
+<li>Isole tarefas com agentes de contexto próprio para trabalhar em projetos paralelos sem misturá-los.</li>
+<li>Registre decisões em arquivos para que o assistente retome o contexto entre conversas.</li>
+<li>Adie a compressão automática do contexto em conversas longas usando seleção, isolamento e escrita.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Context Engineering: otimização da janela de contexto de IAs (<a href="https://cursos.alura.com.br/course/context-engineering-otimizacao-da-janela-de-contexto-de-ias">https://cursos.alura.com.br/course/context-engineering-otimizacao-da-janela-de-contexto-de-ias</a>)</li>
+</ul>
+<h3>Tech Lead: guiar times para alta performance:</h3>
+<ul><li>Entenda o papel do Tech Lead e priorize impacto coletivo sobre excelência individual.</li>
+<li>Realize diagnóstico do time e identifique gaps de conhecimento e níveis de criticidade.</li>
+<li>Implemente planos de desenvolvimento individual (PDI) alinhados a metas de evolução técnica.</li>
+<li>Delegue com segurança aplicando critérios claros para distribuir autonomia e reduzir gargalos.</li>
+<li>Promova rituais de feedback e conduza conversas difíceis com foco no desenvolvimento.</li>
+<li>Utilize a IA como co-piloto para gerar, revisar e analisar entregas, mantendo supervisão humana em pontos críticos.</li>
+<li>Estabeleça práticas ágeis e governança técnica que sustentem uma cultura de aprendizagem e alta performance.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Tech Lead: guiar times para alta performance (<a href="https://cursos.alura.com.br/course/tech-lead-guiar-times-alta-performance">https://cursos.alura.com.br/course/tech-lead-guiar-times-alta-performance</a>)</li>
+</ul>
+<h3>Liderança: desenvolvendo talentos e estratégias de retenção:</h3>
+<ul><li>Compreenda a importância do desenvolvimento de talentos na liderança</li>
+<li>Aplique estratégias para retenção de talentos</li>
+<li>Prepare líderes para uma sucessão bem sucedida</li>
+<li>Utilize ferramentas para potencializar o desenvolvimento de sua equipe</li>
+<li>Monitore e avalie o progresso do tempo de forma contínua</li>
+<li>Desenvolva habilidades de liderança eficazes</li>
+<li>Implemente técnicas avançadas para conduzir equipes ao sucesso</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Liderança: desenvolvendo talentos e estratégias de retenção (<a href="https://cursos.alura.com.br/course/lideranca-desenvolvendo-talentos-estrategias-retencao">https://cursos.alura.com.br/course/lideranca-desenvolvendo-talentos-estrategias-retencao</a>)</li>
+</ul>
+<h3>Learning Agility: estratégias ágeis e práticas de liderança:</h3>
+<ul><li>Analise as diferenças entre métodos tradicionais e abordagens ágeis.</li>
+<li>Compreenda o conceito de ciclos curtos de aprendizagem e o impacto do ambiente BANI.</li>
+<li>Desenvolva práticas de one-on-ones, retrospectivas e feedback construtivo.</li>
+<li>Aplique modelos de diagnóstico como 70-20-10 para fortalecer a cultura de aprendizagem.</li>
+<li>Avalie indicadores como OKRs e o ciclo PDCA para promover a melhoria contínua.</li>
+<li>Implemente o uso da inteligência artificial na curadoria de conteúdo e microlearning.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Learning Agility: estratégias ágeis e práticas de liderança (<a href="https://cursos.alura.com.br/course/learning-agility-estrategias-ageis-praticas-lideranca">https://cursos.alura.com.br/course/learning-agility-estrategias-ageis-praticas-lideranca</a>)</li>
+</ul>
+<h2>Nivel 3</h2>
+<h3>Tech Lead: agilidade, fluxo e previsibilidade:</h3>
+<ul><li>Entenda a diferença entre o papel do Tech Lead e o de um desenvolvedor especialista.</li>
+<li>Organize e otimize o fluxo do time, limitando Work in Progress e identificando gargalos invisíveis.</li>
+<li>Meça e interprete métricas essenciais (Lead Time, Cycle Time e métricas DORA) para aumentar a previsibilidade.</li>
+<li>Estruture práticas modernas de CI/CD e governance de releases para reduzir riscos e aumentar frequência de entrega.</li>
+<li>Aplique princípios de DevOps e SRE, definindo SLAs, SLOs e orçamentos de erro para gerir confiabilidade.</li>
+<li>Utilize simulações probabilísticas, como Monte Carlo, para planejar entregas e avaliar riscos.</li>
+<li>Promova uma cultura blameless de incident response, coordene post-mortems e direcione automações para remover bloqueios.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Tech Lead: agilidade, fluxo e previsibilidade (<a href="https://cursos.alura.com.br/course/techlead-agilidade-fluxo-previsibilidade">https://cursos.alura.com.br/course/techlead-agilidade-fluxo-previsibilidade</a>)</li>
+</ul>
+<h3>Tech Lead: alinhar engenharia ao ciclo de vida do produto:</h3>
+<ul><li>Atue no discovery para identificar restrições técnicas e reduzir custos de mudança</li>
+<li>Construa roadmaps técnicos alinhados ao negócio e defensáveis perante stakeholders</li>
+<li>Equilibre trade-offs entre valor, qualidade e custo para priorizar entregas</li>
+<li>Implemente práticas de evolução contínua e use feature flags para gerenciar lançamentos</li>
+<li>Utilize métricas como lead time, MTTR, churn e retenção para embasar decisões técnicas</li>
+<li>Facilite o planejamento colaborativo entre Tech Leads, Product Managers e Designers</li>
+<li>Aplique dados e IA para acelerar prototipagem e validar alternativas</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Tech Lead: alinhar engenharia ao ciclo de vida do produto (<a href="https://cursos.alura.com.br/course/produto-para-techlead-decisao-tecnica">https://cursos.alura.com.br/course/produto-para-techlead-decisao-tecnica</a>)</li>
+</ul>
+<h3>Gestão de Stakeholders: estratégias de influência e comunicação:</h3>
+<ul><li>Identificar e classificar stakeholders por meio de ferramentas visuais</li>
+<li>Mapear relações e influências utilizando matrizes e mapas estratégicos</li>
+<li>Adaptar a comunicação de acordo com perfis e contextos corporativos</li>
+<li>Aplicar estratégias para influenciar sem recorrer à autoridade formal</li>
+<li>Gerenciar conflitos de forma colaborativa e construtiva</li>
+<li>Empregar técnicas de negociação e follow-up para fortalecer relacionamentos</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Gestão de Stakeholders: estratégias de influência e comunicação (<a href="https://cursos.alura.com.br/course/gestao-stakeholders-influencia-comunicacao">https://cursos.alura.com.br/course/gestao-stakeholders-influencia-comunicacao</a>)</li>
+</ul>
+<h3>Gestão da mudança em projetos: aplique de forma prática:</h3>
+<ul><li>Entenda como gerir mudanças em projetos para adoção de novas tecnologias, ferramentas ou processos, de forma sustentável</li>
+<li>Aplique práticas de gestão da mudança para projetos, garantindo maior engajamento e adesão no longo prazo</li>
+<li>Realize a análise de prontidão para avaliar o nível de preparo da equipe ou empresa para implementar mudanças</li>
+<li>Mapeie o estado atual e o estado desejado, utilizando um mapa da jornada do processo para planejar estratégias de curto, médio e longo prazo</li>
+<li>Desenvolva metas SMART e construa um plano de ações com o método 5W2H aplicado à gestão da mudança</li>
+<li>Engaje diferentes perfis com estratégias como storytelling, criando narrativas que gerem empatia</li>
+<li>Lide com resistências, execute e monitore mudanças com planos de melhoria contínua, garantindo aprendizado durante o processo</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Gestão da mudança em projetos: aplique de forma prática (<a href="https://cursos.alura.com.br/course/gestao-mudanca-projetos-aplique-forma-pratica">https://cursos.alura.com.br/course/gestao-mudanca-projetos-aplique-forma-pratica</a>)</li>
+</ul>
+<h3>Liderança estratégica: transformando visão em ação:</h3>
+<ul><li>Compreenda os princípios da liderança adaptativa</li>
+<li>Aplique metodologias estratégicas como OKR e Canvas</li>
+<li>Desenvolva inteligência emocional para orientar equipes</li>
+<li>Realize o mapeamento e análise de stakeholders</li>
+<li>Utilize ferramentas analíticas e visualização de dados</li>
+<li>Explore o uso de inteligência artificial na tomada de decisões</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Liderança estratégica: transformando visão em ação (<a href="https://cursos.alura.com.br/course/lideranca-estrategica-transformando-visao-em-acao">https://cursos.alura.com.br/course/lideranca-estrategica-transformando-visao-em-acao</a>)</li>
+</ul>
+<h2>Habilidade Auxiliar: Engenharia de software e arquitetura</h2>
+<h3>Clean Architecture:</h3>
+<ul><li>A Clean Architecture (Arquitetura Limpa) é uma forma de desenvolver software, de tal forma que apenas olhando para o código fonte de um programa, você deve ser capaz de dizer o que o programa faz.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Descomplicando a Clean Architecture (<a href="https://medium.com/luizalabs/descomplicando-a-clean-architecture-cf4dfc4a1ac6">https://medium.com/luizalabs/descomplicando-a-clean-architecture-cf4dfc4a1ac6</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Como DEV ser!: Entenda CLEAN ARCHITECTURE de uma vez por todas! (<a href="https://www.youtube.com/watch?v=HynTfTli4mw">https://www.youtube.com/watch?v=HynTfTli4mw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Full Cycle: O que é Clean Architecture (<a href="https://www.youtube.com/watch?v=dQys-mnOtQg">https://www.youtube.com/watch?v=dQys-mnOtQg</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CodandoTV(Rods) - Simplificando o Clean Architecture +MVVM na sua aplicação mobile - Guia Completo (<a href="https://youtu.be/8ehlZfyN1S0?si=l7-I5I4zsnYLlSjD">https://youtu.be/8ehlZfyN1S0?si=l7-I5I4zsnYLlSjD</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="site">Site</code> Clean Architecture (Arquitetura Limpa) - O que é? (<a href="https://cursos.alura.com.br/extra/alura-mais/clean-architecture-arquitetura-limpa-o-que-e--c204">https://cursos.alura.com.br/extra/alura-mais/clean-architecture-arquitetura-limpa-o-que-e--c204</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Clean Architeture - Hipsters Ponto Tech 254 (<a href="https://www.hipsters.tech/clean-architeture-hipsters-ponto-tech-254/">https://www.hipsters.tech/clean-architeture-hipsters-ponto-tech-254/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Arquitetura de sistemas (<a href="https://www.youtube.com/watch?v=oedWxgAZc2A">https://www.youtube.com/watch?v=oedWxgAZc2A</a>)</li>
+<li><code data-kind="site">Site</code> Primeiras aulas do curso Java e Clean Architecture: descomplicando arquitetura de software (<a href="https://www.alura.com.br/conteudo/java-clean-architecture">https://www.alura.com.br/conteudo/java-clean-architecture</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Java e Clean Architecture: descomplicando arquitetura de software (<a href="https://www.alura.com.br/curso-online-java-clean-architecture">https://www.alura.com.br/curso-online-java-clean-architecture</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso PHP e Clean Architecture: descomplicando arquitetura de software (<a href="https://cursos.alura.com.br/course/php-introducao-clean-achitecture">https://cursos.alura.com.br/course/php-introducao-clean-achitecture</a>)</li>
+</ul>
+<h3>Design Patterns:</h3>
+<ul><li>Na engenharia de software, um &quot;padrão de projeto&quot; (Design Pattern em inglês) é uma solução geral e reutilizável para um problema que ocorre normalmente dentro de um determinado contexto de projeto de software.</li>
+<li>Conhecer e aplicar os principais Design Patterns</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Design Patterns — O que são e quais os benefícios? (<a href="https://djesusnet.medium.com/design-patterns-gof-o-que-s%C3%A3o-e-quais-os-benef%C3%ADcios-9cd0cfdd6ebf">https://djesusnet.medium.com/design-patterns-gof-o-que-s%C3%A3o-e-quais-os-benef%C3%ADcios-9cd0cfdd6ebf</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Design Patterns (<a href="https://medium.com/xp-inc/design-patterns-727494af001d">https://medium.com/xp-inc/design-patterns-727494af001d</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Matheus Castiglioni: O que são design patterns (padrões de projetos) e para que servem? (<a href="https://www.YOUTUBE.com/watch?v=KNWd1aWtsMw">https://www.YOUTUBE.com/watch?v=KNWd1aWtsMw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> RinaldoDev: Design Patterns - o que são? Por que aprender a utilizar? (<a href="https://www.YOUTUBE.com/watch?v=AWOf6Wo6gtg">https://www.YOUTUBE.com/watch?v=AWOf6Wo6gtg</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="podcast">Podcast</code> Hipsters.tech: TechGuide - Design Patterns – Hipsters Ponto Tech #347 (<a href="https://www.hipsters.tech/techguide-design-patterns-hipsters-ponto-tech-347/">https://www.hipsters.tech/techguide-design-patterns-hipsters-ponto-tech-347/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Design patterns: Breve introdução aos padrões de projeto (<a href="https://www.alura.com.br/artigos/design-patterns-introducao-padroes-projeto">https://www.alura.com.br/artigos/design-patterns-introducao-padroes-projeto</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Design Patterns - Hipsters 206 (<a href="https://www.alura.com.br/podcast/design-patterns-hipsters-206-a345">https://www.alura.com.br/podcast/design-patterns-hipsters-206-a345</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Design Patterns em Java I: boas práticas de programação (<a href="https://www.alura.com.br/curso-online-introducao-design-patterns-java">https://www.alura.com.br/curso-online-introducao-design-patterns-java</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Design Patterns C# I: boas práticas de programação (<a href="https://www.alura.com.br/curso-online-design-patterns-dotnet">https://www.alura.com.br/curso-online-design-patterns-dotnet</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Design Patterns em PHP: padrões comportamental (<a href="https://www.alura.com.br/curso-online-php-design-pattern-comportamental">https://www.alura.com.br/curso-online-php-design-pattern-comportamental</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Design Patterns em PHP: padrões estruturais (<a href="https://www.alura.com.br/curso-online-php-design-pattern-estrutural">https://www.alura.com.br/curso-online-php-design-pattern-estrutural</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Design Patterns em PHP: padrões criacionais (<a href="https://www.alura.com.br/curso-online-php-design-pattern-criacional">https://www.alura.com.br/curso-online-php-design-pattern-criacional</a>)</li>
+</ul>
+<h3>Arquitetura de Microsserviços:</h3>
+<ul><li>Microsserviços são uma abordagem de arquitetura na qual o software consiste de pequenos serviços independentes que se comunicam entre si e são organizados de acordo com seus domínios de negócio.</li>
+<li>Aprender o conceito de arquitetura planejada para microsserviços</li>
+<li>Realizar a comunicação usando APIs</li>
+<li>Melhorar a escalabilidade de um sistema</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Google Cloud: O que é a arquitetura de microsserviços? (<a href="https://cloud.google.com/learn/what-is-microservices-architecture?hl=pt-br">https://cloud.google.com/learn/what-is-microservices-architecture?hl=pt-br</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Amazon: O que são microsserviços? (<a href="https://aws.amazon.com/pt/microservices/">https://aws.amazon.com/pt/microservices/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Otavio Lemos: Microsserviços | O mínimo que você precisa saber (<a href="https://www.youtube.com/watch?v=eN8dFfTrEtQ">https://www.youtube.com/watch?v=eN8dFfTrEtQ</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Douglas Mugnos: O que é arquitetura de microsserviços? Como ela funciona? (<a href="https://www.youtube.com/watch?v=_Oyy5PFOIcU">https://www.youtube.com/watch?v=_Oyy5PFOIcU</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="podcast">Podcast</code> Hipsters.tech: TechGuide - Microsserviços – Hipsters Ponto Tech #349 (<a href="https://www.hipsters.tech/techguide-microsservicos-hipsters-ponto-tech-349/">https://www.hipsters.tech/techguide-microsservicos-hipsters-ponto-tech-349/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: O que são Microsserviços? (<a href="https://www.youtube.com/watch?v=jSnLOoGjQ80">https://www.youtube.com/watch?v=jSnLOoGjQ80</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Microserviços - Hipsters 17 (<a href="https://www.alura.com.br/podcast/microservicos-hipsters-17-a569">https://www.alura.com.br/podcast/microservicos-hipsters-17-a569</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Microsserviços na Caelum - Hipsters On The Road 6 (<a href="https://www.alura.com.br/podcast/microsservicos-na-caelum-hipsters-on-the-road-6-a436">https://www.alura.com.br/podcast/microsservicos-na-caelum-hipsters-on-the-road-6-a436</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters.tech: Microsserviços autônomos na Usabilla - Hipsters On The Road 10 (<a href="https://www.alura.com.br/podcast/microsservicos-autonomos-na-usabilla-hipsters-on-the-road-10-a424">https://www.alura.com.br/podcast/microsservicos-autonomos-na-usabilla-hipsters-on-the-road-10-a424</a>)</li>
+<li><code data-kind="site">Site</code> Alura+: O que são Microsserviços? (<a href="https://cursos.alura.com.br/extra/alura-mais/o-que-sao-microsservicos--c699">https://cursos.alura.com.br/extra/alura-mais/o-que-sao-microsservicos--c699</a>)</li>
+<li><code data-kind="site">Site</code> Alura+: Tipos de Microservices (<a href="https://cursos.alura.com.br/extra/alura-mais/tipos-de-microservices-c698">https://cursos.alura.com.br/extra/alura-mais/tipos-de-microservices-c698</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Microsserviços: padrões de projeto (<a href="https://cursos.alura.com.br/course/microsservicos-padroes-projeto">https://cursos.alura.com.br/course/microsservicos-padroes-projeto</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Microsserviços: explorando os conceitos (<a href="https://cursos.alura.com.br/course/fundamentos-microsservicos-aprofundando-conceitos">https://cursos.alura.com.br/course/fundamentos-microsservicos-aprofundando-conceitos</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Microsserviços na prática: entendendo a tomada de decisões (<a href="https://cursos.alura.com.br/course/Microsservicos-pratica-tomada-decisoes">https://cursos.alura.com.br/course/Microsservicos-pratica-tomada-decisoes</a>)</li>
+</ul>
+<h3>Testes de software:</h3>
+<ul><li>Testes de software referem-se ao processo de avaliar e validar um software para garantir que ele esteja funcionando corretamente e atenda aos requisitos estabelecidos. Esses testes envolvem a execução de diferentes cenários e casos de uso, identificando bugs, erros e garantindo a qualidade do software.</li>
+<li>Na engenharia de dados, os testes de software são essenciais para garantir a precisão e confiabilidade dos pipelines de dados e dos sistemas de armazenamento, processamento e distribuição de dados. Ao realizar testes rigorosos, os engenheiros de dados podem identificar e corrigir erros ou inconsistências nos dados, garantindo a integridade e a consistência dos fluxos de dados. Além disso, os testes de software ajudam a validar as transformações e os processos de manipulação de dados, certificando-se de que os dados sejam processados corretamente e estejam em conformidade com as regras de negócio. Isso resulta em um ambiente de engenharia de dados mais confiável, seguro e de alta qualidade, garantindo que os dados sejam consistentes e precisos para análise, tomada de decisões e outras atividades relacionadas aos dados.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Você sabe o que é teste de software e por que ele é necessário? (<a href="https://medium.com/cwi-software/voc%C3%AA-sabe-o-que-%C3%A9-teste-de-software-e-por-que-ele-%C3%A9-necess%C3%A1rio-23158c439267">https://medium.com/cwi-software/voc%C3%AA-sabe-o-que-%C3%A9-teste-de-software-e-por-que-ele-%C3%A9-necess%C3%A1rio-23158c439267</a>)</li>
+<li><code data-kind="artigo">Artigo</code> O que são testes unitários e como executá-los em Python (<a href="https://medium.com/itautech/o-que-s%C3%A3o-testes-unit%C3%A1rios-e-como-execut%C3%A1-los-em-python-4d4a1b780fd6">https://medium.com/itautech/o-que-s%C3%A3o-testes-unit%C3%A1rios-e-como-execut%C3%A1-los-em-python-4d4a1b780fd6</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Como testar seus ETLs e tornar seu sistema de Dados mais confiável (<a href="https://medium.com/@bernardo.costa/como-testar-seus-etls-e-tornar-seu-sistema-de-dados-mais-confi%C3%A1vel-20811d4d4a6">https://medium.com/@bernardo.costa/como-testar-seus-etls-e-tornar-seu-sistema-de-dados-mais-confi%C3%A1vel-20811d4d4a6</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mauro de Boni: Curso de Teste de Software para iniciantes (<a href="https://www.youtube.com/watch?v=dc3DBWgt8gw&list=PLx6gdu4s3nkf4OcLZ--TgMCHr22H7TDCs">https://www.youtube.com/watch?v=dc3DBWgt8gw&amp;list=PLx6gdu4s3nkf4OcLZ--TgMCHr22H7TDCs</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Tutorial: Testes Unitários e Python — Parte I (<a href="https://medium.com/mercos-engineering/tutorial-testes-unit%C3%A1rios-e-python-parte-i-bb77182db93f">https://medium.com/mercos-engineering/tutorial-testes-unit%C3%A1rios-e-python-parte-i-bb77182db93f</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Testes Unitários e Python — Parte II: Mocks, APIs &amp; Star Wars (<a href="https://medium.com/mercos-engineering/testes-unit%C3%A1rios-e-python-parte-ii-mocks-apis-star-wars-ou-como-consumir-uma-api-rest-3a24d153db59">https://medium.com/mercos-engineering/testes-unit%C3%A1rios-e-python-parte-ii-mocks-apis-star-wars-ou-como-consumir-uma-api-rest-3a24d153db59</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Curso Python e TDD: explorando testes unitários (<a href="https://cursos.alura.com.br/course/python-tdd-explorando-testes-unitarios">https://cursos.alura.com.br/course/python-tdd-explorando-testes-unitarios</a>)</li>
+<li><code data-kind="curso">Curso</code> Java e refatoração: melhorando códigos com boas práticas (<a href="https://cursos.alura.com.br/course/java-refatoracao-melhorando-codigos-boas-praticas">https://cursos.alura.com.br/course/java-refatoracao-melhorando-codigos-boas-praticas</a>)</li>
+</ul>
+<h3>Entrega e integração contínuas (CI/CD):</h3>
+<ul><li>CI/CD é a abreviação de Continuous Integration/Continuous Delivery, traduzindo para o português &quot;entrega e integração contínuas&quot;. Trata-se de uma prática de desenvolvimento de software que visa tornar a integração de código mais eficiente por meio de builds e testes automatizados.</li>
+<li>Automatizar a integração de código entre varias partes da equipe se tornou cada vez mais importante, ja que assim é possivel acelerar o desenvolvimento e diminiur o tempo de entrega de software.</li>
+<li>Executar testes automatizados da aplicação para verificar seu funcionamento.</li>
+<li>Realizar a entrega de atualizações de forma automatica e com segurança.</li>
+<li>Realizar testes de conexão e testes de carga para evitar que a aplicação apresente problemas ao ser atualizada.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é CI/CD? (<a href="https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd">https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Sobre integração contínua (<a href="https://docs.github.com/pt/actions/automating-builds-and-tests/about-continuous-integration">https://docs.github.com/pt/actions/automating-builds-and-tests/about-continuous-integration</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Código Fonte TV: Pipeline (CD/CI) | Dicionário do Programador (<a href="https://www.youtube.com/watch?v=AZtTd3pFVTY">https://www.youtube.com/watch?v=AZtTd3pFVTY</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Entrega e integração contínua de aplicações Vue (<a href="https://www.alura.com.br/artigos/entrega-e-integracao-continua-de-aplicacoes-vue">https://www.alura.com.br/artigos/entrega-e-integracao-continua-de-aplicacoes-vue</a>)</li>
+<li><code data-kind="artigo">Artigo</code> GitOps: o que é? (<a href="https://www.alura.com.br/artigos/o-que-e-git-ops">https://www.alura.com.br/artigos/o-que-e-git-ops</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Tipos de testes: quais os principais e por que utilizá-los? (<a href="https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los">https://www.alura.com.br/artigos/tipos-de-testes-principais-por-que-utiliza-los</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Integração Contínua, Deploy Contínuo e Github Actions (<a href="https://cursos.alura.com.br/extra/hipsterstech/integracao-continua-deploy-continuo-e-github-actions-hipsters-213-a335">https://cursos.alura.com.br/extra/hipsterstech/integracao-continua-deploy-continuo-e-github-actions-hipsters-213-a335</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Testes Automatizados (<a href="https://cursos.alura.com.br/extra/hipsterstech/testes-automatizados-hipsters-51-a535">https://cursos.alura.com.br/extra/hipsterstech/testes-automatizados-hipsters-51-a535</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Integração Contínua: mais qualidade e menos risco no desenvolvimento (<a href="https://cursos.alura.com.br/course/desenvolvimento-software-integracao-continua">https://cursos.alura.com.br/course/desenvolvimento-software-integracao-continua</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Entrega Contínua: confiabilidade e qualidade na implantação de software (<a href="https://cursos.alura.com.br/course/entrega-continua-confiabilidade-qualidade">https://cursos.alura.com.br/course/entrega-continua-confiabilidade-qualidade</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação: Integração Contínua e Entrega Contínua (<a href="https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua">https://cursos.alura.com.br/formacao-integracao-continua-entrega-continua</a>)</li>
+</ul>
+<h3>Engenharia de Confiabilidade de Sites (SRE):</h3>
+<ul><li>A Engenharia de Confiabilidade de Sites (SRE) é a prática de usar ferramentas de software para automatizar tarefas de infraestrutura de TI, como gerenciamento de sistemas e monitoramento de aplicativos.</li>
+<li>Coletar métricas sobre a sáude da aplicação e da máquina em que ela se encontra</li>
+<li>Montar dashboards para analisar todas as informações coletadas</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> AWS: O que é engenharia de confiabilidade dos sites? (<a href="https://aws.amazon.com/pt/what-is/sre/">https://aws.amazon.com/pt/what-is/sre/</a>)</li>
+<li><code data-kind="site">Site</code> Google Cloud: Medição de DevOps - monitoramento e observabilidade (<a href="https://cloud.google.com/architecture/devops/devops-measurement-monitoring-and-observability?hl=pt-br">https://cloud.google.com/architecture/devops/devops-measurement-monitoring-and-observability?hl=pt-br</a>)</li>
+<li><code data-kind="site">Site</code> Red Hat: O que é Jaeger? (<a href="https://www.redhat.com/pt-br/topics/microservices/what-is-jaeger">https://www.redhat.com/pt-br/topics/microservices/what-is-jaeger</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Conceitos de DevOps e SRE (<a href="https://medium.com/sysadminas/conceitos-de-devops-e-sre-bbb05bb3c9fe">https://medium.com/sysadminas/conceitos-de-devops-e-sre-bbb05bb3c9fe</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Google Cloud Events: Introdução ao Site Reliability Engineering (SRE) (<a href="https://www.youtube.com/watch?v=DNuSRFIAgxQ&ab_channel=GoogleCloudEvents">https://www.youtube.com/watch?v=DNuSRFIAgxQ&amp;ab_channel=GoogleCloudEvents</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Estudando Devops: O que é DevOps? | O que é SRE? (<a href="https://www.youtube.com/watch?v=E__bROyybgc">https://www.youtube.com/watch?v=E__bROyybgc</a>)</li>
+<li><code data-kind="youtube">YouTube</code> IBM Technology: Observability vs. APM vs. Monitoring (inglês) (<a href="https://www.youtube.com/watch?v=CAQ_a2-9UOI">https://www.youtube.com/watch?v=CAQ_a2-9UOI</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="podcast">Podcast</code> SRE: Site Reliability Engineering – Hipsters #187 (<a href="https://www.hipsters.tech/sre-site-reliability-engineering-hipsters-187/">https://www.hipsters.tech/sre-site-reliability-engineering-hipsters-187/</a>)</li>
+<li><code data-kind="podcast">Podcast</code> SRE, Segurança e DevOps no Pipefy - Hipsters On The Road #25 (<a href="https://www.hipsters.tech/sre-seguranca-e-devops-no-pipefy-hipsters-on-the-road-25/">https://www.hipsters.tech/sre-seguranca-e-devops-no-pipefy-hipsters-on-the-road-25/</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Observabilidade no Itaú – Hipsters Ponto Tech #334 (<a href="https://www.hipsters.tech/observabilidade-no-itau-hipsters-ponto-tech-334/">https://www.hipsters.tech/observabilidade-no-itau-hipsters-ponto-tech-334/</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Ferramentas de Monitoramento e Observabilidade - Hipsters Ponto Tech #281 (<a href="https://www.alura.com.br/podcast/hipsterstech-ferramentas-de-monitoramento-e-observabilidade-hipsters-ponto-tech-281-a1317">https://www.alura.com.br/podcast/hipsterstech-ferramentas-de-monitoramento-e-observabilidade-hipsters-ponto-tech-281-a1317</a>)</li>
+<li><code data-kind="curso">Curso</code> SRE - Engenharia de Confiabilidade de Sites (<a href="https://www.alura.com.br/videos/sre-engenharia-de-confiabilidade-de-sites-c1112">https://www.alura.com.br/videos/sre-engenharia-de-confiabilidade-de-sites-c1112</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso SRE: entenda a confiabilidade dos sistemas (<a href="https://cursos.alura.com.br/course/sre-entenda-confiabilidade-sistemas">https://cursos.alura.com.br/course/sre-entenda-confiabilidade-sistemas</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Observabilidade: coletando métricas de uma aplicação com Prometheus (<a href="https://www.alura.com.br/curso-online-observabilidade-prometheus">https://www.alura.com.br/curso-online-observabilidade-prometheus</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Monitoramento: Prometheus, Grafana e Alertmanager (<a href="https://www.alura.com.br/curso-online-monitoramento-prometheus-grafana-alertmanager">https://www.alura.com.br/curso-online-monitoramento-prometheus-grafana-alertmanager</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Confiabilidade: garantindo o estado de integridade de sistemas através de logs (<a href="https://www.alura.com.br/curso-online-confiabilidade-garantindo-estado-integridade">https://www.alura.com.br/curso-online-confiabilidade-garantindo-estado-integridade</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Confiabilidade: centralizando logs com Grafana Loki (<a href="https://www.alura.com.br/curso-online-confiabilidade-centralizando-logs-grafana-loki">https://www.alura.com.br/curso-online-confiabilidade-centralizando-logs-grafana-loki</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Rastreamento: fazendo tracing com Jaeger e OpenTelemetry (<a href="https://www.alura.com.br/curso-online-rastreamento-tracing-jaeger-opentelemetry">https://www.alura.com.br/curso-online-rastreamento-tracing-jaeger-opentelemetry</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação SRE (<a href="https://www.alura.com.br/formacao-sre">https://www.alura.com.br/formacao-sre</a>)</li>
+</ul>
+<h3>Segurança de Aplicações de Software:</h3>
+<ul><li>A segurança de aplicações descreve as medidas de segurança no nível do aplicativo que visam impedir que dados ou códigos dentro da aplicação sejam roubados ou invadidos. Ele abrange as considerações de segurança que ocorrem durante o desenvolvimento e o design de aplicativos, mas também envolve sistemas e abordagens para proteger os aplicativos depois que eles são implantados.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Application security vs. software security (<a href="https://medium.com/@SW_Integrity/application-security-vs-software-security-whats-the-difference-3d345413927c">https://medium.com/@SW_Integrity/application-security-vs-software-security-whats-the-difference-3d345413927c</a>)</li>
+<li><code data-kind="artigo">Artigo</code> A Comprehensive Guide To Application Security (<a href="https://medium.com/edureka/application-security-tutorial-e6a0dda25f5c">https://medium.com/edureka/application-security-tutorial-e6a0dda25f5c</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Application Security Best Practices (<a href="https://medium.com/@cloud_tips/application-security-best-practices-c63b79f29a99">https://medium.com/@cloud_tips/application-security-best-practices-c63b79f29a99</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Importance of Software Security (<a href="https://medium.com/nerd-for-tech/importance-of-software-security-application-security-non-technical-hacking-encryption-and-365c93def04e">https://medium.com/nerd-for-tech/importance-of-software-security-application-security-non-technical-hacking-encryption-and-365c93def04e</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Application Security 101 - What you need to know in 8 minutes (<a href="https://www.youtube.com/watch?v=Dp019cWu1cg&t=1s&ab_channel=Snyk">https://www.youtube.com/watch?v=Dp019cWu1cg&amp;t=1s&amp;ab_channel=Snyk</a>)</li>
+<li><code data-kind="youtube">YouTube</code> edureka!: Application Security (<a href="https://www.youtube.com/watch?v=gfFKuiZ9Y7s">https://www.youtube.com/watch?v=gfFKuiZ9Y7s</a>)</li>
+<li><code data-kind="youtube">YouTube</code> GOTO Conferences: Secure by Design – the Architect&#39;s Guide to Security Design Principles (<a href="https://www.youtube.com/watch?v=4qN3JBGd1g8">https://www.youtube.com/watch?v=4qN3JBGd1g8</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Cybr: Introduction to Application Security - Course (<a href="https://www.youtube.com/watch?v=3QOlo2pEpvc&ab_channel=Cybr">https://www.youtube.com/watch?v=3QOlo2pEpvc&amp;ab_channel=Cybr</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Formação Cibersegurança (<a href="https://cursos.alura.com.br/formacao-ciberseguranca">https://cursos.alura.com.br/formacao-ciberseguranca</a>)</li>
+</ul>
+<h2>Habilidade Auxiliar: Produto, dados e negócio</h2>
+<h3>Gestão de Produtos - Fundamentos:</h3>
+<ul><li>Gestão de Produtos é o processo de desenvolver, lançar e gerenciar produtos de forma eficaz para atender às necessidades dos clientes e alcançar objetivos de negócios.</li>
+<li>Definir visão clara e estratégia para o produto.</li>
+<li>Entender necessidades e preferências dos clientes.</li>
+<li>Especificar requisitos e funcionalidades do produto.</li>
+<li>Priorizar recursos com base no valor para o cliente e para o negócio.</li>
+<li>Analisar métricas e feedback para orientar decisões.</li>
+<li>Estar aberto a mudanças e ajuste a estratégia conforme necessário.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Fundamentos de Product Management (<a href="https://www.cursospm3.com.br/blog/fundamentos-product-management/">https://www.cursospm3.com.br/blog/fundamentos-product-management/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Product Manager: o que faz, salário e como ingressar na profissão (<a href="https://www.cursospm3.com.br/blog/product-manager-guia-o-que-faz-salario-como-ingressar-na-profissao/">https://www.cursospm3.com.br/blog/product-manager-guia-o-que-faz-salario-como-ingressar-na-profissao/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Entenda o que faz um Product Manager e qual a sua importância para o sucesso do seu produto (<a href="https://rockcontent.com/br/blog/product-manager/">https://rockcontent.com/br/blog/product-manager/</a>)</li>
+<li><code data-kind="site">Site</code> MBA PRODUCT MANAGEMENT &amp; GROWTH HACKING (<a href="https://www.fiap.com.br/mba/mba-em-product-management-growth-hacking-discovery-delivery-scale">https://www.fiap.com.br/mba/mba-em-product-management-growth-hacking-discovery-delivery-scale</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Product Manager: O que é e como se destacar na área (<a href="https://www.alura.com.br/artigos/product-manager-o-que-e-e-como-se-destacar">https://www.alura.com.br/artigos/product-manager-o-que-e-e-como-se-destacar</a>)</li>
+<li><code data-kind="curso">Curso</code> Product Management: agilize o desenvolvimento de produtos (<a href="https://cursos.alura.com.br/course/product-management-desenvolvimento-produtos">https://cursos.alura.com.br/course/product-management-desenvolvimento-produtos</a>)</li>
+<li><code data-kind="curso">Curso</code> Product Manager: uma jornada em gestão de produto (<a href="https://cursos.alura.com.br/course/product-manager-jornada-gestao-produto">https://cursos.alura.com.br/course/product-manager-jornada-gestao-produto</a>)</li>
+</ul>
+<h3>Product Discovery:</h3>
+<ul><li>Product Discovery é o processo de entender as necessidades dos usuários, identificar oportunidades de mercado e conceber soluções inovadoras para desenvolver produtos bem-sucedidos.</li>
+<li>Analisar o mercado para identificar tendências e oportunidades.</li>
+<li>Conduzie entrevistas para entender as necessidades dos usuários.</li>
+<li>Criar protótipos para validar ideias e conceitos com os usuários.</li>
+<li>Estudar os concorrentes para identificar lacunas e diferenciais.</li>
+<li>Testar hipóteses para validar a viabilidade do produto.</li>
+<li>Mapear as jornadas dos usuários para identificar pontos de dor.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é Product Discovery, como se diferencia do Product Delivery, e qual o seu valor na Estratégia de crescimento da Empresa (<a href="https://medium.com/@pravy.design/o-que-%C3%A9-product-discovery-como-se-diferencia-do-product-delivery-e-qual-o-seu-valor-na-estrat%C3%A9gia-9cdae6c50e2c">https://medium.com/@pravy.design/o-que-%C3%A9-product-discovery-como-se-diferencia-do-product-delivery-e-qual-o-seu-valor-na-estrat%C3%A9gia-9cdae6c50e2c</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Product Discovery: o que é, como fazer e quais as melhores técnicas (<a href="https://produtosincriveis.co/blog/product-discovery-o-que-e-como-fazer-e-quais-as-melhores-tecnicas">https://produtosincriveis.co/blog/product-discovery-o-que-e-como-fazer-e-quais-as-melhores-tecnicas</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="podcast">Podcast</code> Product Manager: O que é e como se destacar na área (<a href="https://cursos.alura.com.br/extra/layerstech/product-discovery-layers-ponto-tech-114-a1958">https://cursos.alura.com.br/extra/layerstech/product-discovery-layers-ponto-tech-114-a1958</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Product Discovery (<a href="https://cursos.alura.com.br/extra/hipsterstech/product-discovery-hipsters-188-a372">https://cursos.alura.com.br/extra/hipsterstech/product-discovery-hipsters-188-a372</a>)</li>
+<li><code data-kind="curso">Curso</code> Gestão de produtos digitais: Product Discovery (<a href="https://cursos.alura.com.br/course/gestao-produtos-digitais-product-discovery">https://cursos.alura.com.br/course/gestao-produtos-digitais-product-discovery</a>)</li>
+<li><code data-kind="curso">Curso</code> Startupismo: Product Discovery (<a href="https://cursos.alura.com.br/course/startupismo-product-discovery">https://cursos.alura.com.br/course/startupismo-product-discovery</a>)</li>
+</ul>
+<h3>Roadmap:</h3>
+<ul><li>Um roadmap é uma representação visual que descreve a visão estratégica de um produto ou projeto e seu plano de execução ao longo do tempo.</li>
+<li>Alinhe o roadmap com os objetivos de negócio e as metas do produto.</li>
+<li>Priorize recursos e funcionalidades com base no valor para o cliente e para o negócio.</li>
+<li>Defina marcos e prazos realistas para o desenvolvimento e entrega.</li>
+<li>Comunique o roadmap de forma clara e transparente com todas as partes interessadas.</li>
+<li>Esteja aberto a ajustes e adaptações conforme novas informações e mudanças de contexto.</li>
+<li>Colete feedback regularmente para ajustar o roadmap conforme necessário.</li>
+<li>Assegure que o roadmap esteja alinhado com as estratégias e objetivos da organização.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Glossário - Roadmap (<a href="https://www.cursospm3.com.br/glossario/roadmap/">https://www.cursospm3.com.br/glossario/roadmap/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Conheça o roadmap: a ferramenta que guia a estratégia da sua empresa (<a href="https://blog.runrun.it/o-que-e-roadmap/">https://blog.runrun.it/o-que-e-roadmap/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Roadmap (<a href="https://miro.com/pt/agile/o-que-e-roadmap/">https://miro.com/pt/agile/o-que-e-roadmap/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Roadmap de Produtos: O que é e como criar um? (<a href="https://www.alura.com.br/empresas/artigos/como-criar-roadmap-de-produtos">https://www.alura.com.br/empresas/artigos/como-criar-roadmap-de-produtos</a>)</li>
+<li><code data-kind="curso">Curso</code> Roadmap: como criar e manter o mapa de produto (<a href="https://cursos.alura.com.br/course/roadmap-criar-manter-mapa-produto">https://cursos.alura.com.br/course/roadmap-criar-manter-mapa-produto</a>)</li>
+</ul>
+<h3>OKRs:</h3>
+<ul><li>OKRs (Objectives and Key Results) são uma metodologia de definição de metas que alinham objetivos claros e resultados mensuráveis para alcançar desempenho e foco organizacional.</li>
+<li>Defina objetivos claros e inspiradores.</li>
+<li>Estabeleça resultados mensuráveis que indicam o sucesso.</li>
+<li>Mantenha OKRs visíveis a todos na organização.</li>
+<li>Garanta que OKRs de diferentes níveis estejam alinhados.</li>
+<li>Revise e ajuste OKRs em ciclos trimestrais.</li>
+<li>Defina metas desafiadoras para incentivar o crescimento.</li>
+<li>Concentre esforços nas prioridades estratégicas.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> OKR: o que é a metodologia e como definir seus objetivos (<a href="https://www.cursospm3.com.br/blog/okr-o-que-e-como-definir-seus-objetivos/">https://www.cursospm3.com.br/blog/okr-o-que-e-como-definir-seus-objetivos/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> OKR: o que é e como implementar (<a href="https://www.qulture.rocks/blog/okrs-o-que-sao-como-implementar">https://www.qulture.rocks/blog/okrs-o-que-sao-como-implementar</a>)</li>
+<li><code data-kind="artigo">Artigo</code> OKR: o que é, como a metodologia pode ajudar sua empresa e exemplos para você implementar (<a href="https://www.rdstation.com/blog/marketing/o-que-okr/">https://www.rdstation.com/blog/marketing/o-que-okr/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="podcast">Podcast</code> OKRs funcionam? - Hipsters Ponto Tech #274 (<a href="https://cursos.alura.com.br/extra/hipsterstech/okrs-funcionam-hipsters-ponto-tech-274-a1170">https://cursos.alura.com.br/extra/hipsterstech/okrs-funcionam-hipsters-ponto-tech-274-a1170</a>)</li>
+<li><code data-kind="curso">Curso</code> OKR: construindo metas ágeis (<a href="https://cursos.alura.com.br/course/okr-construindo-metas-ageis">https://cursos.alura.com.br/course/okr-construindo-metas-ageis</a>)</li>
+<li><code data-kind="curso">Curso</code> OKR: direcionando seu negócio para resultados (<a href="https://cursos.alura.com.br/course/okr-direcionando-negocio-resultados">https://cursos.alura.com.br/course/okr-direcionando-negocio-resultados</a>)</li>
+</ul>
+<h3>Métricas Ágeis:</h3>
+<ul><li>Essencial compreender a importância das métricas ágeis na avaliação do desempenho das equipes e na identificação de áreas de melhoria contínua, sendo que métricas bem definidas ajudam a garantir que as equipes estejam no caminho certo para alcançar seus objetivos.</li>
+<li>Aprender a utilizar diferentes tipos de métricas ágeis, como lead time, cycle time, throughput, e velocity, para obter uma visão abrangente do desempenho e da produtividade das equipes. Cada métrica oferece insights específicos que são essenciais para a gestão eficaz de projetos ágeis.</li>
+<li>Desenvolver habilidades para coletar, analisar e interpretar dados de métricas ágeis, transformando esses dados em insights acionáveis que possam orientar decisões estratégicas e operacionais. A análise correta dos dados permite ajustes precisos nos processos e práticas.</li>
+<li>Explorar estratégias para implementar e integrar métricas ágeis no dia a dia das equipes, promovendo uma cultura de transparência e melhoria contínua. A integração eficaz de métricas nas rotinas das equipes garante um monitoramento constante e ajustes ágeis conforme necessário.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Manifesto for Agile Software Development (<a href="https://agilemanifesto.org/">https://agilemanifesto.org/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Agile Metrics (<a href="https://www.youtube.com/watch?v=ZDUOdNYAJkM">https://www.youtube.com/watch?v=ZDUOdNYAJkM</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Métricas Ágeis: como medir resultados em um Ambiente Ágil (<a href="https://cursos.alura.com.br/course/metricas-ageis-medir-resultados-ambiente-agil">https://cursos.alura.com.br/course/metricas-ageis-medir-resultados-ambiente-agil</a>)</li>
+<li><code data-kind="conteúdo">Conteúdo</code> Métricas Ágeis (<a href="https://www.casadocodigo.com.br/products/livro-metricas-ageis">https://www.casadocodigo.com.br/products/livro-metricas-ageis</a>)</li>
+</ul>
+<h3>Business Model Canvas:</h3>
+<ul><li>Estruturar ideias de negócios de forma clara e prática, utilizando o Business Model Canvas para transformar conceitos em modelos tangíveis, organizando componentes essenciais como segmentos de clientes, propostas de valor e canais de distribuição.</li>
+<li>Desenvolver um plano de negócios robusto que atraia investidores e parceiros, baseando-se no Business Model Canvas para detalhar como a empresa gerará e entregará valor, abordando estrutura de custos, fluxos de receita e atividades e parcerias-chave.</li>
+<li>Fomentar a análise crítica e a adaptação contínua do modelo de negócios, utilizando o Canvas como uma ferramenta dinâmica para identificar oportunidades de inovação, otimização de recursos e resposta a mudanças no mercado.</li>
+<li>Integrar recursos e atividades-chave para maximizar a eficiência e o valor oferecido, garantindo que todos os componentes do Business Model Canvas estejam interconectados e contribuam para o sucesso e sustentabilidade do empreendimento.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="conteúdo">Conteúdo</code> Template de Business Model Canvas (<a href="https://miro.com/pt/modelos/business-model-canvas/">https://miro.com/pt/modelos/business-model-canvas/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Making a business model canvas: How-tos, templates, and tips (<a href="https://www.canva.com/online-whiteboard/business-model-canvas/">https://www.canva.com/online-whiteboard/business-model-canvas/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Business Model Canvas parte I: um modelo poderoso para o seu negócio (<a href="https://cursos.alura.com.br/course/business-model-canvas">https://cursos.alura.com.br/course/business-model-canvas</a>)</li>
+<li><code data-kind="curso">Curso</code> Business Model Canvas parte II: avance no seu modelo de negócios (<a href="https://cursos.alura.com.br/course/avance-na-construcao-de-negocios">https://cursos.alura.com.br/course/avance-na-construcao-de-negocios</a>)</li>
+</ul>
+<h3>SQL - Fundamentos:</h3>
+<ul><li>SQL (Structured Query Language, traduzindo, Linguagem de Consulta Estruturada) é uma linguagem de programação padronizada que é usada para gerenciar bancos de dados relacionais e realizar várias operações sobre os dados neles contidos.</li>
+<li>Conhecer os comandos mais comuns do SQL</li>
+<li>Usar SELECT para consultar uma tabela</li>
+<li>Usar INSERT para inserir dados em uma tabela</li>
+<li>Usar UPDATE para atualizar uma tabela</li>
+<li>Usar DELETE para remover dados de uma tabela</li>
+<li>Usar JOIN para conectar os dados de múltiplas tabelas</li>
+<li>Conhecer as cláusulas (FROM, ORDER BY, etc)</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> SQL — O que é e como funciona na prática? (<a href="https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a">https://medium.com/pravaler-digital-team/sql-o-que-%C3%A9-e-como-funciona-na-pr%C3%A1tica-6ae7a322554a</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL: comandos básicos (<a href="https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909">https://medium.com/nerdzao/sql-comandos-b%C3%A1sicos-483a8dc12909</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CreateSe: Comandos básicos do SQL (<a href="https://www.youtube.com/watch?v=_rZxrqn0X-4">https://www.youtube.com/watch?v=_rZxrqn0X-4</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é SQL? (<a href="https://www.alura.com.br/artigos/o-que-e-sql">https://www.alura.com.br/artigos/o-que-e-sql</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL JOIN: Aprenda INNER, LEFT, RIGHT, FULL e CROSS (<a href="https://www.alura.com.br/artigos/join-em-sql">https://www.alura.com.br/artigos/join-em-sql</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: O que é SQL e NoSQL? (<a href="https://www.youtube.com/watch?v=aure5d3B88g">https://www.youtube.com/watch?v=aure5d3B88g</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Conhecendo SQL (<a href="https://www.alura.com.br/formacao-conhecendo-sql">https://www.alura.com.br/formacao-conhecendo-sql</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso SQL com MySQL: manipule e consulte dados (<a href="https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql">https://cursos.alura.com.br/course/mysql-manipule-dados-com-sql</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação SQL com MySQL Server da Oracle (<a href="https://cursos.alura.com.br/formacao-oracle-mysql">https://cursos.alura.com.br/formacao-oracle-mysql</a>)</li>
+<li><code data-kind="artigo">Artigo</code> SQL e NoSQL: trabalhando com bancos relacionais e não relacionais (<a href="https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais">https://www.alura.com.br/artigos/sql-nosql-bancos-relacionais-nao-relacionais</a>)</li>
+<li><code data-kind="curso">Curso</code> Microsoft SQL Server 2022: conhecendo SQL (<a href="https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql">https://cursos.alura.com.br/course/microsoft-sql-server-conhecendo-sql</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso de PostgreSQL (<a href="https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos">https://cursos.alura.com.br/course/introducao-postgresql-primeiros-passos</a>)</li>
+<li><code data-kind="curso">Curso</code> SQL com Oracle Database: manipule e consulte dados (<a href="https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados">https://cursos.alura.com.br/course/introducao-sql-oracle-manipule-consulte-dados</a>)</li>
+<li><code data-kind="podcast">Podcast</code> SQL e MySQL (<a href="https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270">https://cursos.alura.com.br/extra/hipsterstech/sql-e-mysql-hipsters-ponto-tech-404-a9270</a>)</li>
+</ul>
+  </div>
+
+  <div class="footer">
+    <p>TechGuide - Alura</p>
+    <p>Alura, PM3 e FIAP</p>
+    <p>O Techguide.sh é um projeto open source</p>
+  </div>
+</body>
+
+</html>

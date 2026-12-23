@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Template - TechGuide</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #fff;
+      padding: 40px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 3px solid #0066cc;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #0066cc;
+      margin-bottom: 10px;
+    }
+
+    .header .subtitle {
+      font-size: 1.1rem;
+      color: #666;
+      font-weight: 400;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      color: #0066cc;
+      margin: 30px 0 20px 0;
+      padding-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #333;
+      margin: 25px 0 15px 0;
+      padding-left: 10px;
+      border-left: 4px solid #0066cc;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #444;
+      margin: 20px 0 10px 0;
+    }
+
+    ul {
+      margin: 15px 0;
+      padding-left: 25px;
+      list-style-type: disc;
+    }
+
+    li {
+      margin: 8px 0;
+      line-height: 1.7;
+    }
+
+    li>code {
+      color: #002a42;
+      background-color: #6dd5ec;
+      padding: 2px 4px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
+      background-color: #FDB9C6;
+      color: #670032;
+    }
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
+      background-color: #BEEC6D;
+      color: #043300;
+    }
+
+    li>code[data-kind="youtube"] {
+      background-color: #FF0000;
+      color: #FFFFFF;
+    }
+
+    li>code[data-kind="podcast"] {
+      background-color: #AB7EE4;
+      color: #300031;
+    }
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
+      background-color: #d4d4d4;
+      color: #494848;
+    }
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
+      background-color: #d4d4d4;
+      color: #494848;
+    }
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
+      background-color: #162639;
+      color: #FFFFFF;
+    }
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
+      background-color: #CADCEA;
+      color: #333333;
+    }
+
+    .nivel {
+      background: #f8f9fa;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #0066cc;
+    }
+
+    .nivel h2 {
+      border-left: none;
+      padding-left: 0;
+      margin-top: 0;
+    }
+
+    .habilidade-auxiliar {
+      background: #fff3cd;
+      border-left: 5px solid #ffc107;
+    }
+
+    .habilidade-auxiliar h2 {
+      color: #856404;
+    }
+
+    .checkbox-wrapper {
+      display: inline-flex;
+      position: relative;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    .checkbox-wrapper input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      width: 18px;
+      height: 18px;
+      border: 2px solid #0066cc;
+      border-radius: 4px;
+      background: white;
+      cursor: pointer;
+      position: relative;
+      transition: all 0.2s ease;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:checked {
+      background: #0066cc;
+      border-color: #0066cc;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:checked::after {
+      content: '✓';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:hover {
+      border-color: #0052a3;
+      box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.1);
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .description {
+      font-style: italic;
+      color: #666;
+      margin: 10px 0;
+      padding: 10px;
+      background: #f8f9fa;
+      border-radius: 4px;
+      border-left: 3px solid #0066cc;
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 2px solid #e0e0e0;
+      text-align: center;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    @media print {
+      body {
+        padding: 20px;
+      }
+
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
+      }
+
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
+      h1,
+      h2,
+      h3,
+      h4 {
+        break-after: avoid;
+      }
+
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <h1>AI Product Design</h1>
+    <div class="subtitle">TechGuide - Alura, FIAP e PM3</div>
+  </div>
+
+  <div class="content">
+    <h2>Nivel 1</h2>
+<h3>Letramento em IA: competências essenciais e domínio crítico:</h3>
+<ul><li>Entenda as diferenças entre IA tradicional, aprendizagem de máquina, aprendizagem profunda e IA generativa.</li>
+<li>Identifique quais tarefas são adequadas para automação com IA e quando exigir supervisão humana.</li>
+<li>Ajuste parâmetros de modelos de linguagem, como temperatura, para equilibrar criatividade e coerência.</li>
+<li>Estruture e refine prompts para obter respostas mais precisas e reduzir vieses e alucinações.</li>
+<li>Aplique práticas de segurança e conformidade com a LGPD ao usar ferramentas de IA em ambientes corporativos.</li>
+<li>Extraia insights acionáveis de dados não estruturados para apoiar decisões estratégicas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Letramento em IA: competências essenciais e domínio crítico (<a href="https://cursos.alura.com.br/course/letramento-em-ia-competencias-essenciais-dominio-critico">https://cursos.alura.com.br/course/letramento-em-ia-competencias-essenciais-dominio-critico</a>)</li>
+</ul>
+<h3>IA no trabalho: produtividade com assistentes e agentes:</h3>
+<ul><li>Diferencie assistentes e agentes inteligentes e identifique casos de uso adequados para cada um.</li>
+<li>Planeje comportamentos de agentes usando matrizes e fluxos condicionais para resolver problemas complexos.</li>
+<li>Projete prompts e templates que personalizem respostas com variáveis contextuais.</li>
+<li>Estruture workflows e arquiteturas multiagentes para distribuir tarefas e combinar precisão e criatividade.</li>
+<li>Integre assistentes com ferramentas auxiliares (busca de arquivos, Code Interpreter) para análise e automação.</li>
+<li>Implemente estratégias de supervisão humana e avaliação ética para reduzir vieses e melhorar resultados.</li>
+<li>Desenvolva assistentes aplicados a marketing e resumos de reuniões usando templates e fluxos condicionais.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> IA no trabalho: produtividade com assistentes e agentes (<a href="https://cursos.alura.com.br/course/ia-no-trabalho-produtividade-com-assistentes-e-agentes">https://cursos.alura.com.br/course/ia-no-trabalho-produtividade-com-assistentes-e-agentes</a>)</li>
+</ul>
+<h3>Engenharia de Prompt: criando prompts eficazes para IA Generativa:</h3>
+<ul><li>Conceitos fundamentais de LLM e proximidade semântica</li>
+<li>Entender e utilizar tokens</li>
+<li>Princípios básicos e avançados de engenharia de prompts</li>
+<li>Técnicas de few-shot prompting e suas aplicações</li>
+<li>Métodos de chain-of-thought e least-to-most prompting</li>
+<li>Implementação de chain-of-verification e self-consistency em prompts</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Engenharia de Prompt: criando prompts eficazes para IA Generativa (<a href="https://cursos.alura.com.br/course/engenharia-prompt-criando-prompts-eficazes-ia-generativa">https://cursos.alura.com.br/course/engenharia-prompt-criando-prompts-eficazes-ia-generativa</a>)</li>
+</ul>
+<h3>Soft Skills na era da IA: Como fortalecer metacompetências:</h3>
+<ul><li>Desenvolva inteligência emocional para gerir decisões e relações em contextos profissionais complexos.</li>
+<li>Aprimore a comunicação assertiva e a capacidade de dar e receber feedback construtivo.</li>
+<li>Pratique liderança situacional e estratégias de colaboração em equipes multidisciplinares.</li>
+<li>Utilize métodos de ideação e criatividade, como o Duplo Diamante, para gerar soluções originais.</li>
+<li>Adote práticas de aprendizagem contínua e metacompetências para aumentar resiliência e relevância profissional.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Soft Skills na era da IA: Como fortalecer metacompetências (<a href="https://cursos.alura.com.br/course/softskills-era-ia-fortalecer-metacompetencias">https://cursos.alura.com.br/course/softskills-era-ia-fortalecer-metacompetencias</a>)</li>
+</ul>
+<h3>Empreendendo com IA: da ideação ao modelo de negócio:</h3>
+<ul><li>Aplique metodologias colaborativas como co-design e o modelo do duplo diamante para compreender e definir as demandas dos usuários.</li>
+<li>Transforme dados não estruturados em insights valiosos por meio de técnicas de ciência de dados e machine learning.</li>
+<li>Valide hipóteses e reduza riscos utilizando ferramentas de priorização como a matriz de impacto e esforço e a votação com Fibonacci.</li>
+<li>Implemente soluções de visão computacional e deep learning para análise e interpretação de dados complexos.</li>
+<li>Integre soluções SaaS para garantir escalabilidade e operacionalização de produtos e serviços baseados em IA.</li>
+<li>Envolva stakeholders em todas as etapas e estruture modelos de negócio inovadores com o Business Model Canvas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Empreendendo com IA: da ideação ao modelo de negócio (<a href="https://cursos.alura.com.br/course/empreendendo-ia-da-ideacao-modelo-negocio">https://cursos.alura.com.br/course/empreendendo-ia-da-ideacao-modelo-negocio</a>)</li>
+</ul>
+<h3>IA aplicada a Produto: estratégias e soluções digitais:</h3>
+<ul><li>Compreenda a integração entre problema, dados, inteligência artificial e experiência do usuário.</li>
+<li>Identifique e valide hipóteses com metodologias como os cinco porquês e o Grand Tour.</li>
+<li>Utilize ferramentas de prototipagem para simular funcionalidades de IA.</li>
+<li>Estruture business cases que conectem indicadores de IA aos objetivos de produto e negócio.</li>
+<li>Monitore sistemas por meio de feedback loops e análise de métricas para aprimorar soluções digitais.</li>
+<li>Aplique práticas de ética e governança no tratamento de dados sensíveis.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> IA aplicada a Produto: estratégias e soluções digitais (<a href="https://cursos.alura.com.br/course/jornada-ia-discovery">https://cursos.alura.com.br/course/jornada-ia-discovery</a>)</li>
+</ul>
+<h3>Inteligência artificial e personas: acelerando o processo de criação:</h3>
+<ul><li>Compreenda os fundamentos de inteligência artificial (IA) e sua aplicação na construção de personas</li>
+<li>Entenda como a IA pode otimizar a coleta de dados qualitativos e quantitativos</li>
+<li>Desenvolva habilidades para usar ferramentas de análise de dados com IA, identifique padrões nos dados, mapeie clusters e defina o Perfil do Cliente Ideal (ICP)</li>
+<li>Aplique IA para criar personas eficazes, utilizando ChatGPT e MidJourney</li>
+<li>Conheça ferramentas que podem otimizar a criação de relatórios acionáveis com casos de uso para as personas criadas</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Inteligência artificial e personas: acelerando o processo de criação (<a href="https://cursos.alura.com.br/course/inteligencia-artificial-personas-acelerando-processo-criacao">https://cursos.alura.com.br/course/inteligencia-artificial-personas-acelerando-processo-criacao</a>)</li>
+</ul>
+<h3>Product Design: condução e análise de pesquisas com Maze e IA:</h3>
+<ul><li>Identifique o público-alvo e formule hipóteses de pesquisa baseadas em dados.</li>
+<li>Projete entrevistas e testes de usabilidade remotos aplicando técnicas de questionamento e gravação para revisitar informações.</li>
+<li>Elabore questionários quantitativos.</li>
+<li>Analise e cruze dados qualitativos e quantitativos para transformar evidências em insights acionáveis.</li>
+<li>Aplique ferramentas de IA para apoiar transcrição, síntese, tabulação e documentação dos resultados de pesquisa.</li>
+<li>Integre protótipos do Figma às sessões de teste e traduza descobertas em recomendações concretas para produto.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Product Design: condução e análise de pesquisas com Maze e IA (<a href="https://cursos.alura.com.br/course/pesquisas-testes-ia-maze">https://cursos.alura.com.br/course/pesquisas-testes-ia-maze</a>)</li>
+</ul>
+<h3>UX Research: automação e análise de dados com IA:</h3>
+<ul><li>Colete e integre dados de diferentes áreas para criar uma base única de análise.</li>
+<li>Automatize fluxos de captura com n8n para manter dados atualizados e consistentes.</li>
+<li>Desenvolva prompts e frameworks para obter análises mais precisas com Gemini e outras IAs.</li>
+<li>Cruze dados qualitativos e quantitativos no NotebookLM para validar hipóteses.</li>
+<li>Transforme insights em recomendações e relatórios personalizados para times de UX e negócios.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> UX Research: automação e análise de dados com IA (<a href="https://cursos.alura.com.br/course/automacao-analise-dados-ia">https://cursos.alura.com.br/course/automacao-analise-dados-ia</a>)</li>
+</ul>
+<h3>Dashboards e apresentações: comunicar insights com IA e pesquisa UX:</h3>
+<ul><li>Converta dados de pesquisa tabulados em visualizações acionáveis direcionadas a stakeholders.</li>
+<li>Aplique técnicas de UX research para priorizar e selecionar o que realmente importa na apresentação.</li>
+<li>Crie dashboards interativos em HTML com apoio de IA para acompanhamento de métricas.</li>
+<li>Elabore narrativas e slides executivos adaptados a diferentes audiências usando matrizes de impacto e mapeamento de público.</li>
+<li>Incorpore insights gerados por IA para enriquecer recomendações de priorização e tomadas de decisão.</li>
+<li>Itere e refine dashboards com base em feedbacks e métricas de acompanhamento para melhorar a comunicação dos dados.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Dashboards e apresentações: comunicar insights com IA e pesquisa UX (<a href="https://cursos.alura.com.br/course/insights-relatorios-ia">https://cursos.alura.com.br/course/insights-relatorios-ia</a>)</li>
+</ul>
+<h3>Claude e Lovable: do problema ao protótipo funcional:</h3>
+<ul><li>Identifique e priorize pontos de fricção no funil de checkout com base em dados e pesquisas.</li>
+<li>Transforme entrevistas, métricas e screenshots de concorrentes em insights acionáveis e personas detalhadas.</li>
+<li>Projete wireframes e protótipos navegáveis que respondam às necessidades do usuário e do negócio.</li>
+<li>Utilize ferramentas de IA para acelerar a geração de documentação, microcopy e iterações de design.</li>
+<li>Implemente padrões de interface e tokens de design system para garantir consistência e handoff eficiente.</li>
+<li>Avalie resultados por meio de métricas de diagnóstico visual, benchmarking e testes de usabilidade.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Claude e Lovable: do problema ao protótipo funcional (<a href="https://cursos.alura.com.br/course/claude-lovable-problema-prototipo">https://cursos.alura.com.br/course/claude-lovable-problema-prototipo</a>)</li>
+</ul>
+<h2>Nivel 2</h2>
+<h3>UX/UI Design: Acelerando processos criativos com IA:</h3>
+<ul><li>Transforme ideias em soluções digitais mais rapidamente</li>
+<li>Aprenda a usar IA na ideação e validação de produtos</li>
+<li>Descubra como IA pode apoiar decisões de design</li>
+<li>Explore novas formas de criar experiências digitais</li>
+<li>Aprenda fluxos modernos de criação com IA</li>
+<li>Utilize IA para otimizar etapas do processo de UX</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> UX/UI Design: Acelerando processos criativos com IA (<a href="https://cursos.alura.com.br/course/estrategia-criacao-prototipacao-ia">https://cursos.alura.com.br/course/estrategia-criacao-prototipacao-ia</a>)</li>
+</ul>
+<h3>UX/UI Design: Entregando produtos digitais com IA:</h3>
+<ul><li>Entenda como evoluir interfaces com apoio de IA</li>
+<li>Documente decisões e componentes de forma mais eficiente</li>
+<li>Melhore a comunicação entre design, produto e tecnologia</li>
+<li>Descubra como otimizar produtos digitais continuamente</li>
+<li>Use IA para apoiar fluxos de UX/UI Design</li>
+<li>Aprenda a acompanhar a evolução de um produto após a entrega</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> UX/UI Design: Entregando produtos digitais com IA (<a href="https://cursos.alura.com.br/course/uxui-design-implementacao-handoff-otimizacao">https://cursos.alura.com.br/course/uxui-design-implementacao-handoff-otimizacao</a>)</li>
+</ul>
+<h3>Lovable: criação de aplicações web com IA:</h3>
+<ul><li>Prototipe aplicações web no Lovable, planejando antes de construir para controlar escopo e créditos.</li>
+<li>Conecte o Figma ao Lovable via MCP para aplicar o design e a identidade visual do projeto.</li>
+<li>Integre o Supabase para guardar dados e manter as regras de negócio no back-end.</li>
+<li>Estruture base de conhecimento e skills para guiar a IA em projetos que crescem.</li>
+<li>Versione o código no GitHub e teste o fluxo de reserva antes de publicar.</li>
+<li>Publique a aplicação com domínio próprio e otimize SEO e busca por IA com sitemap.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Lovable: criação de aplicações web com IA (<a href="https://cursos.alura.com.br/course/lovable-criacao-de-aplicacoes-web-com-ia">https://cursos.alura.com.br/course/lovable-criacao-de-aplicacoes-web-com-ia</a>)</li>
+</ul>
+<h3>Figma: Construindo um produto com IA e MCP:</h3>
+<ul><li>Converta protótipos do Figma em páginas HTML/CSS aplicando o MCP e agentes de IA.</li>
+<li>Estruture interfaces responsivas usando auto layout, grids e variáveis de estilo.</li>
+<li>Exporte e integre ícones SVG, bibliotecas de ícones e fontes para aprimorar o visual do projeto.</li>
+<li>Defina e aplique tokens e variáveis globais de CSS para garantir consistência visual.</li>
+<li>Aproveite recursos do VS Code e assistentes de IA para automatizar a criação de componentes e estilos.</li>
+<li>Integre o projeto ao GitHub para versionamento e publicação colaborativa.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Figma: Construindo um produto com IA e MCP (<a href="https://cursos.alura.com.br/course/figma-construindo-produto-ia-mcp">https://cursos.alura.com.br/course/figma-construindo-produto-ia-mcp</a>)</li>
+</ul>
+<h3>Figma Code to canvas: Protótipo de alta fidelidade com IA:</h3>
+<ul><li>Converta layouts do Figma em componentes React reutilizáveis a partir de prompts e geração de código.</li>
+<li>Crie prompts estruturados em Markdown e JSON para ajustar respostas do Codex e outras IAs.</li>
+<li>Automatize a criação de variantes, tokens e regras de nomenclatura por meio de workflows e automações.</li>
+<li>Avalie e melhore a acessibilidade e a performance de interfaces com o apoio da IA.</li>
+<li>Integre a IA ao fluxo de desenvolvimento (editores e ferramentas em nuvem) para gerar e refinar implementações.</li>
+<li>Documente e organize componentes e tokens seguindo boas práticas de design system.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Figma Code to canvas: Protótipo de alta fidelidade com IA (<a href="https://cursos.alura.com.br/course/figma-code-to-canvas">https://cursos.alura.com.br/course/figma-code-to-canvas</a>)</li>
+</ul>
+<h3>Design system: Handoff e documentação com IA:</h3>
+<ul><li>Documente tokens de design: cores, tipografia, espaçamentos e elevações</li>
+<li>Automatize a geração de especificações e handoffs a partir do Figma usando integrações com IA para reduzir tarefas manuais.</li>
+<li>Estruture guidelines e exemplos Do&#39;s and Don&#39;ts, incluindo cenários em Gherkin para facilitar testes e comunicação entre times.</li>
+<li>Crie documentação interativa no Storybook com componentes exemplificados e foco em acessibilidade.</li>
+<li>Integre definições do design system com o fluxo de desenvolvimento, alinhando componentes, exemplos e código em ferramentas como VS Code.</li>
+<li>Valide a consistência visual e comportamental dos componentes para assegurar que a implementação reflita o design proposto.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Design system: Handoff e documentação com IA (<a href="https://cursos.alura.com.br/course/handoff-documentacao-ia">https://cursos.alura.com.br/course/handoff-documentacao-ia</a>)</li>
+</ul>
+<h3>Figma: criação de ferramentas de design e plugins com IA:</h3>
+<ul><li>Defina e valide problemas de design e escopos do plugin com base em dados e pesquisa.</li>
+<li>Desenvolva prompts eficazes para a automação de tarefas e geração de requisitos com IA.</li>
+<li>Projete funcionalidades que verifiquem heurísticas de usabilidade e critérios de acessibilidade em arquivos Figma.</li>
+<li>Integre agentes que detectem, reportem e proponham correções automáticas em projetos Figma.</li>
+<li>Gere documentação de requisitos e relatórios de qualidade com apoio da inteligência artificial.</li>
+<li>Publique e monitore a evolução do plugin aplicando testes, análise de erros e estratégia de melhoria contínua.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Figma: criação de ferramentas de design e plugins com IA (<a href="https://cursos.alura.com.br/course/cursor-figma-crie-ferramentas-design">https://cursos.alura.com.br/course/cursor-figma-crie-ferramentas-design</a>)</li>
+</ul>
+<h2>Nivel 3</h2>
+<h3>Microsoft Clarity: análise do comportamento de usuários com IA:</h3>
+<ul><li>Analise mapas de calor para identificar áreas de maior interação e fricção.</li>
+<li>Interprete gravações de sessões para detectar padrões de navegação e pontos de abandono.</li>
+<li>Crie e compare funis de conversão para avaliar desempenho entre páginas e segmentos.</li>
+<li>Aplique filtros por data, dispositivo e segmento para segmentar comportamentos relevantes.</li>
+<li>Integre insights gerados por IA para priorizar hipóteses de otimização.</li>
+<li>Documente descobertas, hipóteses e recomendações no Notion para apoio à tomada de decisão.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Microsoft Clarity: análise do comportamento de usuários com IA (<a href="https://cursos.alura.com.br/course/analise-comportamental-microsoft-clarity">https://cursos.alura.com.br/course/analise-comportamental-microsoft-clarity</a>)</li>
+</ul>
+<h3>Google Analytics 4: extrair insights e configurar eventos:</h3>
+<ul><li>Configure conta, propriedades e fluxos de dados no GA4 para capturar interações relevantes do site.</li>
+<li>Crie e customize eventos e parâmetros para mensurar comportamentos específicos de usuários.</li>
+<li>Utilize o Google Tag Manager para implantar, depurar e validar tags sem alterar o código-fonte.</li>
+<li>Monte relatórios e dashboards personalizados para acompanhar métricas, KPIs e desempenho de campanhas.</li>
+<li>Analise funis e caminhos de navegação para identificar pontos de queda e oportunidades de otimização.</li>
+<li>Interprete comparativos de período e segmente públicos para tomar decisões orientadas por dados.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Google Analytics 4: extrair insights e configurar eventos (<a href="https://cursos.alura.com.br/course/mensurando-resultados-GA4">https://cursos.alura.com.br/course/mensurando-resultados-GA4</a>)</li>
+</ul>
+<h3>Google Tag Manager: implementação e otimização de rastreamento digital:</h3>
+<ul><li>Estruture e gerencie contas e containers no Google Tag Manager.</li>
+<li>Crie tags, gatilhos e variáveis de maneira organizada.</li>
+<li>Utilize ferramentas de diagnóstico para validar implementações.</li>
+<li>Integre plataformas como Google Analytics 4, Google Ads e Meta Ads.</li>
+<li>Aplique técnicas avançadas, como regex e inteligência artificial, para personalização.</li>
+<li>Implemente tracking Server Side para otimizar performance e segurança.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Google Tag Manager: implementação e otimização de rastreamento digital (<a href="https://cursos.alura.com.br/course/google-tag-manager-rastreando-coletando-dados">https://cursos.alura.com.br/course/google-tag-manager-rastreando-coletando-dados</a>)</li>
+</ul>
+<h3>Excel: domine o editor de planilhas:</h3>
+<ul><li>Identifique o que é uma planilha ou uma pasta de trabalho</li>
+<li>Conheça as funcionalidades básicas do Microsoft Excel</li>
+<li>Aprenda a fazer cálculos simples em uma planilha</li>
+<li>Inicie o uso de gráficos em suas planilhas</li>
+<li>Saiba como imprimir ou compartilhar pastas de trabalho</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Excel: domine o editor de planilhas (<a href="https://cursos.alura.com.br/course/excel-domine-editor-planilhas">https://cursos.alura.com.br/course/excel-domine-editor-planilhas</a>)</li>
+</ul>
+<h3>Power BI Desktop: construindo meu primeiro dashboard:</h3>
+<ul><li>Entenda o conceito de Business Intelligence</li>
+<li>Instale a ferramenta Power BI desktop</li>
+<li>Importe dados de diferentes formatos e realize o tratamento deles no Power Query</li>
+<li>Crie colunas, cálculos e medidas</li>
+<li>Crie e utilize gráficos e visuais</li>
+<li>Monte e estruture um Dashboard</li>
+<li>Publique o seu Dashboard na web</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Power BI Desktop: construindo meu primeiro dashboard (<a href="https://cursos.alura.com.br/course/power-bi-desktop-construindo-meu-primeiro-dashboard">https://cursos.alura.com.br/course/power-bi-desktop-construindo-meu-primeiro-dashboard</a>)</li>
+</ul>
+<h2>Habilidade Auxiliar: Front-end e acessibilidade</h2>
+<h3>HTML - Fundamentos:</h3>
+<ul><li>HTML é uma linguagem de marcação que define a estrutura do seu conteúdo. HTML consiste em uma série de elementos que você usa para mostrar algo de uma determinada maneira ou agir de uma certo modo. As tags podem criar um hiperlink de uma palavra ou imagem para outro lugar, podem colocar palavras em itálico, podem aumentar ou diminuir a fonte e assim por diante.</li>
+<li>Aprender quais tags são necessárias para um HTML básico</li>
+<li>Criar um parágrafo de texto</li>
+<li>Exibir uma imagem</li>
+<li>Conhecer a diferença entre &#39;h1&#39;, &#39;h2&#39;, &#39;h3&#39;, etc</li>
+<li>Criar um texto com hyperlink</li>
+<li>Criar um formulário com campos relevantes</li>
+<li>Criar uma lista de itens ordenada ou não ordenada</li>
+<li>Criar uma lista de itens dentro de uma lista suspensa (dropdown list)</li>
+<li>Conectar com um arquivo de CSS</li>
+<li>Criar uma tabela</li>
+<li>Adicionar IDs e classes</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> MDN Web Docs: HTML básico (<a href="https://developer.mozilla.org/pt-BR/docs/Learn/Getting_started_with_the_web/HTML_basics">https://developer.mozilla.org/pt-BR/docs/Learn/Getting_started_with_the_web/HTML_basics</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Rafaella Ballerini: 5 MINUTOS DE HTML PARA INICIAR EM PROGRAMAÇÃO! (<a href="https://www.youtube.com/watch?v=3oSIqIqzN3M">https://www.youtube.com/watch?v=3oSIqIqzN3M</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Rafaella Ballerini: LANDING PAGE COM HTML e CSS! (<a href="https://www.youtube.com/watch?v=llF6vD-RljE">https://www.youtube.com/watch?v=llF6vD-RljE</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Rafaella Ballerini: FORMULÁRIOS COM HTML e CSS! (<a href="https://www.youtube.com/watch?v=wwqOJ2o84S4">https://www.youtube.com/watch?v=wwqOJ2o84S4</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> HTML: o que é, a importância para a Web, como aprender e um Guia para iniciantes (<a href="https://www.alura.com.br/artigos/html">https://www.alura.com.br/artigos/html</a>)</li>
+<li><code data-kind="alura+">Alura+</code> Alura+: Fazendo deploy de um projeto na Vercel (<a href="https://cursos.alura.com.br/extra/alura-mais/fazendo-deploy-de-um-projeto-na-vercel-c9239">https://cursos.alura.com.br/extra/alura-mais/fazendo-deploy-de-um-projeto-na-vercel-c9239</a>)</li>
+<li><code data-kind="artigo">Artigo</code> HTML, CSS e Javascript, quais as diferenças? (<a href="https://www.alura.com.br/artigos/html-css-e-js-definicoes">https://www.alura.com.br/artigos/html-css-e-js-definicoes</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação HTML e CSS (<a href="https://www.alura.com.br/formacao-html-e-css">https://www.alura.com.br/formacao-html-e-css</a>)</li>
+<li><code data-kind="curso">Curso</code> Apostila: Desenvolvimento Web com HTML, CSS e JavaScript (<a href="https://www.alura.com.br/apostila-html-css-javascript">https://www.alura.com.br/apostila-html-css-javascript</a>)</li>
+<li><code data-kind="desafio">Desafio</code> 7 Days of Code: HTML e CSS (<a href="https://7daysofcode.io/matricula/html-css">https://7daysofcode.io/matricula/html-css</a>)</li>
+</ul>
+<h3>CSS - Fundamentos:</h3>
+<ul><li>Cascading Style Sheets (CSS) é uma linguagem usada para descrever a apresentação de um documento escrito em uma linguagem de marcação como HTML ou XML. CSS pode ser usado para estilos de texto de documentos muito básicos — por exemplo, para alterar a cor e o tamanho de títulos e links. Ele pode ser usado para criar um layout — por exemplo, transformar uma única coluna de texto em um layout com uma área de conteúdo principal e uma barra lateral para informações relacionadas. Pode até ser usado para efeitos como animações.</li>
+<li>Aprender a estrutura visual de uma página, com &#39;margin&#39; e &#39;padding&#39;</li>
+<li>Estabelecer o tamanho com &#39;width&#39; e &#39;height&#39;</li>
+<li>Aprender sobre a posição de um elemento (&#39;static&#39;, &#39;relative&#39; ou &#39;absolute)</li>
+<li>Aprender sobre o &#39;display&#39; de exibição de um elemento (&#39;block&#39;, &#39;inline&#39;, &#39;inline-block&#39;)</li>
+<li>Aprender a posicionar imagens em relação ao texto</li>
+<li>Aprender sobre alinhamento</li>
+<li>Aprender sobre estilo de fontes</li>
+<li>Aprender as diferenças e vantagens de usar as diferentes unidades de medida em CSS (%, relativas, etc)</li>
+<li>Conectar com os elementos (IDs, classes) de um arquivo HTML</li>
+<li>Alterar características de um elemento quando o mouse passar por cima dele (&#39;hover&#39;)</li>
+<li>Aprender box-sizing</li>
+<li>Aprender Flexbox</li>
+<li>Aprender Grid</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> MDN Web Docs: Iniciando com CSS (<a href="https://developer.mozilla.org/pt-BR/docs/Learn/CSS/First_steps/Getting_started">https://developer.mozilla.org/pt-BR/docs/Learn/CSS/First_steps/Getting_started</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: Seletores (<a href="https://developer.mozilla.org/pt-BR/docs/Learn/CSS/Building_blocks/Selectors">https://developer.mozilla.org/pt-BR/docs/Learn/CSS/Building_blocks/Selectors</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: Cascata e herança (<a href="https://developer.mozilla.org/pt-BR/docs/Learn/CSS/Building_blocks/Cascade_and_inheritance">https://developer.mozilla.org/pt-BR/docs/Learn/CSS/Building_blocks/Cascade_and_inheritance</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: Propriedade &#39;display&#39; (<a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/display">https://developer.mozilla.org/pt-BR/docs/Web/CSS/display</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: Conceitos básicos de Flexbox (<a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Flexible_Box_Layout/Basic_Concepts_of_Flexbox">https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Flexible_Box_Layout/Basic_Concepts_of_Flexbox</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: Grid Layout (<a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout">https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Entendendo CSS: Display Inline, Block e Inline-Block (<a href="https://dev.to/sucodelarangela/entendendo-css-display-inline-block-e-inline-block-lic">https://dev.to/sucodelarangela/entendendo-css-display-inline-block-e-inline-block-lic</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Entendendo CSS: Pseudo-Classes e Pseudo-Elementos (<a href="https://dev.to/sucodelarangela/entendendo-css-pseudo-classes-e-pseudo-elementos-b83">https://dev.to/sucodelarangela/entendendo-css-pseudo-classes-e-pseudo-elementos-b83</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Como aplicar opacidade em background-image sem afetar textos (<a href="https://dev.to/sucodelarangela/como-aplicar-opacidade-em-background-image-sem-afetar-textos-31fj">https://dev.to/sucodelarangela/como-aplicar-opacidade-em-background-image-sem-afetar-textos-31fj</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Rafaella Ballerini: O QUE É CSS? (<a href="https://www.youtube.com/watch?v=LWU2OR19ZG4">https://www.youtube.com/watch?v=LWU2OR19ZG4</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Rafaella Ballerini: FLEXBOX CSS! Como posicionar elementos na página web - parte 1 (<a href="https://www.youtube.com/watch?v=KbjLtEgmZ_E">https://www.youtube.com/watch?v=KbjLtEgmZ_E</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Rafaella Ballerini: FLEXBOX CSS! Como posicionar elementos na página web - parte 2 (<a href="https://www.youtube.com/watch?v=hjz6ezV9_uc">https://www.youtube.com/watch?v=hjz6ezV9_uc</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Matheus Castiglioni: Arquitetura CSS - BEM (<a href="https://www.youtube.com/watch?v=yKPXW9aSxQI">https://www.youtube.com/watch?v=yKPXW9aSxQI</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Matheus Castiglioni: CSS Grid Layout (<a href="https://www.youtube.com/watch?v=HBlBNAtFcdw">https://www.youtube.com/watch?v=HBlBNAtFcdw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mario Souto - Dev Soutinho: Como centralizar no CSS (<a href="https://www.youtube.com/watch?v=Cu-HP-gvggg">https://www.youtube.com/watch?v=Cu-HP-gvggg</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="podcast">Podcast</code> Hipster 09 - CSS: Cansei de Ser Simples (<a href="https://www.hipsters.tech/css-cansei-de-ser-simples-hipsters-09/">https://www.hipsters.tech/css-cansei-de-ser-simples-hipsters-09/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> CSS: o que é, como usar no HTML e um Guia para iniciar (<a href="https://www.alura.com.br/artigos/css">https://www.alura.com.br/artigos/css</a>)</li>
+<li><code data-kind="artigo">Artigo</code> HTML, CSS e Javascript, quais as diferenças? (<a href="https://www.alura.com.br/artigos/html-css-e-js-definicoes">https://www.alura.com.br/artigos/html-css-e-js-definicoes</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Guia de unidades no CSS (<a href="https://www.alura.com.br/artigos/guia-de-unidades-no-css">https://www.alura.com.br/artigos/guia-de-unidades-no-css</a>)</li>
+<li><code data-kind="artigo">Artigo</code> CSS: Guia do Flexbox (<a href="https://www.alura.com.br/artigos/css-guia-do-flexbox">https://www.alura.com.br/artigos/css-guia-do-flexbox</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Como fazer Grids e a Responsividade na Web (<a href="https://www.alura.com.br/artigos/como-fazer-grids-e-a-responsividade-na-web">https://www.alura.com.br/artigos/como-fazer-grids-e-a-responsividade-na-web</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Como criar animações incríveis com CSS (<a href="https://www.alura.com.br/artigos/animacoes-com-css">https://www.alura.com.br/artigos/animacoes-com-css</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Houdini CSS: um jeito mágico de criar estilos personalizados (<a href="https://www.alura.com.br/artigos/houdini-css">https://www.alura.com.br/artigos/houdini-css</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: CSS FlexBox: Dicas para começar (<a href="https://www.youtube.com/watch?v=326-B1avuYo">https://www.youtube.com/watch?v=326-B1avuYo</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Box Model e Sizing no CSS (<a href="https://www.youtube.com/watch?v=qcNUxyOWXIw">https://www.youtube.com/watch?v=qcNUxyOWXIw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Curso de HTML5 e CSS3 (<a href="https://www.youtube.com/watch?v=78AyiuxYceg">https://www.youtube.com/watch?v=78AyiuxYceg</a>)</li>
+<li><code data-kind="curso">Curso</code> Apostila: Desenvolvimento Web com HTML, CSS e JavaScript (<a href="https://www.alura.com.br/apostila-html-css-javascript">https://www.alura.com.br/apostila-html-css-javascript</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação HTML e CSS (<a href="https://www.alura.com.br/formacao-html-e-css">https://www.alura.com.br/formacao-html-e-css</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação CSS: aprofunde em estilos (<a href="https://cursos.alura.com.br/formacao-css-estilos">https://cursos.alura.com.br/formacao-css-estilos</a>)</li>
+<li><code data-kind="curso">Curso</code> HTML e CSS: responsividade com mobile-first (<a href="https://www.alura.com.br/curso-online-html-css-responsividade-mobile-first">https://www.alura.com.br/curso-online-html-css-responsividade-mobile-first</a>)</li>
+<li><code data-kind="curso">Curso</code> CSS: cursos para transformar designs com Grid, Flexbox e Sass (<a href="https://cursos.alura.com.br/formacao-css-cursos-transformar-designs-grid-flexbox-sass">https://cursos.alura.com.br/formacao-css-cursos-transformar-designs-grid-flexbox-sass</a>)</li>
+<li><code data-kind="desafio">Desafio</code> 7 Days of Code: HTML e CSS (<a href="https://7daysofcode.io/matricula/html-css">https://7daysofcode.io/matricula/html-css</a>)</li>
+<li><code data-kind="desafio">Desafio</code> 7 Days of Code: Responsividade (<a href="https://7daysofcode.io/matricula/responsividade">https://7daysofcode.io/matricula/responsividade</a>)</li>
+</ul>
+<h3>Design Responsivo:</h3>
+<ul><li>Ajustar suas páginas para o tamanho da tela do usuário</li>
+<li>Media queries</li>
+<li>Conhecer o conceito de Mobile first</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Design responsivo para leigos (<a href="https://medium.com/neworder/design-responsivo-para-leigos-888c9d0dfdaf">https://medium.com/neworder/design-responsivo-para-leigos-888c9d0dfdaf</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Entendendo as diferenças entre design responsivo, adaptativo e mobile-first (<a href="https://medium.com/@fnandaleite/entendendo-as-diferen%C3%A7as-entre-design-responsivo-adaptativo-e-mobile-first-ea3c61fc9181">https://medium.com/@fnandaleite/entendendo-as-diferen%C3%A7as-entre-design-responsivo-adaptativo-e-mobile-first-ea3c61fc9181</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Web Design Responsivo — O Que É e Como Usá-lo (<a href="https://medium.com/@carlosverza/web-design-responsivo-o-que-%C3%A9-e-como-us%C3%A1-lo-12477b168fc7">https://medium.com/@carlosverza/web-design-responsivo-o-que-%C3%A9-e-como-us%C3%A1-lo-12477b168fc7</a>)</li>
+<li><code data-kind="youtube">YouTube</code> MobGeek: O que é Design Responsivo? (<a href="https://www.youtube.com/watch?v=WXfYtneJZzI">https://www.youtube.com/watch?v=WXfYtneJZzI</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Ralf Lima: Mobile First e Desktop First (<a href="https://www.youtube.com/watch?v=oqggJTC3_vA">https://www.youtube.com/watch?v=oqggJTC3_vA</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Como fazer Grids e a Responsividade na Web (<a href="https://www.alura.com.br/artigos/como-fazer-grids-e-a-responsividade-na-web">https://www.alura.com.br/artigos/como-fazer-grids-e-a-responsividade-na-web</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Layouts Responsivos: trabalhando com layouts mobile (<a href="https://www.alura.com.br/curso-online-mobile-first-layouts-responsivos">https://www.alura.com.br/curso-online-mobile-first-layouts-responsivos</a>)</li>
+<li><code data-kind="curso">Curso</code> HTML e CSS: responsividade com mobile-first (<a href="https://www.alura.com.br/curso-online-html-css-responsividade-mobile-first">https://www.alura.com.br/curso-online-html-css-responsividade-mobile-first</a>)</li>
+<li><code data-kind="desafio">Desafio</code> 7 Days of Code: Responsividade (<a href="https://7daysofcode.io/matricula/responsividade">https://7daysofcode.io/matricula/responsividade</a>)</li>
+</ul>
+<h3>JavaScript - Fundamentos:</h3>
+<ul><li>JavaScript é a linguagem de programação mais popular do mundo e é uma das principais tecnologias da World Wide Web, juntamente com HTML e CSS. Ela possui tipagem dinâmica, orientação a objetos baseada em protótipos e funções de primeira classe. Ela é multi-paradigma e suporta estilos de programação orientados a eventos, funcionais e imperativos.</li>
+<li>Conhecer os tipos primitivos</li>
+<li>Declarar variáveis, considerando a diferença entre &#39;var&#39;, &#39;let&#39; e &#39;const&#39;</li>
+<li>Usar estruturas condicionais (&#39;if&#39;, &#39;else&#39;)</li>
+<li>Conhecer os operadores de atribuição e comparação (&#39;=&#39;, &#39;==&#39;, &#39;===&#39;)</li>
+<li>Usar estruturas de repetição e laços (&#39;while&#39;, &#39;for&#39;)</li>
+<li>Usar funções, passando parâmetros e argumentos</li>
+<li>Manipular arrays e listas</li>
+<li>Aprender o conceito de Orientação a Objetos</li>
+<li>Fazer um CRUD</li>
+<li>Obter dados de uma API</li>
+<li>Fazer chamadas assíncronas usando &#39;Async/Await&#39;, &#39;Promise&#39;, etc</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> MDN Web Docs: Um primeiro mergulho no JavaScript (<a href="https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/First_steps">https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/First_steps</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: Trabalhando com texto — strings em JavaScript (<a href="https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/First_steps/Strings">https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/First_steps/Strings</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: if...else (<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Statements/if...else">https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Statements/if...else</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: while (<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Statements/while">https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Statements/while</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: for (<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Statements/for">https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Statements/for</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: Arrays (<a href="https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/First_steps/Arrays">https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/First_steps/Arrays</a>)</li>
+<li><code data-kind="site">Site</code> MDN Web Docs: Template strings (<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Template_literals">https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Template_literals</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Definindo Funções em Javascript (<a href="https://blog.matheuscastiglioni.com.br/definindo-funcoes-em-javascript/">https://blog.matheuscastiglioni.com.br/definindo-funcoes-em-javascript/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mario Souto - Dev Soutinho: Como manipular arrays e objetos em JavaScript (<a href="https://www.youtube.com/watch?v=yS7AcF-xRUg">https://www.youtube.com/watch?v=yS7AcF-xRUg</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Marco Bruno: O que é Json e como criar um objeto (<a href="https://www.youtube.com/watch?v=oCY5YEEjlwE">https://www.youtube.com/watch?v=oCY5YEEjlwE</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mario Souto - Dev Soutinho: Como usar Async/Await? Promises no JavaScript? (<a href="https://www.youtube.com/watch?v=q28lfkBd9F4">https://www.youtube.com/watch?v=q28lfkBd9F4</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mario Souto - Dev Soutinho: Como pegar dados de uma API? Como fazer AJAX? | Pegando dados de serviços via JavaScript (<a href="https://www.youtube.com/watch?v=85vJXFpXLQw">https://www.youtube.com/watch?v=85vJXFpXLQw</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> JavaScript: o que é, como aprender e um Guia da linguagem mais popular do mundo (<a href="https://www.alura.com.br/artigos/javascript/">https://www.alura.com.br/artigos/javascript/</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipster 38 - O Reino encantado do JavaScript (<a href="https://www.hipsters.tech/o-reino-encantado-do-javascript-hipsters-38/">https://www.hipsters.tech/o-reino-encantado-do-javascript-hipsters-38/</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipster 169 - JavaScript: manual de sobrevivência 2020 (<a href="https://www.hipsters.tech/javascript-manual-de-sobrevivencia-2020-hipsters-169/">https://www.hipsters.tech/javascript-manual-de-sobrevivencia-2020-hipsters-169/</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipster 236 - Evolução do JavaScript (<a href="https://www.hipsters.tech/evolucao-do-javascript-hipsters-ponto-tech-236/">https://www.hipsters.tech/evolucao-do-javascript-hipsters-ponto-tech-236/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Strings com JavaScript: o que são e como manipulá-las (<a href="https://www.alura.com.br/artigos/strings-com-javascript-o-que-sao-e-como-manipular">https://www.alura.com.br/artigos/strings-com-javascript-o-que-sao-e-como-manipular</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Como utilizar operadores de comparação em Javascript (<a href="https://www.alura.com.br/artigos/operadores-matematicos-em-javascript">https://www.alura.com.br/artigos/operadores-matematicos-em-javascript</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Para que serve um Array? (<a href="https://www.alura.com.br/artigos/javascript-para-que-serve-array">https://www.alura.com.br/artigos/javascript-para-que-serve-array</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Quando usar forEach e map? (<a href="https://www.alura.com.br/artigos/javascript-quando-devo-usar-foreach-e-map">https://www.alura.com.br/artigos/javascript-quando-devo-usar-foreach-e-map</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Manipulação de array com map, filter e reduce (<a href="https://www.alura.com.br/artigos/manipulacao-de-array-com-map-filter-e-reduce">https://www.alura.com.br/artigos/manipulacao-de-array-com-map-filter-e-reduce</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Desenvolva aplicações Web com JavaScript (<a href="https://cursos.alura.com.br/formacao-javascript-front-end">https://cursos.alura.com.br/formacao-javascript-front-end</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: O que é JavaScript? (<a href="https://www.youtube.com/watch?v=NaVSbnnV75Q">https://www.youtube.com/watch?v=NaVSbnnV75Q</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Destructuring em JavaScript (<a href="https://www.youtube.com/watch?v=f8a-qwKC5yk">https://www.youtube.com/watch?v=f8a-qwKC5yk</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Classes x funções no Javascript (<a href="https://www.youtube.com/watch?v=iohhj-k9L6s">https://www.youtube.com/watch?v=iohhj-k9L6s</a>)</li>
+<li><code data-kind="desafio">Desafio</code> 7 Days of Code: JavaScript e DOM (<a href="https://7daysofcode.io/matricula/javascript-e-dom">https://7daysofcode.io/matricula/javascript-e-dom</a>)</li>
+<li><code data-kind="desafio">Desafio</code> 7 Days of Code: JavaScript e DOM com API (<a href="https://7daysofcode.io/matricula/javascript-e-dom-api">https://7daysofcode.io/matricula/javascript-e-dom-api</a>)</li>
+<li><code data-kind="desafio">Desafio</code> 7 Days of Code: JavaScript e DOM - Wordle (<a href="https://7daysofcode.io/matricula/javascript-e-dom-wordle">https://7daysofcode.io/matricula/javascript-e-dom-wordle</a>)</li>
+</ul>
+<h3>Git e GitHub - Fundamentos:</h3>
+<ul><li>Git é um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes com velocidade e eficiência.</li>
+<li>GitHub é um serviço de hospedagem para desenvolvimento de software e controle de versão usando Git.</li>
+<li>Criar um repositório</li>
+<li>Clonar um repositório</li>
+<li>Fazer commit, push e pull de e para o repositório</li>
+<li>Reverter um commit</li>
+<li>Criar branches e pul requests</li>
+<li>Lidar com merge e conflitos</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> GitHub Documentação (<a href="https://docs.github.com/pt">https://docs.github.com/pt</a>)</li>
+<li><code data-kind="site">Site</code> GitHub Pages Documentação (<a href="https://docs.github.com/pt/pages/getting-started-with-github-pages/about-github-pages">https://docs.github.com/pt/pages/getting-started-with-github-pages/about-github-pages</a>)</li>
+<li><code data-kind="site">Site</code> Git School - Visualizing Git (<a href="https://git-school.github.io/visualizing-git/">https://git-school.github.io/visualizing-git/</a>)</li>
+<li><code data-kind="site">Site</code> Dangit, Git!?! (<a href="https://dangitgit.com/">https://dangitgit.com/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Rafaella Ballerini: O que é Git e GitHub? - definição e conceitos importantes 1/2 (<a href="https://www.youtube.com/watch?v=DqTITcMq68k">https://www.youtube.com/watch?v=DqTITcMq68k</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Rafaella Ballerini: Como usar Git e GitHub na prática! - desde o primeiro commit até o pull request! 2/2 (<a href="https://www.youtube.com/watch?v=UBAX-13g8OM">https://www.youtube.com/watch?v=UBAX-13g8OM</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mario Souto - Dev Soutinho: Git: Entendendo de vez como funciona do melhor e mais visual jeito possível (<a href="https://www.youtube.com/watch?v=4-tfJ-ZyA0Q">https://www.youtube.com/watch?v=4-tfJ-ZyA0Q</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mario Souto - Dev Soutinho: Como colocar seu projeto no ar DE GRAÇA via GitHub! | Hospedagem com GitHub Pages (<a href="https://www.youtube.com/watch?v=BU-w2_Aae54">https://www.youtube.com/watch?v=BU-w2_Aae54</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CodandoTV(Rods) - 5 coisas que você precisa saber sobre Git (<a href="https://youtu.be/MqoqPzjQyCY?si=VI_mT8EowuemptmU">https://youtu.be/MqoqPzjQyCY?si=VI_mT8EowuemptmU</a>)</li>
+<li><code data-kind="youtube">YouTube</code> CodandoTV(Rods) - README de Sucesso: Transforme seu Projeto ou seu Perfil em Destaque no GitHub (<a href="https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A">https://youtu.be/v9ZM2PVzctM?si=49ah_HRPIwpSEX4A</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Git e Github: O que são, Como Configurar e Primeiros Passos (<a href="https://www.alura.com.br/artigos/o-que-e-git-github">https://www.alura.com.br/artigos/o-que-e-git-github</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Mais git com o hub: a linha de comando do Github (<a href="https://www.alura.com.br/artigos/github-na-linha-de-comando">https://www.alura.com.br/artigos/github-na-linha-de-comando</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters 184: Guia do Iniciante em Github (<a href="https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378">https://cursos.alura.com.br/extra/hipsterstech/guia-do-iniciante-em-github-hipsters-184-a378</a>)</li>
+<li><code data-kind="site">Site</code> GitHub: diferentes maneiras de compartilhar seu projeto (<a href="https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002">https://cursos.alura.com.br/extra/alura-mais/github-diferentes-maneiras-de-compartilhar-seu-projeto-c2002</a>)</li>
+<li><code data-kind="site">Site</code> Websérie: Git e Github para Sobrevivência (<a href="https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia">https://www.alura.com.br/webseries/git-e-github-para-sobrevivencia</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Hipsters 109: Git e Github (<a href="https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474">https://www.alura.com.br/podcast/hipsterstech-git-e-github-hipsters-109-a474</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Git e Github para Sobrevivência 01: Como o Git funciona? (<a href="https://www.youtube.com/watch?v=BAmvmaKQklQ">https://www.youtube.com/watch?v=BAmvmaKQklQ</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Git e GitHub: compartilhando e colaborando em projetos (<a href="https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos">https://cursos.alura.com.br/course/git-github-compartilhando-colaborando-projetos</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Git e GitHub: dominando controle de versão de código (<a href="https://cursos.alura.com.br/course/git-github-dominando-controle-versao-codigo">https://cursos.alura.com.br/course/git-github-dominando-controle-versao-codigo</a>)</li>
+<li><code data-kind="desafio">Desafio</code> 7 Days of Code: GitHub (<a href="https://7daysofcode.io/matricula/github">https://7daysofcode.io/matricula/github</a>)</li>
+</ul>
+<h3>Acessibilidade em UX:</h3>
+<ul><li>Capacitar profissionais a criar produtos digitais inclusivos, assegurando que todas as fases do desenvolvimento priorizem a acessibilidade.</li>
+<li>Aplicar as diretrizes WCAG (Web Content Accessibility Guidelines) para garantir conformidade com os padrões internacionais de acessibilidade.</li>
+<li>Conduzir pesquisas com um mindset inclusivo, garantindo que desde as primeiras etapas a acessibilidade seja considerada.</li>
+<li>Elaborar handoffs eficientes entre equipes, mantendo o foco na acessibilidade durante o desenvolvimento.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Web Content Accessibility Guidelines (<a href="https://www.w3.org/TR/WCAG21/">https://www.w3.org/TR/WCAG21/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Acessibilidade e UX Writing: como criar conteúdos inclusivos? (<a href="https://brasil.uxdesign.cc/acessibilidade-e-ux-writing-como-criar-conteudos-inclusivos-3bd123c83e68">https://brasil.uxdesign.cc/acessibilidade-e-ux-writing-como-criar-conteudos-inclusivos-3bd123c83e68</a>)</li>
+<li><code data-kind="artigo">Artigo</code> O UX Writing de Mãos Dadas com a Acessibilidade Digital (<a href="https://medium.com/uxmpretas/o-ux-writing-de-m%C3%A3os-dadas-com-a-acessibilidade-digital-50ec1944a9cf">https://medium.com/uxmpretas/o-ux-writing-de-m%C3%A3os-dadas-com-a-acessibilidade-digital-50ec1944a9cf</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Checklist de acessibilidade para UX Writing (<a href="https://brasil.uxdesign.cc/check-list-de-acessibilidade-para-ux-writing-c3f6f4d8b639">https://brasil.uxdesign.cc/check-list-de-acessibilidade-para-ux-writing-c3f6f4d8b639</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que são acessibilidade e tecnologias assistivas (<a href="https://www.alura.com.br/artigos/acessibilidade-tecnologias-assistivas">https://www.alura.com.br/artigos/acessibilidade-tecnologias-assistivas</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Design Universal, Acessível e Inclusivo são a mesma coisa? (<a href="https://www.alura.com.br/artigos/design-universal-acessivel-inclusivo-sao-a-mesma-coisa">https://www.alura.com.br/artigos/design-universal-acessivel-inclusivo-sao-a-mesma-coisa</a>)</li>
+<li><code data-kind="curso">Curso</code> Acessibilidade em UX: realizando pesquisas inclusivas (<a href="https://www.alura.com.br/curso-online-acessibilidade-ux-realizando-pesquisas-inclusivas">https://www.alura.com.br/curso-online-acessibilidade-ux-realizando-pesquisas-inclusivas</a>)</li>
+<li><code data-kind="conteúdo">Conteúdo</code> O poder da acessibilidade com Alura Para Empresas e Itaú | Versão com Audiodescrição (<a href="https://www.youtube.com/watch?v=rZuKdOaXbR0">https://www.youtube.com/watch?v=rZuKdOaXbR0</a>)</li>
+</ul>
+<h2>Habilidade Auxiliar: Produto, negócio e conteúdo</h2>
+<h3>Gestão de Produtos - Fundamentos:</h3>
+<ul><li>Gestão de Produtos é o processo de desenvolver, lançar e gerenciar produtos de forma eficaz para atender às necessidades dos clientes e alcançar objetivos de negócios.</li>
+<li>Definir visão clara e estratégia para o produto.</li>
+<li>Entender necessidades e preferências dos clientes.</li>
+<li>Especificar requisitos e funcionalidades do produto.</li>
+<li>Priorizar recursos com base no valor para o cliente e para o negócio.</li>
+<li>Analisar métricas e feedback para orientar decisões.</li>
+<li>Estar aberto a mudanças e ajuste a estratégia conforme necessário.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Fundamentos de Product Management (<a href="https://www.cursospm3.com.br/blog/fundamentos-product-management/">https://www.cursospm3.com.br/blog/fundamentos-product-management/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Product Manager: o que faz, salário e como ingressar na profissão (<a href="https://www.cursospm3.com.br/blog/product-manager-guia-o-que-faz-salario-como-ingressar-na-profissao/">https://www.cursospm3.com.br/blog/product-manager-guia-o-que-faz-salario-como-ingressar-na-profissao/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Entenda o que faz um Product Manager e qual a sua importância para o sucesso do seu produto (<a href="https://rockcontent.com/br/blog/product-manager/">https://rockcontent.com/br/blog/product-manager/</a>)</li>
+<li><code data-kind="site">Site</code> MBA PRODUCT MANAGEMENT &amp; GROWTH HACKING (<a href="https://www.fiap.com.br/mba/mba-em-product-management-growth-hacking-discovery-delivery-scale">https://www.fiap.com.br/mba/mba-em-product-management-growth-hacking-discovery-delivery-scale</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Product Manager: O que é e como se destacar na área (<a href="https://www.alura.com.br/artigos/product-manager-o-que-e-e-como-se-destacar">https://www.alura.com.br/artigos/product-manager-o-que-e-e-como-se-destacar</a>)</li>
+<li><code data-kind="curso">Curso</code> Product Management: agilize o desenvolvimento de produtos (<a href="https://cursos.alura.com.br/course/product-management-desenvolvimento-produtos">https://cursos.alura.com.br/course/product-management-desenvolvimento-produtos</a>)</li>
+<li><code data-kind="curso">Curso</code> Product Manager: uma jornada em gestão de produto (<a href="https://cursos.alura.com.br/course/product-manager-jornada-gestao-produto">https://cursos.alura.com.br/course/product-manager-jornada-gestao-produto</a>)</li>
+</ul>
+<h3>Priorização:</h3>
+<ul><li>Identificar e aplicar métodos eficazes de priorização, como &quot;Kano Model&quot; e &quot;Moscow&quot;, para garantir que os recursos mais valiosos sejam desenvolvidos primeiro.</li>
+<li>Analisar a relação entre risco e valor para tomar decisões informadas que equilibrem a inovação com a viabilidade técnica e comercial.</li>
+<li>Utilizar o User Story Map para organizar e priorizar o backlog de forma visual, facilitando a quebra de atividades maiores em tarefas menores e mais gerenciáveis.</li>
+<li>Avaliar o impacto do Cost of Delay para determinar a urgência das funcionalidades e otimizar o tempo de lançamento do produto no mercado.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Glossário - Kano Model (<a href="https://www.cursospm3.com.br/glossario/kano-model/">https://www.cursospm3.com.br/glossario/kano-model/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Método MoSCoW: framework para ajudar a priorizar tarefas (<a href="https://www.cursospm3.com.br/blog/metodo-moscow-framework-para-priorizar-tarefas">https://www.cursospm3.com.br/blog/metodo-moscow-framework-para-priorizar-tarefas</a>)</li>
+<li><code data-kind="artigo">Artigo</code> O que é User Story Mapping? (<a href="https://www.cursospm3.com.br/blog/o-que-e-user-story-mapping/">https://www.cursospm3.com.br/blog/o-que-e-user-story-mapping/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> O que é o Custo de Atraso e Como Otimizar seu Processo (<a href="https://businessmap.io/pt/gestao-lean/valor-desperdicio/custo-de-atraso">https://businessmap.io/pt/gestao-lean/valor-desperdicio/custo-de-atraso</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Gestão de produtos digitais: priorização (<a href="https://cursos.alura.com.br/course/gestao-produtos-priorizacao">https://cursos.alura.com.br/course/gestao-produtos-priorizacao</a>)</li>
+</ul>
+<h3>OKRs:</h3>
+<ul><li>OKRs (Objectives and Key Results) são uma metodologia de definição de metas que alinham objetivos claros e resultados mensuráveis para alcançar desempenho e foco organizacional.</li>
+<li>Defina objetivos claros e inspiradores.</li>
+<li>Estabeleça resultados mensuráveis que indicam o sucesso.</li>
+<li>Mantenha OKRs visíveis a todos na organização.</li>
+<li>Garanta que OKRs de diferentes níveis estejam alinhados.</li>
+<li>Revise e ajuste OKRs em ciclos trimestrais.</li>
+<li>Defina metas desafiadoras para incentivar o crescimento.</li>
+<li>Concentre esforços nas prioridades estratégicas.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> OKR: o que é a metodologia e como definir seus objetivos (<a href="https://www.cursospm3.com.br/blog/okr-o-que-e-como-definir-seus-objetivos/">https://www.cursospm3.com.br/blog/okr-o-que-e-como-definir-seus-objetivos/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> OKR: o que é e como implementar (<a href="https://www.qulture.rocks/blog/okrs-o-que-sao-como-implementar">https://www.qulture.rocks/blog/okrs-o-que-sao-como-implementar</a>)</li>
+<li><code data-kind="artigo">Artigo</code> OKR: o que é, como a metodologia pode ajudar sua empresa e exemplos para você implementar (<a href="https://www.rdstation.com/blog/marketing/o-que-okr/">https://www.rdstation.com/blog/marketing/o-que-okr/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="podcast">Podcast</code> OKRs funcionam? - Hipsters Ponto Tech #274 (<a href="https://cursos.alura.com.br/extra/hipsterstech/okrs-funcionam-hipsters-ponto-tech-274-a1170">https://cursos.alura.com.br/extra/hipsterstech/okrs-funcionam-hipsters-ponto-tech-274-a1170</a>)</li>
+<li><code data-kind="curso">Curso</code> OKR: construindo metas ágeis (<a href="https://cursos.alura.com.br/course/okr-construindo-metas-ageis">https://cursos.alura.com.br/course/okr-construindo-metas-ageis</a>)</li>
+<li><code data-kind="curso">Curso</code> OKR: direcionando seu negócio para resultados (<a href="https://cursos.alura.com.br/course/okr-direcionando-negocio-resultados">https://cursos.alura.com.br/course/okr-direcionando-negocio-resultados</a>)</li>
+</ul>
+<h3>UX Writing:</h3>
+<ul><li>A experiência de uma pessoa com um produto ou serviço envolve muitos aspectos diferentes e cada um precisa ser estudado detalhadamente. Um dos aspectos mais importantes é a escrita, pois é através dos textos e palavras que conseguimos nos comunicar, nos conectar, ajudar e orientar as pessoas usuárias através de sua vivência com um produto ou serviço.</li>
+<li>null</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> UX Writing: 9 dicas para quem está começando (<a href="https://brasil.uxdesign.cc/ux-writing-dicas-para-quem-t%C3%A1-come%C3%A7ando-db5579f36d9e">https://brasil.uxdesign.cc/ux-writing-dicas-para-quem-t%C3%A1-come%C3%A7ando-db5579f36d9e</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Sete modelos mentais para UX Writing (<a href="https://brasil.uxdesign.cc/7-racionais-na-vida-de-uma-ux-writer-e3e5476ed04d">https://brasil.uxdesign.cc/7-racionais-na-vida-de-uma-ux-writer-e3e5476ed04d</a>)</li>
+<li><code data-kind="artigo">Artigo</code> UX Writing na Prática: Notificações push (<a href="https://brasil.uxdesign.cc/ux-writing-na-pr%C3%A1tica-1-notifica%C3%A7%C3%A3o-de-push-8e4a4f4fa546">https://brasil.uxdesign.cc/ux-writing-na-pr%C3%A1tica-1-notifica%C3%A7%C3%A3o-de-push-8e4a4f4fa546</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é UX Writing, a famosa Redação para UX? (<a href="https://www.alura.com.br/artigos/o-que-e-ux-writing-redacao-para-ux">https://www.alura.com.br/artigos/o-que-e-ux-writing-redacao-para-ux</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Como o design thinking é aplicado como ferramenta estratégica nos negócios? (<a href="https://www.alura.com.br/artigos/como-o-design-thinking-e-aplicado-como-ferramenta-estrategica-nos-negocios">https://www.alura.com.br/artigos/como-o-design-thinking-e-aplicado-como-ferramenta-estrategica-nos-negocios</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Diferença entre UX Writing, Copywriting e Content Writing (<a href="https://www.alura.com.br/artigos/diferenca-ux-writing-copywriting-content-writing">https://www.alura.com.br/artigos/diferenca-ux-writing-copywriting-content-writing</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Arquitetura de Mensagem: construindo a comunicação ideal para seus textos (<a href="https://www.alura.com.br/artigos/arquitetura-de-mensagem-comunicacao-ideal-para-textos">https://www.alura.com.br/artigos/arquitetura-de-mensagem-comunicacao-ideal-para-textos</a>)</li>
+<li><code data-kind="artigo">Artigo</code> As quatro dimensões do tom de voz (<a href="https://www.alura.com.br/artigos/as-quatro-dimensoes-tom-de-voz">https://www.alura.com.br/artigos/as-quatro-dimensoes-tom-de-voz</a>)</li>
+<li><code data-kind="podcast">Podcast</code> UX Writing (<a href="https://www.alura.com.br/podcast/ux-writing-layers-ponto-tech-48-a1159">https://www.alura.com.br/podcast/ux-writing-layers-ponto-tech-48-a1159</a>)</li>
+<li><code data-kind="curso">Curso</code> UX Writing: escrevendo textos para usuários (<a href="https://cursos.alura.com.br/course/ux-writing-escrevendo-textos-usuarios">https://cursos.alura.com.br/course/ux-writing-escrevendo-textos-usuarios</a>)</li>
+<li><code data-kind="curso">Curso</code> UX Writing: pesquisa e testagem em UX Writing (<a href="https://cursos.alura.com.br/course/ux-writing-pesquisa-testagem">https://cursos.alura.com.br/course/ux-writing-pesquisa-testagem</a>)</li>
+<li><code data-kind="curso">Curso</code> UX Writing: definindo o tom e voz da sua marca (<a href="https://cursos.alura.com.br/course/ux-writing-tom-voz-sua-marca">https://cursos.alura.com.br/course/ux-writing-tom-voz-sua-marca</a>)</li>
+<li><code data-kind="curso">Curso</code> UX Writing: Arquitetura da Informação em Writing (<a href="https://cursos.alura.com.br/course/ux-writing-arquitetura-informacao-writing">https://cursos.alura.com.br/course/ux-writing-arquitetura-informacao-writing</a>)</li>
+</ul>
+<h3>Storytelling com dados:</h3>
+<ul><li>Storytelling é uma forma de contar histórias que engajam e chamam a atenção da pessoa que está ouvindo. Dentro da análise de dados, é algo muito importante para passar as informações ao receptor de modo que o mesmo compreenda não apenas os dados, mas também todo o contexto.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Como contar histórias com gráficos — Resumo do livro Storytelling com Dados (<a href="https://medium.com/resumos-resenhas/storytelling-com-dados-resumo-fd63ebe4f704">https://medium.com/resumos-resenhas/storytelling-com-dados-resumo-fd63ebe4f704</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Descomplica Estatistica: Storytelling com dados Parte I - A importância de entender o contexto (<a href="https://www.youtube.com/watch?v=gEsWb4_pcA0">https://www.youtube.com/watch?v=gEsWb4_pcA0</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Descomplica Estatistica: Storytelling com dados Parte II - A escolha de um visual eficaz (<a href="https://www.youtube.com/watch?v=ApXbhBbZsp4">https://www.youtube.com/watch?v=ApXbhBbZsp4</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Descomplica Estatistica: Storytelling com dados Parte III - A saturação é sua inimiga !! (<a href="https://www.youtube.com/watch?v=_yN8SacwKlw">https://www.youtube.com/watch?v=_yN8SacwKlw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Descomplica Estatistica: Storytelling com dados Parte IV (Final) - Focalize a atenção do seu público e conte uma história (<a href="https://www.youtube.com/watch?v=crkoUp8HA6c">https://www.youtube.com/watch?v=crkoUp8HA6c</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Aprendendo na Prática: [Storytelling com dados] Transforme a Forma Como Você Mostra Seus Dados (<a href="https://www.youtube.com/watch?v=8iZk1f8KA8s">https://www.youtube.com/watch?v=8iZk1f8KA8s</a>)</li>
+<li><code data-kind="livro">Livro</code> Storytelling com dados: um guia sobre visualização de dados para profissionais de negócios (<a href="https://altabooks.com.br/produto/storytelling-com-dados/">https://altabooks.com.br/produto/storytelling-com-dados/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Destaque-se com storytelling (<a href="https://www.alura.com.br/artigos/destaque-se-com-storytelling">https://www.alura.com.br/artigos/destaque-se-com-storytelling</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Storytelling: técnicas para uma comunicação eficaz e envolvente (<a href="https://www.alura.com.br/artigos/storytelling-para-comunicacao">https://www.alura.com.br/artigos/storytelling-para-comunicacao</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Storytelling: visão de negócios e desenvolvimento pessoal (<a href="https://cursos.alura.com.br/course/storytelling-negocios-desenvolvimento-pessoal">https://cursos.alura.com.br/course/storytelling-negocios-desenvolvimento-pessoal</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Soft Skills mais importantes para a área de dados (<a href="https://www.alura.com.br/artigos/soft-skills-mais-importantes-area-dados">https://www.alura.com.br/artigos/soft-skills-mais-importantes-area-dados</a>)</li>
+</ul>
+<h3>Business Model Canvas:</h3>
+<ul><li>Estruturar ideias de negócios de forma clara e prática, utilizando o Business Model Canvas para transformar conceitos em modelos tangíveis, organizando componentes essenciais como segmentos de clientes, propostas de valor e canais de distribuição.</li>
+<li>Desenvolver um plano de negócios robusto que atraia investidores e parceiros, baseando-se no Business Model Canvas para detalhar como a empresa gerará e entregará valor, abordando estrutura de custos, fluxos de receita e atividades e parcerias-chave.</li>
+<li>Fomentar a análise crítica e a adaptação contínua do modelo de negócios, utilizando o Canvas como uma ferramenta dinâmica para identificar oportunidades de inovação, otimização de recursos e resposta a mudanças no mercado.</li>
+<li>Integrar recursos e atividades-chave para maximizar a eficiência e o valor oferecido, garantindo que todos os componentes do Business Model Canvas estejam interconectados e contribuam para o sucesso e sustentabilidade do empreendimento.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="conteúdo">Conteúdo</code> Template de Business Model Canvas (<a href="https://miro.com/pt/modelos/business-model-canvas/">https://miro.com/pt/modelos/business-model-canvas/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Making a business model canvas: How-tos, templates, and tips (<a href="https://www.canva.com/online-whiteboard/business-model-canvas/">https://www.canva.com/online-whiteboard/business-model-canvas/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Business Model Canvas parte I: um modelo poderoso para o seu negócio (<a href="https://cursos.alura.com.br/course/business-model-canvas">https://cursos.alura.com.br/course/business-model-canvas</a>)</li>
+<li><code data-kind="curso">Curso</code> Business Model Canvas parte II: avance no seu modelo de negócios (<a href="https://cursos.alura.com.br/course/avance-na-construcao-de-negocios">https://cursos.alura.com.br/course/avance-na-construcao-de-negocios</a>)</li>
+</ul>
+  </div>
+
+  <div class="footer">
+    <p>TechGuide - Alura</p>
+    <p>Alura, PM3 e FIAP</p>
+    <p>O Techguide.sh é um projeto open source</p>
+  </div>
+</body>
+
+</html>

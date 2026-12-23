@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Template - TechGuide</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #fff;
+      padding: 40px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 3px solid #0066cc;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #0066cc;
+      margin-bottom: 10px;
+    }
+
+    .header .subtitle {
+      font-size: 1.1rem;
+      color: #666;
+      font-weight: 400;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      color: #0066cc;
+      margin: 30px 0 20px 0;
+      padding-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #333;
+      margin: 25px 0 15px 0;
+      padding-left: 10px;
+      border-left: 4px solid #0066cc;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #444;
+      margin: 20px 0 10px 0;
+    }
+
+    ul {
+      margin: 15px 0;
+      padding-left: 25px;
+      list-style-type: disc;
+    }
+
+    li {
+      margin: 8px 0;
+      line-height: 1.7;
+    }
+
+    li>code {
+      color: #002a42;
+      background-color: #6dd5ec;
+      padding: 2px 4px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
+    li>code[data-kind="article"],
+    li>code[data-kind="articulo"],
+    li>code[data-kind="artigo"] {
+      background-color: #FDB9C6;
+      color: #670032;
+    }
+
+    li>code[data-kind="course"],
+    li>code[data-kind="curso"] {
+      background-color: #BEEC6D;
+      color: #043300;
+    }
+
+    li>code[data-kind="youtube"] {
+      background-color: #FF0000;
+      color: #FFFFFF;
+    }
+
+    li>code[data-kind="podcast"] {
+      background-color: #AB7EE4;
+      color: #300031;
+    }
+
+    li>code[data-kind="content"],
+    li>code[data-kind="conteudo"],
+    li>code[data-kind="conteúdo"] {
+      background-color: #d4d4d4;
+      color: #494848;
+    }
+
+    li>code[data-kind="aluraplus"],
+    li>code[data-kind="alura+"] {
+      background-color: #d4d4d4;
+      color: #494848;
+    }
+
+    li>code[data-kind="challenge"],
+    li>code[data-kind="desafio"] {
+      background-color: #162639;
+      color: #FFFFFF;
+    }
+
+    li>code[data-kind="book"],
+    li>code[data-kind="reto"],
+    li>code[data-kind="livro"],
+    li>code[data-kind="libro"] {
+      background-color: #CADCEA;
+      color: #333333;
+    }
+
+    .nivel {
+      background: #f8f9fa;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #0066cc;
+    }
+
+    .nivel h2 {
+      border-left: none;
+      padding-left: 0;
+      margin-top: 0;
+    }
+
+    .habilidade-auxiliar {
+      background: #fff3cd;
+      border-left: 5px solid #ffc107;
+    }
+
+    .habilidade-auxiliar h2 {
+      color: #856404;
+    }
+
+    .checkbox-wrapper {
+      display: inline-flex;
+      position: relative;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    .checkbox-wrapper input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      width: 18px;
+      height: 18px;
+      border: 2px solid #0066cc;
+      border-radius: 4px;
+      background: white;
+      cursor: pointer;
+      position: relative;
+      transition: all 0.2s ease;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:checked {
+      background: #0066cc;
+      border-color: #0066cc;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:checked::after {
+      content: '✓';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:hover {
+      border-color: #0052a3;
+      box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.1);
+    }
+
+    .checkbox-wrapper input[type="checkbox"]:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .description {
+      font-style: italic;
+      color: #666;
+      margin: 10px 0;
+      padding: 10px;
+      background: #f8f9fa;
+      border-radius: 4px;
+      border-left: 3px solid #0066cc;
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 2px solid #e0e0e0;
+      text-align: center;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    @media print {
+      body {
+        padding: 20px;
+      }
+
+      h2 {
+        /* Força quebra antes, exceto no primeiro */
+        page-break-before: always;
+        break-before: page;
+      }
+
+      h2:first-of-type {
+        /* Remove a quebra antes do primeiro H2 */
+        page-break-before: auto;
+        break-before: auto;
+      }
+
+      /* Remove quebra depois, se não for necessário */
+      h2 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      /* Evita que títulos fiquem sozinhos no final de página */
+      h1,
+      h2,
+      h3,
+      h4 {
+        break-after: avoid;
+      }
+
+      /* Esta é a parte crucial */
+      h3,
+      h3+ul,
+      h3+ol {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <h1>IA para Negócios</h1>
+    <div class="subtitle">TechGuide - Alura, FIAP e PM3</div>
+  </div>
+
+  <div class="content">
+    <h2>Nivel 1</h2>
+<h3>Letramento em IA: competências essenciais e domínio crítico:</h3>
+<ul><li>Entenda as diferenças entre IA tradicional, aprendizagem de máquina, aprendizagem profunda e IA generativa.</li>
+<li>Identifique quais tarefas são adequadas para automação com IA e quando exigir supervisão humana.</li>
+<li>Ajuste parâmetros de modelos de linguagem, como temperatura, para equilibrar criatividade e coerência.</li>
+<li>Estruture e refine prompts para obter respostas mais precisas e reduzir vieses e alucinações.</li>
+<li>Aplique práticas de segurança e conformidade com a LGPD ao usar ferramentas de IA em ambientes corporativos.</li>
+<li>Extraia insights acionáveis de dados não estruturados para apoiar decisões estratégicas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Letramento em IA: competências essenciais e domínio crítico (<a href="https://cursos.alura.com.br/course/letramento-em-ia-competencias-essenciais-dominio-critico">https://cursos.alura.com.br/course/letramento-em-ia-competencias-essenciais-dominio-critico</a>)</li>
+</ul>
+<h3>Prompt Engineering: projetando e automatizando interações com LLMs:</h3>
+<ul><li>Entenda como estruturar prompts utilizando contexto, exemplos e boas práticas para obter respostas mais precisas de LLMs.</li>
+<li>Aplique técnicas de Prompt Engineering, como zero-shot, one-shot e few-shot, para diferentes cenários de uso.</li>
+<li>Avalie e refine prompts utilizando critérios de qualidade, reduzindo alucinações e aumentando a confiabilidade das respostas.</li>
+<li>Controle o consumo de tokens, defina formatos de saída estruturados e utilize guardrails para tornar as respostas mais consistentes.</li>
+<li>Automatize fluxos de trabalho integrando LLMs com n8n e Google Sheets para processar e atualizar dados de forma eficiente.</li>
+<li>Desenvolva soluções práticas que combinam Prompt Engineering e automação para aplicações baseadas em inteligência artificial generativa.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Prompt Engineering: projetando e automatizando interações com LLMs (<a href="https://cursos.alura.com.br/course/prompt-engineering-ai">https://cursos.alura.com.br/course/prompt-engineering-ai</a>)</li>
+</ul>
+<h3>Ética em Inteligência Artificial: mitigando vieses e garantindo transparência:</h3>
+<ul><li>Identifique e analise vieses algorítmicos em diferentes etapas do desenvolvimento de IA.</li>
+<li>Aplique técnicas práticas para mitigar vieses e promover maior equidade nos modelos.</li>
+<li>Compreenda os impactos éticos da IA e tome decisões mais responsáveis em projetos reais.</li>
+<li>Utilize conceitos de explicabilidade e interpretabilidade para tornar modelos mais transparentes.</li>
+<li>Relacione práticas de IA responsável com requisitos regulatórios como LGPD e AI Act.</li>
+<li>Estruture processos de monitoramento e gestão de riscos em sistemas inteligentes.</li>
+<li>Desenvolva soluções de IA mais confiáveis, auditáveis e alinhadas com princípios éticos.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Ética em Inteligência Artificial: mitigando vieses e garantindo transparência (<a href="https://cursos.alura.com.br/course/etica-gestao-vieses-regulacao-ia">https://cursos.alura.com.br/course/etica-gestao-vieses-regulacao-ia</a>)</li>
+</ul>
+<h3>Gemini: domine o assistente de IA do Google:</h3>
+<ul><li>Entenda o que é o Gemini e saiba usá-lo desde os primeiros prompts.</li>
+<li>Conduza pesquisas com Deep Research e gere relatórios e conteúdos multimídia.</li>
+<li>Crie imagens refinadas com Nano Banana e desenvolva protótipos no Canvas, sem programar.</li>
+<li>Conecte o Gemini ao Gmail, Drive, Agenda e para automatizar tarefas e buscas.</li>
+<li>Personalize a IA criando Gems especializadas para diferentes contextos e necessidades.</li>
+<li>Produza vídeos com o Veo 3 e use o Deep Think para melhorar o raciocínio da IA.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Gemini: domine o assistente de IA do Google (<a href="https://cursos.alura.com.br/course/gemini-assistente-ia">https://cursos.alura.com.br/course/gemini-assistente-ia</a>)</li>
+</ul>
+<h3>Gemini Notebook e Gems: crie artefatos e assistentes personalizados com IA:</h3>
+<ul><li>Gere resumos, relatórios e apresentações com grounding e guardrails para outputs mais seguros.</li>
+<li>Personalize Gems para tarefas corporativas: textos, análises e conteúdo visual.</li>
+<li>Estruture prompts robustos com a metodologia PCTF para respostas mais precisas e consistentes.</li>
+<li>Crie jornadas de storytelling visual com mapas mentais, infográficos e imagens.</li>
+<li>Teste, avalie e refine assistentes para aumentar eficácia e usabilidade.</li>
+<li>Use os modos de raciocínio da IA para extrair insights e aprofundar pesquisas no Gemini Notebook.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Gemini Notebook e Gems: crie artefatos e assistentes personalizados com IA (<a href="https://cursos.alura.com.br/course/notebooklm-gems-ia">https://cursos.alura.com.br/course/notebooklm-gems-ia</a>)</li>
+</ul>
+<h3>Gemini no Google Workspace: comunicação, criação e organização com IA:</h3>
+<ul><li>Explore a integração do Google Gemini com o Gmail para transformar e-mails em tarefas.</li>
+<li>Configure templates e personalize documentos no Google Docs.</li>
+<li>Desenvolva apresentações interativas no Google Slides com conteúdos gerados pelo Gemini.</li>
+<li>Aplique prompts eficazes e defina personas para interações inteligentes com a IA.</li>
+<li>Utilize o Google Meet e o Google Agenda para automatizar reuniões e gerar anotações.</li>
+<li>Organize e otimize a gestão de documentos no Google Drive.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Gemini no Google Workspace: comunicação, criação e organização com IA (<a href="https://cursos.alura.com.br/course/gemini-workspace-rotinas">https://cursos.alura.com.br/course/gemini-workspace-rotinas</a>)</li>
+</ul>
+<h3>Microsoft 365 Copilot: Dominando a comunicação produtiva no Outlook e To Do:</h3>
+<ul><li>Compreenda a integração entre Outlook, Microsoft To Do e Power Automate.</li>
+<li>Configure fluxos que transformem e-mails em tarefas automatizadas.</li>
+<li>Organize e priorize tarefas com base em vencimentos e regras definidas.</li>
+<li>Aplique conectores e filtros para acionar ações específicas.</li>
+<li>Explore o uso do Copilot para resumir e responder e-mails automaticamente.</li>
+<li>Otimize a gestão do tempo e aumente a produtividade com automação.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Microsoft 365 Copilot: Dominando a comunicação produtiva no Outlook e To Do (<a href="https://cursos.alura.com.br/course/microsoft-365-copilot-dominando-comunicacao-produtiva-outlook">https://cursos.alura.com.br/course/microsoft-365-copilot-dominando-comunicacao-produtiva-outlook</a>)</li>
+</ul>
+<h3>Microsoft 365 Copilot: Integrando Word, Excel e PowerPoint com IA:</h3>
+<ul><li>Entenda como o Copilot conecta Word, Excel e PowerPoint para automatizar a criação de conteúdos e manter contexto entre arquivos.</li>
+<li>Converta dados do Excel em análises e gráficos acionáveis para apoiar decisões executivas.</li>
+<li>Gere relatórios profissionais no Word a partir de planilhas, preservando referências e contexto armazenado no OneDrive.</li>
+<li>Crie apresentações executivas no PowerPoint com sugestões visuais do designer e estrutura baseada em insights extraídos dos dados.</li>
+<li>Configure agentes personalizados com o Agent Builder para automatizar tarefas recorrentes, incluindo a geração de código VBA quando necessário.</li>
+<li>Desenvolva prompts e estratégias de interação para obter respostas precisas e contextualizadas do Copilot no dia a dia.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Microsoft 365 Copilot: Integrando Word, Excel e PowerPoint com IA (<a href="https://cursos.alura.com.br/course/word-excel-powerpoint-ia">https://cursos.alura.com.br/course/word-excel-powerpoint-ia</a>)</li>
+</ul>
+<h3>Microsoft 365 Copilot: Gestão e colaboração avançada com Microsoft Teams:</h3>
+<ul><li>Organize e compartilhe arquivos integrando Microsoft Teams e SharePoint.</li>
+<li>Personalize notificações e alertas para manter um ambiente de trabalho focado.</li>
+<li>Gerencie reuniões e controle permissões de participantes de forma eficiente.</li>
+<li>Explore componentes colaborativos para ampliar a interação em equipe.</li>
+<li>Automatize tarefas utilizando Microsoft Planner e Power Automate.</li>
+<li>Aproveite atalhos e pesquisa avançada para otimizar a comunicação interna.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Microsoft 365 Copilot: Gestão e colaboração avançada com Microsoft Teams (<a href="https://cursos.alura.com.br/course/microsoft-teams-sem-sobrecarga">https://cursos.alura.com.br/course/microsoft-teams-sem-sobrecarga</a>)</li>
+</ul>
+<h3>Claude: skills, artefatos e integração de ferramentas no assistente de IA:</h3>
+<ul><li>Associe modelos de linguagem Claude a tarefas específicas para aumentar a produtividade operacional.</li>
+<li>Desenvolva prompts eficazes para obter respostas com tom e formato desejados.</li>
+<li>Crie e personalize Skills para transformar dados em artefatos como planilhas, apresentações e dashboards.</li>
+<li>Implemente Projects com contexto persistente para organizar e automatizar fluxos de trabalho corporativos.</li>
+<li>Integre conectores e plugins, como Google Workspace, para ampliar funcionalidades e automatizar tarefas.</li>
+<li>Aplique práticas de segurança, compliance e governança para proteger dados e alinhar a IA com stakeholders.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Claude: skills, artefatos e integração de ferramentas no assistente de IA (<a href="https://cursos.alura.com.br/course/claude-assistente-ia">https://cursos.alura.com.br/course/claude-assistente-ia</a>)</li>
+</ul>
+<h3>Claude Cowork: produtividade e gestão de projetos inteligente:</h3>
+<ul><li>Estruture projetos no Claude Cowork com CLAUDE.md para organizar OKRs, iniciativas e arquivos.</li>
+<li>Conduza entrevistas guiadas com o LLM para levantar contexto e montar seus OKRs com precisão.</li>
+<li>Configure regras no CLAUDE.md para reduzir alucinações e respostas complacentes do LLM.</li>
+<li>Crie skills que padronizam procedimentos, como o checkpoint semanal de OKRs em planilha xlsx.</li>
+<li>Automatize lembretes e tarefas agendadas para manter o acompanhamento semanal das metas.</li>
+<li>Organize projetos em pastas separadas e defina regras globais que valem em todo o Cowork.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Claude Cowork: produtividade e gestão de projetos inteligente (<a href="https://cursos.alura.com.br/course/claude-cowork-produtividade-e-gestao-de-projetos-inteligente">https://cursos.alura.com.br/course/claude-cowork-produtividade-e-gestao-de-projetos-inteligente</a>)</li>
+</ul>
+<h3>IA no trabalho: produtividade com assistentes e agentes:</h3>
+<ul><li>Diferencie assistentes e agentes inteligentes e identifique casos de uso adequados para cada um.</li>
+<li>Planeje comportamentos de agentes usando matrizes e fluxos condicionais para resolver problemas complexos.</li>
+<li>Projete prompts e templates que personalizem respostas com variáveis contextuais.</li>
+<li>Estruture workflows e arquiteturas multiagentes para distribuir tarefas e combinar precisão e criatividade.</li>
+<li>Integre assistentes com ferramentas auxiliares (busca de arquivos, Code Interpreter) para análise e automação.</li>
+<li>Implemente estratégias de supervisão humana e avaliação ética para reduzir vieses e melhorar resultados.</li>
+<li>Desenvolva assistentes aplicados a marketing e resumos de reuniões usando templates e fluxos condicionais.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> IA no trabalho: produtividade com assistentes e agentes (<a href="https://cursos.alura.com.br/course/ia-no-trabalho-produtividade-com-assistentes-e-agentes">https://cursos.alura.com.br/course/ia-no-trabalho-produtividade-com-assistentes-e-agentes</a>)</li>
+</ul>
+<h3>Codex: assistentes, skills e fluxos de trabalho inteligentes:</h3>
+<ul><li>Crie um assistente pessoal para auxiliar no trabalho e gestão de projetos.</li>
+<li>Organize projetos e pastas no Codex para manter a consistência e facilitar a colaboração.</li>
+<li>Crie e ajuste Skills para automatizar tarefas recorrentes e padronizar o comportamento do assistente.</li>
+<li>Defina regras e instruções de contexto para reduzir erros e alucinações nas respostas.</li>
+<li>Integre o assistente com ferramentas externas para gerenciar tarefas e conteúdos.</li>
+<li>Padronize templates e documentação para garantir rastreabilidade e qualidade das informações.</li>
+<li>Implemente controles de acesso e políticas de governança para proteger dados sensíveis.</li>
+<li>Avalie e refine automações para aumentar a eficiência operacional e o alinhamento com stakeholders.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Codex: assistentes, skills e fluxos de trabalho inteligentes (<a href="https://cursos.alura.com.br/course/codex-assistentes-skills-e-fluxos-de-trabalho-inteligentes">https://cursos.alura.com.br/course/codex-assistentes-skills-e-fluxos-de-trabalho-inteligentes</a>)</li>
+</ul>
+<h2>Nivel 2</h2>
+<h3>Lovable: criação de aplicações web com IA:</h3>
+<ul><li>Prototipe aplicações web no Lovable, planejando antes de construir para controlar escopo e créditos.</li>
+<li>Conecte o Figma ao Lovable via MCP para aplicar o design e a identidade visual do projeto.</li>
+<li>Integre o Supabase para guardar dados e manter as regras de negócio no back-end.</li>
+<li>Estruture base de conhecimento e skills para guiar a IA em projetos que crescem.</li>
+<li>Versione o código no GitHub e teste o fluxo de reserva antes de publicar.</li>
+<li>Publique a aplicação com domínio próprio e otimize SEO e busca por IA com sitemap.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Lovable: criação de aplicações web com IA (<a href="https://cursos.alura.com.br/course/lovable-criacao-de-aplicacoes-web-com-ia">https://cursos.alura.com.br/course/lovable-criacao-de-aplicacoes-web-com-ia</a>)</li>
+</ul>
+<h3>Claude Code: criando sua primeira aplicação:</h3>
+<ul><li>Compreenda o papel do Claude Code e saiba usá-lo para desenvolver aplicações.</li>
+<li>Defina escopos e objetivos de um aplicativo usando entrevistas com IA para mapear requisitos e priorizar funcionalidades.</li>
+<li>Documente projetos e direcione a IA a justificar escolhas tecnológicas para que você compreenda as ações do Claude Code.</li>
+<li>Integre a aplicação a um banco, gerencie autenticações e variáveis de ambiente com direcionamento da IA.</li>
+<li>Automatize criação, edição e correção de arquivos com Claude Code para reduzir trabalho manual.</li>
+<li>Publique a aplicação com direcionamento da IA.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Claude Code: criando sua primeira aplicação (<a href="https://cursos.alura.com.br/course/claude-code-criando-sua-primeira-aplicacao">https://cursos.alura.com.br/course/claude-code-criando-sua-primeira-aplicacao</a>)</li>
+</ul>
+<h3>Gestão Estratégica e Tomada de Decisão:</h3>
+<ul><li>Entender o papel da gestão estratégica na definição e alcance de objetivos organizacionais.</li>
+<li>Desenvolver habilidades para tomar decisões informadas com base em dados e análises.</li>
+<li>Explorar ferramentas e frameworks para otimizar a tomada de decisão no ambiente corporativo.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Tomada de decisão estratégica: seu guia para fazer as melhores escolhas (<a href="https://blog.caju.com.br/cultura-organizacional/tomada-de-decisao-estrategica/">https://blog.caju.com.br/cultura-organizacional/tomada-de-decisao-estrategica/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Conheça os métodos de planejamento e execução da gestão estratégica (<a href="https://www.alura.com.br/empresas/artigos/gestao-estrategica?srsltid=AfmBOootgd5a3wjw-KnYFt1T0JqQPDN5Z0s_I3Uys18thmeZmMSnUEsj">https://www.alura.com.br/empresas/artigos/gestao-estrategica?srsltid=AfmBOootgd5a3wjw-KnYFt1T0JqQPDN5Z0s_I3Uys18thmeZmMSnUEsj</a>)</li>
+<li><code data-kind="curso">Curso</code> Tomada de decisão: pensar, analisar e agir (<a href="https://www.alura.com.br/conteudo/tomada-de-decisao-pensar-analisar-agir?srsltid=AfmBOoomnAHixXucdca6IEJQkwjUCMCev0zAY5TwlTYqc55FqCUf_7YM">https://www.alura.com.br/conteudo/tomada-de-decisao-pensar-analisar-agir?srsltid=AfmBOoomnAHixXucdca6IEJQkwjUCMCev0zAY5TwlTYqc55FqCUf_7YM</a>)</li>
+<li><code data-kind="curso">Curso</code> Tomada de decisão com IA: otimizando estratégias com dados (<a href="https://www.alura.com.br/curso-online-tomada-decisao-ia-otimizando-estrategias-dados?srsltid=AfmBOoqb9z79zmx-vtR1oQT8XBIFvsKafFeGVLptsaQFIaZY4RaZ16Vd">https://www.alura.com.br/curso-online-tomada-decisao-ia-otimizando-estrategias-dados?srsltid=AfmBOoqb9z79zmx-vtR1oQT8XBIFvsKafFeGVLptsaQFIaZY4RaZ16Vd</a>)</li>
+</ul>
+<h3>Gemini no Google Sheets: planilhas com IA e fluxos entre aplicativos:</h3>
+<ul><li>Organize e valide dados no Google Sheets com apoio da IA.</li>
+<li>Crie tabelas dinâmicas e gráficos personalizados usando o Gemini.</li>
+<li>Integre informações entre Google Sheets, Docs e Slides.</li>
+<li>Automatize análises de campanhas com o Gemini.</li>
+<li>Consolide dados de múltiplas fontes com NotebookLM.</li>
+<li>Tenha o primeiro contato com o Looker Studio, conectando-o ao Sheets.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Gemini no Google Sheets: planilhas com IA e fluxos entre aplicativos (<a href="https://cursos.alura.com.br/course/gemini-google-sheets">https://cursos.alura.com.br/course/gemini-google-sheets</a>)</li>
+</ul>
+<h3>Excel com Copilot: análise de dados, relatórios e dashboards com IA:</h3>
+<ul><li>Crie planilhas, automatize tarefas e agilize fluxos de trabalho no Excel usando IA.</li>
+<li>Padronize e transforme bases de dados para análises mais confiáveis.</li>
+<li>Aplique formatação condicional, tabelas dinâmicas e segmentações para destacar padrões e insights.</li>
+<li>Crie relatórios e dashboards com foco em storytelling para comunicar resultados com clareza.</li>
+<li>Migre análises do Excel para o Power BI e construa as primeiras visualizações interativas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Excel com Copilot: análise de dados, relatórios e dashboards com IA (<a href="https://cursos.alura.com.br/course/excel-ia-copilot">https://cursos.alura.com.br/course/excel-ia-copilot</a>)</li>
+</ul>
+<h3>Claude para Análise de Dados: prompts, integrações e automações:</h3>
+<ul><li>Estruture projetos que previnam alucinações da IA e aumentem a confiança nas análises.</li>
+<li>Padronize e prepare dados para análises confiáveis em diferentes formatos, como XLSX e CSV.</li>
+<li>Crie prompts detalhados para orientar o Claude na criação, edição e melhoria de planilhas e relatórios.</li>
+<li>Integre o Claude a fontes como Google Workspace e Microsoft 365 para consolidar dados e análises em tempo real.</li>
+<li>Implemente plugins e scripts em Python para automatizar a manipulação e enriquecimento de dados.</li>
+<li>Prototipe Live Artifacts que funcionem como dashboards dinâmicos e comuniquem insights com agilidade.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Claude para Análise de Dados: prompts, integrações e automações (<a href="https://cursos.alura.com.br/course/claude-para-analistas-de-dados-conectores-arquivos-e-entregaveis-inteligentes">https://cursos.alura.com.br/course/claude-para-analistas-de-dados-conectores-arquivos-e-entregaveis-inteligentes</a>)</li>
+</ul>
+<h2>Nivel 3</h2>
+<h3>Agentes de IA com Gemini: automatize fluxos de trabalho no Google Workspace:</h3>
+<ul><li>Construa automações no Workspace Studio com gatilhos, ações sequenciais e integrações para fluxos de trabalho.</li>
+<li>Integre o Gemini Enterprise a conectores e fontes de dados para gerar relatórios e insights automatizados.</li>
+<li>Projete e ajuste agentes e subagentes para tarefas específicas, como alertas e resumos automáticos.</li>
+<li>Desenvolva prompts e estratégias semânticas para orientar respostas mais precisas e consistentes da IA.</li>
+<li>Explore boas práticas de segurança para proteger dados e garantir compliance.</li>
+<li>Avalie oportunidades de automação com critérios de repetição, regras, risco e receita e proponha melhorias iterativas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Agentes de IA com Gemini: automatize fluxos de trabalho no Google Workspace (<a href="https://cursos.alura.com.br/course/gemini-agentes-ia">https://cursos.alura.com.br/course/gemini-agentes-ia</a>)</li>
+</ul>
+<h3>Microsoft 365 Copilot: Automação de Processos com Power Automate:</h3>
+<ul><li>Compreenda a configuração de gatilhos e condições nos fluxos de trabalho.</li>
+<li>Integre ferramentas do Microsoft 365, como SharePoint, Teams e Excel Online, para a automação de processos.</li>
+<li>Aplique técnicas para criação e gestão de sites, listas e formulários.</li>
+<li>Valide e teste os processos automatizados para garantir robustez e consistência.</li>
+<li>Utilize funções do Power Automate para manipulação de dados e cálculos.</li>
+<li>Organize fluxos de aprovação e notificações automáticas via e-mail e Teams.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Microsoft 365 Copilot: Automação de Processos com Power Automate (<a href="https://cursos.alura.com.br/course/power-automate-forms-lists-automacao">https://cursos.alura.com.br/course/power-automate-forms-lists-automacao</a>)</li>
+</ul>
+<h3>Copilot Studio para negócios: Agentes de IA integrados ao Microsoft 365:</h3>
+<ul><li>Crie um agente de IA no Copilot Studio do zero, entendendo sua estrutura e principais recursos.</li>
+<li>Configure tópicos, gatilhos, perguntas e variáveis para conduzir conversas estruturadas.</li>
+<li>Utilize ações e conectores do Microsoft 365 para executar tarefas reais com Outlook e Teams.</li>
+<li>Conecte o agente a fontes de conhecimento corporativo, como bibliotecas do SharePoint.</li>
+<li>Crie respostas fundamentadas em documentos internos, respeitando permissões e contexto.</li>
+<li>Combine conversas, conhecimento e ações para montar fluxos práticos de automação.</li>
+<li>Teste, publique, compartilhe e evolua agentes para uso em cenários corporativos.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Copilot Studio para negócios: Agentes de IA integrados ao Microsoft 365 (<a href="https://cursos.alura.com.br/course/agentes-ia-copilot-studio">https://cursos.alura.com.br/course/agentes-ia-copilot-studio</a>)</li>
+</ul>
+<h3>Automação com Make: integrando ferramentas e otimizando processos:</h3>
+<ul><li>Explorar a integração entre diversas ferramentas para automação de processos utilizando a plataforma Make.</li>
+<li>Configurar cenários automatizados para conectar planilhas, cartões e notificações.</li>
+<li>Aplicar filtros e roteadores para otimizar o fluxo de dados.</li>
+<li>Utilizar a inteligência artificial Gemini para aprimorar descrições de tarefas.</li>
+<li>Personalizar e testar cenários de automação para garantir eficiência operacional.</li>
+<li>Mapear processos e transformar dados de planilhas em informações estratégicas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Automação com Make: integrando ferramentas e otimizando processos (<a href="https://cursos.alura.com.br/course/automacao-make-integrando-ferramentas-otimizando-processos">https://cursos.alura.com.br/course/automacao-make-integrando-ferramentas-otimizando-processos</a>)</li>
+</ul>
+<h3>Automação de processos com n8n: modelagem de fluxos e integração de sistemas:</h3>
+<ul><li>Mapeie processos empresariais utilizando fluxogramas e ferramentas visuais.</li>
+<li>Desenhe fluxos de trabalho que identifiquem entradas, atividades e saídas.</li>
+<li>Aplique técnicas de automação com n8n para integrar diferentes sistemas.</li>
+<li>Configure gatilhos e automatize comunicações via Google Sheets e Gmail.</li>
+<li>Integre interações humanas (Human in the loop) e IAs em processos automatizados.</li>
+<li>Utilize frameworks de decisão e criar sub-workflows para otimizar a governança dos processos.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Automação de processos com n8n: modelagem de fluxos e integração de sistemas (<a href="https://cursos.alura.com.br/course/automacao-processos-modelagem-de-fluxos-n8n">https://cursos.alura.com.br/course/automacao-processos-modelagem-de-fluxos-n8n</a>)</li>
+</ul>
+<h3>Agente de IA com n8n: crie um agente de AI para WhatsApp:</h3>
+<ul><li>Crie agentes de IA no whatsapp com n8n.</li>
+<li>Construa workflows no n8n que integrem WhatsApp, CRM e serviços de IA.</li>
+<li>Projete e implemente um agente de IA com prompts, tools e memória para conversas automatizadas.</li>
+<li>Automatize a criação e atualização de leads no CRM usando Notion e Supabase.</li>
+<li>Integre e processe mensagens do WhatsApp via ZAPI com webhooks, QR Code e filtros condicionais.</li>
+<li>Realize requisições seguras a APIs externas e gerencie autenticações e tokens.</li>
+<li>Avalie e refine respostas do agente usando OpenAI para melhorar a taxa de conversão em vendas.</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Agente de IA com n8n: crie um agente de AI para WhatsApp (<a href="https://cursos.alura.com.br/course/agente-ia-whatsapp-n8n">https://cursos.alura.com.br/course/agente-ia-whatsapp-n8n</a>)</li>
+</ul>
+<h2>Habilidade Auxiliar: Dados e análise para negócios</h2>
+<h3>Excel:</h3>
+<ul><li>O Microsoft Excel é um editor de planilhas produzido pela Microsoft com ferramentas de cálculo e de construção de tabelas.</li>
+<li>Realizar as operações matemáticas básicas com seus operadores (soma, subtração, multiplicação e divisão)</li>
+<li>Conhecer as principais fórmulas, como &#39;MÉDIA&#39; (AVERAGE), &#39;ARRED&#39; (ROUND), &#39;MÁXIMO&#39; (MAX), &#39;MÍNIMO&#39; (MIN), etc</li>
+<li>Realizar buscas em colunas com a função &#39;PROCV&#39;</li>
+<li>Criar gráficos</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> Microsoft: Treinamento em vídeo do Excel (<a href="https://support.microsoft.com/pt-br/office/treinamento-em-v%C3%ADdeo-do-excel-9bc05390-e94c-46af-a5b3-d7c22f6990bb">https://support.microsoft.com/pt-br/office/treinamento-em-v%C3%ADdeo-do-excel-9bc05390-e94c-46af-a5b3-d7c22f6990bb</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Curso de Excel Online: O guia para Iniciantes no Excel (<a href="https://www.youtube.com/watch?v=6Mvh4ILpQZc">https://www.youtube.com/watch?v=6Mvh4ILpQZc</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Curso de Excel Online: Aprenda PROCV em 5 Exemplos no Excel (<a href="https://www.youtube.com/watch?v=vUobVi_uiYE">https://www.youtube.com/watch?v=vUobVi_uiYE</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Excel Online: Como Criar Gráfico Interativo no Excel para Iniciantes (<a href="https://www.youtube.com/watch?v=MifgTFzE1JQ&ab_channel=CursodeExcelOnline">https://www.youtube.com/watch?v=MifgTFzE1JQ&amp;ab_channel=CursodeExcelOnline</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Como usar o Excel? — um guia completo para iniciantes (<a href="https://www.alura.com.br/artigos/excel">https://www.alura.com.br/artigos/excel</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Como o Excel pode te ajudar no dia a dia (<a href="https://www.youtube.com/watch?v=oIpz1WaRT3E">https://www.youtube.com/watch?v=oIpz1WaRT3E</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Alura: Excel Procx (<a href="https://www.youtube.com/watch?v=ml16FyTyP_U">https://www.youtube.com/watch?v=ml16FyTyP_U</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Excel (<a href="https://www.alura.com.br/formacao-excel">https://www.alura.com.br/formacao-excel</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Business Intelligence com Excel (<a href="https://cursos.alura.com.br/formacao-business-intelligence-excel">https://cursos.alura.com.br/formacao-business-intelligence-excel</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Excel Finanças (<a href="https://www.alura.com.br/formacao-excel-financas">https://www.alura.com.br/formacao-excel-financas</a>)</li>
+</ul>
+<h3>Power BI:</h3>
+<ul><li>O Microsoft Power BI é um serviço de análise de negócios e analise de dados da Microsoft. O objetivo do Power BI é fornecer visualizações interativas e recursos de business intelligence (BI) em uma interface para que os usuários finais criem relatórios e dashboards personalizados.</li>
+<li>Os cursos abrangem desde uma introdução ao Power BI até tópicos avançados, como mergulho na linguagem M, modelagem de dados e aplicação de DAX ao negócio.</li>
+<li>Os artigos fornecem insights e exemplos práticos sobre o desenvolvimento de dimensão calendário com a linguagem M.</li>
+<li>Os podcasts abordam temas como inteligência aplicada no Power BI.</li>
+<li>Os recursos são adequados para iniciantes que desejam aprender sobre o Power BI e também para usuários avançados em busca de aprimoramento.</li>
+<li>O Guia oferece uma oportunidade de aprofundamento no mundo do Power BI, fornecendo conhecimentos abrangentes sobre visualização e análise de dados.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Especificação da linguagem do Power Query M - Microsoft (<a href="https://learn.microsoft.com/pt-br/powerquery-m/power-query-m-language-specification">https://learn.microsoft.com/pt-br/powerquery-m/power-query-m-language-specification</a>)</li>
+<li><code data-kind="curso">Curso</code> Microsoft Learn Power BI (<a href="https://learn.microsoft.com/pt-br/training/browse/?products=power-bi">https://learn.microsoft.com/pt-br/training/browse/?products=power-bi</a>)</li>
+<li><code data-kind="curso">Curso</code> Introdução às expressões no Power Automate (<a href="https://learn.microsoft.com/pt-br/training/modules/introduction-expressions/">https://learn.microsoft.com/pt-br/training/modules/introduction-expressions/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Formação Dominando o Power BI (<a href="https://cursos.alura.com.br/formacao-dominando-power-bi">https://cursos.alura.com.br/formacao-dominando-power-bi</a>)</li>
+</ul>
+<h3>Análise e Visualização de Dados (BI):</h3>
+<ul><li>Esses conteúdos abrangem o campo da análise de dados e visualização de informações, com foco no Power BI, Tableau, Qlik Sense e Google Sheets.</li>
+<li>Os vídeos e cursos oferecem introdução ao Power BI, análise de dados da Microsoft, preparação de dados, modelagem de dados, visualização de dados, análise de dados e gerenciamento de workspaces e conjuntos de dados no Power BI.</li>
+<li>Os cursos da Alura oferecem formação em Power BI, Data Analysis com Google Sheets, Tableau, Looker Studio e Qlik Sense, fornecendo conhecimentos abrangentes nessas ferramentas.</li>
+<li>Os artigos fornecem informações sobre o que é Qlik, Tableau, Power BI e Looker Studio, bem como seus produtos e funcionalidades.</li>
+<li>Esses conteúdos são úteis para profissionais que desejam aprimorar suas habilidades em análise de dados, visualização de informações e utilização de ferramentas como Power BI, Tableau, Qlik Sense e Google Sheets.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="youtube">YouTube</code> Karine Lago: Minicurso Gratuito de Power BI (<a href="https://www.youtube.com/playlist?list=PLV-9aagMq_koO4Od7H8_SiowraQDI5gET">https://www.youtube.com/playlist?list=PLV-9aagMq_koO4Od7H8_SiowraQDI5gET</a>)</li>
+<li><code data-kind="curso">Curso</code> Introdução à análise de dados da Microsoft (<a href="https://learn.microsoft.com/pt-br/training/paths/data-analytics-microsoft/?ns-enrollment-type=Collection&ns-enrollment-id=djwu3eywpk4nm">https://learn.microsoft.com/pt-br/training/paths/data-analytics-microsoft/?ns-enrollment-type=Collection&amp;ns-enrollment-id=djwu3eywpk4nm</a>)</li>
+<li><code data-kind="curso">Curso</code> Preparar dados para análise (<a href="https://learn.microsoft.com/pt-br/training/paths/prepare-data-power-bi/?ns-enrollment-type=Collection&ns-enrollment-id=djwu3eywpk4nm">https://learn.microsoft.com/pt-br/training/paths/prepare-data-power-bi/?ns-enrollment-type=Collection&amp;ns-enrollment-id=djwu3eywpk4nm</a>)</li>
+<li><code data-kind="curso">Curso</code> Modelar dados no Power BI (<a href="https://learn.microsoft.com/pt-br/training/paths/model-power-bi/?ns-enrollment-type=Collection&ns-enrollment-id=djwu3eywpk4nm">https://learn.microsoft.com/pt-br/training/paths/model-power-bi/?ns-enrollment-type=Collection&amp;ns-enrollment-id=djwu3eywpk4nm</a>)</li>
+<li><code data-kind="curso">Curso</code> Criar visuais e relatórios do Power BI (<a href="https://learn.microsoft.com/pt-br/training/paths/perform-analytics-power-bi/?ns-enrollment-type=Collection&ns-enrollment-id=djwu3eywpk4nm">https://learn.microsoft.com/pt-br/training/paths/perform-analytics-power-bi/?ns-enrollment-type=Collection&amp;ns-enrollment-id=djwu3eywpk4nm</a>)</li>
+<li><code data-kind="curso">Curso</code> Gerenciar workspaces e conjuntos de dados no Power BI (<a href="https://learn.microsoft.com/pt-br/training/paths/manage-workspaces-datasets-power-bi/?ns-enrollment-type=Collection&ns-enrollment-id=djwu3eywpk4nm">https://learn.microsoft.com/pt-br/training/paths/manage-workspaces-datasets-power-bi/?ns-enrollment-type=Collection&amp;ns-enrollment-id=djwu3eywpk4nm</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é um dashboard? (<a href="https://www.alura.com.br/artigos/dashboard">https://www.alura.com.br/artigos/dashboard</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Análise de Dados no Brasil (<a href="https://cursos.alura.com.br/extra/hipsterstech/analise-de-dados-no-brasil-hipsters-ponto-tech-402-a9261">https://cursos.alura.com.br/extra/hipsterstech/analise-de-dados-no-brasil-hipsters-ponto-tech-402-a9261</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Qlik: O que é, quais seus Produtos e Licenças? (<a href="https://www.alura.com.br/artigos/qlik-o-que-e">https://www.alura.com.br/artigos/qlik-o-que-e</a>)</li>
+<li><code data-kind="artigo">Artigo</code> O que é Tableau, quais seus produtos e Como Funciona? (<a href="https://www.alura.com.br/artigos/o-que-e-tableau">https://www.alura.com.br/artigos/o-que-e-tableau</a>)</li>
+<li><code data-kind="artigo">Artigo</code> O que é Power BI? Para que serve e um Guia para iniciar (<a href="https://www.alura.com.br/artigos/power-bi">https://www.alura.com.br/artigos/power-bi</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Looker Studio: o que é? (<a href="https://www.alura.com.br/artigos/looker-studio-o-que-e">https://www.alura.com.br/artigos/looker-studio-o-que-e</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Power BI (<a href="https://www.alura.com.br/formacao-power-bi">https://www.alura.com.br/formacao-power-bi</a>)</li>
+<li><code data-kind="curso">Curso</code> “Formação Data Analysis com Google Sheets” (<a href="https://www.alura.com.br/formacao-data-analysis-google-sheets">https://www.alura.com.br/formacao-data-analysis-google-sheets</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Tableau (<a href="https://www.alura.com.br/formacao-tableau">https://www.alura.com.br/formacao-tableau</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Looker Studio (<a href="https://www.alura.com.br/formacao-google-looker-studio">https://www.alura.com.br/formacao-google-looker-studio</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Qlik Sense (<a href="https://www.alura.com.br/formacao-qlik-sense">https://www.alura.com.br/formacao-qlik-sense</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação MicroStrategy Workstation (<a href="https://cursos.alura.com.br/formacao-microstrategy-workstation">https://cursos.alura.com.br/formacao-microstrategy-workstation</a>)</li>
+</ul>
+<h3>Storytelling com dados:</h3>
+<ul><li>Storytelling é uma forma de contar histórias que engajam e chamam a atenção da pessoa que está ouvindo. Dentro da análise de dados, é algo muito importante para passar as informações ao receptor de modo que o mesmo compreenda não apenas os dados, mas também todo o contexto.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Como contar histórias com gráficos — Resumo do livro Storytelling com Dados (<a href="https://medium.com/resumos-resenhas/storytelling-com-dados-resumo-fd63ebe4f704">https://medium.com/resumos-resenhas/storytelling-com-dados-resumo-fd63ebe4f704</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Descomplica Estatistica: Storytelling com dados Parte I - A importância de entender o contexto (<a href="https://www.youtube.com/watch?v=gEsWb4_pcA0">https://www.youtube.com/watch?v=gEsWb4_pcA0</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Descomplica Estatistica: Storytelling com dados Parte II - A escolha de um visual eficaz (<a href="https://www.youtube.com/watch?v=ApXbhBbZsp4">https://www.youtube.com/watch?v=ApXbhBbZsp4</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Descomplica Estatistica: Storytelling com dados Parte III - A saturação é sua inimiga !! (<a href="https://www.youtube.com/watch?v=_yN8SacwKlw">https://www.youtube.com/watch?v=_yN8SacwKlw</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Descomplica Estatistica: Storytelling com dados Parte IV (Final) - Focalize a atenção do seu público e conte uma história (<a href="https://www.youtube.com/watch?v=crkoUp8HA6c">https://www.youtube.com/watch?v=crkoUp8HA6c</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Aprendendo na Prática: [Storytelling com dados] Transforme a Forma Como Você Mostra Seus Dados (<a href="https://www.youtube.com/watch?v=8iZk1f8KA8s">https://www.youtube.com/watch?v=8iZk1f8KA8s</a>)</li>
+<li><code data-kind="livro">Livro</code> Storytelling com dados: um guia sobre visualização de dados para profissionais de negócios (<a href="https://altabooks.com.br/produto/storytelling-com-dados/">https://altabooks.com.br/produto/storytelling-com-dados/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Destaque-se com storytelling (<a href="https://www.alura.com.br/artigos/destaque-se-com-storytelling">https://www.alura.com.br/artigos/destaque-se-com-storytelling</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Storytelling: técnicas para uma comunicação eficaz e envolvente (<a href="https://www.alura.com.br/artigos/storytelling-para-comunicacao">https://www.alura.com.br/artigos/storytelling-para-comunicacao</a>)</li>
+<li><code data-kind="curso">Curso</code> Curso Storytelling: visão de negócios e desenvolvimento pessoal (<a href="https://cursos.alura.com.br/course/storytelling-negocios-desenvolvimento-pessoal">https://cursos.alura.com.br/course/storytelling-negocios-desenvolvimento-pessoal</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Soft Skills mais importantes para a área de dados (<a href="https://www.alura.com.br/artigos/soft-skills-mais-importantes-area-dados">https://www.alura.com.br/artigos/soft-skills-mais-importantes-area-dados</a>)</li>
+</ul>
+<h3>Análise de negócios:</h3>
+<ul><li>A análise de negócios auxilia os analistas de BI a coletar e analisar as necessidades empresariais, alinhando as soluções de BI com os objetivos.</li>
+<li>Permitir uma comunicação eficaz e tradução de requisitos entre usuários de negócios e equipes técnicas.</li>
+<li>Aprimora a modelagem de dados e o design de relatórios para saídas de BI precisas e perspicazes.</li>
+<li>Facilitar a colaboração com os stakeholders, garantindo que os projetos de BI atendam às expectativas.</li>
+<li>Contribuir para uma melhor tomada de decisões, analisando processos e propondo soluções baseadas em dados.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Você sabe qual o papel do BA (Business Analyst) numa equipe de dados? (<a href="https://medium.com/data-hackers/voc%C3%AA-sabe-qual-o-papel-do-ba-business-analyst-numa-equipe-de-dados-1024da64075f">https://medium.com/data-hackers/voc%C3%AA-sabe-qual-o-papel-do-ba-business-analyst-numa-equipe-de-dados-1024da64075f</a>)</li>
+<li><code data-kind="curso">Curso</code> Como analisar o mercado (<a href="https://sebrae.com.br/sites/PortalSebrae/cursosonline/como-analisar-o-mercado,1d70b8a6a28bb610VgnVCM1000004c00210aRCRD">https://sebrae.com.br/sites/PortalSebrae/cursosonline/como-analisar-o-mercado,1d70b8a6a28bb610VgnVCM1000004c00210aRCRD</a>)</li>
+<li><code data-kind="curso">Curso</code> Análise de negócio: pesquisa de mercado (<a href="https://sebrae.com.br/sites/PortalSebrae/cursosonline/analise-de-negocio-pesquisa-de-mercado,f380b8a6a28bb610VgnVCM1000004c00210aRCRD">https://sebrae.com.br/sites/PortalSebrae/cursosonline/analise-de-negocio-pesquisa-de-mercado,f380b8a6a28bb610VgnVCM1000004c00210aRCRD</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Formação Gestão da Inovação (<a href="https://cursos.alura.com.br/formacao-gestao-inovacao">https://cursos.alura.com.br/formacao-gestao-inovacao</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Marketing Analytics (<a href="https://cursos.alura.com.br/formacao-marketing-analytics">https://cursos.alura.com.br/formacao-marketing-analytics</a>)</li>
+</ul>
+<h3>Governança de Dados:</h3>
+<ul><li>Governança de dados é um conjunto de políticas, processos e práticas que estabelecem a responsabilidade, a integridade, a qualidade e o uso adequado dos dados em uma organização. Ela envolve a definição de regras e padrões para a coleta, armazenamento, gerenciamento, compartilhamento e uso dos dados, garantindo que sejam confiáveis, consistentes e seguros ao longo de sua vida útil.</li>
+<li>A governança de dados desempenha um papel fundamental na engenharia de dados, pois garante que os dados sejam gerenciados de forma eficiente, confiável e em conformidade com as regulamentações e políticas internas. Ela estabelece diretrizes para a gestão dos dados, incluindo a definição de metadados, a identificação de proprietários de dados, a documentação de políticas de acesso e privacidade, a implementação de medidas de segurança e a garantia da qualidade dos dados.</li>
+<li>A governança de dados também promove a colaboração entre as equipes, estabelecendo processos de tomada de decisão baseados em dados confiáveis e padronizados. Isso resulta em uma melhor qualidade das análises, uma base sólida para tomada de decisões estratégicas e uma maior confiança nos dados utilizados para impulsionar as iniciativas de engenharia de dados.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="site">Site</code> Azure: O que é governança de dados? (<a href="https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-data-governance/">https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-a-data-governance/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Cultura de qualidade e governança de dados no Grupo Boticário (<a href="https://www.youtube.com/watch?v=LTxHPUykq6k">https://www.youtube.com/watch?v=LTxHPUykq6k</a>)</li>
+<li><code data-kind="youtube">YouTube</code> A política de governança de dados no Brasil (<a href="https://www.youtube.com/watch?v=Ac9J19C5x30">https://www.youtube.com/watch?v=Ac9J19C5x30</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Cartilha orienta sobre governança de dados (<a href="https://www.gov.br/economia/pt-br/assuntos/noticias/2022/dezembro/cartilha-orienta-sobre-governanca-de-dados">https://www.gov.br/economia/pt-br/assuntos/noticias/2022/dezembro/cartilha-orienta-sobre-governanca-de-dados</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é Governança de Dados? (<a href="https://www.alura.com.br/artigos/o-que-e-governanca-de-dados">https://www.alura.com.br/artigos/o-que-e-governanca-de-dados</a>)</li>
+<li><code data-kind="curso">Curso</code> “LGPD, conhecendo e entendendo seus impactos” (<a href="https://cursos.alura.com.br/course/lgpd-visao-impactos">https://cursos.alura.com.br/course/lgpd-visao-impactos</a>)</li>
+<li><code data-kind="curso">Curso</code> “Governança de TI, gestão de demandas de serviços” (<a href="https://cursos.alura.com.br/course/governanca-ti-demandas-servicos">https://cursos.alura.com.br/course/governanca-ti-demandas-servicos</a>)</li>
+</ul>
+<h2>Habilidade Auxiliar: Gestão, processos e comunicação</h2>
+<h3>Gestão de Processos de Negócios:</h3>
+<ul><li>A Gestão de Processos de Negócios (BPM) é a um disciplina que utiliza vários métodos para descobrir, modelar, analisar, medir, melhorar, otimizar e automatizar processos de negócios.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Gestão de Processos de Negócios (<a href="https://felipeaugustosg.medium.com/gest%C3%A3o-de-processos-de-neg%C3%B3cios-9582cf2c762d">https://felipeaugustosg.medium.com/gest%C3%A3o-de-processos-de-neg%C3%B3cios-9582cf2c762d</a>)</li>
+<li><code data-kind="artigo">Artigo</code> BPM + Data Science = ? (<a href="https://www.linkedin.com/pulse/bpm-data-science-ewerton-silva/?originalSubdomain=pt">https://www.linkedin.com/pulse/bpm-data-science-ewerton-silva/?originalSubdomain=pt</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Mauricio Aizawa - Organize na Prática: Gestão de Processos BPM - Do Fluxograma a Prática (<a href="https://www.youtube.com/watch?v=JG1aBDJ11LE">https://www.youtube.com/watch?v=JG1aBDJ11LE</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Sheila Nicolini: BPM - Gerenciamento de Processo de Negócio (<a href="https://www.youtube.com/watch?v=MDY6heVzqEE">https://www.youtube.com/watch?v=MDY6heVzqEE</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Webinar Lecom: Data Science e BPM (<a href="https://www.youtube.com/watch?v=6FA2cYqkYSk">https://www.youtube.com/watch?v=6FA2cYqkYSk</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Formação Modelagem e melhorias de processos de negócios (<a href="https://cursos.alura.com.br/formacao-modelagem-melhorias-processos-negocios">https://cursos.alura.com.br/formacao-modelagem-melhorias-processos-negocios</a>)</li>
+</ul>
+<h3>Gestão de Projetos:</h3>
+<ul><li>Compreender os fundamentos da gestão de projetos e sua aplicação no ambiente corporativo.</li>
+<li>Explorar metodologias ágeis como Scrum e Kanban para otimizar a execução de projetos.</li>
+<li>Aprender a utilizar ferramentas e técnicas de controle e desenvolvimento de produtos para melhorar o gerenciamento de projetos.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> O que é gestão de projetos: entenda a importância e como fazer em 5 passos (<a href="https://www.euax.com.br/2022/06/o-que-e-gestao-de-projetos/">https://www.euax.com.br/2022/06/o-que-e-gestao-de-projetos/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Product Management: agilize o desenvolvimento de produtos (<a href="https://cursos.alura.com.br/course/product-management-desenvolvimento-produtos">https://cursos.alura.com.br/course/product-management-desenvolvimento-produtos</a>)</li>
+<li><code data-kind="curso">Curso</code> Ferramentas para agilidade: visão geral sobre controle de projetos e produtos (<a href="https://cursos.alura.com.br/course/ferramentas-agilidade-visao-sobre-controle-projetos-produtos">https://cursos.alura.com.br/course/ferramentas-agilidade-visao-sobre-controle-projetos-produtos</a>)</li>
+<li><code data-kind="curso">Curso</code> Scrum: agilidade em seu projeto (<a href="https://cursos.alura.com.br/course/scrum-agilidade-seu-projeto">https://cursos.alura.com.br/course/scrum-agilidade-seu-projeto</a>)</li>
+<li><code data-kind="curso">Curso</code> Kanban: análises para implementação (<a href="https://cursos.alura.com.br/course/kanban-analises-implementacao">https://cursos.alura.com.br/course/kanban-analises-implementacao</a>)</li>
+</ul>
+<h3>OKRs:</h3>
+<ul><li>OKRs (Objectives and Key Results) são uma metodologia de definição de metas que alinham objetivos claros e resultados mensuráveis para alcançar desempenho e foco organizacional.</li>
+<li>Defina objetivos claros e inspiradores.</li>
+<li>Estabeleça resultados mensuráveis que indicam o sucesso.</li>
+<li>Mantenha OKRs visíveis a todos na organização.</li>
+<li>Garanta que OKRs de diferentes níveis estejam alinhados.</li>
+<li>Revise e ajuste OKRs em ciclos trimestrais.</li>
+<li>Defina metas desafiadoras para incentivar o crescimento.</li>
+<li>Concentre esforços nas prioridades estratégicas.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> OKR: o que é a metodologia e como definir seus objetivos (<a href="https://www.cursospm3.com.br/blog/okr-o-que-e-como-definir-seus-objetivos/">https://www.cursospm3.com.br/blog/okr-o-que-e-como-definir-seus-objetivos/</a>)</li>
+<li><code data-kind="artigo">Artigo</code> OKR: o que é e como implementar (<a href="https://www.qulture.rocks/blog/okrs-o-que-sao-como-implementar">https://www.qulture.rocks/blog/okrs-o-que-sao-como-implementar</a>)</li>
+<li><code data-kind="artigo">Artigo</code> OKR: o que é, como a metodologia pode ajudar sua empresa e exemplos para você implementar (<a href="https://www.rdstation.com/blog/marketing/o-que-okr/">https://www.rdstation.com/blog/marketing/o-que-okr/</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="podcast">Podcast</code> OKRs funcionam? - Hipsters Ponto Tech #274 (<a href="https://cursos.alura.com.br/extra/hipsterstech/okrs-funcionam-hipsters-ponto-tech-274-a1170">https://cursos.alura.com.br/extra/hipsterstech/okrs-funcionam-hipsters-ponto-tech-274-a1170</a>)</li>
+<li><code data-kind="curso">Curso</code> OKR: construindo metas ágeis (<a href="https://cursos.alura.com.br/course/okr-construindo-metas-ageis">https://cursos.alura.com.br/course/okr-construindo-metas-ageis</a>)</li>
+<li><code data-kind="curso">Curso</code> OKR: direcionando seu negócio para resultados (<a href="https://cursos.alura.com.br/course/okr-direcionando-negocio-resultados">https://cursos.alura.com.br/course/okr-direcionando-negocio-resultados</a>)</li>
+</ul>
+<h3>Transformação Digital e Inovação Empresarial:</h3>
+<ul><li>Compreender os fundamentos da transformação digital e sua importância para o sucesso organizacional.</li>
+<li>Explorar os pilares culturais, estratégicos e tecnológicos que sustentam a transformação digital.</li>
+<li>Aprender como implementar processos de inovação para aumentar a eficiência e a competitividade.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Transformação digital e inovação empresarial em 5 passos (<a href="https://exame.com/colunistas/opiniao/transformacao-digital-e-inovacao-empresarial-em-5-passos/">https://exame.com/colunistas/opiniao/transformacao-digital-e-inovacao-empresarial-em-5-passos/</a>)</li>
+<li><code data-kind="youtube">YouTube</code> O que é TRANSFORMAÇÃO DIGITAL? com Paulo Silveira (<a href="https://www.youtube.com/watch?v=Z-N5Fr9P-GU">https://www.youtube.com/watch?v=Z-N5Fr9P-GU</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Transformação digital: pilares culturais (<a href="https://cursos.alura.com.br/course/transformacao-digital-pilares-culturais">https://cursos.alura.com.br/course/transformacao-digital-pilares-culturais</a>)</li>
+<li><code data-kind="curso">Curso</code> Transformação digital: alinhamento estratégico (<a href="https://cursos.alura.com.br/course/transformacao-digital-alinhamento-estrategico">https://cursos.alura.com.br/course/transformacao-digital-alinhamento-estrategico</a>)</li>
+<li><code data-kind="curso">Curso</code> Transformação digital: inicie a implementação do movimento (<a href="https://cursos.alura.com.br/course/transformacao-digital-implementacao-movimento">https://cursos.alura.com.br/course/transformacao-digital-implementacao-movimento</a>)</li>
+<li><code data-kind="curso">Curso</code> Transformação digital: tecnologias (<a href="https://cursos.alura.com.br/course/transformacao-digital-tecnologias">https://cursos.alura.com.br/course/transformacao-digital-tecnologias</a>)</li>
+<li><code data-kind="curso">Curso</code> Inovação: descubra como e onde inovar (<a href="https://cursos.alura.com.br/course/inovacao-descubra-inovar">https://cursos.alura.com.br/course/inovacao-descubra-inovar</a>)</li>
+<li><code data-kind="curso">Curso</code> Inovação ágil: gerencie projetos inovadores com eficiência e agilidade (<a href="https://cursos.alura.com.br/course/inovacao-agil-projetos-inovadores-eficiencia-agilidade">https://cursos.alura.com.br/course/inovacao-agil-projetos-inovadores-eficiencia-agilidade</a>)</li>
+<li><code data-kind="curso">Curso</code> Inovação Aberta: táticas e ferramentas para implementação (<a href="https://cursos.alura.com.br/course/inovacao-aberta-taticas-ferramentas-implementacao">https://cursos.alura.com.br/course/inovacao-aberta-taticas-ferramentas-implementacao</a>)</li>
+</ul>
+<h3>Habilidades de comunicação:</h3>
+<ul><li>Um bom nível de comunicação facilita o atingimento de objetivos, resolução de problemas, além de aumentar a produtividade, porque cada profissional saberá exatamente o que se espera dele e transmitir com clareza suas ideias.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="youtube">YouTube</code> As 3 Principais Habilidades de Comunicação para se Destacar Em 2024 | Óh Quem Fala (<a href="https://www.youtube.com/watch?v=0gtLy5Spq2s">https://www.youtube.com/watch?v=0gtLy5Spq2s</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Elementos da comunicação - Brasil Escola (<a href="https://www.youtube.com/watch?v=i-3h6ptGEMs">https://www.youtube.com/watch?v=i-3h6ptGEMs</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Resumo fácil para entender os elementos da comunicação (<a href="https://www.youtube.com/watch?v=fKFxDD2xjBU">https://www.youtube.com/watch?v=fKFxDD2xjBU</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Formação Comunicação (<a href="https://cursos.alura.com.br/formacao-comunicacao">https://cursos.alura.com.br/formacao-comunicacao</a>)</li>
+</ul>
+<h3>Design de apresentações:</h3>
+<ul><li>Aprenda sobre design de interfaces, criação de layouts, paletas de cores em ferramentas como Figma, PowerPoint e Canva.</li>
+<li>Os artigos fornecem informações e orientações sobre criação de interfaces, paletas de cores e tipografia.</li>
+<li>Os cursos oferecem instruções práticas sobre o uso de ferramentas como Figma, Canva e PowerPoint para criar layouts, projetar sites responsivos, editar imagens, criar apresentações e utilizar componentes da interface.</li>
+<li>Explore técnicas de Design Thinking.</li>
+</ul>
+<h4>Conteúdos</h4>
+<ul><li><code data-kind="artigo">Artigo</code> Um guia básico para criar uma interface antes de abrir o Figma (<a href="https://brasil.uxdesign.cc/um-guia-b%C3%A1sico-para-criar-uma-interface-antes-de-abrir-o-figma-87d1c651c91f">https://brasil.uxdesign.cc/um-guia-b%C3%A1sico-para-criar-uma-interface-antes-de-abrir-o-figma-87d1c651c91f</a>)</li>
+<li><code data-kind="youtube">YouTube</code> Letícia Smirelli: Design de Dashboard utilizando Figma (<a href="https://www.youtube.com/watch?v=dphoDzhVgtQ">https://www.youtube.com/watch?v=dphoDzhVgtQ</a>)</li>
+</ul>
+<h4>Conteúdos Alura:</h4>
+<ul><li><code data-kind="curso">Curso</code> Formação Figma (<a href="https://cursos.alura.com.br/formacao-figma">https://cursos.alura.com.br/formacao-figma</a>)</li>
+<li><code data-kind="curso">Curso</code> Formação Canva (<a href="https://cursos.alura.com.br/formacao-canva">https://cursos.alura.com.br/formacao-canva</a>)</li>
+<li><code data-kind="artigo">Artigo</code> Crie uma paleta de cores incrível para o seu site | Alura (<a href="https://www.alura.com.br/artigos/crie-paleta-cores-incrivel-seu-site">https://www.alura.com.br/artigos/crie-paleta-cores-incrivel-seu-site</a>)</li>
+<li><code data-kind="conteúdo">Conteúdo</code> Design de apresentações: trabalhando com o Power Point (<a href="https://www.alura.com.br/curso-online-apresentacao-power-point">https://www.alura.com.br/curso-online-apresentacao-power-point</a>)</li>
+<li><code data-kind="conteúdo">Conteúdo</code> Comunicação corporativa: usando PowerPoint de forma efetiva (<a href="https://www.alura.com.br/curso-online-comunicacao-corporativa-powerpoint">https://www.alura.com.br/curso-online-comunicacao-corporativa-powerpoint</a>)</li>
+<li><code data-kind="podcast">Podcast</code> A plataforma CANVA -- Layers ponto tech #72 (<a href="https://cursos.alura.com.br/extra/layerstech/a-plataforma-canva-layers-ponto-tech-72-a1462">https://cursos.alura.com.br/extra/layerstech/a-plataforma-canva-layers-ponto-tech-72-a1462</a>)</li>
+<li><code data-kind="conteúdo">Conteúdo</code> Canva: viabilizando soluções para artes no Instagram e Twitter (<a href="https://www.alura.com.br/curso-online-canva-solucoes-artes-instagram-twitter">https://www.alura.com.br/curso-online-canva-solucoes-artes-instagram-twitter</a>)</li>
+<li><code data-kind="conteúdo">Conteúdo</code> Canva: criando o material gráfico para um podcast (<a href="https://www.alura.com.br/curso-online-introducao-canva-criando-material-grafico-podcast">https://www.alura.com.br/curso-online-introducao-canva-criando-material-grafico-podcast</a>)</li>
+<li><code data-kind="artigo">Artigo</code> 10 tipografias gratuitas para um design incrível | Alura (<a href="https://www.alura.com.br/artigos/10-tipografias-gratuitas-design-incrivel">https://www.alura.com.br/artigos/10-tipografias-gratuitas-design-incrivel</a>)</li>
+<li><code data-kind="conteúdo">Conteúdo</code> Canva: editando imagens (<a href="https://www.alura.com.br/curso-online-canva-editando-imagens">https://www.alura.com.br/curso-online-canva-editando-imagens</a>)</li>
+<li><code data-kind="conteúdo">Conteúdo</code> Canva: criando apresentações (<a href="https://www.alura.com.br/curso-online-canva-criando-apresentacoes">https://www.alura.com.br/curso-online-canva-criando-apresentacoes</a>)</li>
+<li><code data-kind="podcast">Podcast</code> Design Thinking -- Layers ponto tech #43 (<a href="https://www.layerspontotech.com.br/2021/08/30/design-thinking-layers-ponto-tech-43/">https://www.layerspontotech.com.br/2021/08/30/design-thinking-layers-ponto-tech-43/</a>)</li>
+</ul>
+  </div>
+
+  <div class="footer">
+    <p>TechGuide - Alura</p>
+    <p>Alura, PM3 e FIAP</p>
+    <p>O Techguide.sh é um projeto open source</p>
+  </div>
+</body>
+
+</html>
