@@ -7,15 +7,15 @@ key-objectives:
   - IDS são dispositivos de sistema de monitoramento passivo que monitoram o tráfego de rede à medida que viajam pela rede, comparam padrões de assinatura, e acionar um alarme se for detectada atividade suspeita ou ameaça de segurança conhecida. 
   - O IPS é um dispositivo ativo que impede ataques, bloqueando-os.
 contents:
+  - type: ARTICLE
+    title: "O que é e por que usar um firewall Pfsense pra sua rede?"
+    link: https://phbols.medium.com/o-que-é-e-por-que-usar-um-firewall-pfsense-pra-sua-rede-35813c7ef2e
   - type: SITE
     title: "pfSense"
     link: https://www.pfsense.org
   - type: ARTICLE
     title: "UFW: Descomplicando o Firewall"
     link: https://medium.com/permalink-univesp/ufw-descomplicando-o-firewall-83159d85b57a
-  - type: ARTICLE
-    title: "O que é e por que usar um firewall Pfsense pra sua rede?"
-    link: https://phbols.medium.com/o-que-é-e-por-que-usar-um-firewall-pfsense-pra-sua-rede-35813c7ef2e
   - type: ARTICLE
     title: "IPTABLES VS NFTABLES"
     link: https://medium.com/@nayara.watanuki/iptables-vs-nftables-883e3afc8e83
@@ -38,3 +38,10 @@ fiap-contents:
   - type: COURSE
     title: "[FIAP] CSO Cyber Security Officer"
     link: https://www.fiap.com.br/shift/imersao/tecnologia/cso-cyber-security-officer-remoto/
+alura-contents:
+  - type: COURSE
+    title: "Segurança de rede: firewall, WAF e SIEM"
+    link: https://www.alura.com.br/curso-online-seguranca-rede-firewall-waf-siem
+  - type: COURSE
+    title: "Firewall ASA: configuração de segurança:"
+    link: https://www.alura.com.br/curso-online-firewall-asa-introducao
