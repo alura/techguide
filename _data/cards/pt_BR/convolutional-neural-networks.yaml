@@ -4,34 +4,25 @@ short-description:
 key-objectives:
   - As CNNs (Convolutional Neural Networks, ou Redes Neurais Convolucionais) são um subtipo de redes neurais artificiais profundas (Deep Learning). AS CNNs são majoritariamente empregadas para o processamento de imagens e vídeos, no contexto de classificação do seu conteúdo. Ao contrário de outros algoritmos tradicionais de classificação de imagens, uma CNN tende a demandar menos esforços de pré-processamento nos dados de entrada.  
 contents:
-  - type: ARTICLE
-    title: "Entendendo Redes Convolucionais (CNNs)"
-    link: https://medium.com/neuronio-br/entendendo-redes-convolucionais-cnns-d10359f21184 
-  - type: ARTICLE
-    title: "O que é uma convolução?"
-    link: https://medium.com/turing-talks/vis%C3%A3o-computacional-o-que-%C3%A9-convolu%C3%A7%C3%A3o-ad709f7bd6b0
-  - type: ARTICLE
-    title: "Deep Learning Book - Introdução às Redes Neurais Convolucionais"
-    link: https://www.deeplearningbook.com.br/introducao-as-redes-neurais-convolucionais/
-  - type: ARTICLE
-    title: "Aprenda a Criar e Treinar Uma Rede Neural Convolucional (CNN)"
-    link: https://insightlab.ufc.br/aprenda-a-criar-e-treinar-uma-rede-neural-convolucional-cnn
   - type: SITE
-    title: "Rede Neural Convolucional (CNN) - TensorFlow"
-    link: https://www.tensorflow.org/tutorials/images/cnn
-  - type: YOUTUBE
-    title: "Aprendiz do Futuro: O que são Redes Neurais Convolucionais?"
-    link: https://www.youtube.com/watch?v=sgt_67zNDrI
-  - type: YOUTUBE
-    title: "TensorFlow: Introdução às redes neurais convolucionais (ML de Zero a 100, parte 3)"
-    link: https://www.youtube.com/watch?v=zAfBy74c2AI
-  - type: YOUTUBE
-    title: "Programação Dinâmica: Redes Neurais Convolucionais com PyTorch | Visão Computacional"
-    link: https://www.youtube.com/watch?v=doT7koXt9vw
+    title: "IBM: O que são redes neurais convolucionais?"
+    link: https://www.ibm.com/br-pt/think/topics/convolutional-neural-networks
+  - type: SITE
+    title: "CNN Explainer: visualização interativa (inglês)"
+    link: https://poloclub.github.io/cnn-explainer/
+  - type: SITE
+    title: "Google: Criar convoluções e fazer pooling"
+    link: https://developers.google.com/codelabs/tensorflow-3-convolutions?hl=pt-br
+  - type: SITE
+    title: "Dive into Deep Learning: Redes Neurais Convolucionais"
+    link: https://pt.d2l.ai/chapter_convolutional-neural-networks/index.html
+  - type: SITE
+    title: "TensorFlow: Rede Neural Convolucional (CNN)"
+    link: https://www.tensorflow.org/tutorials/images/cnn?hl=pt-br
+  - type: SITE
+    title: "PyTorch: Treinando um classificador de imagens (inglês)"
+    link: https://docs.pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html
 alura-contents:
-  - type: BOOK
-    title: "Inteligência Artificial e ChatGPT: Da revolução dos modelos de IA generativa à Engenharia de Prompt"
-    link: https://www.casadocodigo.com.br/products/livro-inteligencia-artificial-chatgpt
   - type: COURSE
-    title: "Curso Redes Neurais Convolucionais: Deep Learning com PyTorch"
-    link: https://www.alura.com.br/curso-online-cnn-redes-neurais-convolucionais-deep-learning-pytorch?gclid=EAIaIQobChMIyPalv5W4-gIVSeZcCh1SFQPeEAAYASAAEgIR0fD_BwE
+    title: "Redes Neurais Convolucionais: Deep Learning com PyTorch"
+    link: https://www.alura.com.br/curso-online-cnn-redes-neurais-convolucionais-deep-learning-pytorch
