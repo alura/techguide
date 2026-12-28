@@ -4,25 +4,25 @@ short-description:
 key-objectives:
   - Uma máquina de vetores de suporte (SVM, do inglês Support Vector Machine) é um conceito da Ciência da Computação para um conjunto de métodos de Aprendizado Supervisionado que analisam os dados e reconhecem padrões. O SVM pode ser usanto tanto para modelar problemas preditivos de classificação quanto de regressão.
 contents:
+  - type: SITE
+    title: "IBM: O que são máquinas de vetores de suporte (SVMs)?"
+    link: https://www.ibm.com/br-pt/think/topics/support-vector-machine
   - type: ARTICLE
-    title: "Máquina de Vetores de Suporte — SVM - Intuição do método"
-    link: https://medium.com/@msremigio/m%C3%A1quinas-de-vetores-de-suporte-svm-77bb114d02fc
+    title: "Máquinas de Vetores de Suporte (SVM): Separando Classes de Forma Precisa"
+    link: https://elisaterumi.substack.com/p/maquinas-de-vetores-de-suporte-svm
   - type: ARTICLE
-    title: "Classificando o paladar de receitas — SVM"
-    link: https://arthurlambletvaz.medium.com/classificando-o-paladar-das-receitas-svm-bf0fbb185b10
-  - type: ARTICLE
-    title: "Tutorial de SVM"
+    title: "LAMFO - UnB: Tutorial de SVM"
     link: https://lamfo-unb.github.io/2020/07/04/SVM/   
-  - type: YOUTUBE
-    title: "EstaTiDados: Máquina de vetores de suporte (SVM) - Teoria"
-    link: https://www.youtube.com/watch?v=CbejnYx8JlQ     
-  - type: YOUTUBE
-    title: "Lecture Notes by Adriano Santos: SVM - Máquina de Vetores de Suporte - Geração de hiperplanos"
-    link: https://www.youtube.com/watch?v=7y4uceXgYeo
+  - type: SITE
+    title: "Scikit-Learn: Comparando kernels do SVM (inglês)"
+    link: https://scikit-learn.org/stable/auto_examples/svm/plot_svm_kernels.html
   - type: SITE
     title: "Máquina de vetores de suporte - documentação Scikit-Learn (inglês)"
     link: https://scikit-learn.org/stable/modules/svm.html
+  - type: ARTICLE
+    title: "Uma Introdução às Support Vector Machines"
+    link: https://seer.ufrgs.br/index.php/rita/article/view/rita_v14_n2_p43-67
 alura-contents:     
   - type: COURSE
     title: "Machine Learning: classificação com SKLearn"
-    link: https://cursos.alura.com.br/course/machine-learning-introducao-a-classificacao-com-sklearn
+    link: https://www.alura.com.br/curso-online-machine-learning-introducao-a-classificacao-com-sklearn
