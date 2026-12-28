@@ -5,20 +5,24 @@ key-objectives:
   - Feature Extraction (ou Extração de Características) é um processo na área de Machine Learning e Visão Computacional em que características relevantes e discriminantes são extraídas de um conjunto de dados para representar os objetos ou padrões de interesse. Essas características são transformadas em um novo conjunto de representações que possuem propriedades informativas para uma tarefa específica.
 contents:
   - type: SITE
-    title: "MathWorks: O que é extração de recursos? (inglês)"
-    link: https://www.mathworks.com/discovery/feature-extraction.html
+    title: "IBM: O que é extração de funcionalidades?"
+    link: https://www.ibm.com/br-pt/think/topics/feature-extraction
   - type: SITE
-    title: "Scikit-Learn: Extração de recursos com o scikit learn (inglês)"
-    link: https://scikit-learn.org/stable/modules/feature_extraction.html
-  - type: ARTICLE
-    title: "Técnicas de extração de características (inglês)"
-    link: https://towardsdatascience.com/feature-extraction-techniques-d619b56e31be
-  - type: YOUTUBE
-    title: "IA Expert Academy: Extração de características de Imagens"
-    link: https://www.youtube.com/watch?v=iXb6aZ0wnx0&ab_channel=IAExpertAcademy
-  - type: YOUTUBE
-    title: "Talha Anwar: Extração de características e classificação Machine Learning em Python (inglês)"
-    link: https://www.youtube.com/watch?v=cuEV-eB3Dyo&ab_channel=TalhaAnwar
-  - type: YOUTUBE
-    title: "Oracle Developers: Machine Learning 101 - Feature Extraction (inglês)"
-    link: https://www.youtube.com/watch?v=bmZiIh1GL18&ab_channel=OracleDevelopers
+    title: "Hugging Face: Como descrever características de imagens (inglês)"
+    link: https://huggingface.co/learn/computer-vision-course/en/unit1/feature-extraction/feature_description
+  - type: SITE
+    title: "OpenCV: Detecção e descrição de características (inglês)"
+    link: https://docs.opencv.org/4.x/db/d27/tutorial_py_table_of_contents_feature2d.html
+  - type: SITE
+    title: "scikit-image: Histograma de gradientes orientados, HOG (inglês)"
+    link: https://scikit-image.org/docs/stable/auto_examples/features_detection/plot_hog.html
+  - type: SITE
+    title: "Hugging Face: Extração de características com modelos pré-treinados (inglês)"
+    link: https://huggingface.co/docs/transformers/tasks/image_feature_extraction
+alura-contents:
+  - type: COURSE
+    title: "Visão Computacional: machine learning com Python, YOLO e OpenCV"
+    link: https://www.alura.com.br/curso-online-visao-computacional-python-yolo-opencv
+  - type: COURSE
+    title: "Análise e Classificação de Faces: visão Computacional com OpenCV"
+    link: https://www.alura.com.br/curso-online-analise-classificacao-faces-visao-computacional-opencv
