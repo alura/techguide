@@ -9,26 +9,30 @@ key-objectives:
   - Conhecer o SageMaker
 contents:
   - type: SITE
-    title: "IBM: IaaS vs. PaaS vs. SaaS"
-    link: https://www.ibm.com/br-pt/topics/iaas-paas-saas
-  - type: ARTICLE
-    title: "7 serviços em nuvem para facilitar o Machine Learning"
-    link: https://itforum.com.br/noticias/7-servicos-em-nuvem-para-facilitar-o-machine-learning/
-  - type: ARTICLE
-    title: "IBM: A jornada cognitiva requer a sincronia das plataformas de negócios e dos sistemas já existentes"
-    link: https://www.ibm.com/blogs/services/br-pt/2019/07/29/a-jornada-cognitiva-requer-a-sincronia-das-plataformas-de-negocios-e-dos-sistemas-ja-existentes/
-  - type: ARTICLE
-    title: "Databricks: O canivete suiço da sua plataforma Big Data"
-    link: https://medium.com/@julianamarialopes/databricks-o-canivete-sui%C3%A7o-da-sua-plataforma-big-data-c4e84de10d7d
-  - type: ARTICLE
-    title: "Um guia abrangente sobre Databricks para iniciantes (inglês)"
-    link: https://www.analyticsvidhya.com/blog/2021/09/a-comprehensive-guide-on-databricks-beginners/
+    title: "Microsoft: O que é IA como Serviço (AIaaS)?"
+    link: https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/what-is-aiaas
+  - type: SITE
+    title: "Microsoft: O que são Foundry Tools?"
+    link: https://learn.microsoft.com/pt-br/azure/ai-services/what-are-ai-services
+  - type: SITE
+    title: "Databricks: O que é o Databricks?"
+    link: https://docs.databricks.com/aws/pt/introduction/
+  - type: SITE
+    title: "Databricks: PySpark em Databricks"
+    link: https://docs.databricks.com/aws/pt/pyspark/
+  - type: SITE
+    title: "AWS: O que é o Amazon SageMaker AI?"
+    link: https://docs.aws.amazon.com/pt_br/sagemaker/latest/dg/whatis.html
   - type: ARTICLE
     title: "Automatizando a criação de modelos de ML com SageMaker Pipelines"
     link: https://medium.com/data-hackers/automatizando-a-cria%C3%A7%C3%A3o-de-modelos-de-ml-com-sagemaker-pipelines-5c22aa3dab19
-  - type: YOUTUBE
-    title: "IA Expert Academy: Machine Learning com Amazon AWS e SageMaker"
-    link: https://www.youtube.com/watch?v=3e2KNKyD1Wc&list=PLZ3V9XyVA528uZFVrf2jgFiGf8DHOZ0Fu&index=1&ab_channel=IAExpertAcademy
-  - type: YOUTUBE
-    title: "Mateus S. Silveira: DataBricks e PySpark (playlist)"
-    link: https://www.youtube.com/playlist?list=PLW0Bbnox7aDtGJpjevHcU7xJNm7PtLI5f
+alura-contents:
+  - type: COURSE
+    title: "Databricks: Transformação de Dados com PySpark"
+    link: https://www.alura.com.br/curso-online-databricks-transformacao-dados-pyspark
+  - type: COURSE
+    title: "AWS: ciência de dados, gestão de segurança e custos"
+    link: https://www.alura.com.br/curso-online-explorando-aws-ciencia-dados
+  - type: COURSE
+    title: "Pipelines de IA em Cloud: Azure, AWS e GCP"
+    link: https://www.alura.com.br/curso-online-pipelines-azure-aws-gcp
