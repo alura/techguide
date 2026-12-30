@@ -5,23 +5,24 @@ key-objectives:
   - Regularização se refere a um conjunto de técnicas para tornar os dados mais regulares e estáveis, facilitando o aprendizado e a descoberta de padrões em Machine Learning. A regularização é uma técnica que reduz o erro de um modelo, evitando o sobreajustamento (Overfitting) e treinando o modelo para funcionar corretamente.
 contents:
   - type: SITE
-    title: "Regularização - Conceitos"
-    link: https://datascience.eu/pt/aprendizado-de-maquina/regularizacao-na-aprendizagem-automatica/
+    title: "Google: Overfitting"
+    link: https://developers.google.com/machine-learning/crash-course/overfitting/overfitting?hl=pt-br
   - type: SITE
-    title: "O que é Overfitting e Underfitting em Machine Learning?"
-    link: https://pt.stackoverflow.com/questions/377643/o-que-%C3%A9-overfitting-e-underfitting-em-machine-learning
-  - type: ARTICLE
-    title: "Principais tipos de regularização"
-    link: https://acervolima.com/regularizacao-em-aprendizado-de-maquina/    
+    title: "IBM: O que é regularização?"
+    link: https://www.ibm.com/br-pt/think/topics/regularization
   - type: ARTICLE
     title: "Regularização L1 (Lasso) & L2 (Ridge)"
     link: https://medium.com/data-hackers/o-que-%C3%A9-regulariza%C3%A7%C3%A3o-l1-l2-6697ada36a51      
-  - type: YOUTUBE
-    title: "Zurubabel: Regularização L1 e L2 (Uma pequena explicação)"
-    link: https://www.youtube.com/watch?v=0poNl10NIYU   
-  - type: YOUTUBE
-    title: "ProfDanilo_DS: Definição das normalizações L1 e L2"
-    link: https://www.youtube.com/watch?v=u8tpv_ffkoo
+  - type: SITE
+    title: "Google: Regularização L2"
+    link: https://developers.google.com/machine-learning/crash-course/overfitting/regularization?hl=pt-br
+  - type: SITE
+    title: "TensorFlow: Overfit e underfit"
+    link: https://www.tensorflow.org/tutorials/keras/overfit_and_underfit?hl=pt-br
   - type: SITE
     title: "Modelos lineares - documentação Scikit-learn (inglês)"
     link: https://scikit-learn.org/stable/modules/linear_model.html
+alura-contents:
+  - type: COURSE
+    title: "Regressão Linear: fundamentos e avaliação de modelos"
+    link: https://www.alura.com.br/curso-online-regressao-linear-relacoes-variaveis

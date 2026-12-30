@@ -5,26 +5,27 @@ key-objectives:
   -  Transfer Learning (Aprendizado por Transferência) é uma abordagem na área de Machine Learning em que um modelo pré-treinado em uma tarefa relacionada é reutilizado como ponto de partida para treinar um modelo em uma tarefa diferente, geralmente com menos dados disponíveis.
 contents:
   - type: SITE
-    title: "O que é aprendizado por transferência?"
-    link: https://datascience.eu/pt/aprendizado-de-maquina/o-que-e-aprendizado-por-transferencia/
+    title: "IBM: O que é aprendizado por transferência?"
+    link: https://www.ibm.com/br-pt/think/topics/transfer-learning
   - type: ARTICLE
-    title: "Transfer Learning aplicado no reconhecimento de flores"
-    link: https://medium.com/ensina-ai/tutorial-transfer-learning-3972cac5e9b5 
-  - type: ARTICLE
-    title: "Deep Learning - Aprendizado por Transferência e Ajuste Fino"
+    title: "UFSC: Aprendizado por Transferência e Ajuste Fino"
     link: https://lapix.ufsc.br/ensino/visao/visao-computacionaldeep-learning/deep-learningaprendizado-por-transferencia-e-ajuste-fino/ 
-  - type: YOUTUBE
-    title: "IA Expert Academy: Transferência de Aprendizagem com Deep Learning"
-    link: https://www.youtube.com/watch?v=92AMmjNBEhc&ab_channel=IAExpertAcademy
-  - type: YOUTUBE
-    title: "Rafael Vieira Coelho: Tensorflow - Transferência de Aprendizado"
-    link: https://www.youtube.com/watch?v=qcqX8Yy-AEw&ab_channel=AulasdoCoelho
-  - type: YOUTUBE
-    title: "Let's Data: Transfer Learning com uma rede neural convolucional"
-    link: https://www.youtube.com/watch?v=apWHs4pyvu4&ab_channel=Let%27sData
   - type: SITE
-    title: "Ajuste fino em modelos pré-treinados (inglês)"
+    title: "TensorFlow: Transferência de aprendizado e ajuste fino"
+    link: https://www.tensorflow.org/tutorials/images/transfer_learning?hl=pt-br
+  - type: SITE
+    title: "PyTorch: Transfer Learning para Visão Computacional (inglês)"
+    link: https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html
+  - type: SITE
+    title: "Hugging Face: Ajuste fino em modelos pré-treinados (inglês)"
     link: https://huggingface.co/docs/transformers/training
+alura-contents:
+  - type: COURSE
+    title: "Hugging Face: transferindo aprendizado de modelos de NLP"
+    link: https://www.alura.com.br/curso-online-hugging-face-transferindo-aprendizado-modelos-nlp
+  - type: COURSE
+    title: "Hugging Face: treinando modelos em diferentes ambientes com Accelerate"
+    link: https://www.alura.com.br/curso-online-hugging-face-treinando-modelos-diferentes-ambientes-accelerate
 
 
 
